@@ -141,3 +141,20 @@ code { background: var(--wash); border: 1px solid var(--line); border-radius: 4p
 pre { overflow-x: auto; max-width: 100%; background: var(--wash); border: 1px solid var(--line); border-radius: 8px; padding: .8rem 1rem; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .92rem; margin: 0 0 1rem; }
 article.doc ol { padding-left: 1.3rem; margin-bottom: 1rem; }
 article.doc ol li { max-width: 68ch; margin-bottom: .45rem; }
+
+/* Help pages (generated from the app's Help by build_help.py; text only) */
+.help { padding: 2rem 0 0; line-height: 1.5; }
+.help h1 { font-size: clamp(2rem, 4vw, 3rem); margin: 0 0 .6rem; max-width: none; }
+.help h2 { font-size: 1.45rem; margin: 2rem 0 .35rem; }
+.help h3 { font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 1rem 0 .25rem; }
+.help .crumbs, .help .summary-line, .help footer { color: var(--muted); font-size: .9rem; }
+.help .summary { font-size: 1.05rem; margin: .25rem 0 .5rem; }
+.help article { border-top: 1px solid var(--line); padding-top: .25rem; margin-top: 1rem; }
+.help ol, .help ul { padding-left: 1.3rem; margin: .25rem 0; }
+.help li { margin: .25rem 0; }
+.help p { max-width: 68ch; margin-bottom: .6rem; }
+.help table { min-width: 0; font-size: .95rem; margin: .75rem 0; }
+.help th, .help td { padding: .45rem .5rem; }
+.help .sections { list-style: none; padding: 0; }
+.help .sections li { padding: .5rem 0; border-bottom: 1px solid var(--line); }
+.help .related a { margin-right: .75rem; }
