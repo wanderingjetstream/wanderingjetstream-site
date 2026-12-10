@@ -186,3 +186,36 @@ button.tstop{width:100%;text-align:left;background:none;border:0;font:inherit;co
 @media (max-width:800px){.later-list{grid-template-columns:1fr}}
 .units{columns:2;gap:28px;padding-left:1.2em;margin:0}.units li{margin-bottom:6px;break-inside:avoid}
 @media (max-width:700px){.units{columns:1}}
+
+/* copy and spacing pass */
+.hero{padding:56px 0 48px}
+.hero h1{font-size:42px;margin-bottom:18px;max-width:14em}
+.lede{margin:0 0 14px;line-height:1.55}
+.facts{margin:22px 0 26px}
+.aside{border-left:3px solid var(--border);padding-left:16px;max-width:36em}
+.aside p{font-size:15px;line-height:1.55;color:var(--text-2);margin:0 0 12px}
+.aside p:last-child{margin-bottom:0}
+section.band{padding:56px 0}
+section.band h2{margin-bottom:14px}
+.sub{line-height:1.6;margin:0 0 14px;max-width:38em}
+.sub+.strip,.sub+.subjects,.sub+.scenes,.sub+.flow,.sub+.later-list,.sub+.units{margin-top:28px}
+.strip div{padding:18px 18px 20px}
+.strip h3,.later-list h3{font-family:var(--sans);font-size:17px;font-weight:700;margin:10px 0 6px}
+.later-list h3{margin-top:0}
+.strip p,.later-list p{margin:0;font-size:16px;line-height:1.5;color:var(--text-2)}
+.strip.levels{margin-top:32px}
+.units{columns:2;column-gap:40px;padding-left:1.4em;margin:0 0 10px}
+.units li{margin:0 0 16px;break-inside:avoid;padding-left:4px}
+.units li b{display:block;font-family:var(--serif);font-size:19px}
+.units li span{display:block;font-size:15px;color:var(--text-2);line-height:1.45;margin-top:2px}
+.legend{line-height:1.5;margin:0}
+.strip.levels+.legend{margin-top:16px}
+.flow figcaption{padding:14px 16px 16px;line-height:1.5;font-size:16px}
+.flow figcaption::before{display:grid;margin:0 0 8px}
+.scenes figcaption{line-height:1.4;margin-top:8px}
+.split{margin-top:24px;padding:18px}
+footer{padding:28px 0 48px}
+@media (max-width:900px){.hero h1{font-size:32px}.hero{padding:36px 0 32px}section.band{padding:40px 0}}
+.hero>*{min-width:0}
+@media (max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.phone-col{max-width:100%}}
+@media (max-width:700px){.units{columns:1}}
