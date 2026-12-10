@@ -116,19 +116,19 @@ EXAMPLES = [
        ("rushing", "getting ahead of the beat", "Rushing means getting ahead of the beat, so the music speeds up.", None),
        ("dragging", "falling behind the beat", "Dragging means falling behind the beat, so the music slows down.", None),
       ]),
- dict(slug="bike-tube", title="Patch a bike tube", subject="Practical skills",
-      goal="Fix a flat bike tire on the road",
-      summary="Eight steps to find a puncture, patch it and get rolling again.",
-      cover="char_hedgehog", recipe="sequence", chain=True,
+ dict(slug="italian-game", title="Chess: the Italian Game", subject="Chess", beta=True,
+      goal="Learn the first four moves of the Italian Game and why each is played",
+      summary="The first four moves for each side in one of the oldest openings, and what each move is for. Beta: the moves are text for now; a board you can play on is planned.",
+      cover="char_horse", recipe="sequence", chain=True,
       items=[
-       ("Take off the wheel", "open the brake, then the quick release or axle nuts", None, "obj_bicycle"),
-       ("Lever off one side of the tire", "use tire levers, not a screwdriver", None, None),
-       ("Pull out the tube", "take the valve out last", None, None),
-       ("Find the leak", "pump it up and listen, or look for bubbles in water", None, "obj_water"),
-       ("Rough up the area", "sand around the hole so the glue sticks", None, None),
-       ("Glue and press on the patch", "let the glue turn tacky, then press hard", None, None),
-       ("Check the tire for the cause", "feel inside the tire for glass or thorns", None, None),
-       ("Refit and pump up", "seat the tire and inflate to the pressure on its sidewall", None, None),
+       ("1. e4", "White puts a pawn in the center and opens lines for the bishop and queen", None, None),
+       ("1... e5", "Black answers in the center and claims the same space", None, None),
+       ("2. Nf3", "The knight comes out and attacks the pawn on e5", None, None),
+       ("2... Nc6", "Black's knight defends e5 and comes out too", None, None),
+       ("3. Bc4", "The bishop points at f7, the weakest square near Black's king", None, None),
+       ("3... Bc5", "Black's bishop takes the mirror diagonal, aiming at f2", None, None),
+       ("4. c3", "White prepares d4 to push in the center with support", None, None),
+       ("4... Nf6", "Black's knight comes out and hits the e4 pawn", None, None),
       ]),
  dict(slug="what-comes-next", title="What comes next?", subject="Logic",
       goal="Spot the rule in a pattern",
@@ -147,5 +147,5 @@ EXAMPLES = [
 ]
 
 # The home page's four cards and the tutors page panel point at these.
-HOME = ["dice-a-carrot", "steady-beat", "light", "bike-tube"]
-SUBJECTS = ["Languages", "Science", "Math", "Arts", "Music", "Cooking", "Practical skills", "Business", "Logic"]
+HOME = ["dice-a-carrot", "steady-beat", "light", "italian-game"]
+SUBJECTS = ["Languages", "Science", "Math", "Arts", "Music", "Cooking", "Business", "Chess", "Logic"]

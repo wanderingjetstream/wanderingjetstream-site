@@ -11,7 +11,7 @@ for ex in EXAMPLES:
     words = " ".join([ex["title"], ex["subject"], ex["goal"], ex["summary"]] + [i[0] for i in ex["items"]] + [i[1] for i in ex["items"]])
     cards.append(f'''<li data-subject="{html.escape(ex["subject"])}" data-words="{html.escape(words.lower())}">
 <img src="/postlet/pack/{ex["cover"]}.png" alt="" width="56" height="56" loading="lazy">
-<span class="tag">{html.escape(ex["subject"])}</span><h3>{html.escape(ex["title"])}</h3>
+<span class="tag">{html.escape(ex["subject"])}{" &middot; Beta" if ex.get("beta") else ""}</span><h3>{html.escape(ex["title"])}</h3>
 <p>{html.escape(ex["summary"])}</p><span class="count">{count}</span>
 <a class="more" href="{html.escape(url)}">Practice this example</a></li>''')
 filters = '<li><button type="button" data-filter="" aria-pressed="true">All</button></li>' + "".join(
@@ -45,7 +45,7 @@ script = r'''<script>
   document.getElementById("ex-filters").hidden = false;
 })();
 </script>'''
-body = pagehero("Examples", "Example postlets.", "Courses we made to show what a postlet can hold. Search by subject, or open one and practice it in your browser.") + f'''
+body = pagehero("Examples", "Example postlets.", "Courses we made to show what a postlet can hold. Search by subject, or open one and practice it in your browser. A tutor&rsquo;s own courses are usually shorter and more particular than these.") + f'''
 <section class="block"><div class="wrap">
   <div class="ex-tools" id="ex-tools" hidden><label for="ex-search">Search examples by title, subject or goal</label><input id="ex-search" type="search" autocomplete="off"></div>
   <ul class="filters" id="ex-filters" aria-label="Filter by subject" hidden>{filters}</ul>
@@ -71,6 +71,7 @@ faq = '<h2 id="common">Common questions</h2>\n<dl class="faq">' + "".join(f"<dt>
 p = f"{ROOT}/postlet/help/index.html"
 t = open(p).read()
 assert 'id="common"' not in t
-t = t.replace('<ul class="sections">', faq + '<ul class="sections">', 1)
+assert '<ul class="sections help-grid">' in t
+t = t.replace('<ul class="sections help-grid">', faq + '<ul class="sections help-grid">', 1)
 open(p, "w").write(t)
 print("w4 ok")
