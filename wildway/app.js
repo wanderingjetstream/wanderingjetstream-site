@@ -295,7 +295,7 @@
     });
     h += '<div class="p-h2">Community <span class="tag beta">Coming later</span></div>';
     [['Saturday field circle', 'All ages, step-free route', 79], ['Binocular lending shelf', 'Borrow a pair for a month', 18]].forEach(function (c) {
-      h += '<div class="card row" style="cursor:default"><img src="' + thumb(c[2]) + '" alt=""><div style="flex:1"><b>' + c[0] + '</b><span>SAMPLE · ' + c[1] + '</span></div><button class="btn small ghost" data-act="toast" data-msg="Preview — nothing is sent.">Join</button></div>';
+      h += '<div class="card row" style="cursor:default"><img src="' + thumb(c[2]) + '" alt=""><div style="flex:1"><b>' + c[0] + '</b><span>SAMPLE · ' + c[1] + '</span></div><button class="btn small ghost" data-act="toast" data-msg="This is a preview, so nothing is sent.">Join</button></div>';
     });
     return h + '</div>';
   };
