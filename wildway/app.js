@@ -122,7 +122,7 @@
       h += '<button class="btn" data-act="ob-next">Continue</button>';
     } else {
       var su = units('birds')[START[S.level] - 1];
-      h += '<div class="p-h">Your course</div><p class="p-sm">Birds is ten units, from the backyard to conservation. You can see all of it, and go in any order.</p><div class="card">';
+      h += '<div class="p-h">Your course</div><p class="p-sm">The bird course has ten units. It starts in the backyard and ends with conservation, and you can take it in any order.</p><div class="card">';
       units('birds').forEach(function (u) { h += '<div class="list-row' + (u.n === su.n ? ' pick' : '') + '"><span>' + u.n + '. ' + esc(u.t) + '</span>' + (u.n === su.n ? '<b class="tag live">Start</b>' : '') + '</div>'; });
       h += '</div><p><b>Suggested start: Unit ' + su.n + ', ' + esc(su.t) + '.</b> ' + START_WHY[S.level] + '</p><button class="btn" data-act="ob-start">Open Unit ' + su.n + '</button><button class="btn ghost" data-act="ob-done">See the whole course</button>';
     }
@@ -159,7 +159,7 @@
     });
     h += '<div class="lvl"><b>Level 3 · Walk</b><span>The course ends outside</span></div>';
     h += '<button class="tstop unit' + (S.walkDone ? ' done' : '') + '" data-act="' + (s.id === 'birds' ? 'walk' : 'toast') + '" data-msg="Each course ends with its own walk. The demo plays the bird walk."><span class="mark">' + (S.walkDone && s.id === 'birds' ? '✓' : '★') + '</span><div><b>' + (s.id === 'birds' ? WALK.title : 'The ' + s.name.toLowerCase() + ' walk') + '</b><span class="p-sm">Self-guided · 45–90 minutes · at-home option for every step</span></div><span class="chev">›</span></button>';
-    h += '</div><p class="p-sm">Nothing is locked behind points. Go in order, or jump to what interests you.</p><div class="p-h2">All subjects</div>';
+    h += '</div><p class="p-sm">You can take the units in order or jump to whichever one interests you. Points only keep score.</p><div class="p-h2">All subjects</div>';
     SUBJECTS.forEach(function (x) {
       h += '<button class="card row" data-act="subject" data-id="' + x.id + '"><img src="' + thumb(x.plate) + '" alt=""><div><b>' + x.name + '</b><span>' + (x.live ? 'Live · ' + units(x.id).length + ' units' : 'Preview · one field mission') + '</span></div></button>';
     });
@@ -207,10 +207,10 @@
       return h + '</div>';
     }
     var rk = rank();
-    return h + '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Lesson complete</div><p>+10 field points' + (L.birds.length ? ' · met ' + L.birds.map(esc).join(' and ') : '') + '</p>' + (rk ? '<p><b>Rank: ' + rk + '</b><br><span class="p-sm">In the app a rank takes the whole unit. This demo counts the lessons you can play here.</span></p>' : '') + '</div><button class="btn" data-act="open-mission" data-id="birds">Take it outside: field mission</button><button class="btn ghost" data-act="l-exit">Back to Unit ' + L.unit + '</button></div>';
+    return h + '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Lesson complete</div><p>+10 field points' + (L.birds.length ? ' · met ' + L.birds.map(esc).join(' and ') : '') + '</p>' + (rk ? '<p><b>Rank: ' + rk + '</b><br><span class="p-sm">In the app a rank takes the whole unit. This demo counts the lessons you can play here.</span></p>' : '') + '</div><button class="btn" data-act="open-mission" data-id="birds">Do the field mission</button><button class="btn ghost" data-act="l-exit">Back to Unit ' + L.unit + '</button></div>';
   };
   V.walk = function () {
-    var n = 0, h = '<div class="pad">' + backBtn('Birds course') + '<p class="kind">Level 3 · Walk</p><div class="p-h">' + WALK.title + '</div><p class="p-sm" style="margin-top:0">' + WALK.time + ' · ' + WALK.where + ' · self-guided, offline</p><p>Eight things to find, one from each part of the course. Do them in any order. Each has a version you can do from home or seated.</p>';
+    var n = 0, h = '<div class="pad">' + backBtn('Birds course') + '<p class="kind">Level 3 · Walk</p><div class="p-h">' + WALK.title + '</div><p class="p-sm" style="margin-top:0">' + WALK.time + ' · ' + WALK.where + ' · self-guided, offline</p><p>There are eight things to find, one from each part of the course, and you can do them in any order. Each has a version for home or a seat.</p>';
     WALK.items.forEach(function (it, i) {
       var on = !!S.walk[i]; if (on) n++;
       h += '<button class="card row check" data-act="walk-tick" data-i="' + i + '" aria-pressed="' + on + '"><span class="mark' + (on ? ' gold' : ' dim') + '">' + (on ? '✓' : i + 1) + '</span><div><b>' + it[0] + '</b><span>Unit ' + it[2] + ' · At home: ' + it[1] + '</span></div></button>';
@@ -308,11 +308,11 @@
     var r = rank(), h = '<div class="pad"><div class="p-h">You</div>' + ptsStrip() + '<div class="card"><div class="list-row"><span>Guide bird</span><b>' + S.guide + '</b></div><div class="list-row"><span>Experience</span><b>' + ['Beginner', 'Casual', 'Experienced', 'Professional'][S.level] + '</b></div><div class="list-row"><span>Region</span><b>' + ['Eastern North America', 'Western North America', 'Somewhere else'][S.region] + '</b></div><div class="list-row" style="border:0"><span>Sessions</span><b>' + S.minutes + ' min' + (S.home ? ' · home or seated' : '') + '</b></div></div>';
     h += '<div class="p-h2">Naturalist ranks</div><div class="card">';
     RANKS.forEach(function (k, i) { var got = k[1].every(function (n) { return unitDone(units('birds')[n - 1]); }); h += '<div class="list-row"' + (i === RANKS.length - 1 ? ' style="border:0"' : '') + '><span>' + (got ? '★ ' : '') + k[0] + '</span><b class="p-sm">Unit' + (k[1].length > 1 ? 's ' : ' ') + k[1].join(' and ') + '</b></div>'; });
-    h += '</div><p class="p-sm">A lesson earns 10 points, a review card 5, the walk 25. Points and ranks show progress. They never lock anything.</p>';
+    h += '</div><p class="p-sm">A lesson earns 10 points, a review card earns 5 and the walk earns 25. Points and ranks only show how far you have come. They never lock anything.</p>';
     h += '<div class="p-h2">Journal</div>';
     if (!S.journal.length) h += '<p class="p-sm">Lines you write after a field mission or walk land here. They never leave the phone.</p>';
     S.journal.slice().reverse().forEach(function (j) { h += '<div class="card"><b>' + esc(j.t) + '</b><p class="p-sm" style="margin:4px 0 0">' + esc(j.m) + ' · ' + esc(j.d) + '</p></div>'; });
-    return h + '<button class="btn ghost" data-act="replay">Replay setup</button><button class="btn ghost" data-act="reset">Reset this demo</button><p class="p-sm">Reset also re-locks Level 2, so the free unlock can be shown again. Wildway is a free, provisional proof of concept: facts carry sources and are checked by automated review, not a named expert. Illustrations are AI illustration.</p></div>';
+    return h + '<button class="btn ghost" data-act="replay">Replay setup</button><button class="btn ghost" data-act="reset">Reset this demo</button><p class="p-sm">Resetting also locks Level 2 again, so the free unlock can be shown from the start. Wildway is a free, provisional proof of concept. Its facts carry sources and are checked by automated review, not by a named expert. The illustrations are AI illustrations.</p></div>';
   };
 
   /* ---------- render ---------- */
