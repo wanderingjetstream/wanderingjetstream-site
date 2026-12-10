@@ -89,18 +89,19 @@ EXAMPLES = [
        ("isobar", "a line joining places of equal pressure", "An isobar joins places with equal air pressure; isobars packed close together mean strong wind.", "obj_wind"),
        ("trough", "a long area of low pressure, drawn as a dashed line", "A trough is a long area of low pressure, often drawn as a dashed line.", None),
       ]),
- dict(slug="dice-a-carrot", title="Dice a carrot", subject="Cooking",
-      goal="Cut a carrot into even dice",
-      summary="Seven steps from a whole carrot to even dice, in order.",
-      cover="char_rabbit", recipe="sequence", chain=True,
+ dict(slug="beurre-blanc", title="Make a beurre blanc", subject="Cooking",
+      goal="Make the classic French butter sauce without it splitting",
+      summary="The classic French butter sauce in eight steps, with the point of each step and the two places where it breaks.",
+      cover="char_duck", recipe="sequence", chain=True,
       items=[
-       ("Peel the carrot", "remove the skin with a peeler", None, "obj_carrot"),
-       ("Trim the ends", "cut off the top and the tip", None, "obj_knife"),
-       ("Cut into sections", "lengths about 2 inches (5 cm) long", None, None),
-       ("Square off the sides", "slice off the round sides so it sits flat", None, None),
-       ("Cut planks", "slice lengthwise into flat planks", None, None),
-       ("Cut sticks", "cut the planks into even sticks", None, None),
-       ("Crosscut into dice", "cut the sticks across into even cubes", None, None),
+       ("Reduce the shallots", "simmer minced shallots in white wine and vinegar until only a spoonful of liquid is left", None, None),
+       ("Add a splash of cream", "a tablespoon of cream helps the sauce hold together; purists leave it out", None, "obj_milk"),
+       ("Turn the heat down low", "the pan must be warm, not hot: butter that melts fully will not hold the emulsion", None, "obj_fire"),
+       ("Whisk in cold butter, one cube at a time", "each cube goes in as the last one disappears, so the sauce thickens instead of melting", None, None),
+       ("Keep the sauce moving", "swirl the pan or whisk steadily; a sauce left to sit splits", None, None),
+       ("Season", "salt, white pepper and a few drops of lemon juice, tasting as you go", None, "obj_lemon"),
+       ("Strain", "pour it through a fine sieve to catch the shallots", None, None),
+       ("Hold it warm, never hot", "keep it over barely warm water and serve within the hour", None, "obj_pot"),
       ]),
  dict(slug="steady-beat", title="Keep a steady beat", subject="Music",
       goal="Hear and keep a steady beat",
@@ -147,5 +148,5 @@ EXAMPLES = [
 ]
 
 # The home page's four cards and the tutors page panel point at these.
-HOME = ["dice-a-carrot", "steady-beat", "light", "italian-game"]
+HOME = ["beurre-blanc", "steady-beat", "light", "italian-game"]
 SUBJECTS = ["Languages", "Science", "Math", "Arts", "Music", "Cooking", "Business", "Chess", "Logic"]
