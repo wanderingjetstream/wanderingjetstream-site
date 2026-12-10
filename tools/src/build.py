@@ -66,138 +66,12 @@ def pagehero(eyebrow, h1, lead, extra=""):
   {extra}
 </div></section>'''
 
-# ---------------- Home ----------------
-EXAMPLES = [
- ("dice", "dice-a-carrot", "Dice a carrot", "Cooking", "Your sticks were even today. On the next carrot, slow down for the crosscuts and compare the sizes of the first and last dice.", "Chopping board with a carrot, sticks and cubes"),
- ("drum", "steady-beat", "Keep a steady beat", "Music", "Your first bar was steady. Tap four bars before our next lesson and listen for whether beat four starts to rush.", "Snare drum with two drumsticks"),
- ("charcoal", "light", "Draw light and shadow", "Arts", "You found the highlight. Draw the pear again and give the shadow on the table a different value from the shadow on the fruit.", "A pear and a charcoal drawing of it"),
- ("bike", "bike-tube", "Patch a bike tube", "Practical skills", "You found the leak on your own today. Before our next ride, put the three repair steps in order and tell me where you would check for a second puncture.", "Bicycle inner tube with an orange patch"),
-]
-ex = "".join(f'''<li><img src="/postlet/assets/{k}.webp" alt="{a}" width="1050" height="700" loading="lazy">
-<div class="txt"><span class="tag">Example &middot; {tag}</span><h3>{t}</h3><p>&ldquo;{note}&rdquo;</p><a class="more" href="{html.escape(LINKS[slug][0])}">Practice this example</a></div></li>''' for k, slug, t, tag, note, a in EXAMPLES)
-cards3 = " &middot; ".join(f'<a href="{html.escape(CARDS[c][0])}" lang="{c}">{n}</a>' for c, n in CARD_LANGS)
-
-home = f'''<section class="hero"><div class="wrap hero-grid">
-  <div class="hero-copy">
-    <div class="eyebrow">For iPhone and iPad</div>
-    <h1>Make a lesson. Send it. Learn it.</h1>
-    <p class="lead">Postlet turns any list into short, interactive lessons with spaced review, for yourself or for a student.</p>
-    <p>{SOON}</p>
-  </div>
-  <img src="/postlet/assets/envelope.webp" width="753" height="359" alt="A sketch of a pear tucked in a blue envelope, labeled Light and shadow">
-</div></section>
-<section class="cards-up"><div class="wrap split">
-  <div class="card"><h2 style="font-size:1.6rem">Your tutor made this for you.</h2>
-    <p>Open the postlet and practice in short steps. Always free for students.</p>
-    <a class="btn" href="/postlet/open/">Open a postlet</a></div>
-  <div class="card wash"><h2 style="font-size:1.6rem">Teach it your way.</h2>
-    <p>Turn what your student needs to practice into a lesson or a quiz, and hand it over with a scan.</p>
-    <a class="btn secondary" href="/postlet/tutors/">For tutors</a></div>
-</div></section>
-<section class="block"><div class="wrap">
-  <p class="lead" style="margin-top:0">Or make your own lessons, from Spanish verbs to the parts of a cell.</p>
-  <h2>What&rsquo;s in a postlet</h2>
-  <ol class="steps" style="margin-top:1.4rem">
-    <li><h3>Make it.</h3><p>Paste a list or open a document, and the lessons build themselves.</p></li>
-    <li><h3>Send it.</h3><p>A link, a QR code or a file. No account on either side.</p></li>
-    <li><h3>Learn it.</h3><p>Nine kinds of step, then spaced review brings each item back right before you&rsquo;d forget it.</p></li>
-  </ol>
-</div></section>
-<section class="block"><div class="wrap">
-  <h2>What a tutor might send</h2>
-  <p class="muted" style="margin:.6rem 0 1.4rem;max-width:62ch">Example postlets we made to show what one can hold. Each opens as a course page you can practice. The notes are examples, not real students or tutors.</p>
-  <ul class="examples">{ex}</ul>
-  <p style="margin-top:1.4rem"><a class="btn secondary" href="/postlet/examples/">See all examples</a></p>
-</div></section>
-<section class="block"><div class="wrap">
-  <div class="card"><span class="tag">Free Spanish sample</span><h2 style="font-size:1.6rem;margin-top:.4rem">Order your first coffee.</h2>
-    <p>Six phrases for ordering in a caf&eacute;. Match them, type them, then put your order together.</p>
-    <a class="btn" href="{html.escape(LINKS["coffee"][0])}">Try the lesson</a></div>
-</div></section>
-<section class="block"><div class="wrap split">
-  <div class="card wash"><h2 style="font-size:1.6rem">Your first 1,500 words.</h2>
-    <p>The 1,500 most common words in English, Spanish, French, German, Italian and Portuguese are free in the app.</p>
-    <p class="muted">Try three cards here: {cards3}</p>
-    <a class="btn secondary" href="/postlet/word-lists/">See the word lists</a></div>
-  <div class="card"><h2 style="font-size:1.6rem">Private by design.</h2>
-    <p>No account, no ads, nothing sent to us. Free to start; pay once if you want more.</p>
-    <a class="btn secondary" href="/postlet/plans/">See the plans</a></div>
-</div></section>'''
-page("", "Postlet: make a lesson, send it, learn it",
-     "Postlet turns any list into short, interactive lessons with spaced review, for yourself or for a student. For iPhone and iPad. No account, no ads.",
-     home, current="")
-
-# ---------------- Word lists ----------------
-LANGS = ["English", "Español", "Français", "Deutsch", "Italiano", "Português"]
-wl = pagehero("Built-in word lists", "Everyday words, six ways.",
-              "The 1,500 most common words in each of six languages are free. Pro unlocks about 5,000 per language.") + f'''
-<section class="block"><div class="narrow">
-  <ul class="langs" style="margin-bottom:1.6rem">{"".join(f'<li><span lang="{c}">{n}</span><a class="more" href="{html.escape(CARDS[c][0])}">Try three cards</a></li>' for c, n in CARD_LANGS)}</ul>
-  <p class="muted" style="margin-bottom:1.2rem">Three cards opens the first three words of each list on a practice page in your browser.</p>
-  <p>Words are ranked by how often they appear in real text, so the most useful come first. Each has its meaning in English, its part of speech and a level from A1 to C2, and your device reads it aloud. Similar Sounds trains your ear on words that are easy to mix up. Meanings are in English whatever language the app is set to.</p>
-</div></section>
-<section class="block"><div class="narrow" id="sources">
-  <h2>Where the words come from</h2>
-  <p style="margin-top:1rem">The core word lists are built from real language. Source texts are drawn from Project Gutenberg (via the Gutendex API) and the Leipzig Corpora Collection, both open, well documented, and licensed for redistribution including commercial use.</p>
-  <p style="margin-top:.9rem">Leipzig Corpora Collection data is used under the Creative Commons Attribution license (CC BY). We gratefully acknowledge Universit&auml;t Leipzig, the S&auml;chsische Akademie der Wissenschaften zu Leipzig, and InfAI as the source of corpus data used in building these word lists.</p>
-  <p style="margin-top:.9rem">No corpus text is included in the app, only frequency-ranked headwords and our own editorial enrichment.</p>
-</div></section>'''
-page("word-lists/", "Word lists: Postlet", "The 1,500 most common words in English, Spanish, French, German, Italian and Portuguese are free in Postlet. Pro unlocks about 5,000 per language.", wl, current="word-lists/")
-
-# ---------------- Tutors ----------------
-tu = pagehero("For tutors", "Teach it your way.",
-              "Turn the part your student needs to practice into a lesson or a quiz. Hand it over with a scan.",
-              f'<div class="actions">{SOON}</div>') + f'''
-<section class="block"><div class="wrap feature-row">
-  <img src="/postlet/assets/charcoal.webp" width="1050" height="700" alt="A pear and a charcoal drawing of it, for the example postlet Draw light and shadow" loading="lazy">
-  <div><div class="eyebrow">Example postlet</div><h2>Draw light and shadow</h2>
-  <ul class="plain-list" style="margin-top:1rem"><li>Lesson 1, Light on a form</li><li>Lesson 2, Drawing terms</li></ul>
-  <p style="margin-top:1.2rem"><a class="btn secondary" href="{html.escape(LINKS["light"][0])}">See an example</a></p></div>
-</div></section>
-<section class="block"><div class="wrap">
-  <h2>From your desk to theirs</h2>
-  <ol class="steps" style="margin-top:1.4rem">
-    <li><h3>Recap the lesson.</h3><p>Paste your notes after class. Postlet builds a lesson or quiz in minutes.</p></li>
-    <li><h3>Show the QR code.</h3><p>Students scan it at the end of the lesson, or you send a link. No links in chat needed.</p></li>
-    <li><h3>Get the report back.</h3><p>Students send a progress report, or show it as a QR code at the start of the next lesson. You see what they keep missing.</p></li>
-  </ol>
-</div></section>
-<section class="block"><div class="narrow">
-  <h2>What your students get</h2>
-  <p style="margin-top:1rem">Every course and quiz you send plays in full, free, with no account. The app runs on iPhone and iPad. On any other device, the link opens a course page where they can practice in the browser.</p>
-  <p style="margin-top:.9rem"><strong>Teaching on a site that blocks links?</strong> A QR code on your screen works anywhere. <a href="/postlet/qr/">Homework without links</a></p>
-</div></section>
-<section class="block"><div class="narrow">
-  <h2>Free or Creator</h2>
-  <p style="margin-top:1rem">Anyone can make and share courses of up to 3 lessons and quizzes of up to 10 questions. Creator ($9.99, once) raises that to 40 lessons and 30 questions, and keeps the reports students send you in Students.</p>
-  <p style="margin-top:.9rem" class="muted">Tell another teacher: &ldquo;I use Postlet for homework. It&rsquo;s free for students.&rdquo;</p>
-  <p style="margin-top:1.2rem"><a class="btn secondary" href="/postlet/plans/">Compare plans</a></p>
-</div></section>'''
-page("tutors/", "For tutors: Postlet", "Turn what your student needs to practice into a lesson or a quiz, hand it over with a scan, and get a progress report back. Free for students, no accounts.", tu, current="tutors/")
-
-# ---------------- Plans ----------------
-rows = [
- ("Word lists", "The 1,500 most common words in each of six languages", "About 5,000 per language", "The 1,500 most common words"),
- ("Decks of your own", "1", "Up to 100", "1"),
- ("Courses and quizzes people send you", "Play in full, with review", "Same", "Same"),
- ("Make and share", "Courses up to 3 lessons, quizzes up to 10 questions", "Same as Free", "Courses up to 40 lessons, quizzes up to 30 questions"),
- ("Import into any deck", "No", "Yes", "No"),
- ("Snapshots", "With a small mark", "No mark", "With a small mark"),
- ("Keep students&rsquo; reports in Students", "No", "No", "Yes"),
-]
-tb = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td><td>{d}</td></tr>' for a, b, c, d in rows)
-pl = pagehero("Plans", "Choose your pace.", "Start free. Pay once if you want more; there are no subscriptions.") + f'''
-<section class="block"><div class="wrap">
-  <div class="table-wrap"><table>
-    <caption>What each plan includes</caption>
-    <thead><tr><th scope="col"><span class="sr-only">Feature</span></th>
-      <th scope="col">Free</th>
-      <th scope="col">Pro<span class="price">$4.99 once, for learners</span></th>
-      <th scope="col">Creator<span class="price">$9.99 once, for tutors</span></th></tr></thead>
-    <tbody>{tb}</tbody></table></div>
-  <p class="muted" style="margin-top:1.2rem;max-width:68ch">Pro and Creator are separate purchases: Creator doesn&rsquo;t include Pro, and owning both gives you everything. Family Sharing is on. US prices; the App Store shows yours. Students never pay to play a course.</p>
-</div></section>'''
-page("plans/", "Plans: Postlet", "Postlet is free to start. Pro is $4.99 once for learners, Creator is $9.99 once for tutors. One-time purchases, no subscriptions, Family Sharing on.", pl, current="plans/")
+# ---------------- Home, Word lists, Tutors, Plans (content_main.py) ----------------
+import content_main as cm
+page("", *cm.HOME_META, cm.home, current="")
+page("word-lists/", *cm.WL_META, cm.word_lists(pagehero), current="word-lists/")
+page("tutors/", *cm.TU_META, cm.tutors(pagehero), current="tutors/")
+page("plans/", *cm.PL_META, cm.plans(pagehero), current="plans/")
 
 # ---------------- Open ----------------
 op = pagehero("Open a postlet", "Open your postlet.", "Your tutor sent you a link, a QR code or a file.") + f'''
@@ -242,7 +116,7 @@ page("open/", "Open a postlet: Postlet", "Your tutor sent you a link, a QR code 
 su = '''<article class="doc"><div class="narrow">
   <div class="eyebrow">Support</div>
   <h1>Postlet support</h1>
-  <p class="lead" style="margin-top:0">Email us. We read every message and aim to reply within a few days, and always within 30 days for privacy requests.</p>
+  <p class="lead" style="margin-top:0">Write to us. We read every message and usually reply within a few days; privacy requests get an answer within 30 days.</p>
   <p class="email-big"><a href="mailto:support@wanderingjetstream.com">support@wanderingjetstream.com</a></p>
   <p class="muted">When reporting a bug, it helps to include your iPhone or iPad model, your iOS version, and the Postlet version shown in Settings. Say what you were doing, what you expected and what happened; a screenshot helps.</p>
   <h2 id="restore">How do I restore Pro or Creator?</h2>
@@ -256,11 +130,11 @@ su = '''<article class="doc"><div class="narrow">
 page("support/", "Support: Postlet", "Get help with Postlet. Email support@wanderingjetstream.com. Restore purchases, refunds and deleting your data.", su, current="support/")
 
 # ---------------- Press ----------------
-pr = '''<article class="doc"><div class="narrow">
+pr = f'''<article class="doc"><div class="narrow">
   <div class="eyebrow">Press</div>
   <h1>Press</h1>
   <h2 style="margin-top:1.4rem">About Postlet</h2>
-  <blockquote class="blurb"><p>Postlet is an iPhone and iPad app for making your own bite-size lessons. Anyone can turn a list into short, interactive lessons with spaced review; tutors send them to students by QR code or link and get progress reports back. No account, no ads, nothing collected, one-time purchases. Made by Wandering Jetstream LLC, Washington, DC.</p></blockquote>
+  <blockquote class="blurb"><p>{cm.PRESS_BLURB}</p></blockquote>
   <h2>Icon</h2>
   <p><img src="/postlet/assets/icon-512.png" width="128" height="128" alt="The Postlet icon: a blue envelope with an open-book seal"></p>
   <p><a href="/postlet/assets/icon-512.png">Download the icon (512 &times; 512 PNG)</a></p>

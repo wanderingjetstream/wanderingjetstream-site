@@ -30,7 +30,7 @@ def prompt_block(title, text):
 ai_body = f'''<article class="doc"><div class="narrow">
   <div class="eyebrow">Write with AI</div>
   <h1>Write a first draft with your own AI</h1>
-  <p class="lead" style="margin-top:0">Want a first draft fast? Give your own AI one of the prompts below; it writes your list in Postlet&rsquo;s paste format. Then check every answer before you send it to students. Postlet itself uses no AI.</p>
+  <p class="lead" style="margin-top:0">If you already use an AI assistant, these prompts make it write a list in the format Postlet pastes. Postlet itself has no AI in it, so check every line before you send a course to a student.</p>
   <p>Copy the AI&rsquo;s answer. In Postlet, tap New and choose Course or Quiz. At the Items step, tap Paste a list, paste, and tap Add. Each line becomes an item, and Generate lessons builds the lessons from them.</p>
   <h2>The prompt</h2>
   <p>Replace the words in angle brackets, then paste it into any AI assistant.</p>
@@ -67,7 +67,7 @@ page("ai/", "Write a first draft with your own AI: Postlet",
 sw = '''<article class="doc"><div class="narrow">
   <div class="eyebrow">Switch</div>
   <h1>Coming from another app?</h1>
-  <p class="lead" style="margin-top:0">Move your lists in a minute. Export as plain text (term, tab, definition), then import in Postlet or paste it. Steps for each app are below.</p>
+  <p class="lead" style="margin-top:0">Export your lists as plain text, one item per line with a tab between term and meaning, then paste them into Postlet or import them as a deck. The steps for each app are below.</p>
   <h2 id="quizlet">Quizlet</h2>
   <ol>
     <li>Open the set, tap the three dots, then Export.</li>
