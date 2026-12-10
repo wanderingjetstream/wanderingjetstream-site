@@ -3,7 +3,7 @@
    No network requests, no analytics. */
 (function () {
   'use strict';
-  var KEY = 'wildway-demo-v1';
+  var KEY = 'wildway-demo-v2';
   var img = function (n) { return 'img/p' + (n < 10 ? '0' : '') + n + '-800.webp'; };
   var thumb = function (n) { return 'img/p' + (n < 10 ? '0' : '') + n + '-400.webp'; };
 
@@ -41,13 +41,29 @@
     { id: 'bcch', name: 'Black-capped Chickadee', sci: 'Poecile atricapillus', pic: { n: 85, crop: 'chick' }, marks: ['Black cap and bib', 'White cheeks', 'Grey back'], look: 'Carolina Chickadee — very similar; Black-capped shows brighter white edges on the wing feathers.' },
     { id: 'lbdo', name: 'Long-billed Dowitcher', sci: 'Limnodromus scolopaceus', pic: { n: 86 }, marks: ['Long straight bill', 'Rusty underparts in breeding plumage', 'White wedge up the back in flight'], look: 'Short-billed Dowitcher — nearly identical; the call is the surest clue.' }
   ];
-  var STOP_STEPS = ['arrive', 'notice', 'name', 'contrast', 'sense', 'recall', 'gold', 'mission'];
+  var C = window.WILDWAY_COURSE || { birds: [], plants: [], fish: [], play: {} };
+  ['plants', 'fish'].forEach(function (k) { (C[k] || []).forEach(function (u) { u.stops.forEach(function (st) { st.lessons.forEach(function (l) { l.id = k + ':' + l.id; }); }); }); });
+  var KIND = { arrive: 'Arrive', listen: 'Listen', look: 'Look', discover: 'Think first', rule: 'How it works', story: 'How we know', pin: 'Your turn' };
+  var RANKS = [['Backyard Listener', [1]], ['Field Listener', [2, 3]], ['Hawk Watcher', [4]], ['Song Student', [5]], ['Nest Finder', [6]], ['Migration Tracker', [7]], ['Shore Naturalist', [8]], ['Field Naturalist', [9, 10]]];
+  var START = [1, 1, 5, 7];
+  var START_WHY = ['The course starts in the backyard, with listening.', 'Start in the backyard, or skip ahead whenever you like.', 'You can skip the basics. Song School is where the course turns from naming birds to how they work.', 'Every unit is open and every fact shows its source. Migration is a good place to judge the depth.'];
+  var ART = { 'L-1B-2': 59, 'L-1C-1': 59, 'L-5B-1': 74, 'L-7B-2': 58, 'L-10B-2': 57 };
+  var BANNER = { birds: 59, plants: 56, fish: 58 };
+  var WALK = { title: 'The bird walk', time: '45–90 minutes', where: 'Any park, street or shoreline path', items: [
+    ['Hear one bird make two different sounds.', 'From an open window.', 1],
+    ['Find one bird on a trunk and one in the canopy.', 'From a window: one bird low, one high.', 2],
+    ['Watch a bird feed at water. Does it dabble, dive or stab?', 'Watch any bird feed, and name how.', 3],
+    ['Compare two wing shapes overhead.', 'Sky from a window or bench counts.', 4],
+    ['Pick one song. Count how many times it repeats in a minute.', 'Same, from a doorway.', 5],
+    ['Spot a nest, or a bird carrying material. Keep your distance.', 'A ledge, gutter or hedge you can see from home.', 6],
+    ['Name one bird here that leaves for part of the year.', 'Use the Field Guide\'s range notes.', 7],
+    ['Watch a flock turn, or birds share a perch.', 'Pigeons and sparrows count.', 9]] };
 
   /* ---------- state ---------- */
   var S;
   function fresh() {
-    return { onboard: 0, tab: 'learn', route: [], view: 'now', subject: 'birds', interests: ['birds'], level: 0, minutes: 10, home: false, region: 0,
-      step: 0, q: 0, answers: {}, stopDone: false, mission: 'none', journal: [], seen: {}, met: {}, review: 0, flipped: false, guide: 'Ruby-throated Hummingbird' };
+    return { onboard: 0, tab: 'learn', route: [], view: 'trail', subject: 'birds', interests: ['birds'], level: 0, minutes: 10, home: false, region: 0,
+      done: {}, pts: 0, unlocked: false, li: 0, lq: 0, lans: {}, walk: {}, walkDone: false, mission: 'none', journal: [], seen: {}, met: {}, review: 0, flipped: false, guide: 'Ruby-throated Hummingbird' };
   }
   function load() { try { var s = JSON.parse(localStorage.getItem(KEY)); if (s && typeof s === 'object') return Object.assign(fresh(), s); } catch (e) {} return fresh(); }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
@@ -67,10 +83,18 @@
   function backBtn(label) { return '<button class="back" data-act="back">‹ ' + (label || 'Back') + '</button>'; }
   function mins(t) { return t + ' min'; }
   function state(id) { return S.seen[id] ? 'Seen in the wild' : (id === 'blja' && S.learnedJay) ? 'Learned' : S.met[id] ? 'Met' : 'Not met'; }
+  function units(sid) { return C[sid] || []; }
+  function lessonsOf(u) { var a = []; u.stops.forEach(function (s) { s.lessons.forEach(function (l) { a.push(l); }); }); return a; }
+  function playable(u) { return lessonsOf(u).filter(function (l) { return C.play[l.id]; }); }
+  function unitDone(u) { var p = playable(u); return p.length > 0 && p.every(function (l) { return S.done[l.id]; }); }
+  function doneCount(u) { return lessonsOf(u).filter(function (l) { return S.done[l.id]; }).length; }
+  function rank() { var r = null; RANKS.forEach(function (k) { if (k[1].every(function (n) { var u = units('birds')[n - 1]; return u && unitDone(u); })) r = k[0]; }); return r; }
+  function levelOf(n) { return n <= 2 ? 1 : 2; }
+  function ptsStrip() { var r = rank(); return '<div class="pts"><span><b>' + S.pts + '</b> field points</span><span>' + (r ? '★ ' + r : 'No rank yet') + '</span></div>'; }
+  function dueCards() { var a = []; Object.keys(C.play).forEach(function (id) { if (S.done[id]) C.play[id].qs.forEach(function (q) { a.push({ q: q.p, a: q.o[q.a], l: C.play[id].t }); }); }); return a; }
 
   /* ---------- screens ---------- */
   var V = {};
-
   V.onboard = function () {
     var n = S.onboard, h = '<div class="pad"><div class="progress"><i style="width:' + (n * 20) + '%"></i></div>';
     if (n === 1) {
@@ -97,38 +121,102 @@
       });
       h += '<button class="btn" data-act="ob-next">Continue</button>';
     } else {
-      h += '<div class="full"><img src="' + img(78) + '" alt="A painted trail toward a mountain valley"></div><div class="p-h">Your first path</div><p>Backyard and feeder: one bird, one field mark, and something to listen for when you go outside.</p><button class="btn" data-act="ob-done">Start</button>';
+      var su = units('birds')[START[S.level] - 1];
+      h += '<div class="p-h">Your course</div><p class="p-sm">Birds is ten units, from the backyard to conservation. You can see all of it, and go in any order.</p><div class="card">';
+      units('birds').forEach(function (u) { h += '<div class="list-row' + (u.n === su.n ? ' pick' : '') + '"><span>' + u.n + '. ' + esc(u.t) + '</span>' + (u.n === su.n ? '<b class="tag live">Start</b>' : '') + '</div>'; });
+      h += '</div><p><b>Suggested start: Unit ' + su.n + ', ' + esc(su.t) + '.</b> ' + START_WHY[S.level] + '</p><button class="btn" data-act="ob-start">Open Unit ' + su.n + '</button><button class="btn ghost" data-act="ob-done">See the whole course</button>';
     }
     return h + '</div>';
   };
   V.welcome = function () {
-    return '<div class="pad"><div class="full"><img src="' + img(78) + '" alt="A painted trail toward a mountain valley"><div class="over"><h3>Wildway</h3><p style="margin:0">Learn what lives around you, then go outside and find it.</p></div></div><button class="btn" data-act="ob-next">Get started</button><p class="p-sm" style="text-align:center">Free. No account. Works offline.</p></div>';
+    return '<div class="pad"><div class="full"><img src="' + img(78) + '" alt="A painted trail toward a mountain valley"></div><div class="p-h">Wildway</div><p>Learn what lives around you, then go outside and find it.</p><button class="btn" data-act="ob-next">Get started</button><p class="p-sm" style="text-align:center">Free. No account. Works offline.</p></div>';
   };
 
   V.learn = function () {
-    var s = subj(S.subject), h = '<div class="pad"><div class="seg" role="group" aria-label="Learn view"><button data-act="view" data-v="now" aria-pressed="' + (S.view === 'now') + '">Right Now</button><button data-act="view" data-v="map" aria-pressed="' + (S.view === 'map') + '">Trail</button></div>';
+    var s = subj(S.subject), us = units(s.id), start = START[S.level], h = '<div class="pad"><div class="seg" role="group" aria-label="Learn view"><button data-act="view" data-v="now" aria-pressed="' + (S.view === 'now') + '">Right Now</button><button data-act="view" data-v="trail" aria-pressed="' + (S.view !== 'now') + '">Trail</button></div>';
     if (S.view === 'now') {
-      h += '<div class="p-h">Right now</div><div class="p-h2" style="margin-top:0">Out there now</div>';
-      h += '<button class="card row" data-act="open-stop"><img src="' + thumb(83) + '" alt=""><div><b>Backyard and feeder</b><span>Blue Jays are around all year in much of eastern North America.</span></div></button>';
-      h += '<div class="p-h2">Today\'s review</div><button class="card row" data-act="tab" data-t="review"><img src="' + thumb(74) + '" alt=""><div><b>' + (S.stopDone ? '3 cards due' : 'Nothing due yet') + '</b><span>' + (S.stopDone ? 'About two minutes' : 'Finish a stop and it shows up here') + '</span></div></button>';
+      var su = units('birds')[start - 1];
+      h += '<div class="p-h">Right now</div><div class="p-h2" style="margin-top:0">' + (S.pts ? 'Pick up your course' : 'Start here') + '</div>';
+      h += '<button class="card row" data-act="unit" data-s="birds" data-n="' + start + '"><span class="mark">' + start + '</span><div><b>' + esc(su.t) + '</b><span>Birds · Unit ' + start + ' of 10 · ' + START_WHY[S.level] + '</span></div></button>';
+      h += '<div class="p-h2">Out there now</div><button class="card row" data-act="lesson" data-id="L-1B-2"><img src="' + thumb(83) + '" alt=""><div><b>Red and blue</b><span>Garden hedge and lawn · Blue Jays are around all year in much of eastern North America.</span></div></button>';
+      var due = dueCards().length;
+      h += '<div class="p-h2">Today\'s review</div><button class="card row" data-act="tab" data-t="review"><img src="' + thumb(74) + '" alt=""><div><b>' + (due ? due + ' cards due' : 'Nothing due yet') + '</b><span>' + (due ? 'About two minutes' : 'Finish a lesson and it shows up here') + '</span></div></button>';
       if (S.mission === 'deferred') h += '<div class="p-h2">Finish what you started</div><button class="card row" data-act="open-mission" data-id="birds"><img src="' + thumb(59) + '" alt=""><div><b>' + BIRD_MISSION.title + '</b><span>Field mission · ' + mins(BIRD_MISSION.time) + '</span></div></button>';
-      h += '<div class="p-h2">Any time</div><button class="card row" data-act="subject" data-id="plants"><img src="' + thumb(76) + '" alt=""><div><b>Read a twig, leaf by leaf</b><span>Plants · works in any season</span></div></button>';
+      h += '<div class="p-h2">Any time</div><button class="card row" data-act="subject" data-id="plants"><img src="' + thumb(76) + '" alt=""><div><b>Looking at Plants</b><span>Plants · Unit 1 · works in any season</span></div></button>';
       return h + '</div>';
     }
-    var trail = s.id === 'birds' ? [['Backyard and feeder', 'Blue Jay, Northern Cardinal', 'Listen in layers', 'open-stop'], ['Woodland edge', 'Woodpeckers and nuthatches', 'Bark and branch', ''], ['Pond and marsh', 'Herons and red-winged blackbirds', 'Read the reeds', '']]
-      : s.id === 'plants' ? [['Read a twig, leaf by leaf', 'Opposite and alternate leaves', 'Three trees, three textures', ''], ['Flowers and their visitors', 'Petals, sepals and pollinators', 'Watch one flower', ''], ['A tree between seasons', 'Buds, bark and twigs', 'A seasonal twig diary', '']]
-      : [['Where the current slows', 'Stream habitat', 'Read the water from shore', ''], ['Shade beside the stream', 'Riparian cover', 'Two patches of shade', ''], ['Who lives in the pool', 'Sunfish and minnows', 'Watch from the bank', '']];
-    h += '<div class="full" style="margin-top:0"><img src="' + img(s.id === 'fish' ? 58 : s.id === 'plants' ? 56 : 59) + '" alt="" style="aspect-ratio:16/9"><div class="over"><p class="p-sm" style="margin:0;color:#3a3f39">Your learning trail</p><h3>' + esc(s.name) + '</h3></div></div>';
+    var nl = 0; us.forEach(function (u) { nl += lessonsOf(u).length; });
+    h += '<div class="banner"><img src="' + img(BANNER[s.id]) + '" alt=""><div class="cap"><span class="p-sm">The whole course</span><b>' + esc(s.name) + '</b><span class="p-sm">' + us.length + ' units · ' + us.length * 3 + ' places · ' + nl + ' lessons</span></div></div>';
+    if (s.id === 'birds') h += ptsStrip();
+    h += '<button class="pillbtn" data-act="sheet">Change subject ▾</button>';
+    var lv = 0;
     h += '<div class="trail">';
-    trail.forEach(function (t, i) {
-      var done = s.id === 'birds' && i === 0 && S.stopDone, open = i === 0 || (s.id === 'birds' && i === 1 && S.stopDone);
-      var act = t[3] ? 'data-act="' + t[3] + '"' : 'data-act="toast" data-msg="' + (open ? 'This stop is live in the app. The demo plays Backyard and feeder.' : 'Stops open one after another.') + '"';
-      h += '<div class="tstop' + (done ? ' done' : '') + (open ? '' : ' later') + '"><span class="mark">' + (done ? '✓' : i + 1) + '</span><div><span class="p-sm">' + (done ? 'Completed' : open ? 'Up next' : 'Later') + '</span><b>' + t[0] + '</b><span class="p-sm">' + t[1] + ' · field mission: ' + t[2] + '</span><button class="btn small' + (open ? '' : ' ghost') + '" ' + act + '>' + (done ? 'Revisit' : open ? 'Start' : 'Preview') + '</button></div></div>';
+    us.forEach(function (u) {
+      var L = levelOf(u.n), locked = L === 2 && !S.unlocked, d = doneCount(u), tot = lessonsOf(u).length, fin = unitDone(u);
+      if (L !== lv) { lv = L; h += '<div class="lvl"><b>Level ' + L + ' · ' + (L === 1 ? 'Foundation' : 'Course') + '</b><span>' + (L === 1 ? 'Open to everyone' : locked ? 'Tap any unit to unlock — free' : 'Unlocked') + '</span></div>'; }
+      var isStart = s.id === 'birds' && u.n === start && !S.pts;
+      h += '<button class="tstop unit' + (fin ? ' done' : '') + (locked ? ' later' : '') + '" data-act="unit" data-s="' + s.id + '" data-n="' + u.n + '"><span class="mark">' + (fin ? '✓' : locked ? '🔒' : u.n) + '</span><div>' + (isStart ? '<span class="tag live">Suggested start</span>' : '') + '<b>' + esc(u.t) + '</b><span class="p-sm">' + u.stops.map(function (x) { return esc(x.t); }).join(' · ') + '</span><span class="p-sm">' + d + ' of ' + tot + ' lessons' + (s.id === 'birds' && playable(u).length ? ' · ' + playable(u).length + ' playable here' : '') + '</span></div><span class="chev">›</span></button>';
     });
-    h += '</div><div class="p-h2">All subjects</div>';
+    h += '<div class="lvl"><b>Level 3 · Walk</b><span>The course ends outside</span></div>';
+    h += '<button class="tstop unit' + (S.walkDone ? ' done' : '') + '" data-act="' + (s.id === 'birds' ? 'walk' : 'toast') + '" data-msg="Each course ends with its own walk. The demo plays the bird walk."><span class="mark">' + (S.walkDone && s.id === 'birds' ? '✓' : '★') + '</span><div><b>' + (s.id === 'birds' ? WALK.title : 'The ' + s.name.toLowerCase() + ' walk') + '</b><span class="p-sm">Self-guided · 45–90 minutes · at-home option for every step</span></div><span class="chev">›</span></button>';
+    h += '</div><p class="p-sm">Nothing is locked behind points. Go in order, or jump to what interests you.</p><div class="p-h2">All subjects</div>';
     SUBJECTS.forEach(function (x) {
-      h += '<button class="card row" data-act="subject" data-id="' + x.id + '"><img src="' + thumb(x.plate) + '" alt=""><div><b>' + x.name + '</b><span>' + (x.live ? 'Live · ' + (x.id === 'birds' ? (S.stopDone ? '1' : '0') : '0') + ' of 3 stops' : 'Preview · one field mission') + '</span></div></button>';
+      h += '<button class="card row" data-act="subject" data-id="' + x.id + '"><img src="' + thumb(x.plate) + '" alt=""><div><b>' + x.name + '</b><span>' + (x.live ? 'Live · ' + units(x.id).length + ' units' : 'Preview · one field mission') + '</span></div></button>';
     });
+    return h + '</div>';
+  };
+  V.unit = function (r) {
+    var u = units(r.s)[r.n - 1], s = subj(r.s), h = '<div class="pad">' + backBtn(s.name + ' course') + '<p class="p-sm" style="margin:6px 0 0">' + s.name + ' · Level ' + levelOf(u.n) + ' · Unit ' + u.n + ' of ' + units(r.s).length + '</p><div class="p-h">' + esc(u.t) + '</div>';
+    if (r.s === 'birds') { var rk = RANKS.filter(function (k) { return k[1].indexOf(u.n) > -1; })[0]; if (rk) h += '<p class="p-sm" style="margin-top:0">Finish this unit' + (rk[1].length > 1 ? ' and Unit ' + rk[1].filter(function (n) { return n !== u.n; })[0] : '') + ' to earn <b>' + rk[0] + '</b>.</p>'; }
+    if (r.s === 'birds') h += '<p class="note">' + (playable(u).length ? '▶ marks the lessons you can play in this web demo. The rest are in the app.' : 'This unit\'s lessons are in the app. Units 1, 5, 7 and 10 have lessons you can play here.') + '</p>';
+    else h += '<p class="note">The ' + s.name.toLowerCase() + ' lessons are in the app. The web demo plays five bird lessons.</p>';
+    u.stops.forEach(function (st, i) {
+      h += '<div class="p-h2">' + (i + 1) + '. ' + esc(st.t) + '</div>';
+      st.lessons.forEach(function (l) {
+        var can = !!C.play[l.id], dn = S.done[l.id];
+        h += '<button class="card row lesson" data-act="' + (can ? 'lesson' : 'toast') + '" data-id="' + l.id + '" data-msg="This lesson is in the app. The web demo plays five bird lessons — look for Play."><span class="mark' + (dn ? ' gold' : can ? '' : ' dim') + '">' + (dn ? '✓' : can ? '▶' : '·') + '</span><div><b>' + esc(l.t) + '</b><span>' + l.cards + ' cards · ' + (dn ? 'Done · +10' : can ? 'Play' : 'In the app') + '</span></div></button>';
+      });
+    });
+    var n = u.n, len = units(r.s).length;
+    h += '<div class="two" style="margin-top:14px">' + (n > 1 ? '<button class="btn ghost" data-act="unit-nav" data-s="' + r.s + '" data-n="' + (n - 1) + '">‹ Unit ' + (n - 1) + '</button>' : '<span></span>') + (n < len ? '<button class="btn ghost" data-act="unit-nav" data-s="' + r.s + '" data-n="' + (n + 1) + '">Unit ' + (n + 1) + ' ›</button>' : '<span></span>') + '</div>';
+    return h + '</div>';
+  };
+  V.unlock = function (r) {
+    var u = units(r.s)[r.n - 1], tot = units(r.s).length;
+    return V.learn() + '<div class="sheet" data-act="close-sheet"><div role="dialog" aria-label="Unlock the course" data-stop="1"><span class="tag beta">Demo</span><div class="p-h" style="margin-top:8px">Level 2 · The full course</div><p>Units 3 to ' + tot + ', every field mission, and the walk that ends the course. You were opening <b>' + esc(u.t) + '</b>.</p><p class="note">In a paid version, this is where you\'d upgrade. Wildway is free.</p><button class="btn" data-act="do-unlock" data-s="' + r.s + '" data-n="' + r.n + '">Unlock free</button><button class="btn ghost" data-act="close-sheet">Not now</button></div></div>';
+  };
+  V.lesson = function (r) {
+    var L = C.play[r.id], n = L.cards.length, tot = n + L.qs.length + 1, h = '<div class="pad">' + backBtn('Unit ' + L.unit) + '<div class="progress"><i style="width:' + Math.round(((S.li + S.lq + 1) / tot) * 100) + '%"></i></div>';
+    if (S.li < n) {
+      var c = L.cards[S.li];
+      h += '<p class="kind">' + (KIND[c.k] || 'Card') + ' · ' + esc(L.stop) + '</p>';
+      if (c.k === 'arrive') h += '<img class="scene" src="' + img(ART[r.id]) + '" alt=""><p class="p-sm" style="margin:4px 0 0">Illustrative scene · AI illustration</p><div class="p-h">' + esc(L.t) + '</div>';
+      if (r.id === 'L-1B-2' && S.li === 3) h += pic({ n: 83 }, 'Painted Blue Jay feeding');
+      if (r.id === 'L-1B-2' && S.li === 5) h += '<div class="two">' + pic({ n: 85, crop: 'jay' }, 'Painted Blue Jay') + pic({ n: 85, crop: 'card' }, 'Painted Northern Cardinal') + '</div>';
+      if (c.k === 'listen') { var bars = ''; for (var i = 0; i < 48; i++) bars += '<i style="height:' + (18 + Math.round(70 * Math.abs(Math.sin((i + S.li * 7) * 0.7) * Math.cos(i * 0.23)))) + '%"></i>'; h += '<div class="wave" aria-hidden="true">' + bars + '</div>'; }
+      h += '<p class="ctext' + (c.k === 'discover' ? ' q' : '') + '">' + esc(c.x) + '</p>';
+      if (c.cap) h += '<p class="p-sm"><b>What you\'d hear:</b> ' + esc(c.cap) + ' The app plays a real, credited recording; this page has no audio.</p>';
+      if (c.s.length) h += '<p class="src">Source: ' + c.s.map(esc).join(', ') + '</p>';
+      return h + '<button class="btn" data-act="l-next">' + (c.k === 'arrive' ? 'Begin' : 'Continue') + '</button></div>';
+    }
+    if (S.lq < L.qs.length) {
+      var Q = L.qs[S.lq], a = S.lans[S.lq];
+      h += '<p class="kind">Recall ' + (S.lq + 1) + ' of ' + L.qs.length + '</p><p class="ctext q">' + esc(Q.p) + '</p>';
+      Q.o.forEach(function (o, i) { h += '<button class="choice' + (a === undefined ? '' : i === Q.a ? ' right' : a === i ? ' wrong' : '') + '" data-act="l-ans" data-i="' + i + '"' + (a !== undefined ? ' disabled' : '') + '>' + esc(o) + '</button>'; });
+      if (a !== undefined) h += '<button class="btn" data-act="l-qnext">Continue</button>';
+      return h + '</div>';
+    }
+    var rk = rank();
+    return h + '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Lesson complete</div><p>+10 field points' + (L.birds.length ? ' · met ' + L.birds.map(esc).join(' and ') : '') + '</p>' + (rk ? '<p><b>Rank: ' + rk + '</b><br><span class="p-sm">In the app a rank takes the whole unit. This demo counts the lessons you can play here.</span></p>' : '') + '</div><button class="btn" data-act="open-mission" data-id="birds">Take it outside: field mission</button><button class="btn ghost" data-act="l-exit">Back to Unit ' + L.unit + '</button></div>';
+  };
+  V.walk = function () {
+    var n = 0, h = '<div class="pad">' + backBtn('Birds course') + '<p class="kind">Level 3 · Walk</p><div class="p-h">' + WALK.title + '</div><p class="p-sm" style="margin-top:0">' + WALK.time + ' · ' + WALK.where + ' · self-guided, offline</p><p>Eight things to find, one from each part of the course. Do them in any order. Each has a version you can do from home or seated.</p>';
+    WALK.items.forEach(function (it, i) {
+      var on = !!S.walk[i]; if (on) n++;
+      h += '<button class="card row check" data-act="walk-tick" data-i="' + i + '" aria-pressed="' + on + '"><span class="mark' + (on ? ' gold' : ' dim') + '">' + (on ? '✓' : i + 1) + '</span><div><b>' + it[0] + '</b><span>Unit ' + it[2] + ' · At home: ' + it[1] + '</span></div></button>';
+    });
+    h += '<p class="p-sm">Stay on paths, keep back from nests and water edges, and let anything you\'re unsure of stay unnamed.</p>';
+    h += S.walkDone ? '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Course complete</div><p>+25 field points. Your walk is in the journal.</p></div>' : '<button class="btn" data-act="walk-done"' + (n < 5 ? ' disabled' : '') + '>' + (n < 5 ? 'Tick at least five (' + n + ' so far)' : 'Finish the walk') + '</button>';
     return h + '</div>';
   };
   V.sheet = function () {
@@ -145,67 +233,13 @@
     }
     h += '<div class="pad">' + backBtn() + '<img src="' + img(s.plate) + '" alt="Painted ' + esc(s.name.toLowerCase()) + ' plate" style="border-radius:14px;width:100%"><div class="p-h">' + s.name + ' <span class="tag">Preview</span></div><p>' + s.intro + '</p>';
     h += '<button class="card row" data-act="open-mission" data-id="' + id + '"><img src="' + thumb(s.plate) + '" alt=""><div><b>' + s.mission.title + '</b><span>Field mission · ' + mins(s.mission.time) + '</span></div></button>';
-    return h + '<p class="p-sm">A preview has one mission and a journal prompt. Full lessons come later.</p></div>';
+    return h + '<p class="p-sm">A preview has one mission and a journal prompt. </p></div>';
   };
 
-  V.stop = function () {
-    var st = STOP_STEPS[S.step], sp1 = sp('blja'), h = '<div class="pad">' + backBtn('Map') + '<div class="progress"><i style="width:' + Math.round(((S.step + 1) / STOP_STEPS.length) * 100) + '%"></i></div>';
-    if (st === 'arrive') {
-      return '<div class="pad"><div class="full"><img src="' + img(59) + '" alt="Painted deciduous woodland with a stream"><div class="over"><h3>Backyard and feeder</h3><p style="margin:0">A loud call cuts across the yard. Something blue moves in the oak.</p></div></div><button class="btn" data-act="next">Begin</button>' + backBtn('Map') + '</div>';
-    }
-    if (st === 'notice') {
-      h += '<div class="p-h2" style="margin-top:0">Notice</div><p>Three birds on the rail. Tap the one with barred blue wings.</p><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px">';
-      ['jay', 'card', 'chick'].forEach(function (c, i) {
-        var a = S.answers.notice, cls = a === undefined ? '' : (i === 0 ? ' right' : (a === i ? ' wrong' : ''));
-        h += '<button class="choice' + cls + '" style="padding:4px" data-act="notice" data-i="' + i + '" aria-label="Bird ' + (i + 1) + '">' + pic({ n: 85, crop: c }, '') + '</button>';
-      });
-      h += '</div>' + (S.answers.notice === 0 ? '<p>Yes — the left bird.</p><button class="btn" data-act="next">Continue</button>' : S.answers.notice !== undefined ? '<p class="p-sm">Not that one. Look at the wings.</p>' : '');
-      return h + '</div>';
-    }
-    if (st === 'name') {
-      S.met.blja = 1;
-      return h + pic(sp1.pic, 'Painted Blue Jay feeding') + '<div class="p-h" style="margin-top:12px">' + sp1.name + '</div><p style="margin:0"><i>' + sp1.sci + '</i></p><p><b>Crest up, necklace on.</b></p><div class="chips">' + sp1.marks.map(function (m) { return '<span class="chip">' + m + '</span>'; }).join('') + '</div><p class="src">Field marks: Cornell Lab of Ornithology, All About Birds.</p><button class="btn" data-act="next">Continue</button></div>';
-    }
-    if (st === 'contrast') {
-      var a = S.answers.contrast;
-      h += '<div class="p-h2" style="margin-top:0">Contrast</div><p>Both can raise a crest. Which is the jay?</p><div class="two">';
-      [['jay', 0], ['card', 1]].forEach(function (c) {
-        var cls = a === undefined ? '' : (c[1] === 0 ? ' right' : (a === 1 ? ' wrong' : ''));
-        h += '<button class="choice' + cls + '" style="padding:4px" data-act="contrast" data-i="' + c[1] + '" aria-label="' + (c[1] === 0 ? 'Left bird' : 'Right bird') + '">' + pic({ n: 85, crop: c[0] }, '') + '</button>';
-      });
-      h += '</div>';
-      if (a !== undefined) {
-        S.met.noca = 1;
-        h += '<p>' + (a === 0 ? 'Right. ' : 'That\'s the cardinal. ') + 'The jay has barred blue wings and a black necklace; the cardinal has a thick orange-red bill.</p><button class="btn" data-act="next">Continue</button>';
-      }
-      return h + '</div>';
-    }
-    if (st === 'sense') {
-      var bars = ''; for (var i = 0; i < 48; i++) { bars += '<i style="height:' + (18 + Math.round(70 * Math.abs(Math.sin(i * 0.7) * Math.cos(i * 0.23)))) + '%"></i>'; }
-      return h + '<div class="p-h2" style="margin-top:0">Listen</div><p>Blue Jays are loud. Listen for a harsh, repeated <i>jeer</i>.</p><div class="wave" aria-hidden="true">' + bars + '</div><p class="p-sm">In the app this plays a real recording, credited to its recordist. This page has no audio.</p><button class="btn" data-act="next">Continue</button></div>';
-    }
-    if (st === 'recall') {
-      var Q = [['Which combination fits a Blue Jay?', ['Barred blue wing and black necklace', 'Solid grey back and red breast', 'Long yellow legs and a curved bill'], 0],
-               ['A feeding jay flattens its crest. Which clue still helps?', ['The nearest flower', 'The wing pattern', 'The height of the clouds'], 1]][S.q];
-      var r = S.answers['q' + S.q];
-      h += '<div class="p-h2" style="margin-top:0">Recall ' + (S.q + 1) + ' of 2</div><p>' + Q[0] + '</p>';
-      Q[1].forEach(function (o, i) {
-        var cls = r === undefined ? '' : (i === Q[2] ? ' right' : (r === i ? ' wrong' : ''));
-        h += '<button class="choice' + cls + '" data-act="recall" data-i="' + i + '"' + (r !== undefined ? ' disabled' : '') + '>' + o + '</button>';
-      });
-      if (r !== undefined) h += '<button class="btn" data-act="' + (S.q === 0 ? 'q-next' : 'next') + '">Continue</button>';
-      return h + '</div>';
-    }
-    if (st === 'gold') {
-      S.stopDone = true;
-      return h + '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Stop complete</div><p>A jay\'s blue isn\'t pigment. Tiny structures in the feather scatter blue light, so a feather seen with the light behind it looks grey-brown.</p><p class="src">Source: Cornell Lab of Ornithology, All About Birds.</p></div><button class="btn" data-act="next">One more thing</button></div>';
-    }
-    return h + missionCard(BIRD_MISSION, 'birds') + '</div>';
-  };
   function missionCard(m, id) {
     var h = '<div class="p-h2" style="margin-top:0">Field mission</div><div class="card"><div class="p-h" style="font-size:21px">' + m.title + '</div><p class="p-sm" style="margin-top:0">' + mins(m.time) + ' · ' + m.where + '</p><ol>' + m.steps.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ol><p style="background:var(--sage);border-radius:10px;padding:8px 10px;font-size:15px"><b>At home or seated:</b> ' + m.alt + '</p></div>';
     h += '<button class="btn" data-act="mission-done" data-id="' + id + '">I did it</button><button class="btn ghost" data-act="mission-defer" data-id="' + id + '">Do it later</button>';
-    return h + '<p class="p-sm">You keep the stop either way. Nothing is uploaded.</p>';
+    return h + '<p class="p-sm">You keep the lesson either way. Nothing is uploaded.</p>';
   }
   V.mission = function (id) {
     var m = id === 'birds' ? BIRD_MISSION : subj(id).mission;
@@ -217,19 +251,14 @@
   };
 
   V.review = function () {
-    var h = '<div class="pad"><div class="p-h">Review</div>';
-    if (!S.stopDone) return h + '<div class="card"><p style="margin-top:0"><b>Nothing due yet.</b></p><p class="p-sm">Finish a stop in Learn. Its bird, sound and fact come back here on a spaced schedule.</p><button class="btn" data-act="tab" data-t="learn">Go to Learn</button></div></div>';
-    var cards = [
-      { q: 'Name this bird.', p: { n: 83 }, a: 'Blue Jay' },
-      { q: 'Jay or cardinal: which has a black necklace?', a: 'The Blue Jay' },
-      { q: 'Why can a Blue Jay look grey-brown with the light behind it?', a: 'Its blue comes from feather structure, not pigment.' }];
-    if (S.review >= cards.length) return h + '<div class="card flip"><div class="p-h" style="font-size:22px">Done for today</div><p class="p-sm">Blue Jay now counts as learned in the Field Guide. These cards come back in a few days, then less and less often.</p><button class="btn small ghost" data-act="review-reset">Go again</button></div></div>';
+    var h = '<div class="pad"><div class="p-h">Review</div>', cards = dueCards();
+    if (!cards.length) return h + '<div class="card"><p style="margin-top:0"><b>Nothing due yet.</b></p><p class="p-sm">Finish a lesson in Learn. Its birds, sounds and ideas come back here on a spaced schedule.</p><button class="btn" data-act="tab" data-t="learn">Go to Learn</button></div></div>';
+    if (S.review >= cards.length) return h + '<div class="card flip"><div class="p-h" style="font-size:22px">Done for today</div><p class="p-sm">These come back in a few days, then less and less often. A bird counts as learned in the Field Guide once it has come back right.</p><button class="btn small ghost" data-act="review-reset">Go again</button></div></div>';
     var c = cards[S.review];
-    h += '<p class="p-sm">' + (S.review + 1) + ' of ' + cards.length + '</p><div class="card flip">' + (c.p ? pic(c.p, 'A painted bird to name') : '') + '<p><b>' + c.q + '</b></p>' + (S.flipped ? '<p style="color:var(--forest);font-weight:700">' + c.a + '</p>' : '<button class="btn small" data-act="flip">Show answer</button>') + '</div>';
-    if (S.flipped) h += '<div class="rate">' + ['Again', 'Hard', 'Good', 'Easy'].map(function (r) { return '<button data-act="rate">' + r + '</button>'; }).join('') + '</div>';
+    h += '<p class="p-sm">' + (S.review + 1) + ' of ' + cards.length + ' · from ' + esc(c.l) + '</p><div class="card flip"><p><b>' + esc(c.q) + '</b></p>' + (S.flipped ? '<p class="ans">' + esc(c.a) + '</p>' : '<button class="btn small" data-act="flip">Show answer</button>') + '</div>';
+    if (S.flipped) h += '<div class="rate">' + ['Again', 'Hard', 'Good', 'Easy'].map(function (r, i) { return '<button data-act="rate" data-i="' + i + '">' + r + '</button>'; }).join('') + '</div>';
     return h + '</div>';
   };
-
   V.guide = function () {
     var h = '<div class="pad"><div class="p-h">Field Guide</div><div class="seg" style="grid-template-columns:1fr 1fr"><button aria-pressed="true">All</button><button aria-pressed="false" data-act="toast" data-msg="This demo shows four birds. The app holds every illustrated species.">Birds</button></div>';
     SPECIES.forEach(function (s) {
@@ -260,11 +289,11 @@
     ms.forEach(function (m) {
       h += '<button class="card row" data-act="open-mission" data-id="' + m[0] + '"><img src="' + thumb(m[2]) + '" alt=""><div><b>' + m[1].title + '</b><span>' + mins(m[1].time) + (m[0] === 'birds' && S.mission === 'deferred' ? ' · saved for later' : '') + '</span></div></button>';
     });
-    h += '<div class="p-h2">Courses <span class="tag beta">Beta</span></div>';
+    h += '<div class="p-h2">Courses by naturalists <span class="tag beta">Coming later</span></div>';
     [['Woodland fungi, from the path', 'Field mycologist', 40], ['Warblers by ear', 'Migration educator', 74]].forEach(function (c) {
-      h += '<div class="card row" style="cursor:default"><img src="' + thumb(c[2]) + '" alt=""><div><b>' + c[0] + '</b><span>SAMPLE · ' + c[1] + '<br>Free during beta. Pricing comes later.</span></div></div>';
+      h += '<div class="card row" style="cursor:default"><img src="' + thumb(c[2]) + '" alt=""><div><b>' + c[0] + '</b><span>SAMPLE · ' + c[1] + '<br>Free to learners</span></div></div>';
     });
-    h += '<div class="p-h2">Community <span class="tag beta">Beta</span></div>';
+    h += '<div class="p-h2">Community <span class="tag beta">Coming later</span></div>';
     [['Saturday field circle', 'All ages, step-free route', 79], ['Binocular lending shelf', 'Borrow a pair for a month', 18]].forEach(function (c) {
       h += '<div class="card row" style="cursor:default"><img src="' + thumb(c[2]) + '" alt=""><div style="flex:1"><b>' + c[0] + '</b><span>SAMPLE · ' + c[1] + '</span></div><button class="btn small ghost" data-act="toast" data-msg="Preview — nothing is sent.">Join</button></div>';
     });
@@ -276,15 +305,14 @@
   };
 
   V.you = function () {
-    var h = '<div class="pad"><div class="p-h">You</div><div class="card"><div class="list-row"><span>Guide bird</span><b>' + S.guide + '</b></div><div class="list-row"><span>Region</span><b>' + ['Eastern North America', 'Western North America', 'Somewhere else'][S.region] + '</b></div><div class="list-row" style="border:0"><span>Sessions</span><b>' + S.minutes + ' min' + (S.home ? ' · home or seated' : '') + '</b></div></div>';
+    var r = rank(), h = '<div class="pad"><div class="p-h">You</div>' + ptsStrip() + '<div class="card"><div class="list-row"><span>Guide bird</span><b>' + S.guide + '</b></div><div class="list-row"><span>Experience</span><b>' + ['Beginner', 'Casual', 'Experienced', 'Professional'][S.level] + '</b></div><div class="list-row"><span>Region</span><b>' + ['Eastern North America', 'Western North America', 'Somewhere else'][S.region] + '</b></div><div class="list-row" style="border:0"><span>Sessions</span><b>' + S.minutes + ' min' + (S.home ? ' · home or seated' : '') + '</b></div></div>';
+    h += '<div class="p-h2">Naturalist ranks</div><div class="card">';
+    RANKS.forEach(function (k, i) { var got = k[1].every(function (n) { return unitDone(units('birds')[n - 1]); }); h += '<div class="list-row"' + (i === RANKS.length - 1 ? ' style="border:0"' : '') + '><span>' + (got ? '★ ' : '') + k[0] + '</span><b class="p-sm">Unit' + (k[1].length > 1 ? 's ' : ' ') + k[1].join(' and ') + '</b></div>'; });
+    h += '</div><p class="p-sm">A lesson earns 10 points, a review card 5, the walk 25. Points and ranks show progress. They never lock anything.</p>';
     h += '<div class="p-h2">Journal</div>';
-    if (!S.journal.length) h += '<p class="p-sm">Lines you write after a field mission land here. They never leave the phone.</p>';
+    if (!S.journal.length) h += '<p class="p-sm">Lines you write after a field mission or walk land here. They never leave the phone.</p>';
     S.journal.slice().reverse().forEach(function (j) { h += '<div class="card"><b>' + esc(j.t) + '</b><p class="p-sm" style="margin:4px 0 0">' + esc(j.m) + ' · ' + esc(j.d) + '</p></div>'; });
-    h += '<div class="p-h2">Plans <span class="tag beta">Beta</span></div>';
-    [['Free', 'Everything in Wildway today.', 0], ['Plus', 'Deeper review and more regional packs.', 1], ['Expert courses', 'Courses by working naturalists.', 1]].forEach(function (p) {
-      h += '<div class="card"><b>' + p[0] + '</b><p class="p-sm" style="margin:4px 0 0">' + p[1] + (p[2] ? ' Free during beta. Pricing comes later.' : '') + '</p></div>';
-    });
-    return h + '<button class="btn ghost" data-act="replay">Replay setup</button><button class="btn ghost" data-act="reset">Reset this demo</button><p class="p-sm">Wildway is a free, provisional proof of concept: facts carry sources and are checked by automated review, not a named expert. Credits: illustrations are AI illustration. Field facts from the Cornell Lab of Ornithology.</p></div>';
+    return h + '<button class="btn ghost" data-act="replay">Replay setup</button><button class="btn ghost" data-act="reset">Reset this demo</button><p class="p-sm">Reset also re-locks Level 2, so the free unlock can be shown again. Wildway is a free, provisional proof of concept: facts carry sources and are checked by automated review, not a named expert. Illustrations are AI illustration.</p></div>';
   };
 
   /* ---------- render ---------- */
@@ -292,66 +320,80 @@
   function render() {
     var h, r = top();
     if (S.onboard < 6) h = S.onboard === 0 ? V.welcome() : V.onboard();
-    else if (r) h = r.k === 'sheet' ? V[S.tab === 'learn' ? 'learn' : S.tab]() + V.sheet() : V[r.k](r.id);
-    else h = V[{ learn: 'learn', review: 'review', guide: 'guide', explore: 'explore', you: 'you' }[S.tab]]();
+    else if (r) h = r.k === 'sheet' ? V.learn() + V.sheet() : V[r.k](r.k === 'unit' || r.k === 'unlock' || r.k === 'lesson' ? r : r.id);
+    else h = V[S.tab]();
     screen.innerHTML = h;
-    var quiet = S.onboard < 6 || (r && (r.k === 'stop' || r.k === 'mission' || r.k === 'reflect'));
+    var quiet = S.onboard < 6 || (r && (r.k === 'lesson' || r.k === 'mission' || r.k === 'reflect' || r.k === 'walk'));
     phone.classList.toggle('quiet', !!quiet);
     Array.prototype.forEach.call(tabs.querySelectorAll('button'), function (b) { b.setAttribute('aria-current', b.dataset.t === S.tab ? 'page' : 'false'); });
     save();
   }
   function toast(msg) {
     var t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = msg;
-    phone.appendChild(t); clearTimeout(toastT); toastT = setTimeout(function () { t.remove(); }, 2600);
+    phone.appendChild(t); clearTimeout(toastT); toastT = setTimeout(function () { t.remove(); }, 2800);
   }
   function scrollTop() { screen.scrollTop = 0; }
+  function openUnit(s, n) {
+    S.tab = 'learn'; S.subject = s; S.view = 'trail'; S.route = [];
+    if (levelOf(n) === 2 && !S.unlocked) go({ k: 'unlock', s: s, n: n }); else go({ k: 'unit', s: s, n: n });
+  }
+  function finishLesson(id) {
+    if (!S.done[id]) { S.done[id] = 1; S.pts += 10; S.review = 0; if (id === 'L-1B-2') { S.met.blja = 1; S.met.noca = 1; } }
+  }
 
   phone.addEventListener('click', function (e) {
     var el = e.target.closest('[data-act]'); if (!el || !phone.contains(el)) return;
     if (el.dataset.stop && e.target === el) return;
-    var a = el.dataset.act, d = el.dataset;
+    var a = el.dataset.act, d = el.dataset, keep = false;
     if (a === 'home') return;
     switch (a) {
       case 'ob-next': S.onboard++; break;
-      case 'ob-skip': case 'ob-done': S.onboard = 6; S.tab = 'learn'; S.route = []; if (a === 'ob-done') { go({ k: 'stop' }); S.step = 0; } break;
-      case 'interest': var i = S.interests.indexOf(d.id); if (i > -1) S.interests.splice(i, 1); else S.interests.push(d.id); break;
-      case 'level': S.level = +d.i; break;
-      case 'minutes': S.minutes = +d.m; break;
-      case 'region': S.region = +d.i; break;
+      case 'ob-skip': case 'ob-done': S.onboard = 6; S.tab = 'learn'; S.view = 'trail'; S.subject = 'birds'; S.route = []; break;
+      case 'ob-start': S.onboard = 6; openUnit('birds', START[S.level]); break;
+      case 'interest': var i = S.interests.indexOf(d.id); if (i > -1) S.interests.splice(i, 1); else S.interests.push(d.id); keep = true; break;
+      case 'level': S.level = +d.i; keep = true; break;
+      case 'minutes': S.minutes = +d.m; keep = true; break;
+      case 'region': S.region = +d.i; keep = true; break;
       case 'tab': S.tab = d.t; S.route = []; break;
       case 'view': S.view = d.v; break;
       case 'sheet': go({ k: 'sheet' }); break;
-      case 'close-sheet': if (e.target !== el && !e.target.closest('.btn')) return; back(); break;
+      case 'close-sheet': if (e.target !== el && !e.target.closest('.btn')) return; back(); keep = true; break;
       case 'subject': S.route = []; S.subject = d.id; var s = subj(d.id); S.tab = 'learn';
-        if (s.live) { S.view = 'map'; } else { go({ k: 'preview', id: d.id }); } break;
+        if (s.live) { S.view = 'trail'; } else { S.subject = 'birds'; go({ k: 'preview', id: d.id }); } break;
       case 'safe': S['safe_' + d.id] = 1; break;
-      case 'open-stop': S.tab = 'learn'; S.subject = 'birds'; go({ k: 'stop' }); S.step = 0; S.q = 0; S.answers = {}; break;
-      case 'next': S.step = Math.min(S.step + 1, STOP_STEPS.length - 1); break;
-      case 'q-next': S.q = 1; break;
-      case 'notice': if (S.answers.notice !== 0) S.answers.notice = +d.i; break;
-      case 'contrast': if (S.answers.contrast === undefined) S.answers.contrast = +d.i; break;
-      case 'recall': if (S.answers['q' + S.q] === undefined) S.answers['q' + S.q] = +d.i; break;
+      case 'unit': openUnit(d.s, +d.n); break;
+      case 'unit-nav': back(); go({ k: 'unit', s: d.s, n: +d.n }); break;
+      case 'do-unlock': S.unlocked = true; S.route = [{ k: 'unit', s: d.s, n: +d.n }]; toast('Level 2 unlocked. No charge, no account.'); break;
+      case 'lesson': var L = C.play[d.id]; S.tab = 'learn'; S.subject = 'birds'; if (!top() || top().k !== 'unit') S.route = [{ k: 'unit', s: 'birds', n: L.unit }];
+        go({ k: 'lesson', id: d.id }); S.li = 0; S.lq = 0; S.lans = {}; break;
+      case 'l-next': S.li++; if (S.li >= C.play[top().id].cards.length && !C.play[top().id].qs.length) finishLesson(top().id); break;
+      case 'l-ans': if (S.lans[S.lq] === undefined) S.lans[S.lq] = +d.i; keep = true; break;
+      case 'l-qnext': S.lq++; if (S.lq >= C.play[top().id].qs.length) finishLesson(top().id); break;
+      case 'l-exit': back(); break;
+      case 'walk': S.route = [{ k: 'walk' }]; break;
+      case 'walk-tick': S.walk[d.i] = !S.walk[d.i]; keep = true; break;
+      case 'walk-done': S.walkDone = true; S.pts += 25; S.journal.push({ t: 'Finished the bird walk.', m: WALK.title, d: new Date().toLocaleDateString() }); keep = true; break;
       case 'open-mission': go({ k: 'mission', id: d.id }); break;
-      case 'mission-defer': if (d.id === 'birds') S.mission = 'deferred'; S.route = []; S.tab = d.id === 'birds' ? 'learn' : S.tab; toast('Saved for later. You keep the stop.'); break;
-      case 'mission-done': if (d.id === 'birds') S.mission = 'done'; S.route = [{ k: 'reflect', id: d.id }]; break;
+      case 'mission-defer': if (d.id === 'birds') S.mission = 'deferred'; back(); toast('Saved for later. You keep the lesson.'); break;
+      case 'mission-done': if (d.id === 'birds') S.mission = 'done'; back(); go({ k: 'reflect', id: d.id }); break;
       case 'journal-save':
         var v = (document.getElementById('jr').value || '').trim().slice(0, 200);
         var m = d.id === 'birds' ? BIRD_MISSION : subj(d.id).mission;
         if (v) S.journal.push({ t: v, m: m.title, d: new Date().toLocaleDateString() });
-        S.route = []; toast(v ? 'Saved to your journal (in You).' : 'Nothing to save.'); break;
-      case 'journal-skip': S.route = []; break;
-      case 'flip': S.flipped = true; break;
-      case 'rate': S.review++; S.flipped = false; if (S.review >= 3) S.learnedJay = 1; break;
+        back(); toast(v ? 'Saved to your journal (in You).' : 'Nothing to save.'); break;
+      case 'journal-skip': back(); break;
+      case 'flip': S.flipped = true; keep = true; break;
+      case 'rate': if (+d.i > 1) S.pts += 5; S.review++; S.flipped = false; if (S.review >= dueCards().length && S.done['L-1B-2']) S.learnedJay = 1; break;
       case 'review-reset': S.review = 0; break;
       case 'species': go({ k: 'species', id: d.id }); break;
-      case 'seen': S.seen[d.id] = !S.seen[d.id]; break;
+      case 'seen': S.seen[d.id] = !S.seen[d.id]; keep = true; break;
       case 'guide': go({ k: 'guidepage', id: d.id }); break;
       case 'toast': toast(d.msg); return;
       case 'back': back(); break;
       case 'replay': S.onboard = 1; S.route = []; break;
       case 'reset': S = fresh(); toast('Demo reset.'); break;
     }
-    render(); if (a !== 'interest' && a !== 'seen' && a !== 'notice' && a !== 'contrast' && a !== 'recall' && a !== 'flip') scrollTop();
+    render(); if (!keep) scrollTop();
   });
   phone.addEventListener('change', function (e) { if (e.target.dataset.act === 'home') { S.home = e.target.checked; save(); } });
   tabs.addEventListener('click', function (e) {
