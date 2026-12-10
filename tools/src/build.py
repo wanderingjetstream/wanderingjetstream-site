@@ -200,16 +200,43 @@ pl = pagehero("Plans", "Choose your pace.", "Start free. Pay once if you want mo
 page("plans/", "Plans: Postlet", "Postlet is free to start. Pro is $4.99 once for learners, Creator is $9.99 once for tutors. One-time purchases, no subscriptions, Family Sharing on.", pl, current="plans/")
 
 # ---------------- Open ----------------
-op = pagehero("Open a postlet", "Open your postlet.", "Your tutor sent you a link, a QR code or a file.") + '''
+op = pagehero("Open a postlet", "Open your postlet.", "Your tutor sent you a link, a QR code or a file.") + f'''
 <section class="block"><div class="narrow">
-  <h2>With the app</h2>
+  <div class="card wash open-box" id="open-box" hidden>
+    <label for="open-link"><strong>Paste the link you were sent</strong></label>
+    <textarea id="open-link" rows="3" autocomplete="off" spellcheck="false" placeholder="https://wanderingjetstream.com/postlet/c/#v1."></textarea>
+    <button class="btn" type="button" id="open-go">Open</button>
+    <p class="muted" id="open-msg" aria-live="polite">The link stays in your browser. Nothing is sent to us.</p>
+  </div>
+  <p style="margin-top:1rem">Nothing to open yet? <a href="{html.escape(LINKS["coffee"][0])}">Try the free Spanish sample</a> or <a href="/postlet/examples/">browse the examples</a>.</p>
+  <h2 style="margin-top:2.2rem">With the app</h2>
   <p style="margin-top:1rem">Tap the link, or scan the QR code with the Camera app. A file opens in Postlet from Files, Mail or AirDrop.</p>
   <h2 style="margin-top:2.2rem">Without the app</h2>
   <p style="margin-top:1rem">The link opens a course page. Tap Get Postlet and we copy the link for you; after installing, open the app and tap Paste.</p>
   <h2 style="margin-top:2.2rem">No iPhone or iPad?</h2>
   <p style="margin-top:1rem">Practice right on the course page, in any browser.</p>
 </div></section>'''
-page("open/", "Open a postlet: Postlet", "Your tutor sent you a link, a QR code or a file. Here is how to open it with the Postlet app, or practice in any browser without it.", op, current="open/")
+OPEN_JS = r'''<script>
+(function () {
+  var box = document.getElementById("open-box");
+  var input = document.getElementById("open-link");
+  var msg = document.getElementById("open-msg");
+  function go() {
+    var text = input.value.replace(/\s+/g, "");
+    var hash = text.lastIndexOf("#");
+    var frag = hash === -1 ? text : text.slice(hash + 1);
+    frag = frag.replace(/[^A-Za-z0-9_\-]+$/, "");
+    var m = /^([a-z]{1,8}[1-9][0-9]{0,3})\.[A-Za-z0-9_\-]+$/.exec(frag);
+    if (!m) { msg.textContent = "That doesn\u2019t look like a postlet link. Copy the whole link from the message, then paste it here."; return; }
+    var page = m[1] === "r1" ? "/postlet/r/" : "/postlet/c/";
+    window.location.href = page + "#" + frag;
+  }
+  document.getElementById("open-go").addEventListener("click", go);
+  input.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); go(); } });
+  box.hidden = false;
+})();
+</script>'''
+page("open/", "Open a postlet: Postlet", "Your tutor sent you a link, a QR code or a file. Paste the link here, open it with the Postlet app, or practice in any browser without it.", op, current="open/", tail=OPEN_JS)
 
 # ---------------- Support ----------------
 su = '''<article class="doc"><div class="narrow">
