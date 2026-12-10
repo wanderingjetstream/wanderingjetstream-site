@@ -208,3 +208,5 @@ a:focus-visible { outline: 2px solid var(--accent-r); outline-offset: 3px; }
    and could hide the focused element (WCAG 2.4.11, 1.4.10). Let it scroll
    away there; tall viewports keep the sticky header. */
 @media (max-height: 480px) { .site-head { position: static; } }
+
+.hero h1{text-wrap:balance}
