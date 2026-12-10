@@ -284,7 +284,7 @@
     [['Free', 'Everything in Wildway today.', 0], ['Plus', 'Deeper review and more regional packs.', 1], ['Expert courses', 'Courses by working naturalists.', 1]].forEach(function (p) {
       h += '<div class="card"><b>' + p[0] + '</b><p class="p-sm" style="margin:4px 0 0">' + p[1] + (p[2] ? ' Free during beta. Pricing comes later.' : '') + '</p></div>';
     });
-    return h + '<button class="btn ghost" data-act="replay">Replay setup</button><button class="btn ghost" data-act="reset">Reset this demo</button><p class="p-sm">Credits: illustrations are AI illustration. Field facts from the Cornell Lab of Ornithology.</p></div>';
+    return h + '<button class="btn ghost" data-act="replay">Replay setup</button><button class="btn ghost" data-act="reset">Reset this demo</button><p class="p-sm">Wildway is a free, provisional proof of concept: facts carry sources and are checked by automated review, not a named expert. Credits: illustrations are AI illustration. Field facts from the Cornell Lab of Ornithology.</p></div>';
   };
 
   /* ---------- render ---------- */
