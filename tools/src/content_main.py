@@ -6,7 +6,7 @@ SOON = '<span class="soon">Coming soon to the App Store</span>'
 
 # ---------------- Home ----------------
 EXAMPLES = [
- ("dice", "dice-a-carrot", "Dice a carrot", "Cooking", "Your sticks were even today. On the next carrot, slow down for the crosscuts and compare the sizes of the first and last dice.", "Chopping board with a carrot, sticks and cubes"),
+ ("sauce", "beurre-blanc", "Make a beurre blanc", "Cooking", "Your sauce split when the pan got too hot. Put the eight steps in order, then tell me at which two of them the heat matters most.", "A saucepan with a whisk and cubes of butter"),
  ("drum", "steady-beat", "Keep a steady beat", "Music", "Your first bar was steady. Tap four bars before our next lesson and listen for whether beat four starts to rush.", "Snare drum with two drumsticks"),
  ("charcoal", "light", "Draw light and shadow", "Arts", "You found the highlight. Draw the pear again and give the shadow on the table a different value from the shadow on the fruit.", "A pear and a charcoal drawing of it"),
  ("chess", "italian-game", "Chess: the Italian Game", "Chess &middot; Beta", "Your knight came out before your bishop again. Play through the first four moves until the order is automatic, then we look at what to do when Black plays 3&hellip;Nf6.", "A chessboard with three pawns beside an orange knight"),
@@ -45,9 +45,9 @@ home = f'''<section class="hero"><div class="wrap hero-grid">
     <a class="btn secondary" href="/postlet/tutors/">For tutors</a></div>
 </div></section>
 <section class="block"><div class="wrap">
-  <p class="lead" style="margin-top:0">Or make lessons for yourself, from Spanish verbs to the parts of a cell.</p>
   <h2>What&rsquo;s in a postlet</h2>
-  <ol class="steps" style="margin-top:1.4rem">
+  <p class="muted" style="margin:.6rem 0 1.8rem;max-width:62ch">A postlet is a short course. Make one for a student, or for yourself, from Spanish verbs to the parts of a cell.</p>
+  <ol class="steps">
     <li><h3>Make it.</h3><p>Paste a list, one item per line, or open a PDF, a photo of a handout or a worksheet. Postlet picks out the terms and builds the lessons by fixed rules. There is no AI in it.</p></li>
     <li><h3>Send it.</h3><p>As a link, a QR code or a file. Whoever gets it plays it free, and there is nothing to sign up for on either side.</p></li>
     <li><h3>Learn it.</h3><p>Nine kinds of step teach and check each item. Then spaced review brings it back just before you would forget it.</p></li>
@@ -55,13 +55,13 @@ home = f'''<section class="hero"><div class="wrap hero-grid">
 </div></section>
 <section class="block"><div class="wrap">
   <h2>More than flashcards</h2>
-  <p class="muted" style="margin:.6rem 0 1.4rem;max-width:62ch">Flashcards and the word lists are one part of Postlet. The rest is for making and teaching.</p>
+  <p class="muted" style="margin:.6rem 0 1.8rem;max-width:62ch">Flashcards and the word lists are one part of Postlet. The rest is for making and teaching.</p>
   <ul class="caps">{caps}</ul>
   <p style="margin-top:1.4rem"><a href="/postlet/features/">Everything the app does, in one list</a></p>
 </div></section>
 <section class="block"><div class="wrap">
   <h2>What a tutor might send</h2>
-  <p class="muted" style="margin:.6rem 0 1.4rem;max-width:62ch">Example postlets we made to show what one can hold. Each opens as a course page you can practice in your browser. The notes are the kind of thing a tutor might write; there are no real students behind them.</p>
+  <p class="muted" style="margin:.6rem 0 1.8rem;max-width:62ch">Example postlets we made to show what one can hold. Each opens as a course page you can practice in your browser. The notes are the kind of thing a tutor might write; there are no real students behind them.</p>
   <ul class="examples">{ex}</ul>
   <p style="margin-top:1.4rem"><a class="btn secondary" href="/postlet/examples/">See all examples</a></p>
 </div></section>
@@ -91,15 +91,15 @@ def word_lists(pagehero):
   <p class="muted" style="margin-bottom:1.6rem">Try three cards opens the first three words of a list on a practice page in your browser, so you can see what a card looks like before you install anything.</p>
   <p>The words are ranked by how often they appear in real text, so the ones you will meet first come first. Each has its meaning in English, its part of speech and a level from A1 to C2, and your device reads it aloud. Meanings stay in English whatever language the app itself is set to.</p>
   <h2 style="margin-top:2.2rem">How you work through a list</h2>
-  <p style="margin-top:1rem">Learn Vocab shows new words one at a time. The ones you already know are set aside, and the rest go to Review, which brings each card back just before you would forget it. Today puts everything that is due into one session with an estimate of how long it will take.</p>
-  <p style="margin-top:.9rem">Words lists every card with filters by status and by category. Similar Sounds plays pairs of words that sound almost alike, so you learn to tell them apart. Progress keeps your streak, the week&rsquo;s totals, the reviews coming up and an estimate of your level, which you can share as a snapshot.</p>
-  <p style="margin-top:.9rem">Your own decks work the same way. Import a list from a file or paste it, or let Postlet pick the words out of a PDF or a photo of a page.</p>
+  <p style="margin-top:1.2rem">Learn Vocab shows new words one at a time. The ones you already know are set aside, and the rest go to Review, which brings each card back just before you would forget it. Today puts everything that is due into one session with an estimate of how long it will take.</p>
+  <p style="margin-top:1.1rem">Words lists every card with filters by status and by category. Similar Sounds plays pairs of words that sound almost alike, so you learn to tell them apart. Progress keeps your streak, the week&rsquo;s totals, the reviews coming up and an estimate of your level, which you can share as a snapshot.</p>
+  <p style="margin-top:1.1rem">Your own decks work the same way. Import a list from a file or paste it, or let Postlet pick the words out of a PDF or a photo of a page.</p>
 </div></section>
 <section class="block"><div class="narrow" id="sources">
   <h2>Where the words come from</h2>
-  <p style="margin-top:1rem">The core word lists are built from real language. Source texts are drawn from Project Gutenberg (via the Gutendex API) and the Leipzig Corpora Collection, both open, well documented, and licensed for redistribution including commercial use.</p>
-  <p style="margin-top:.9rem">Leipzig Corpora Collection data is used under the Creative Commons Attribution license (CC BY). We gratefully acknowledge Universit&auml;t Leipzig, the S&auml;chsische Akademie der Wissenschaften zu Leipzig, and InfAI as the source of corpus data used in building these word lists.</p>
-  <p style="margin-top:.9rem">No corpus text is included in the app, only frequency-ranked headwords and our own editorial enrichment.</p>
+  <p style="margin-top:1.2rem">The core word lists are built from real language. Source texts are drawn from Project Gutenberg (via the Gutendex API) and the Leipzig Corpora Collection, both open, well documented, and licensed for redistribution including commercial use.</p>
+  <p style="margin-top:1.1rem">Leipzig Corpora Collection data is used under the Creative Commons Attribution license (CC BY). We gratefully acknowledge Universit&auml;t Leipzig, the S&auml;chsische Akademie der Wissenschaften zu Leipzig, and InfAI as the source of corpus data used in building these word lists.</p>
+  <p style="margin-top:1.1rem">No corpus text is included in the app, only frequency-ranked headwords and our own editorial enrichment.</p>
 </div></section>'''
 
 WL_META = ("Word lists: Postlet", "The 1,500 most common words in English, Spanish, French, German, Italian and Portuguese are free in Postlet, with meanings, levels and audio. Pro unlocks about 5,000 per language.")
@@ -112,7 +112,7 @@ def tutors(pagehero):
 <section class="block"><div class="wrap feature-row">
   <img src="/postlet/assets/charcoal.webp" width="1050" height="700" alt="A pear and a charcoal drawing of it, for the example postlet Draw light and shadow" loading="lazy">
   <div><div class="eyebrow">Example postlet</div><h2>Draw light and shadow</h2>
-  <ul class="plain-list" style="margin-top:1rem"><li>Lesson 1, Light on a form</li><li>Lesson 2, Drawing terms</li></ul>
+  <ul class="plain-list" style="margin-top:1.2rem"><li>Lesson 1, Light on a form</li><li>Lesson 2, Drawing terms</li></ul>
   <p style="margin-top:1.2rem"><a class="btn secondary" href="{html.escape(LINKS["light"][0])}">See an example</a></p></div>
 </div></section>
 <section class="block"><div class="wrap">
@@ -125,7 +125,7 @@ def tutors(pagehero):
 </div></section>
 <section class="block"><div class="narrow">
   <h2>What you can make</h2>
-  <ul class="plain-list" style="margin-top:1rem">
+  <ul class="plain-list" style="margin-top:1.2rem">
     <li>Courses from a list, from a chat with a student, or from a PDF, a textbook photo or a worksheet. Postlet finds the terms and the steps; you tick what to keep.</li>
     <li>Quizzes of up to 30 questions, with a score at the end.</li>
     <li>Lessons that put things in order or sort them into groups. Tell Postlet which item comes before which, or which belongs to what, and the right kinds of step appear.</li>
@@ -134,11 +134,11 @@ def tutors(pagehero):
     <li>A certificate the student can share when they finish a course.</li>
   </ul>
   <h2 style="margin-top:2.2rem">What your students get</h2>
-  <p style="margin-top:1rem">Every course and quiz you send plays in full, free, with no account. The words from each lesson go into the student&rsquo;s own review, so they come back until they stick. The app runs on iPhone and iPad; on any other device, the link opens a course page where the student can practice in the browser.</p>
-  <p style="margin-top:.9rem"><strong>Teaching on a site that blocks links?</strong> A QR code on your screen works anywhere. <a href="/postlet/qr/">Homework without links</a></p>
+  <p style="margin-top:1.2rem">Every course and quiz you send plays in full, free, with no account. The words from each lesson go into the student&rsquo;s own review, so they come back until they stick. The app runs on iPhone and iPad; on any other device, the link opens a course page where the student can practice in the browser.</p>
+  <p style="margin-top:1.1rem"><strong>Teaching on a site that blocks links?</strong> A QR code on your screen works anywhere. <a href="/postlet/qr/">Homework without links</a></p>
   <h2 style="margin-top:2.2rem">Free or Creator</h2>
-  <p style="margin-top:1rem">Anyone can make and share courses of up to 3 lessons and quizzes of up to 10 questions. Creator ($9.99, once) raises that to 40 lessons and 30 questions, and keeps the reports students send you in Students, with a timeline for each student, the items your class misses most, and a review lesson for them in one tap.</p>
-  <p style="margin-top:.9rem" class="muted">Tell another teacher: &ldquo;I use Postlet for homework. It&rsquo;s free for students.&rdquo;</p>
+  <p style="margin-top:1.2rem">Anyone can make and share courses of up to 3 lessons and quizzes of up to 10 questions. Creator ($9.99, once) raises that to 40 lessons and 30 questions, and keeps the reports students send you in Students, with a timeline for each student, the items your class misses most, and a review lesson for them in one tap.</p>
+  <p style="margin-top:1.1rem" class="muted">Tell another teacher: &ldquo;I use Postlet for homework. It&rsquo;s free for students.&rdquo;</p>
   <p style="margin-top:1.2rem"><a class="btn secondary" href="/postlet/plans/">Compare plans</a></p>
 </div></section>'''
 
