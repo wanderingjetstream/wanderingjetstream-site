@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-118VvZHltWGll0/Og8yKRXTIl8Q2GkD+6Ktg6dM7UCw='; style-src 'sha256-QdbXNHAVHVzgwdaR4kIRGxWUfc35VITjrapadfN2v8A='; img-src 'self' blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="apple-itunes-app" content="app-id=6784230698">
+<title>A Postlet progress report</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/postlet/favicon-32.png">
+<link rel="apple-touch-icon" href="/postlet/apple-touch-icon.png">
+<style>
+  body { margin: 0; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color: #191b23; background: #fff; }
+  a { color: #153aee; }
+  a:focus-visible, button:focus-visible, input:focus-visible, [role=button]:focus-visible { outline: 3px solid #3763ff; outline-offset: 3px; }
+  .top { border-bottom: 1px solid #dfe1e8; }
+  .top .in { max-width: 62rem; margin: 0 auto; padding: 0 1.25rem; min-height: 64px; display: flex; align-items: center; }
+  .brand { font-size: 1.35rem; font-weight: 770; letter-spacing: -.065em; display: inline-flex; align-items: center; gap: .55rem; color: #191b23; text-decoration: none; }
+  .brand i { position: relative; display: inline-block; width: 27px; height: 19px; background: #153aee; overflow: hidden; border-radius: 2px; }
+  .brand i::after { content: ''; position: absolute; border: 2px solid #fff; width: 21px; height: 21px; top: -16px; left: 1px; transform: rotate(45deg); }
+  .report { max-width: 36rem; margin: 2rem auto; padding: 0 1.25rem; }
+  .report h1 { letter-spacing: -.04em; font-size: 2rem; margin: 0 0 .25rem; }
+  .report h2 { letter-spacing: -.04em; font-size: 1.35rem; margin: 1.5rem 0 .25rem; }
+  .report .meta, .report .note { color: #555a68; margin: 0 0 .75rem; }
+  .report .note { font-size: .9rem; }
+  .report .totals { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; margin: 1rem 0; }
+  .report .totals div { background: #f2f4fa; border-radius: 12px; padding: .6rem; text-align: center; }
+  .report .totals b { display: block; font-size: 1.3rem; }
+  .report .totals span { font-size: .8rem; color: #555a68; }
+  .report .actions { display: grid; gap: .75rem; margin: 1.5rem 0; }
+  .report .button { display: block; text-align: center; padding: .9rem 1rem; border-radius: 14px; font-weight: 700; text-decoration: none; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+  .report .primary { background: #153aee; color: #fff; }
+  .report .secondary { background: #f2f4fa; color: #1f1f1f; }
+  .report table { width: 100%; border-collapse: collapse; margin: .5rem 0 1rem; }
+  .report th, .report td { text-align: left; padding: .4rem .3rem; border-bottom: 1px solid #eee; font-size: .95rem; vertical-align: top; }
+  .report td.n { text-align: right; white-space: nowrap; }
+  .report td.miss { color: #8A2E1C; }
+  .report .error { background: #FCE1DA; color: #8A2E1C; padding: 1rem; border-radius: 14px; }
+  .report .made { font-size: .85rem; color: #555a68; }
+  @media (max-width: 480px) { .report .totals { grid-template-columns: repeat(2, 1fr); } }
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a class="brand" href="/postlet/"><i aria-hidden="true"></i>Postlet</a></div></header>
+<main class="report" id="main">
+  <p class="note" id="loading">Reading the report…</p>
+  <noscript><p class="note">This page needs JavaScript to show the report. Open the link on an iPhone or iPad with Postlet, or <a href="https://apps.apple.com/app/apple-store/id6784230698?ct=report-link&amp;mt=8">get Postlet</a>.</p></noscript>
+</main>
+<script>
+'use strict';
+(async function () {
+  const main = document.getElementById('main');
+  const PREFIX = 'r1.';
+  const MAX_BYTES = 512 * 1024;
+  const STATES = { n: 'new', l: 'learning', r: 'remembered' };
+
+  const BIDI = /[\u202A-\u202E\u2066-\u2069]/g; // Q4: bidi overrides and isolates never reach the page
+  function plain(v) { return String(v).replace(BIDI, ''); }
+  function el(tag, cls, text) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = plain(text);   // never innerHTML; bidi controls dropped
+    return e;
+  }
+  // Q4 (A323, A236): every string is cut to the app's own limit before it reaches the page (whole code
+  // points, never half a surrogate pair): a 100 KB name or label renders as 60 or 200 characters.
+  function str(v, max) { return v === undefined || v === null ? '' : Array.from(String(v)).slice(0, max).join(''); }
+  // Final review FR-L3: a field the page shows as a number is one — a finite number clamped to 0…1,000,000;
+  // anything else (a string, an object, null, ±Infinity) reads as 0, so it never carries text past the cuts above.
+  function num(v) { return Number.isFinite(v) ? Math.min(Math.max(v, 0), 1000000) : 0; }
+  function clear() { while (main.firstChild) main.removeChild(main.firstChild); }
+  function showError(message, fragment) {
+    clear();
+    main.appendChild(el('h1', null, 'A Postlet progress report'));
+    const box = el('div', 'error', message);
+    main.appendChild(box);
+    // Q4 (A626): a browser that cannot decode still hands the link to Postlet — the scheme needs no decode.
+    if (fragment) {
+      const actions = el('div', 'actions');
+      const open = el('a', 'button primary', 'Open in Postlet');
+      open.href = 'wayword://r#' + fragment;
+      actions.appendChild(open);
+      main.appendChild(actions);
+    }
+    main.appendChild(el('p', 'note', 'Ask the student to send the link again, or open it on an iPhone or iPad with Postlet.'));
+  }
+  function base64urlToBytes(s) {
+    s = s.replace(/-/g, '+').replace(/_/g, '/');
+    while (s.length % 4) s += '=';
+    const bin = atob(s);
+    const out = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  async function inflate(bytes) {
+    if (typeof DecompressionStream === 'undefined') throw new Error('old-browser');
+    const ds = new DecompressionStream('deflate-raw');
+    // Q4 (A327): read chunk by chunk and stop at the cap, so a DEFLATE bomb never fills memory.
+    const reader = new Blob([bytes]).stream().pipeThrough(ds).getReader();
+    const chunks = []; let total = 0;
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      total += value.byteLength;
+      if (total > MAX_BYTES) { await reader.cancel(); throw new Error('too-large'); }
+      chunks.push(value);
+    }
+    const buf = new Uint8Array(total); let offset = 0;
+    for (const c of chunks) { buf.set(c, offset); offset += c.byteLength; }
+    return new TextDecoder().decode(buf);
+  }
+  function date(seconds) {
+    try { return new Date(seconds * 1000).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' }); }
+    catch (e) { return ''; }
+  }
+  function pct(a) { const t = num(a.t); return t ? Math.round(100 * num(a.s) / t) : 100; }
+
+  function render(r, fragment) {
+    clear();
+    const name = (r.name && str(r.name, 60).trim()) || 'A student';
+    main.appendChild(el('h1', null, name + '’s progress'));
+    const p = num(r.p);
+    const period = !p ? 'All time' : (p === 1 ? '1 day' : ('Last ' + p + ' days'));
+    main.appendChild(el('p', 'meta', date(r.g) + ' · ' + period + (r.compact ? ' · compact report' : '')));
+
+    const totals = el('div', 'totals');
+    [['Minutes', num(r.tt.m)], ['Days active', num(r.tt.d)], ['Streak', num(r.tt.s)], ['Reviews', num(r.tt.r)]].forEach(([label, value]) => {
+      const d = el('div');
+      d.appendChild(el('b', null, value));
+      d.appendChild(el('span', null, label));
+      totals.appendChild(d);
+    });
+    main.appendChild(totals);
+
+    const actions = el('div', 'actions');
+    const open = el('a', 'button primary', 'Open in Postlet');
+    open.href = 'wayword://r#' + fragment;
+    actions.appendChild(open);
+    const get = el('button', 'button secondary', 'Get Postlet');
+    const note = el('p', 'note', 'After installing Postlet, tap the link again. With Postlet Creator the report is saved in Students.');
+    get.addEventListener('click', () => {
+      const store = 'https://apps.apple.com/app/apple-store/id6784230698?ct=report-link&mt=8';
+      // Q4 (A628): the note says "copied" only when the clipboard write resolved; the store opens either way.
+      const done = (copied) => {
+        note.textContent = copied
+          ? 'We copied your report link. After installing, open Postlet and tap Paste. With Postlet Creator the report is saved in Students.'
+          : 'Copy this page’s address, then paste it into Postlet after installing. With Postlet Creator the report is saved in Students.';
+        window.location.href = store;
+      };
+      let writing = null;
+      try { if (navigator.clipboard && navigator.clipboard.writeText) writing = navigator.clipboard.writeText(window.location.href); } catch (e) { writing = null; }
+      if (writing) writing.then(() => done(true), () => done(false));
+      else done(false);
+    });
+    actions.appendChild(get);
+    main.appendChild(actions);
+    main.appendChild(note);
+
+    (r.cs || []).forEach(course => {
+      main.appendChild(el('h2', null, str(course.t, 60)));
+      const line = course.k === 'quiz'
+        ? ((course.at || []).length + ' attempts' + (course.at && course.at.length ? ' · best ' + Math.max(...course.at.map(pct)) + '% · last ' + pct(course.at[course.at.length - 1]) + '%' : ''))
+        : (num(course.ld) + ' of ' + num(course.lc) + ' lessons · ' + num(course.rm) + ' of ' + num(course.ic) + ' words remembered');
+      main.appendChild(el('p', 'meta', line + ' · ' + num(course.m) + ' min'));
+      if (course.ls && course.ls.some(l => num(l.c) > 0)) {
+        const t = el('table');
+        const head = el('tr'); ['Lesson', 'Best', 'Last'].forEach(h => head.appendChild(el('th', null, h))); t.appendChild(head);
+        course.ls.filter(l => num(l.c) > 0).forEach(l => {
+          const row = el('tr');
+          row.appendChild(el('td', null, num(l.n) + '. ' + str(l.t, 60)));
+          row.appendChild(el('td', 'n', num(l.b) + '%'));
+          row.appendChild(el('td', 'n', num(l.l) + '%'));
+          t.appendChild(row);
+        });
+        main.appendChild(t);
+      }
+      const items = (course.is || []).slice().sort((a, b) => (num(b.x) - num(a.x)) || String(a.l).localeCompare(String(b.l)));
+      const missed = items.filter(i => num(i.x) > 0);
+      main.appendChild(el('h2', null, missed.length ? 'Missed items' : 'Items'));
+      const t = el('table');
+      const head = el('tr'); ['Item', 'Misses', 'Correct', 'State'].forEach(h => head.appendChild(el('th', null, h))); t.appendChild(head);
+      (missed.length ? missed : items.slice(0, 10)).forEach(i => {
+        const row = el('tr');
+        const cell = el('td');
+        cell.appendChild(el('span', null, str(i.l, 200)));
+        if (i.g) { cell.appendChild(el('br')); cell.appendChild(el('span', 'meta', str(i.g, 500))); }
+        row.appendChild(cell);
+        row.appendChild(el('td', num(i.x) > 0 ? 'n miss' : 'n', num(i.x)));
+        row.appendChild(el('td', 'n', num(i.a) ? (num(i.c) + '/' + num(i.a)) : '—'));
+        row.appendChild(el('td', null, STATES[i.s] || ''));
+        t.appendChild(row);
+      });
+      main.appendChild(t);
+      if (course.tr) main.appendChild(el('p', 'note', 'The report was shortened to the most-missed items.'));
+    });
+    main.appendChild(el('p', 'made', 'Sent by its student, not by Postlet. Nothing here was sent to us: the report is inside the link.'));
+  }
+
+  const fragment = (location.hash || '').replace(/^#/, '');
+  if (!fragment) return showError('This page needs a report link. Ask the student to send it again.');
+  if (!fragment.startsWith(PREFIX)) return showError('This link needs a newer version of Postlet.');
+  try {
+    const bytes = base64urlToBytes(fragment.slice(PREFIX.length));
+    if (bytes.length > MAX_BYTES) throw new Error('too-large');
+    const json = await inflate(bytes);
+    const r = JSON.parse(json);
+    if (!r || r.v !== 1 || !Array.isArray(r.cs) || !r.tt) throw new Error('corrupt');
+    render(r, fragment);
+  } catch (e) {
+    if (e && e.message === 'old-browser') showError('This browser can’t read the report. Open it in Postlet, or in a current browser.', fragment);
+    else if (e && e.message === 'too-large') showError('This report is too large to show here. Open it in Postlet.');
+    else showError('This link is incomplete — ask the student to send it again.');
+  }
+})();
+</script>
+</body>
+</html>

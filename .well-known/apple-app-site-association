@@ -1,0 +1,20 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["CP27297B5W.com.wanderingjetstream.wayword"],
+        "components": [
+          { "/": "/postlet/c", "comment": "course and deck links" },
+          { "/": "/postlet/c/*", "comment": "course and deck links with a trailing slash or query" },
+          { "/": "/postlet/r", "comment": "progress reports" },
+          { "/": "/postlet/r/*", "comment": "progress reports" },
+          { "/": "/wayword/c", "comment": "links written by earlier builds" },
+          { "/": "/wayword/c/*", "comment": "links written by earlier builds" },
+          { "/": "/wayword/r", "comment": "reports written by earlier builds" },
+          { "/": "/wayword/r/*", "comment": "reports written by earlier builds" }
+        ]
+      }
+    ]
+  },
+  "webcredentials": { "apps": [] }
+}

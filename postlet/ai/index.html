@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Write a first draft with your own AI: Postlet</title>
+<meta name="description" content="Prompts and examples for asking your own AI assistant to write a list in Postlet&#x27;s paste format. Postlet itself uses no AI.">
+<link rel="canonical" href="https://wanderingjetstream.com/postlet/ai/">
+<link rel="icon" type="image/png" sizes="32x32" href="/postlet/favicon-32.png">
+<link rel="apple-touch-icon" href="/postlet/apple-touch-icon.png">
+<meta property="og:site_name" content="Postlet">
+<meta property="og:title" content="Write a first draft with your own AI: Postlet">
+<meta property="og:description" content="Prompts and examples for asking your own AI assistant to write a list in Postlet&#x27;s paste format. Postlet itself uses no AI.">
+<meta property="og:url" content="https://wanderingjetstream.com/postlet/ai/">
+<meta property="og:image" content="https://wanderingjetstream.com/postlet/assets/icon-512.png">
+<meta name="theme-color" content="#153aee">
+<link rel="stylesheet" href="/postlet/lp.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/postlet/"><i aria-hidden="true"></i>Postlet</a>
+    <nav aria-label="Postlet" style="display:contents"><a href="/postlet/word-lists/">Word lists</a><a href="/postlet/tutors/">For tutors</a><a href="/postlet/plans/">Plans</a></nav>
+    <a class="invite" href="/postlet/open/">Open a postlet</a>
+  </div>
+</header>
+<main id="main">
+<article class="doc"><div class="narrow">
+  <div class="eyebrow">Write with AI</div>
+  <h1>Write a first draft with your own AI</h1>
+  <p class="lead" style="margin-top:0">Want a first draft fast? Give your own AI one of the prompts below; it writes your list in Postlet&rsquo;s paste format. Then check every answer before you send it to students. Postlet itself uses no AI.</p>
+  <p>Copy the AI&rsquo;s answer, then in Postlet tap New, choose Course or Quiz, tap Paste a list and tap Paste. Postlet turns each line into an item and builds the lessons for you.</p>
+  <h2>The prompt</h2>
+  <p>Replace the words in angle brackets, then paste it into any AI assistant.</p>
+  <h3>General prompt</h3>
+<pre id="p1" tabindex="0" style="white-space:pre-wrap;background:#f2f4fa;border:1px solid #dfe1e8;border-radius:8px;padding:1rem;overflow-x:auto;font-size:.9rem;line-height:1.45;max-width:none">You are helping a tutor build a Postlet course about &lt;TOPIC&gt; for &lt;LEVEL / AUDIENCE&gt;.
+Postlet is an iPhone and iPad app that turns a list of items into short lessons automatically, so you only write the content.
+
+Write 12 to 30 items. Output ONLY lines in this format, nothing else — no numbering, no commentary, no markdown tables:
+
+# Heading                                  ← a heading line becomes a tag for the items below it
+label = meaning                            ← one item per line: the thing to learn, then its meaning
+label = meaning | a short note             ← optional note after a pipe: an example sentence, a hint, a definition
+label = meaning | a short note | #tag #tag ← optional tags after a second pipe, each starting with #
+A -&gt; is a -&gt; B                             ← optional relations between two labels you wrote
+
+Rules:
+- The label is what the learner must produce (a word, a phrase, a term). For a language course, write the label in the language being learned and the meaning in the learner&#x27;s language. Keep articles with the noun (&quot;la manzana&quot;, &quot;der Apfel&quot;).
+- Relations use exactly one of these words between the arrows: is a, part of, opposite of, comes before, causes, belongs to, same as. Both sides must be labels from your list.
+- Use &quot;comes before&quot; relations when the topic is a sequence (steps, events, numbers) — at least three in a chain.
+- Use &quot;is a&quot; or &quot;belongs to&quot; relations when the topic has groups (at least two groups with two members each).
+- Headings are optional; use them to group items (Fruit, Verbs, Organelles…).
+- Plain text only. No blank meanings. No duplicate labels.</pre>
+<p><button type="button" class="btn secondary" data-copy="p1">Copy</button> <span class="muted" data-done="p1" role="status"></span></p>
+  <h2>Examples of the format</h2>
+  <p>These show what a good answer looks like. Each one pastes straight into Postlet.</p>
+  <h3>Example 1: Spanish food (language course, Spanish → English)</h3>
+<pre id="p2" tabindex="0" style="white-space:pre-wrap;background:#f2f4fa;border:1px solid #dfe1e8;border-radius:8px;padding:1rem;overflow-x:auto;font-size:.9rem;line-height:1.45;max-width:none"># Fruit
+la manzana = apple | Una manzana al día. | #A1
+la pera = pear | Stress on the first syllable. | #A1
+el plátano = banana | &quot;banana&quot; in parts of Latin America. | #A1
+la naranja = orange | Also the color. | #A1
+la fruta = fruit
+# Drinks
+el agua = water | Feminine noun with &quot;el&quot; in the singular. | #A1
+la leche = milk | #A1
+el café = coffee | Un café con leche, por favor. | #A1
+el zumo = juice | &quot;jugo&quot; in Latin America. | #A1
+la bebida = drink
+# Meals
+el desayuno = breakfast | #A1 #meals
+el almuerzo = lunch | #A1 #meals
+la cena = dinner | #A1 #meals
+la manzana -&gt; is a -&gt; la fruta
+la pera -&gt; is a -&gt; la fruta
+el plátano -&gt; is a -&gt; la fruta
+la naranja -&gt; is a -&gt; la fruta
+el agua -&gt; is a -&gt; la bebida
+la leche -&gt; is a -&gt; la bebida
+el café -&gt; is a -&gt; la bebida
+el zumo -&gt; is a -&gt; la bebida
+el desayuno -&gt; comes before -&gt; el almuerzo
+el almuerzo -&gt; comes before -&gt; la cena</pre>
+<p><button type="button" class="btn secondary" data-copy="p2">Copy</button> <span class="muted" data-done="p2" role="status"></span></p><h3>Example 2: SAT words (general course, English)</h3>
+<pre id="p3" tabindex="0" style="white-space:pre-wrap;background:#f2f4fa;border:1px solid #dfe1e8;border-radius:8px;padding:1rem;overflow-x:auto;font-size:.9rem;line-height:1.45;max-width:none"># Tone
+laconic = using very few words | Her laconic reply ended the debate. | #adjective
+verbose = using more words than needed | A verbose essay loses the reader. | #adjective
+candid = truthful and straightforward | He gave a candid account of the failure. | #adjective
+evasive = avoiding a direct answer | The witness grew evasive under questioning. | #adjective
+# Change
+ephemeral = lasting a very short time | Fame on the internet is ephemeral. | #adjective
+perennial = lasting a long time or recurring | Traffic is a perennial complaint. | #adjective
+mitigate = to make less severe | Sandbags mitigate the flooding. | #verb
+exacerbate = to make worse | Shouting only exacerbates an argument. | #verb
+# Judgment
+prudent = careful and sensible | A prudent saver keeps an emergency fund. | #adjective
+reckless = careless of consequences | Reckless driving costs lives. | #adjective
+laconic -&gt; opposite of -&gt; verbose
+candid -&gt; opposite of -&gt; evasive
+ephemeral -&gt; opposite of -&gt; perennial
+mitigate -&gt; opposite of -&gt; exacerbate
+prudent -&gt; opposite of -&gt; reckless</pre>
+<p><button type="button" class="btn secondary" data-copy="p3">Copy</button> <span class="muted" data-done="p3" role="status"></span></p><h3>Example 3: Cell biology (general course with &quot;is a&quot; / &quot;part of&quot; relations)</h3>
+<pre id="p4" tabindex="0" style="white-space:pre-wrap;background:#f2f4fa;border:1px solid #dfe1e8;border-radius:8px;padding:1rem;overflow-x:auto;font-size:.9rem;line-height:1.45;max-width:none"># Cells
+cell = the smallest living unit | Every organism is made of one or more cells.
+prokaryotic cell = a cell without a nucleus | Bacteria are prokaryotic. | #type
+eukaryotic cell = a cell with a nucleus | Plant and animal cells are eukaryotic. | #type
+# Organelles
+nucleus = holds the cell&#x27;s DNA | The control center of a eukaryotic cell. | #organelle
+mitochondrion = makes energy for the cell | &quot;The powerhouse of the cell.&quot; | #organelle
+ribosome = builds proteins | Found free in the cytoplasm or on the rough ER. | #organelle
+chloroplast = makes sugar from light | Only in plant cells and algae. | #organelle
+cell membrane = controls what enters and leaves the cell | A double layer of lipids. | #organelle
+cell wall = a rigid outer layer | Plant cells, fungi and bacteria have one; animal cells do not. | #organelle
+cytoplasm = the fluid that fills the cell | Organelles float in it.
+# Processes
+photosynthesis = turning light, water and CO2 into sugar | Happens in the chloroplast. | #process
+cellular respiration = releasing energy from sugar | Happens in the mitochondrion. | #process
+prokaryotic cell -&gt; is a -&gt; cell
+eukaryotic cell -&gt; is a -&gt; cell
+nucleus -&gt; part of -&gt; eukaryotic cell
+mitochondrion -&gt; part of -&gt; eukaryotic cell
+ribosome -&gt; part of -&gt; cell
+chloroplast -&gt; part of -&gt; eukaryotic cell
+cell membrane -&gt; part of -&gt; cell
+cytoplasm -&gt; part of -&gt; cell
+photosynthesis -&gt; comes before -&gt; cellular respiration</pre>
+<p><button type="button" class="btn secondary" data-copy="p4">Copy</button> <span class="muted" data-done="p4" role="status"></span></p>
+  <h2>Prompt templates</h2>
+  <p>Each template asks for the same paste format.</p>
+  <h3>Academic words (Words in Context)</h3>
+<pre id="p5" tabindex="0" style="white-space:pre-wrap;background:#f2f4fa;border:1px solid #dfe1e8;border-radius:8px;padding:1rem;overflow-x:auto;font-size:.9rem;line-height:1.45;max-width:none">You are helping a tutor build a Postlet course of academic vocabulary for students preparing for college-admission reading tests (SAT-style &quot;Words in Context&quot; questions).
+Write 20 high-utility academic words at the level of those tests. For each word, the meaning is a short, plain definition, and the note is ONE example sentence in the style of a Words in Context question: a sentence where the word fits the context exactly and no near-synonym would fit as well.
+Group the words under headings by theme (Tone, Change, Judgment, Evidence…). Add &quot;opposite of&quot; relations where two words on the list are antonyms.
+Output ONLY lines in the Postlet paste format:
+# Heading
+word = meaning | example sentence | #partOfSpeech
+A -&gt; opposite of -&gt; B
+Plain text, no numbering, no commentary. No duplicate labels.
+Check every answer before you send it to students.</pre>
+<p><button type="button" class="btn secondary" data-copy="p5">Copy</button> <span class="muted" data-done="p5" role="status"></span></p><h3>Science terms</h3>
+<pre id="p6" tabindex="0" style="white-space:pre-wrap;background:#f2f4fa;border:1px solid #dfe1e8;border-radius:8px;padding:1rem;overflow-x:auto;font-size:.9rem;line-height:1.45;max-width:none">You are helping a tutor build a Postlet course on &lt;TOPIC&gt; for &lt;LEVEL&gt; science students.
+Write 15 to 25 terms. The meaning is a one-line definition a student can recall; the note is one sentence that places the term in context (where it happens, what it does, a classic example). Group the terms under headings (Structures, Processes, Units…).
+Add relations: &quot;is a&quot; for categories (at least two categories with two members each), &quot;part of&quot; for structure, and &quot;comes before&quot; for any process with ordered steps (at least three in a chain).
+Output ONLY lines in the Postlet paste format:
+# Heading
+term = meaning | note | #tag
+A -&gt; is a -&gt; B
+A -&gt; part of -&gt; B
+A -&gt; comes before -&gt; B
+Plain text, no numbering, no commentary. No duplicate labels.
+Check every answer before you send it to students.</pre>
+<p><button type="button" class="btn secondary" data-copy="p6">Copy</button> <span class="muted" data-done="p6" role="status"></span></p><h3>Biochemistry facts (MCAT-style)</h3>
+<pre id="p7" tabindex="0" style="white-space:pre-wrap;background:#f2f4fa;border:1px solid #dfe1e8;border-radius:8px;padding:1rem;overflow-x:auto;font-size:.9rem;line-height:1.45;max-width:none">You are helping a tutor build a Postlet course of biochemistry facts for students preparing for medical-school admission tests (MCAT-style).
+Write 20 facts as items: the label is the molecule, enzyme, pathway or structure; the meaning is the fact a student must recall about it (function, location, product, regulation); the note is one sentence of context or a classic exam distinction (&quot;not X: X does Y&quot;).
+Group under headings by pathway or theme. Use &quot;comes before&quot; relations for the steps of any pathway you include (at least three in a chain), and &quot;part of&quot; for where a molecule belongs.
+Output ONLY lines in the Postlet paste format:
+# Heading
+label = meaning | note | #tag
+A -&gt; comes before -&gt; B
+A -&gt; part of -&gt; B
+Plain text, no numbering, no commentary. No duplicate labels. Every fact must be current textbook consensus.
+Check every answer before you send it to students.</pre>
+<p><button type="button" class="btn secondary" data-copy="p7">Copy</button> <span class="muted" data-done="p7" role="status"></span></p><h3>Argument terms (LSAT-style)</h3>
+<pre id="p8" tabindex="0" style="white-space:pre-wrap;background:#f2f4fa;border:1px solid #dfe1e8;border-radius:8px;padding:1rem;overflow-x:auto;font-size:.9rem;line-height:1.45;max-width:none">You are helping a tutor build a Postlet course of logical-reasoning terms for students preparing for law-school admission tests (LSAT-style argument questions).
+Write 15 to 20 terms (premise, conclusion, assumption, necessary vs. sufficient, flaw names, conditional reasoning terms…). The meaning is a precise one-line definition; the note is ONE short example argument or sentence that shows the term at work.
+Group under headings (Structure, Flaws, Conditionals…). Add &quot;opposite of&quot; relations for contrasting pairs (necessary / sufficient, strengthen / weaken) and &quot;is a&quot; relations for every flaw under the label &quot;flaw&quot;.
+Output ONLY lines in the Postlet paste format:
+# Heading
+term = meaning | example | #tag
+A -&gt; opposite of -&gt; B
+A -&gt; is a -&gt; B
+Plain text, no numbering, no commentary. No duplicate labels.
+Check every answer before you send it to students.</pre>
+<p><button type="button" class="btn secondary" data-copy="p8">Copy</button> <span class="muted" data-done="p8" role="status"></span></p><h3>Academic words (IELTS)</h3>
+<pre id="p9" tabindex="0" style="white-space:pre-wrap;background:#f2f4fa;border:1px solid #dfe1e8;border-radius:8px;padding:1rem;overflow-x:auto;font-size:.9rem;line-height:1.45;max-width:none">You are helping a tutor build a Postlet course of academic English vocabulary for students preparing for IELTS Academic.
+Write 20 words or collocations from the academic word list that appear in IELTS reading and writing (Task 2 essays). The meaning is a plain definition in simple English; the note is one example sentence a Band 7 essay could contain.
+Group under headings by function (Describing trends, Cause and effect, Comparing, Hedging…). Add &quot;same as&quot; relations for near-synonyms on the list and &quot;opposite of&quot; for antonyms.
+Output ONLY lines in the Postlet paste format:
+# Heading
+word = meaning | example sentence | #tag
+A -&gt; same as -&gt; B
+A -&gt; opposite of -&gt; B
+Plain text, no numbering, no commentary. No duplicate labels.
+Check every answer before you send it to students.</pre>
+<p><button type="button" class="btn secondary" data-copy="p9">Copy</button> <span class="muted" data-done="p9" role="status"></span></p>
+  <p class="muted">SAT, ACT, LSAT and MCAT are trademarks of their respective owners, who are not affiliated with Postlet and do not endorse it.</p>
+</div></article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav aria-label="Postlet footer"><a href="/postlet/plans/">Plans</a><a href="/postlet/switch/">Switch apps</a><a href="/postlet/qr/">Homework without links</a><a href="/postlet/ai/" aria-current="page">Write with AI</a><a href="/postlet/privacy/">Privacy</a><a href="/postlet/support/">Support</a><a href="/postlet/press/">Press</a><a href="/postlet/terms/">Terms</a></nav>
+    <span class="fine">&copy; 2026 Wandering Jetstream LLC &middot; <a href="/">A Wandering Jetstream app</a></span>
+  </div>
+</footer>
+<script>
+(function () {
+  document.querySelectorAll('button[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-copy');
+      var text = document.getElementById(id).textContent;
+      var note = document.querySelector('[data-done="' + id + '"]');
+      var w = null;
+      try { if (navigator.clipboard && navigator.clipboard.writeText) w = navigator.clipboard.writeText(text); } catch (e) { w = null; }
+      if (w) w.then(function () { note.textContent = 'Copied'; }, function () { note.textContent = 'Select the text above and copy it.'; });
+      else note.textContent = 'Select the text above and copy it.';
+    });
+  });
+})();
+</script>
+</body>
+</html>

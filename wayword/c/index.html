@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-kasOOTSkhktDF5Jh9NiEYlpy8MuDWRFyJ6p9vPPNk/A='; style-src 'sha256-jk2TZr4PIjHEBk1qbOYnMw221FrpGoUa2dDoEfq6TfU='; img-src 'self' blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="apple-itunes-app" content="app-id=6784230698">
+<title>A postlet</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/postlet/favicon-32.png">
+<link rel="apple-touch-icon" href="/postlet/apple-touch-icon.png">
+<style>
+  body { margin: 0; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color: #191b23; background: #fff; }
+  a { color: #153aee; }
+  a:focus-visible, button:focus-visible, input:focus-visible, [role=button]:focus-visible { outline: 3px solid #3763ff; outline-offset: 3px; }
+  .top { border-bottom: 1px solid #dfe1e8; }
+  .top .in { max-width: 62rem; margin: 0 auto; padding: 0 1.25rem; min-height: 64px; display: flex; align-items: center; }
+  .brand { font-size: 1.35rem; font-weight: 770; letter-spacing: -.065em; display: inline-flex; align-items: center; gap: .55rem; color: #191b23; text-decoration: none; }
+  .brand i { position: relative; display: inline-block; width: 27px; height: 19px; background: #153aee; overflow: hidden; border-radius: 2px; }
+  .brand i::after { content: ''; position: absolute; border: 2px solid #fff; width: 21px; height: 21px; top: -16px; left: 1px; transform: rotate(45deg); }
+  .course { max-width: 36rem; margin: 2rem auto; padding: 0 1.25rem; }
+  .course h1 { letter-spacing: -.04em; font-size: 2rem; margin: 0 0 .25rem; }
+  .course .by, .course .meta, .course .note { color: #555a68; margin: 0 0 .75rem; }
+  .course .note { font-size: .9rem; }
+  .course .cover { width: 72px; height: 72px; float: right; margin: 0 0 .5rem 1rem; }
+  .course .actions { display: grid; gap: .75rem; margin: 1.5rem 0; clear: both; }
+  .course .button { display: block; text-align: center; padding: .9rem 1rem; border-radius: 14px; font-weight: 700; text-decoration: none; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+  .course .primary { background: #153aee; color: #fff; }
+  .course .secondary { background: #f2f4fa; color: #1f1f1f; }
+  .course .items { margin: 1rem 0; padding: 0; list-style: none; }
+  .course .items li { display: flex; align-items: center; gap: .6rem; padding: .35rem 0; border-bottom: 1px solid #eee; }
+  .course .items li img { width: 32px; height: 32px; object-fit: contain; }
+  .course .items li .emoji { font-size: 1.4rem; width: 32px; text-align: center; white-space: nowrap; overflow: hidden; }
+  .course .items li span.g { color: #555a68; }
+  .course .error { background: #FCE1DA; color: #8A2E1C; padding: 1rem; border-radius: 14px; }
+  .course .made { font-size: .85rem; color: #555a68; }
+  /* Practice here (F18.8, F21.2) */
+  .practice { margin: 2rem 0; padding: 1.25rem; border: 1px solid #eee; border-radius: 18px; }
+  .practice h2 { letter-spacing: -.04em; font-size: 1.4rem; margin: 0 0 .25rem; }
+  .practice .modes { display: flex; gap: .5rem; flex-wrap: wrap; margin: .75rem 0 1rem; }
+  .practice .modes button { padding: .5rem .9rem; border-radius: 999px; border: 1px solid #ddd; background: #fff; font: inherit; cursor: pointer; }
+  .practice .modes button[aria-pressed="true"] { background: #1f1f1f; color: #fff; border-color: #1f1f1f; }
+  .practice .pcard { min-height: 9rem; display: flex; align-items: center; justify-content: center; text-align: center; padding: 1.25rem; border-radius: 14px; background: #f2f4fa; font-size: 1.5rem; cursor: pointer; }
+  .practice .pcard .small { display: block; font-size: .85rem; color: #555a68; margin-top: .5rem; }
+  .practice .row { display: flex; gap: .75rem; margin-top: .75rem; }
+  .practice .row .button { flex: 1; }
+  .practice .options { display: grid; gap: .5rem; margin-top: .75rem; }
+  .practice .options button { text-align: left; padding: .8rem 1rem; border-radius: 12px; border: 1px solid #ddd; background: #fff; font: inherit; cursor: pointer; }
+  .practice .options button.right { background: #DDEBDD; border-color: #8FB58F; }
+  .practice .options button.wrong { background: #FCE1DA; border-color: #153aee; }
+  .practice input[type=text] { width: 100%; padding: .8rem 1rem; border-radius: 12px; border: 1px solid #ddd; font: inherit; font-size: 1.1rem; margin-top: .75rem; }
+  .practice .feedback { margin-top: .75rem; padding: .75rem 1rem; border-radius: 12px; }
+  .practice .feedback.right { background: #DDEBDD; } .practice .feedback.almost { background: #FBEBD0; } .practice .feedback.wrong { background: #FCE1DA; }
+  .practice .progress { font-size: .85rem; color: #555a68; margin-top: .5rem; }
+  .practice .misses { margin: .75rem 0 0; padding: 0; list-style: none; } .practice .misses li { padding: .3rem 0; border-bottom: 1px solid #eee; }
+  .practice .label { font-size: .85rem; color: #555a68; margin-top: 1rem; }
+  .practice .show { margin-top: .75rem; font-size: .95rem; }
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a class="brand" href="/postlet/"><i aria-hidden="true"></i>Postlet</a></div></header>
+<main class="course" id="course">
+  <h1 id="title">Loading the course…</h1>
+  <p class="note">This page shows a course that was shared with you as a link. Nothing is uploaded: the course is inside the link itself.</p>
+  <noscript><p class="note">This page needs JavaScript to show the course. <a href="https://apps.apple.com/app/apple-store/id6784230698?ct=course-link&amp;mt=8">Get Postlet</a>, then tap the link again.</p></noscript>
+</main>
+<script>
+(function () {
+  'use strict';
+  const APP_ID = '6784230698';
+  const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id' + APP_ID + '?ct=course-link&mt=8';
+  const SCHEME = 'wayword://c#';
+  const PACK_ID = /^[a-z0-9_]{1,64}$/;
+  const LANG = /^[A-Za-z0-9-]{1,35}$/; // Q4 (A329): a BCP-47 shape or no lang attribute at all
+  const MAX_BYTES = 512 * 1024;
+  const main = document.getElementById('course');
+
+  // --- helpers: text only, never innerHTML -------------------------------------------
+  const BIDI = /[\u202A-\u202E\u2066-\u2069]/g; // Q4: bidi overrides and isolates never reach the page
+  function plain(v) { return String(v).replace(BIDI, ''); }
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = plain(text); return e; }
+  function str(v, max) { return typeof v === 'string' ? v.slice(0, max || 1000) : ''; }
+  // Final review FR-L3: a field the page shows as a number is one — a finite number clamped to 0…1,000,000;
+  // anything else (a string, an object, null, ±Infinity) reads as 0.
+  function num(v) { return Number.isFinite(v) ? Math.min(Math.max(v, 0), 1000000) : 0; }
+  function fail(message, fragment) {
+    main.replaceChildren(el('h1', null, 'This link can’t be opened'), el('div', 'error', message));
+    // Q4 (A626): a browser that cannot decode still hands the link to Postlet — the scheme needs no decode.
+    if (fragment) {
+      const actions = el('div', 'actions');
+      const open = el('a', 'button primary', 'Open in Postlet'); open.href = SCHEME + fragment; actions.appendChild(open);
+      actions.appendChild(storeButton('Get Postlet'));
+      main.appendChild(actions);
+    } else {
+      main.appendChild(el('p', 'note', 'Ask the person who sent it to share it again (a link, a QR code or a file).'));
+    }
+  }
+  function b64urlToBytes(s) {
+    s = s.replace(/-/g, '+').replace(/_/g, '/');
+    while (s.length % 4) s += '=';
+    const bin = atob(s); const out = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  async function inflateRaw(bytes) {
+    if (typeof DecompressionStream === 'undefined') throw new Error('unsupported');
+    const ds = new DecompressionStream('deflate-raw');
+    // Q4 (A327): read the inflated bytes chunk by chunk and stop at the cap, so a DEFLATE bomb
+    // (512 KB that inflates to hundreds of MB) never materialises in memory or hangs the tab.
+    const reader = new Blob([bytes]).stream().pipeThrough(ds).getReader();
+    const chunks = []; let total = 0;
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      total += value.byteLength;
+      if (total > MAX_BYTES) { await reader.cancel(); throw new Error('too large'); }
+      chunks.push(value);
+    }
+    const buffer = new Uint8Array(total); let offset = 0;
+    for (const c of chunks) { buffer.set(c, offset); offset += c.byteLength; }
+    return new TextDecoder().decode(buffer);
+  }
+  function picture(packID, emoji) {
+    if (typeof emoji === 'string' && emoji.length > 0 && emoji.length <= 16) return el('span', 'emoji', emoji);
+    if (typeof packID === 'string' && PACK_ID.test(packID)) {
+      const img = document.createElement('img');
+      img.src = '/postlet/pack/' + packID + '.png';
+      img.alt = '';
+      img.loading = 'lazy';
+      img.addEventListener('error', function () { img.remove(); });
+      return img;
+    }
+    return null;
+  }
+  function storeButton(label, onCopy) {
+    const a = el('a', 'button secondary', label);
+    a.href = APP_STORE_URL; a.rel = 'noopener';
+    a.addEventListener('click', function () {
+      // F18.8: copy the page's own URL first, so the student can paste it into Postlet after installing.
+      // The write may be refused (no permission, insecure context): a rejected promise must not surface as a
+      // page error, and the note says "copied" only when the write resolved (Q4, A628).
+      let writing = null;
+      try { if (navigator.clipboard && navigator.clipboard.writeText) writing = navigator.clipboard.writeText(location.href); } catch (e) { writing = null; }
+      if (!onCopy) { if (writing) writing.catch(function () {}); return; }
+      if (writing) writing.then(function () { onCopy(true); }, function () { onCopy(false); });
+      else onCopy(false);
+    });
+    return a;
+  }
+
+  // --- course and deck cards ----------------------------------------------------------
+  function render(kind, payload, fragment) {
+    const isDeck = kind === 'deck';
+    const items = Array.isArray(isDeck ? payload.cards : payload.items) ? (isDeck ? payload.cards : payload.items) : [];
+    const meta = payload.meta || {};
+    main.replaceChildren();
+    const cover = !isDeck && picture(payload.cover, null);
+    if (cover) { cover.className = 'cover'; main.appendChild(cover); }
+    main.appendChild(el('h1', null, str(payload.title, 60) || (isDeck ? 'A Postlet deck' : 'A Postlet course')));
+    if (payload.author) main.appendChild(el('p', 'by', 'A postlet from ' + str(payload.author, 60)));
+    if (payload.summary) main.appendChild(el('p', null, str(payload.summary, 300)));
+    const isQuiz = payload.kind === 'quiz';
+    let line;
+    if (isDeck) line = items.length + (items.length === 1 ? ' card' : ' cards');
+    else if (isQuiz) line = num(payload.questionCount) + ' questions · ' + items.length + (items.length === 1 ? ' item' : ' items');
+    else line = num(meta.lessonCount) + (num(meta.lessonCount) === 1 ? ' lesson' : ' lessons') + ' · ' + items.length + (items.length === 1 ? ' item' : ' items');
+    main.appendChild(el('p', 'meta', line));
+    main.appendChild(el('p', 'made', 'Made by its author, not by Postlet.'));
+
+    const actions = el('div', 'actions');
+    const open = el('a', 'button primary', 'Open in Postlet'); open.href = SCHEME + fragment; actions.appendChild(open);
+    const download = el('a', 'button secondary', isDeck ? 'Download deck file' : 'Download course file');
+    const file = { format: 'wayword-course-link', schemaVersion: 1, fragment: fragment };
+    const blob = new Blob([JSON.stringify(file)], { type: 'application/vnd.wayword.course+json' });
+    download.href = URL.createObjectURL(blob);
+    download.download = ((str(payload.title, 60).replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '-').toLowerCase()) || 'course') + '.wayword';
+    const after = el('p', 'note', 'After installing Postlet, tap the link again.');
+    // F18.8: once Get Postlet has copied the page URL, the note says so — and only then (Q4, A628).
+    actions.appendChild(storeButton('Get Postlet', function (copied) {
+      after.textContent = copied
+        ? 'We copied your ' + (isDeck ? 'deck' : 'course') + ' link. After installing, open Postlet and tap Paste. Or tap the link again.'
+        : 'Copy this page’s address, then paste it into Postlet after installing. Or tap the link again.';
+    }));
+    actions.appendChild(download);
+    main.appendChild(actions);
+    main.appendChild(after);
+
+    const list = el('ul', 'items');
+    const lang = [payload.contentLanguage, payload.language, payload.speechLocale].find(function (v) { return typeof v === 'string' && LANG.test(v); }) || null;
+    items.slice(0, 60).forEach(function (i) {
+      const li = el('li');
+      const pic = isDeck ? null : picture(i.p, i.e);
+      if (pic) li.appendChild(pic);
+      const label = el('span', 'l', str(isDeck ? i.f : i.l, 200));
+      if (lang) label.setAttribute('lang', lang);
+      label.setAttribute('dir', 'auto');
+      li.appendChild(label);
+      const gloss = str(isDeck ? i.b : i.g, 500);
+      if (gloss) { li.appendChild(document.createTextNode(' — ')); li.appendChild(el('span', 'g', gloss)); }
+      list.appendChild(li);
+    });
+    if (items.length) main.appendChild(list);
+    if (items.length > 60) main.appendChild(el('p', 'note', 'And ' + (items.length - 60) + ' more.'));
+
+    practice(main, items.map(function (i) {
+      return { label: str(isDeck ? i.f : i.l, 200), gloss: str(isDeck ? i.b : i.g, 500), pic: isDeck ? null : { p: i.p, e: i.e } };
+    }).filter(function (i) { return i.label && i.gloss; }), payload.accentSensitive === true, str(payload.title, 60));
+
+    main.appendChild(el('p', 'note', 'Postlet never sends this ' + (isDeck ? 'deck' : 'course') + ' anywhere: it lives in the link, on the sender’s device and, once you add it, on yours.'));
+  }
+
+  // --- Practice here (F18.8 + F21.2): memory only, no storage, no network -----------------
+  function normalize(s, accentSensitive) {
+    s = String(s).trim().toLowerCase().replace(/\s+/g, ' ');
+    if (!accentSensitive) s = s.normalize('NFD').replace(/[̀-ͯ]/g, '');
+    return s;
+  }
+  function stripArticle(s) { return s.replace(/^(el|la|los|las|le|les|l'|der|die|das|il|lo|i|gli|o|a|os|as|the|an|un|una|une|ein|eine|uno|um|uma)\s+/, ''); }
+  function editDistance(a, b) {
+    const m = a.length, n = b.length; if (!m) return n; if (!n) return m;
+    const d = []; for (let i = 0; i <= m; i++) { d[i] = [i]; } for (let j = 1; j <= n; j++) d[0][j] = j;
+    for (let i = 1; i <= m; i++) for (let j = 1; j <= n; j++) {
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+    }
+    return d[m][n];
+  }
+  // 'right' | 'almost' | 'wrong' — the app's grading rules in miniature (B4).
+  function grade(typed, answer, accentSensitive) {
+    const t = normalize(typed, accentSensitive), a = normalize(answer, accentSensitive);
+    if (!t) return 'wrong';
+    if (t === a || stripArticle(t) === stripArticle(a)) return 'right';
+    if (a.length >= 5 && editDistance(stripArticle(t), stripArticle(a)) === 1) return 'almost';
+    return 'wrong';
+  }
+  function shuffle(arr) { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+  function practice(root, items, accentSensitive, title) {
+    if (items.length < 2) return;
+    const box = el('section', 'practice');
+    box.appendChild(el('h2', null, 'Practice here'));
+    box.appendChild(el('p', 'note', 'Basic practice in your browser. Lessons, spaced review and progress reports are in the app for iPhone and iPad.'));
+    const modes = el('div', 'modes');
+    const stage = el('div', 'stage');
+    const label = el('p', 'label', 'Nothing here is saved: close the page and it’s gone.');
+    box.appendChild(modes); box.appendChild(stage); box.appendChild(label);
+    root.appendChild(box);
+    const MODES = [['flip', 'Flip cards'], ['quiz', 'Quiz me'], ['type', 'Type it']];
+    let mode = 'flip';
+    MODES.forEach(function (m) {
+      const b = el('button', null, m[1]); b.type = 'button'; b.setAttribute('aria-pressed', String(m[0] === mode));
+      b.addEventListener('click', function () { mode = m[0]; modes.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); start(); });
+      modes.appendChild(b);
+    });
+
+    let order, index, misses, score;
+    function start() { order = shuffle(items); index = 0; misses = []; score = 0; next(); }
+    function next() {
+      stage.replaceChildren();
+      if (index >= order.length) return finish();
+      const item = order[index];
+      stage.appendChild(el('p', 'progress', (index + 1) + ' of ' + order.length));
+      if (mode === 'flip') flip(item); else if (mode === 'quiz') quiz(item); else type(item);
+    }
+    function record(right, item) { if (right) score++; else misses.push(item); index++; }
+    function flip(item) {
+      let shown = false;
+      const card = el('div', 'pcard');
+      const face = el('div');
+      face.appendChild(el('span', null, item.label)); face.appendChild(el('span', 'small', 'Tap to flip'));
+      card.appendChild(face);
+      card.setAttribute('role', 'button'); card.tabIndex = 0;
+      function turn() { shown = !shown; face.replaceChildren(); face.appendChild(el('span', null, shown ? item.gloss : item.label)); face.appendChild(el('span', 'small', shown ? item.label : 'Tap to flip')); }
+      card.addEventListener('click', turn);
+      card.addEventListener('keydown', function (e) { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); turn(); } });
+      stage.appendChild(card);
+      const row = el('div', 'row');
+      const again = el('button', 'button secondary', 'Again'); again.type = 'button'; again.addEventListener('click', function () { record(false, item); next(); });
+      const got = el('button', 'button primary', 'Got it'); got.type = 'button'; got.addEventListener('click', function () { record(true, item); next(); });
+      row.appendChild(again); row.appendChild(got); stage.appendChild(row);
+    }
+    function quiz(item) {
+      stage.appendChild(el('div', 'pcard', item.label));
+      const others = shuffle(items.filter(function (i) { return i !== item && i.gloss !== item.gloss; })).slice(0, 3);
+      const options = el('div', 'options');
+      let answered = false;
+      shuffle(others.concat([item])).forEach(function (choice) {
+        const b = el('button', null, choice.gloss); b.type = 'button';
+        b.addEventListener('click', function () {
+          if (answered) return; answered = true;
+          const right = choice === item;
+          b.className = right ? 'right' : 'wrong';
+          if (!right) options.querySelectorAll('button').forEach(function (x) { if (x.textContent === plain(item.gloss)) x.className = 'right'; });
+          record(right, item);
+          setTimeout(next, right ? 600 : 1400);
+        });
+        options.appendChild(b);
+      });
+      stage.appendChild(options);
+    }
+    function type(item) {
+      stage.appendChild(el('div', 'pcard', item.gloss));
+      const input = document.createElement('input'); input.type = 'text'; input.autocomplete = 'off'; input.autocapitalize = 'off'; input.spellcheck = false;
+      input.setAttribute('aria-label', 'Type the word'); input.placeholder = 'Type it';
+      stage.appendChild(input);
+      const row = el('div', 'row');
+      const check = el('button', 'button primary', 'Check'); check.type = 'button'; row.appendChild(check); stage.appendChild(row);
+      let done = false;
+      function submit() {
+        if (done) return; done = true;
+        const result = grade(input.value, item.label, accentSensitive);
+        const fb = el('div', 'feedback ' + result, result === 'right' ? 'Correct!' : result === 'almost' ? 'Almost — watch the spelling: ' + item.label : 'Not quite. The answer: ' + item.label);
+        stage.appendChild(fb);
+        record(result !== 'wrong', item);
+        check.textContent = 'Continue'; check.addEventListener('click', next, { once: true });
+      }
+      check.addEventListener('click', submit, { once: true });
+      input.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); if (done) next(); else submit(); } });
+      input.focus();
+    }
+    function finish() {
+      stage.appendChild(el('div', 'pcard', score + ' / ' + order.length));
+      if (misses.length) {
+        stage.appendChild(el('p', 'progress', 'To look at again:'));
+        const list = el('ul', 'misses');
+        misses.forEach(function (m) { const li = el('li', null, m.label); li.appendChild(document.createTextNode(' — ')); li.appendChild(el('span', 'g', m.gloss)); list.appendChild(li); });
+        stage.appendChild(list);
+      }
+      const row = el('div', 'row');
+      const again = el('button', 'button primary', 'Practice again'); again.type = 'button'; again.addEventListener('click', start);
+      row.appendChild(again); stage.appendChild(row);
+      const when = new Date();
+      stage.appendChild(el('p', 'show', 'Show this screen to your tutor: ' + title + ' · ' + when.toLocaleDateString() + ' ' + when.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })));
+    }
+    start();
+  }
+
+  // --- entry ----------------------------------------------------------------------------
+  async function run() {
+    const raw = (location.hash || '').replace(/^#/, '');
+    let fragment = raw;
+    try { fragment = decodeURIComponent(raw); } catch (e) { /* a stray % — keep the raw text; the decoder below says it is incomplete */ }
+    if (!fragment) return fail('This page needs a Postlet link. Open the link you were sent, or scan the QR code again.');
+    const head = fragment.match(/^([a-z]{1,8}\d{1,4}\.)/);
+    const prefix = head ? head[1] : null;
+    if (prefix !== 'v1.' && prefix !== 'k1.') return fail(prefix === 'd1.' ? 'This is a draft link; it needs a newer version of Postlet.' : 'This link needs a newer version of Postlet.');
+    try {
+      const bytes = b64urlToBytes(fragment.slice(prefix.length));
+      if (bytes.length > MAX_BYTES) return fail('This link is too large.');
+      const payload = JSON.parse(await inflateRaw(bytes));
+      if (!payload || payload.v !== 1) return fail('This link is incomplete — ask for it again.');
+      if (prefix === 'v1.' && !Array.isArray(payload.items)) return fail('This link is incomplete — ask for it again.');
+      if (prefix === 'k1.' && !Array.isArray(payload.cards)) return fail('This link is incomplete — ask for it again.');
+      render(prefix === 'k1.' ? 'deck' : 'course', payload, fragment);
+    } catch (e) {
+      if (e && e.message === 'unsupported') return fail('This browser can’t show the course here. Open it in Postlet, or open the link on an iPhone or iPad with Postlet installed.', fragment);
+      fail('This link is incomplete — ask for it again.');
+    }
+  }
+  run();
+  window.addEventListener('hashchange', run);
+})();
+</script>
+</body>
+</html>

@@ -137,3 +137,7 @@ code { background: var(--wash); border: 1px solid var(--line); border-radius: 4p
   .brand { width: 100%; margin-right: 0; }
 }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+pre { overflow-x: auto; max-width: 100%; background: var(--wash); border: 1px solid var(--line); border-radius: 8px; padding: .8rem 1rem; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .92rem; margin: 0 0 1rem; }
+article.doc ol { padding-left: 1.3rem; margin-bottom: 1rem; }
+article.doc ol li { max-width: 68ch; margin-bottom: .45rem; }

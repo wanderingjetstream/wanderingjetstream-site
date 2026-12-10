@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coming from another app? Postlet</title>
+<meta name="description" content="Move your lists into Postlet in a minute. Export as plain text from Quizlet or another flashcard app, then paste or import it.">
+<link rel="canonical" href="https://wanderingjetstream.com/postlet/switch/">
+<link rel="icon" type="image/png" sizes="32x32" href="/postlet/favicon-32.png">
+<link rel="apple-touch-icon" href="/postlet/apple-touch-icon.png">
+<meta property="og:site_name" content="Postlet">
+<meta property="og:title" content="Coming from another app? Postlet">
+<meta property="og:description" content="Move your lists into Postlet in a minute. Export as plain text from Quizlet or another flashcard app, then paste or import it.">
+<meta property="og:url" content="https://wanderingjetstream.com/postlet/switch/">
+<meta property="og:image" content="https://wanderingjetstream.com/postlet/assets/icon-512.png">
+<meta name="theme-color" content="#153aee">
+<link rel="stylesheet" href="/postlet/lp.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/postlet/"><i aria-hidden="true"></i>Postlet</a>
+    <nav aria-label="Postlet" style="display:contents"><a href="/postlet/word-lists/">Word lists</a><a href="/postlet/tutors/">For tutors</a><a href="/postlet/plans/">Plans</a></nav>
+    <a class="invite" href="/postlet/open/">Open a postlet</a>
+  </div>
+</header>
+<main id="main">
+<article class="doc"><div class="narrow">
+  <div class="eyebrow">Switch</div>
+  <h1>Coming from another app?</h1>
+  <p class="lead" style="margin-top:0">Move your lists in a minute. Export as plain text (term, tab, definition), then import in Postlet or paste it. Steps for each app are below.</p>
+  <h2 id="quizlet">Quizlet</h2>
+  <ol>
+    <li>Open the set, tap the three dots, then Export.</li>
+    <li>Keep Tab between term and definition and New line between rows, then tap Copy text.</li>
+    <li>In Postlet, tap New, choose Course (or Quiz), tap Paste a list, then tap Paste.</li>
+  </ol>
+  <p>What the export looks like, one item per line:</p>
+  <pre>la manzana&lt;TAB&gt;apple</pre>
+  <h2 id="plain-text">Another flashcard app&rsquo;s Notes in Plain Text export</h2>
+  <p>This works with the open-source desktop flashcard app that exports Notes in Plain Text.</p>
+  <ol>
+    <li>Choose File, then Export, then Notes in Plain Text (.txt).</li>
+    <li>Tick all of these boxes: Include HTML and media references, Include tags, Include deck name, Include notetype name and Include unique identifier.</li>
+    <li>Open the .txt file and copy everything.</li>
+    <li>In Postlet, tap New, choose Course (or Quiz), tap Paste a list, then tap Paste.</li>
+  </ol>
+  <p>Those boxes make the export write header lines that Postlet reads. It skips the identifier, note type and deck columns, takes the first remaining field as the label, the second as the meaning and the third as the detail, and turns the tags column into tags. HTML is read as text. If you leave the tags box unticked, the tags arrive as an extra field that Postlet drops and counts.</p>
+  <p>What the export looks like, with a Tab between fields:</p>
+  <pre style="white-space:pre-wrap">AbcDEf12&lt;TAB&gt;Basic&lt;TAB&gt;Spanish::Food&lt;TAB&gt;la manzana&lt;TAB&gt;apple&lt;TAB&gt;&lt;i&gt;Una manzana al d&iacute;a.&lt;/i&gt;&lt;TAB&gt;food A1</pre>
+  <h2 id="typed">Notes you typed</h2>
+  <p>A lesson chat or a Google Doc works too. Write one item per line as <code>label = meaning</code>. A Tab, <code> - </code>, <code> : </code>, <code>==</code> or <code>++</code> also work between the two. Add a note after <code>|</code>, tags after a second <code>|</code> as <code>#tag</code>, and relations as <code>A -&gt; is a -&gt; B</code>. Bullets and numbering are stripped. The full format is on the <a href="/postlet/ai/">Write with AI</a> page.</p>
+  <h2 id="decks">Decks</h2>
+  <p>The same text files import as your own deck: tap New, choose Deck, then Import a word list.</p>
+  <p class="muted">No account needed. Nothing is sent to us: what you paste goes straight into Postlet.</p>
+</div></article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav aria-label="Postlet footer"><a href="/postlet/plans/">Plans</a><a href="/postlet/switch/" aria-current="page">Switch apps</a><a href="/postlet/qr/">Homework without links</a><a href="/postlet/ai/">Write with AI</a><a href="/postlet/privacy/">Privacy</a><a href="/postlet/support/">Support</a><a href="/postlet/press/">Press</a><a href="/postlet/terms/">Terms</a></nav>
+    <span class="fine">&copy; 2026 Wandering Jetstream LLC &middot; <a href="/">A Wandering Jetstream app</a></span>
+  </div>
+</footer>
+</body>
+</html>
