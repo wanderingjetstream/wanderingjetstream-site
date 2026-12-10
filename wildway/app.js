@@ -106,7 +106,7 @@
   };
 
   V.learn = function () {
-    var s = subj(S.subject), h = '<div class="pad"><div class="seg" role="group" aria-label="Learn view"><button data-act="view" data-v="now" aria-pressed="' + (S.view === 'now') + '">Right Now</button><button data-act="view" data-v="map" aria-pressed="' + (S.view === 'map') + '">Map</button></div>';
+    var s = subj(S.subject), h = '<div class="pad"><div class="seg" role="group" aria-label="Learn view"><button data-act="view" data-v="now" aria-pressed="' + (S.view === 'now') + '">Right Now</button><button data-act="view" data-v="map" aria-pressed="' + (S.view === 'map') + '">Trail</button></div>';
     if (S.view === 'now') {
       h += '<div class="p-h">Right now</div><div class="p-h2" style="margin-top:0">Out there now</div>';
       h += '<button class="card row" data-act="open-stop"><img src="' + thumb(83) + '" alt=""><div><b>Backyard and feeder</b><span>Blue Jays are around all year in much of eastern North America.</span></div></button>';
@@ -115,18 +115,20 @@
       h += '<div class="p-h2">Any time</div><button class="card row" data-act="subject" data-id="plants"><img src="' + thumb(76) + '" alt=""><div><b>Read a twig, leaf by leaf</b><span>Plants · works in any season</span></div></button>';
       return h + '</div>';
     }
-    h += '<div class="map"><img src="' + img(s.live ? (s.id === 'fish' ? 58 : s.id === 'plants' ? 59 : 78) : s.plate) + '" alt="Painted ' + esc(s.name.toLowerCase()) + ' world">';
-    h += '<svg viewBox="0 0 100 133" preserveAspectRatio="none" aria-hidden="true"><path d="M22 112 C40 96 30 80 52 70 S78 48 70 26" fill="none" stroke="#FFFDF7" stroke-width="1.6" stroke-dasharray="3 2.2"/></svg>';
-    var done = S.stopDone;
-    if (s.id === 'birds') {
-      h += '<button class="pin' + (done ? ' done' : '') + '" style="left:22%;top:84%" data-act="open-stop"><i></i><b>Backyard and feeder</b></button>';
-      h += '<button class="pin' + (done ? '' : ' dim') + '" style="left:52%;top:53%" data-act="toast" data-msg="' + (done ? 'The next stop is live in the app. This demo plays one stop.' : 'Finish Backyard and feeder first.') + '"><i></i><b>Woodland edge</b></button>';
-      h += '<button class="pin dim" style="left:70%;top:20%" data-act="toast" data-msg="Stops open one after another inside a unit."><i></i><b>Pond and marsh</b></button>';
-    } else {
-      h += '<button class="pin" style="left:30%;top:80%" data-act="toast" data-msg="The ' + esc(s.name.toLowerCase()) + ' journey is live in the app. This demo plays one bird stop."><i></i><b>First stop</b></button>';
-    }
-    h += '<button class="pill" data-act="sheet">' + esc(s.name) + ' ▾</button><span class="illus">Illustrative</span></div>';
-    h += '<p class="p-sm" style="margin-top:10px">Tap the pill to switch subject. The guide bird flies each leg as you finish a stop.</p>';
+    var trail = s.id === 'birds' ? [['Backyard and feeder', 'Blue Jay, Northern Cardinal', 'Listen in layers', 'open-stop'], ['Woodland edge', 'Woodpeckers and nuthatches', 'Bark and branch', ''], ['Pond and marsh', 'Herons and red-winged blackbirds', 'Read the reeds', '']]
+      : s.id === 'plants' ? [['Read a twig, leaf by leaf', 'Opposite and alternate leaves', 'Three trees, three textures', ''], ['Flowers and their visitors', 'Petals, sepals and pollinators', 'Watch one flower', ''], ['A tree between seasons', 'Buds, bark and twigs', 'A seasonal twig diary', '']]
+      : [['Where the current slows', 'Stream habitat', 'Read the water from shore', ''], ['Shade beside the stream', 'Riparian cover', 'Two patches of shade', ''], ['Who lives in the pool', 'Sunfish and minnows', 'Watch from the bank', '']];
+    h += '<div class="full" style="margin-top:0"><img src="' + img(s.id === 'fish' ? 58 : s.id === 'plants' ? 56 : 59) + '" alt="" style="aspect-ratio:16/9"><div class="over"><p class="p-sm" style="margin:0;color:#3a3f39">Your learning trail</p><h3>' + esc(s.name) + '</h3></div></div>';
+    h += '<div class="trail">';
+    trail.forEach(function (t, i) {
+      var done = s.id === 'birds' && i === 0 && S.stopDone, open = i === 0 || (s.id === 'birds' && i === 1 && S.stopDone);
+      var act = t[3] ? 'data-act="' + t[3] + '"' : 'data-act="toast" data-msg="' + (open ? 'This stop is live in the app. The demo plays Backyard and feeder.' : 'Stops open one after another.') + '"';
+      h += '<div class="tstop' + (done ? ' done' : '') + (open ? '' : ' later') + '"><span class="mark">' + (done ? '✓' : i + 1) + '</span><div><span class="p-sm">' + (done ? 'Completed' : open ? 'Up next' : 'Later') + '</span><b>' + t[0] + '</b><span class="p-sm">' + t[1] + ' · field mission: ' + t[2] + '</span><button class="btn small' + (open ? '' : ' ghost') + '" ' + act + '>' + (done ? 'Revisit' : open ? 'Start' : 'Preview') + '</button></div></div>';
+    });
+    h += '</div><div class="p-h2">All subjects</div>';
+    SUBJECTS.forEach(function (x) {
+      h += '<button class="card row" data-act="subject" data-id="' + x.id + '"><img src="' + thumb(x.plate) + '" alt=""><div><b>' + x.name + '</b><span>' + (x.live ? 'Live · ' + (x.id === 'birds' ? (S.stopDone ? '1' : '0') : '0') + ' of 3 stops' : 'Preview · one field mission') + '</span></div></button>';
+    });
     return h + '</div>';
   };
   V.sheet = function () {
