@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-kasOOTSkhktDF5Jh9NiEYlpy8MuDWRFyJ6p9vPPNk/A='; style-src 'sha256-jk2TZr4PIjHEBk1qbOYnMw221FrpGoUa2dDoEfq6TfU='; img-src 'self' blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-RI+cJy7S60SYla7AMALs2CIEij8XJNH9H29tZewAlNk='; style-src 'sha256-jk2TZr4PIjHEBk1qbOYnMw221FrpGoUa2dDoEfq6TfU='; img-src 'self' blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
@@ -166,7 +166,7 @@
     else if (isQuiz) line = num(payload.questionCount) + ' questions · ' + items.length + (items.length === 1 ? ' item' : ' items');
     else line = num(meta.lessonCount) + (num(meta.lessonCount) === 1 ? ' lesson' : ' lessons') + ' · ' + items.length + (items.length === 1 ? ' item' : ' items');
     main.appendChild(el('p', 'meta', line));
-    main.appendChild(el('p', 'made', 'Made by its author, not by Postlet.'));
+    main.appendChild(el('p', 'made', 'Made by its author. Postlet doesn’t host or review what people send.'));
 
     const actions = el('div', 'actions');
     const open = el('a', 'button primary', 'Open in Postlet'); open.href = SCHEME + fragment; actions.appendChild(open);
