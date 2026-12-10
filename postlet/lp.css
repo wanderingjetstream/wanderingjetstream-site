@@ -158,3 +158,26 @@ article.doc ol li { max-width: 68ch; margin-bottom: .45rem; }
 .help .sections { list-style: none; padding: 0; }
 .help .sections li { padding: .5rem 0; border-bottom: 1px solid var(--line); }
 .help .related a { margin-right: .75rem; }
+
+/* Example links and the Examples page */
+.examples a.more, .langs a.more { display: inline-block; margin-top: .6rem; font-weight: 600; font-size: .95rem; }
+.langs li { display: flex; flex-direction: column; }
+.langs a.more { font-size: .95rem; letter-spacing: 0; }
+.tag { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: var(--muted); }
+.ex-tools { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 1.2rem 0 1.6rem; }
+.ex-tools label { font-weight: 600; width: 100%; }
+.ex-tools input { font: inherit; padding: .65rem .8rem; border: 1px solid #c8cad3; border-radius: 5px; width: min(100%, 28rem); }
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 0 0 1.4rem; }
+.filters button { font: inherit; font-size: .9rem; padding: .4rem .8rem; border-radius: 999px; border: 1px solid #c8cad3; background: #fff; color: var(--ink); cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
+.ex-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; list-style: none; padding: 0; }
+.ex-grid li { border: 1px solid var(--line); border-radius: 8px; padding: 1.2rem; background: #fff; display: flex; flex-direction: column; gap: .45rem; }
+.ex-grid li[hidden] { display: none; }
+.ex-grid img { width: 56px; height: 56px; }
+.ex-grid h3 { font-size: 1.15rem; }
+.ex-grid p { font-size: .95rem; color: var(--muted); }
+.ex-grid .count { font-size: .85rem; color: var(--muted); }
+.faq dt { font-weight: 700; margin-top: 1rem; }
+.faq dd { margin: .25rem 0 0; max-width: 68ch; }
+@media (max-width: 900px) { .ex-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .ex-grid { grid-template-columns: 1fr; } }
