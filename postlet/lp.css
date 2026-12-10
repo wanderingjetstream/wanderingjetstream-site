@@ -181,3 +181,7 @@ article.doc ol li { max-width: 68ch; margin-bottom: .45rem; }
 .faq dd { margin: .25rem 0 0; max-width: 68ch; }
 @media (max-width: 900px) { .ex-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .ex-grid { grid-template-columns: 1fr; } }
+
+/* Open a postlet: paste box */
+.open-box { max-width: 40rem; }
+.open-box textarea { font: inherit; font-size: .95rem; width: 100%; padding: .65rem .8rem; border: 1px solid #c8cad3; border-radius: 5px; resize: vertical; overflow-wrap: anywhere; }

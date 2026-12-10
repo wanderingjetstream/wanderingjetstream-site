@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Open a postlet: Postlet</title>
-<meta name="description" content="Your tutor sent you a link, a QR code or a file. Here is how to open it with the Postlet app, or practice in any browser without it.">
+<meta name="description" content="Your tutor sent you a link, a QR code or a file. Paste the link here, open it with the Postlet app, or practice in any browser without it.">
 <link rel="canonical" href="https://wanderingjetstream.com/postlet/open/">
 <link rel="icon" type="image/png" sizes="32x32" href="/postlet/favicon-32.png">
 <link rel="apple-touch-icon" href="/postlet/apple-touch-icon.png">
 <meta property="og:site_name" content="Postlet">
 <meta property="og:title" content="Open a postlet: Postlet">
-<meta property="og:description" content="Your tutor sent you a link, a QR code or a file. Here is how to open it with the Postlet app, or practice in any browser without it.">
+<meta property="og:description" content="Your tutor sent you a link, a QR code or a file. Paste the link here, open it with the Postlet app, or practice in any browser without it.">
 <meta property="og:url" content="https://wanderingjetstream.com/postlet/open/">
 <meta property="og:image" content="https://wanderingjetstream.com/postlet/assets/icon-512.png">
 <meta name="theme-color" content="#153aee">
@@ -33,7 +33,14 @@
   
 </div></section>
 <section class="block"><div class="narrow">
-  <h2>With the app</h2>
+  <div class="card wash open-box" id="open-box" hidden>
+    <label for="open-link"><strong>Paste the link you were sent</strong></label>
+    <textarea id="open-link" rows="3" autocomplete="off" spellcheck="false" placeholder="https://wanderingjetstream.com/postlet/c/#v1."></textarea>
+    <button class="btn" type="button" id="open-go">Open</button>
+    <p class="muted" id="open-msg" aria-live="polite">The link stays in your browser. Nothing is sent to us.</p>
+  </div>
+  <p style="margin-top:1rem">Nothing to open yet? <a href="https://wanderingjetstream.com/postlet/c/#v1.dZNRU-IwEMe_SibP4EAREN7OFtSREzkFPG5unBi3bTBNSpKCHYcPdA_3Kfxit4VWGed46-7-s7_d7u4bXdN-s0a5zoyFq4D2aa_R7Q5PvXa92xh26u2mP6yfnw2CetBuNP2gd9bqnjZojTrhJKB8bJ7BkBzfk1AY6wjXYQiACpa5WBuU3GqLWocumyUJMzn67sQrSWPDLFgSakN0kUaoiAhFGOEsfP9zQr4zx2PiYkhqxOUpVJ8xKJJmbk_dvSROR4B-c0KLZtZQcHnMzGOoX9El7IipKGMR-LtOad-ZDLBGzkG5O1BWOLFGd8ikRb9wkFja__VGBSYa1Ju8nrTUtJcHt-rSW4Y_5_ffMK3EYKb25aIZock-f8AzmtMyWiMpdhmytd6VmGJIPy0fS-22tgfpi0Hakn48m4jF6mG9WJpWZ7IpQVwrIoHHUJI2wsUkEfLlC4p8CI9Ad28qpHiZrebMPsx645nSQZZamAYV8uN5iUwl4MQ-ee5LY1XS3r1nvfS8N_dXZnJzmemr6-FgUiVlhhEpYc2qtE6TSH_t4kB27Odl6QcxuvL5xSa200TcnLMkf85HDRMdEp3G1SNslb3_LbHF3uHKwH_JB_IjeMee5OfoUrVY_uhcX86lPz69nrYX09dxXrUscSsyXDRWNRwDwfnwanSjKn50TYSydPu7Rg1I5oRWxXLuTC7S_d2uNWdPmSzOq_LPwFjU7i7cAiDJa3idptds1GgCWE3_jUqwViu8CuV2umLzS6uzxerLs0EA2OKold2AGR14Fd3-Aw">Try the free Spanish sample</a> or <a href="/postlet/examples/">browse the examples</a>.</p>
+  <h2 style="margin-top:2.2rem">With the app</h2>
   <p style="margin-top:1rem">Tap the link, or scan the QR code with the Camera app. A file opens in Postlet from Files, Mail or AirDrop.</p>
   <h2 style="margin-top:2.2rem">Without the app</h2>
   <p style="margin-top:1rem">The link opens a course page. Tap Get Postlet and we copy the link for you; after installing, open the app and tap Paste.</p>
@@ -47,5 +54,24 @@
     <span class="fine">&copy; 2026 Wandering Jetstream LLC &middot; <a href="/">A Wandering Jetstream app</a></span>
   </div>
 </footer>
-</body>
+<script>
+(function () {
+  var box = document.getElementById("open-box");
+  var input = document.getElementById("open-link");
+  var msg = document.getElementById("open-msg");
+  function go() {
+    var text = input.value.replace(/\s+/g, "");
+    var hash = text.lastIndexOf("#");
+    var frag = hash === -1 ? text : text.slice(hash + 1);
+    frag = frag.replace(/[^A-Za-z0-9_\-]+$/, "");
+    var m = /^([a-z]{1,8}[1-9][0-9]{0,3})\.[A-Za-z0-9_\-]+$/.exec(frag);
+    if (!m) { msg.textContent = "That doesn\u2019t look like a postlet link. Copy the whole link from the message, then paste it here."; return; }
+    var page = m[1] === "r1" ? "/postlet/r/" : "/postlet/c/";
+    window.location.href = page + "#" + frag;
+  }
+  document.getElementById("open-go").addEventListener("click", go);
+  input.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); go(); } });
+  box.hidden = false;
+})();
+</script></body>
 </html>
