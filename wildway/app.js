@@ -3,7 +3,7 @@
    No network requests, no analytics. */
 (function () {
   'use strict';
-  var KEY = 'wildway-demo-v2';
+  var KEY = 'wildway-demo-v3';
   var img = function (n) { return 'img/p' + (n < 10 ? '0' : '') + n + '-800.webp'; };
   var thumb = function (n) { return 'img/p' + (n < 10 ? '0' : '') + n + '-400.webp'; };
 
@@ -41,6 +41,8 @@
     { id: 'bcch', name: 'Black-capped Chickadee', sci: 'Poecile atricapillus', pic: { n: 85, crop: 'chick' }, marks: ['Black cap and bib', 'White cheeks', 'Grey back'], look: 'Carolina Chickadee. The two are very similar, but a Black-capped shows brighter white edges on its wing feathers.' },
     { id: 'lbdo', name: 'Long-billed Dowitcher', sci: 'Limnodromus scolopaceus', pic: { n: 86 }, marks: ['Long straight bill', 'Rusty underparts in breeding plumage', 'White wedge up the back in flight'], look: 'Short-billed Dowitcher. The two look nearly identical, and the call is the surest way to tell them apart.' }
   ];
+  var RG = window.WILDWAY_REGIONS || { regions: [], totals: {} };
+  function reg(id) { return RG.regions.filter(function (r) { return r.id === id; })[0]; }
   var C = window.WILDWAY_COURSE || { birds: [], plants: [], fish: [], play: {} };
   ['plants', 'fish'].forEach(function (k) { (C[k] || []).forEach(function (u) { u.stops.forEach(function (st) { st.lessons.forEach(function (l) { l.id = k + ':' + l.id; }); }); }); });
   var KIND = { arrive: 'Arrive', listen: 'Listen', look: 'Look', discover: 'Think first', rule: 'How it works', story: 'How we know', pin: 'Your turn' };
@@ -62,7 +64,7 @@
   /* ---------- state ---------- */
   var S;
   function fresh() {
-    return { onboard: 0, tab: 'learn', route: [], view: 'trail', subject: 'birds', interests: ['birds'], level: 0, minutes: 10, home: false, region: 0,
+    return { onboard: 0, tab: 'learn', route: [], view: 'map', subject: 'birds', interests: ['birds'], level: 0, minutes: 10, home: false, region: '', mapSel: '',
       done: {}, pts: 0, unlocked: false, li: 0, lq: 0, lans: {}, walk: {}, walkDone: false, mission: 'none', journal: [], seen: {}, met: {}, review: 0, flipped: false, guide: 'Ruby-throated Hummingbird' };
   }
   function load() { try { var s = JSON.parse(localStorage.getItem(KEY)); if (s && typeof s === 'object') return Object.assign(fresh(), s); } catch (e) {} return fresh(); }
@@ -93,6 +95,28 @@
   function ptsStrip() { var r = rank(); return '<div class="pts"><span><b>' + S.pts + '</b> field points</span><span>' + (r ? '★ ' + r : 'No rank yet') + '</span></div>'; }
   function dueCards() { var a = []; Object.keys(C.play).forEach(function (id) { if (S.done[id]) C.play[id].qs.forEach(function (q) { a.push({ q: q.p, a: q.o[q.a], l: C.play[id].t }); }); }); return a; }
 
+  function mapHtml(sel) {
+    var r = reg(sel), t = '';
+    if (r) {
+      var b = r.box, k = Math.max(1, Math.min(2.6, 0.62 * Math.min(RG.w / (b[2] - b[0]), RG.h / (b[3] - b[1])))),
+        cx = Math.min(RG.w - RG.w / (2 * k), Math.max(RG.w / (2 * k), (b[0] + b[2]) / 2)),
+        cy = Math.min(RG.h - RG.h / (2 * k), Math.max(RG.h / (2 * k), (b[1] + b[3]) / 2));
+      t = ' style="transform:scale(' + k.toFixed(2) + ') translate(' + ((RG.w / 2 - cx) / RG.w * 100).toFixed(1) + '%,' + ((RG.h / 2 - cy) / RG.h * 100).toFixed(1) + '%)"';
+    }
+    var h = '<div class="map"><div class="in"' + t + '><img src="img/map-na-800.webp" alt="Painted map of North America. Regions with courses are in colour; the rest is grey."><svg viewBox="0 0 ' + RG.w + ' ' + RG.h + '" data-act="map-miss">';
+    RG.regions.forEach(function (x) { h += '<path class="rg' + (x.id === sel ? ' on' : '') + '" d="' + x.d + '" data-act="map-pick" data-id="' + x.id + '" role="button" tabindex="0" aria-label="' + esc(x.name) + '" aria-pressed="' + (x.id === sel) + '"><title>' + esc(x.name) + '</title></path>'; });
+    return h + '</svg></div>' + (r ? '<button class="map-out" data-act="map-clear">Whole map</button>' : '') + '</div>';
+  }
+  function regionCard(r) {
+    var h = '<div class="card region"><img src="' + r.cover + '-800.webp" alt="Painted landscape of the ' + esc(r.name) + '"><div class="pad2"><div class="p-h" style="margin:0">' + esc(r.name) + '</div><p class="p-sm">' + esc(r.about) + '</p>';
+    [['birds', 'bird'], ['plants', 'plant'], ['fish', 'fish']].forEach(function (j) {
+      var n = r.n[j[0]], t = RG.totals[j[0]];
+      if (n) h += '<button class="card row" data-act="subject" data-id="' + j[0] + '"><img src="' + thumb(subj(j[0]).plate) + '" alt=""><div><b>' + subj(j[0]).name + '</b><span>' + (n === t ? 'All ' + t : n + ' of ' + t) + ' places in the ' + j[1] + ' course have their species here</span></div></button>';
+    });
+    h += S.region === r.id ? '<p class="p-sm"><b>This is your region.</b> Right Now shows what is around here this month.</p>' : '<button class="btn ghost" data-act="my-region" data-id="' + r.id + '">Make this my region</button>';
+    return h + '</div></div>';
+  }
+
   /* ---------- screens ---------- */
   var V = {};
   V.onboard = function () {
@@ -115,11 +139,10 @@
       [5, 10, 20].forEach(function (m) { h += '<button class="choice" data-act="minutes" data-m="' + m + '" aria-pressed="' + (S.minutes === m) + '">' + m + ' minutes</button>'; });
       h += '<label class="switch">I\'ll mostly do missions from home or seated<input type="checkbox" data-act="home"' + (S.home ? ' checked' : '') + '></label><button class="btn" data-act="ob-next">Continue</button>';
     } else if (n === 4) {
-      h += '<div class="p-h">Where are you, roughly?</div><p class="p-sm">Picked by you, never sensed. It decides what shows in Right Now.</p>';
-      ['Eastern North America', 'Western North America', 'Somewhere else'].forEach(function (r, i) {
-        h += '<button class="choice" data-act="region" data-i="' + i + '" aria-pressed="' + (S.region === i) + '">' + r + '</button>';
-      });
-      h += '<button class="btn" data-act="ob-next">Continue</button>';
+      var rr = reg(S.region);
+      h += '<div class="p-h">Where are you, roughly?</div><p class="p-sm">Tap your region on the map. You choose it yourself, and Wildway never reads your location.</p>' + mapHtml(S.region);
+      h += '<p class="p-sm">' + (rr ? '<b>' + esc(rr.name) + '.</b> Right Now will show what is around there each month.' : 'Coloured regions have courses. Somewhere else? Skip this, and every course still works.') + '</p>';
+      h += '<button class="btn" data-act="ob-next">' + (rr ? 'Continue' : 'Skip for now') + '</button>';
     } else {
       var su = units('birds')[START[S.level] - 1];
       h += '<div class="p-h">Your course</div><p class="p-sm">The bird course has ten units. It starts in the backyard and ends with conservation, and you can take it in any order.</p><div class="card">';
@@ -133,12 +156,19 @@
   };
 
   V.learn = function () {
-    var s = subj(S.subject), us = units(s.id), start = START[S.level], h = '<div class="pad"><div class="seg" role="group" aria-label="Learn view"><button data-act="view" data-v="now" aria-pressed="' + (S.view === 'now') + '">Right Now</button><button data-act="view" data-v="trail" aria-pressed="' + (S.view !== 'now') + '">Trail</button></div>';
+    var s = subj(S.subject), us = units(s.id), start = START[S.level], h = '<div class="pad"><div class="seg" style="grid-template-columns:1fr 1fr 1fr" role="group" aria-label="Learn view"><button data-act="view" data-v="map" aria-pressed="' + (S.view === 'map') + '">Map</button><button data-act="view" data-v="now" aria-pressed="' + (S.view === 'now') + '">Right Now</button><button data-act="view" data-v="trail" aria-pressed="' + (S.view === 'trail') + '">Trail</button></div>';
+    if (S.view === 'map') {
+      var sel = S.mapSel || S.region;
+      h += '<div class="p-h" style="margin-top:0">Where to learn</div>' + mapHtml(sel);
+      if (reg(sel)) h += regionCard(reg(sel));
+      else h += '<p>Tap a region to see what you can learn there. The coloured regions have courses. The grey ones don\'t have any yet.</p><p class="p-sm">Every course also works from anywhere, and each field mission has a version you can do at home.</p>';
+      return h + '</div>';
+    }
     if (S.view === 'now') {
       var su = units('birds')[start - 1];
       h += '<div class="p-h">Right now</div><div class="p-h2" style="margin-top:0">' + (S.pts ? 'Pick up your course' : 'Start here') + '</div>';
       h += '<button class="card row" data-act="unit" data-s="birds" data-n="' + start + '"><span class="mark">' + start + '</span><div><b>' + esc(su.t) + '</b><span>Birds · Unit ' + start + ' of 10 · ' + START_WHY[S.level] + '</span></div></button>';
-      h += '<div class="p-h2">Out there now</div><button class="card row" data-act="lesson" data-id="L-1B-2"><img src="' + thumb(83) + '" alt=""><div><b>Red and blue</b><span>Garden hedge and lawn · Blue Jays are around all year in much of eastern North America.</span></div></button>';
+      h += '<div class="p-h2">Out there now' + (reg(S.region) ? ' in the ' + esc(reg(S.region).name) : '') + '</div><button class="card row" data-act="lesson" data-id="L-1B-2"><img src="' + thumb(83) + '" alt=""><div><b>Red and blue</b><span>Garden hedge and lawn · Blue Jays are around all year in much of eastern North America.</span></div></button>';
       var due = dueCards().length;
       h += '<div class="p-h2">Today\'s review</div><button class="card row" data-act="tab" data-t="review"><img src="' + thumb(74) + '" alt=""><div><b>' + (due ? due + ' cards due' : 'Nothing due yet') + '</b><span>' + (due ? 'About two minutes' : 'Finish a lesson and it shows up here') + '</span></div></button>';
       if (S.mission === 'deferred') h += '<div class="p-h2">Finish what you started</div><button class="card row" data-act="open-mission" data-id="birds"><img src="' + thumb(59) + '" alt=""><div><b>' + BIRD_MISSION.title + '</b><span>Field mission · ' + mins(BIRD_MISSION.time) + '</span></div></button>';
@@ -305,7 +335,7 @@
   };
 
   V.you = function () {
-    var r = rank(), h = '<div class="pad"><div class="p-h">You</div>' + ptsStrip() + '<div class="card"><div class="list-row"><span>Guide bird</span><b>' + S.guide + '</b></div><div class="list-row"><span>Experience</span><b>' + ['Beginner', 'Casual', 'Experienced', 'Professional'][S.level] + '</b></div><div class="list-row"><span>Region</span><b>' + ['Eastern North America', 'Western North America', 'Somewhere else'][S.region] + '</b></div><div class="list-row" style="border:0"><span>Sessions</span><b>' + S.minutes + ' min' + (S.home ? ' · home or seated' : '') + '</b></div></div>';
+    var r = rank(), h = '<div class="pad"><div class="p-h">You</div>' + ptsStrip() + '<div class="card"><div class="list-row"><span>Guide bird</span><b>' + S.guide + '</b></div><div class="list-row"><span>Experience</span><b>' + ['Beginner', 'Casual', 'Experienced', 'Professional'][S.level] + '</b></div><div class="list-row"><span>Region</span><b>' + (reg(S.region) ? esc(reg(S.region).name) : 'Not set') + '</b></div><div class="list-row" style="border:0"><span>Sessions</span><b>' + S.minutes + ' min' + (S.home ? ' · home or seated' : '') + '</b></div></div>';
     h += '<div class="p-h2">Naturalist ranks</div><div class="card">';
     RANKS.forEach(function (k, i) { var got = k[1].every(function (n) { return unitDone(units('birds')[n - 1]); }); h += '<div class="list-row"' + (i === RANKS.length - 1 ? ' style="border:0"' : '') + '><span>' + (got ? '★ ' : '') + k[0] + '</span><b class="p-sm">Unit' + (k[1].length > 1 ? 's ' : ' ') + k[1].join(' and ') + '</b></div>'; });
     h += '</div><p class="p-sm">A lesson earns 10 points, a review card earns 5 and the walk earns 25. Points and ranks only show how far you have come. They never lock anything.</p>';
@@ -348,12 +378,16 @@
     if (a === 'home') return;
     switch (a) {
       case 'ob-next': S.onboard++; break;
-      case 'ob-skip': case 'ob-done': S.onboard = 6; S.tab = 'learn'; S.view = 'trail'; S.subject = 'birds'; S.route = []; break;
+      case 'ob-skip': S.onboard = 6; S.tab = 'learn'; S.view = 'map'; S.route = []; break;
+      case 'ob-done': S.onboard = 6; S.tab = 'learn'; S.view = 'trail'; S.subject = 'birds'; S.route = []; break;
       case 'ob-start': S.onboard = 6; openUnit('birds', START[S.level]); break;
       case 'interest': var i = S.interests.indexOf(d.id); if (i > -1) S.interests.splice(i, 1); else S.interests.push(d.id); keep = true; break;
       case 'level': S.level = +d.i; keep = true; break;
       case 'minutes': S.minutes = +d.m; keep = true; break;
-      case 'region': S.region = +d.i; keep = true; break;
+      case 'map-pick': if (S.onboard < 6) S.region = d.id; else S.mapSel = d.id; break;
+      case 'map-miss': toast('No course here yet. Tap one of the coloured regions.'); return;
+      case 'map-clear': S.mapSel = ''; if (S.onboard < 6) S.region = ''; else if (S.region) S.mapSel = '-'; break;
+      case 'my-region': S.region = d.id; toast('Saved. Right Now follows this region.'); break;
       case 'tab': S.tab = d.t; S.route = []; break;
       case 'view': S.view = d.v; break;
       case 'sheet': go({ k: 'sheet' }); break;
@@ -394,6 +428,9 @@
       case 'reset': S = fresh(); toast('Demo reset.'); break;
     }
     render(); if (!keep) scrollTop();
+  });
+  phone.addEventListener('keydown', function (e) {
+    var el = e.target; if ((e.key === 'Enter' || e.key === ' ') && el.getAttribute && el.getAttribute('role') === 'button' && el.dataset.act) { e.preventDefault(); el.dispatchEvent(new MouseEvent('click', { bubbles: true })); }
   });
   phone.addEventListener('change', function (e) { if (e.target.dataset.act === 'home') { S.home = e.target.checked; save(); } });
   tabs.addEventListener('click', function (e) {
