@@ -2,7 +2,7 @@
  "id": "plants",
  "title": "Plants",
  "subtitle": "From a shoot to a patch",
- "intro": "You have ten minutes beside an ordinary patch of green. There are no flowers, no labels and no one to ask. What could you draw today that would let you spot a change when you return? Keep a page for that patch. Start with the junction of one leaf and one stem. By the end of this course you will use that small detail to question a plant count, reconstruct a disturbance and defend a decision about care.",
+ "intro": "You have ten minutes beside an ordinary patch of green. There are no flowers, no labels and no one to ask. What could you draw today that would let you spot a change when you return? Keep a page for that patch, starting with the junction of one leaf and one stem. That small detail is enough to question a plant count, reconstruct a disturbance and defend a decision about care.",
  "imported_from": {
   "file": "Wildway-Complete.pdf",
   "pages": [
@@ -19,7 +19,7 @@
    "prompt": "You have a page of green silhouettes and no flowers. What would you draw so that someone else could find the same shoot?",
    "notebook": "Draw the same three nodes twice. Put one bud at the tip and two beside leaves. Switch the viewpoints and see which labels still hold.",
    "opening_answer": "Count the levels first. You need two successive levels for each measurement. Circle any junction too crowded to read.",
-   "clue_task": "Suppose you see three buds together. Draw two possible arrangements, one with a shared junction and one with three levels. What would you count if your job were to measure the length of each internode?",
+   "clue_task": "You see three buds together. Draw two possible arrangements, one with a shared junction and one with three levels. What would you count if your job were to measure the length of each internode?",
    "clue": [
     {
      "id": "1.0",
@@ -74,7 +74,7 @@
      ],
      "task": "Draw both axes and mark the attachments. Cover the blades. Describe the pattern that survives without using a color or a flower.",
      "check": "What would you add to a sketch of loose green outlines?",
-     "answer": "Draw the line connecting them and mark where each one joins it. Now you can set the two patterns side by side without a bloom."
+     "answer": "Draw the line connecting them and mark where each one joins it. Then you can compare the two patterns without a bloom."
     },
     {
      "code": "1.2",
@@ -162,7 +162,7 @@
        ]
       }
      ],
-     "task": "Picture a narrow bud halfway up a stem and a round one at the tip. Label both by position. Leave room for a later drawing of what each becomes.",
+     "task": "Draw a narrow bud halfway up a stem and a round one at the tip. Label both by position. Leave room for a later drawing of what each becomes.",
      "check": "You see a bud at the tip but cannot see inside. Which label can you defend?",
      "answer": "Call it terminal. Wait until the parts inside develop before deciding whether it will open into a flower."
     },
@@ -207,7 +207,7 @@
        ]
       }
      ],
-     "task": "Imagine a section drawing with the soil line erased. Mark the repeated junctions first. Restore the soil line and see whether your labels change.",
+     "task": "Start with a section drawing that has no soil line. Mark the repeated junctions first. Restore the soil line and see whether your labels change.",
      "check": "A drawing labels every buried part a root. What detail would make you question it?",
      "answer": "Look for repeated nodes with buds. Ask for the whole axis so that a single unexplained bump cannot decide the answer."
     },
@@ -298,13 +298,13 @@
       }
      ],
      "task": "Compare a point on a blade edge with a series of points above leaf stalks. Draw each possible location before choosing a description.",
-     "check": "Someone sees one bud and calls the entire structure a stem. Which view would help?",
-     "answer": "Looking at the neighboring junctions and the full blade edge would help. Several typical leaf junctions would support reading it as a stem. A lone point leaves room for another explanation."
+     "check": "Someone sees one bud and calls the entire structure a stem. What else would you look at?",
+     "answer": "Look at the neighboring junctions and the full blade edge. Several typical leaf junctions would support reading it as a stem. A lone point leaves room for another explanation."
     }
    ],
    "case": {
     "title": "Two portraits of a runner",
-    "text": "Imagine you inherit a notebook. A close view shows five upright shoots. A wider drawing shows two thin lines, each joining a different pair. The fifth shoot vanishes behind a large blade. A label reads “five separate plants.” What would you preserve and what would you cross out?"
+    "text": "You inherit a notebook. A close-up shows five upright shoots. A wider drawing shows two thin lines, each joining a different pair. The fifth shoot vanishes behind a large blade. A label reads “five separate plants.” What would you preserve and what would you cross out?"
    },
    "case_answer": "Keep five visible shoots and two visible links. Cross out the claim that they are five separate plants. Ask for a side view of the fifth base and a drawing that follows each line all the way between its pair. Even if no more links appear, limit your answer to visible connections.",
    "recap": [
@@ -315,8 +315,8 @@
     "1.5a",
     "1.6a"
    ],
-   "boss": "Two sketches have lost their labels. One shows a branching outline with no scale. The other shows a short stem with two attachment points and a bud. You can ask for one more drawing. Which view would you request, and what two mistakes could it prevent?",
-   "boss_answer": "Request a scaled view from the base to the tip. It could prevent you from mistaking a tiny side branch for the whole plant or a crowded crown for a single attachment. Or ask for a close side view that spans several junctions. That drawing would let you tell a terminal bud from a lateral one, and a lone unusual bud from a repeated pattern. Accept either drawing if it answers both questions. Reject a name without a reason.",
+   "boss": "Two sketches have lost their labels. One shows a branching outline with no scale. The other shows a short stem with two attachment points and a bud. You can ask for one more drawing. Which drawing would you request, and what two mistakes could it prevent?",
+   "boss_answer": "Request a scaled drawing from the base to the tip. It could prevent you from mistaking a tiny side branch for the whole plant or a crowded crown for a single attachment. Or ask for a close side view that spans several junctions. That drawing would let you tell a terminal bud from a lateral one, and a lone unusual bud from a repeated pattern. Accept either drawing if it answers both questions. Reject a name without a reason.",
    "flags": {
     "before_guess": true,
     "boss_two_answers": true,
@@ -330,8 +330,8 @@
    "pdf_page": 32,
    "prompt": "You see nine green shapes. Before you call them nine leaves, decide where one leaf ends and the next begins.",
    "notebook": "Make two drawings that both show five green shapes. Give one five separate attachments and the other a single shared stalk. Mark what would settle the count.",
-   "opening_answer": "State the scale of the photograph. Then note which connections you simply could not see and which ones a close view ruled out.",
-   "clue_task": "Draw four long lines. Connect them with short rungs. Suppose the rungs vanish when you shrink the drawing. What warning would you leave for someone using a small photograph?",
+   "opening_answer": "State the scale of the photograph. Then note which connections you simply could not see and which ones a close-up ruled out.",
+   "clue_task": "Draw four long lines. Connect them with short rungs. Shrink the drawing until the rungs vanish. What warning would you leave for someone using a small photograph?",
    "clue": [
     {
      "id": "2.0",
@@ -523,7 +523,7 @@
      ],
      "task": "Draw three stalkless blades joining one level. Then give the same three short stalks. Describe their positions and attachments separately.",
      "check": "You see three stalkless leaves around one node. Which two descriptions fit?",
-     "answer": "Call it a whorl of sessile leaves. Whorl describes the grouping and sessile describes the attachment, so each term does its own job."
+     "answer": "Call it a whorl of sessile leaves. Whorl describes the grouping and sessile describes the attachment."
     },
     {
      "code": "2.5",
@@ -612,7 +612,7 @@
        ]
       }
      ],
-     "task": "Picture a series of dated photographs. Mark the first sign of a leaflet and the last change in outline. Compare both marks across plants of the same age.",
+     "task": "Lay out a series of dated photographs. Mark the first sign of a leaflet and the last change in outline. Compare both marks across plants of the same age.",
      "check": "How would you tell an earlier start apart from a longer period of development?",
      "answer": "Compare the dates when leaflets first appear and when the outline stops changing. Two mature outlines alone cannot tell these explanations apart.",
      "flashback": "How would you use the nodes from Unit 1 to compare two leaves fairly?",
@@ -623,7 +623,7 @@
     "title": "Nine pieces and one torn corner",
     "text": "A page shows a bud at the base of a common stalk. Four pairs of separate blades and a final blade sit above it. The lower pair is partly obscured by a fold. A note says “nine opposite leaves.” What would you write in the margin?"
    },
-   "case_answer": "Try one compound leaf with nine possible leaflets. Flag the folded area for a second view. A paired pattern on the common axis does not settle how whole leaves are arranged along the stem.",
+   "case_answer": "Try one compound leaf with nine possible leaflets. Flag the folded area for a second look. A paired pattern on the common axis does not settle how whole leaves are arranged along the stem.",
    "recap": [
     "2.1a",
     "2.2a",
@@ -632,7 +632,7 @@
     "2.5a",
     "2.6a"
    ],
-   "boss": "A sketch shows nine green blades along one axis. One observer counts nine leaves. Another counts one. Draw two ways both reports could arise. Which missing detail would you ask for first?",
+   "boss": "A sketch shows nine green blades along one axis. One person counts nine leaves. Another counts one. Draw a plant that fits each count. Which missing detail would you ask for first?",
    "boss_answer": "For nine leaves, draw nine attachments on a stem, each with a typical axillary bud, and ask to see the middle junctions, which would test that reading. For one leaf, draw a single petiole with a bud at its base and nine leaflets above it. That reading needs the base and a side view. Reject any count based only on how many green shapes fill the picture.",
    "flags": {
     "before_guess": true,
@@ -648,7 +648,7 @@
    "prompt": "You find a strip of bare ground. How much of its past can you recover from what is growing beside it?",
    "notebook": "Draw an old rectangle on a new plant map. Add a path that crosses just one corner. Choose a comparison that could tell the two histories apart.",
    "opening_answer": "The untouched plot lost ten squares and the disturbed plot lost forty. The extra loss is thirty squares. Ask whether the plots had similar starting conditions beyond cover.",
-   "clue_task": "Imagine that even an untouched plot loses some cover. How would that change your estimate of what feet did? Use a starting cover of eighty squares in each plot and final covers of seventy and forty.",
+   "clue_task": "Even an untouched plot loses some cover. How would that change your estimate of what feet did? Use a starting cover of eighty squares in each plot and final covers of seventy and forty.",
    "clue": [
     {
      "id": "3.0",
@@ -701,7 +701,7 @@
        ]
       }
      ],
-     "task": "Picture a transparent building plan laid over a plant map. Trace the old outline before revealing any plant names. Mark a second boundary where you expect no effect.",
+     "task": "Lay a transparent building plan over a plant map. Trace the old outline before revealing any plant names. Mark a second boundary where you expect no effect.",
      "check": "Why include both halves of each lot?",
      "answer": "Each lot then holds both histories within the same broad neighborhood. A difference could still reflect soil, light or care within a lot."
     },
@@ -748,7 +748,7 @@
      ],
      "task": "Draw each lot as a separate dot on a time axis. Do not join the dots until you have decided whether the lots started out alike.",
      "check": "Did the team watch the youngest lot turn into the oldest?",
-     "answer": "No. The study substitutes places for time. Look for dated records of a single lot to see whether it follows the proposed path."
+     "answer": "No. The study substitutes places for time. Look for dated surveys of a single lot to see whether it follows the proposed path."
     },
     {
      "code": "3.3",
@@ -930,7 +930,7 @@
      ],
      "task": "Overlay a route from nearby plants on the old building plan. Look for lots where a change in distance and a change in ground history predict different patterns.",
      "check": "How would you challenge a claim that the old building alone explains the plants?",
-     "answer": "Look at former building sites of similar age that differ in their nearby seed sources. If their plants differ, you have reason to investigate arrival as well as history.",
+     "answer": "Look at former building sites of similar age that differ in their nearby seed sources. If their plants differ, look at how seeds arrive as well as at what stood there.",
      "flashback": "In Unit 1 a runner linked several centers. Why does that matter when you count arrivals?",
      "flashback_answer": "Check for connections before treating each new center as an independent arrival from seed."
     }
@@ -964,7 +964,7 @@
    "prompt": "You share a patch of grass with people who want different things. Which measurements would make a disagreement easier to settle?",
    "notebook": "Reserve a square for play and a strip for flowers. Mark out two watching areas of equal size. Decide which number you will report if the rankings disagree.",
    "opening_answer": "You would miss everything that happens between cuts. Add a visit near the end of the interval and use the same timing in every comparison.",
-   "clue_task": "Suppose a friend offers you a single photograph taken just after a cut. What part of a growing season would your record miss if every visit fell at that same point in the cycle?",
+   "clue_task": "Someone hands you a single photograph taken just after a cut. What part of a growing season would you miss if every visit fell at that same point in the cycle?",
    "clue": [
     {
      "id": "4.0",
@@ -1017,7 +1017,7 @@
        ]
       }
      ],
-     "task": "Give the same patch two jobs. First picture a clear playing surface. Then picture a place to watch flower visitors. Write two decisions about one plant without changing its name.",
+     "task": "Give the same patch two jobs. First treat it as a playing surface. Then treat it as a place to watch flower visitors. Write two decisions about one plant without changing its name.",
      "check": "What changed when you crossed the line between the two uses?",
      "answer": "You changed the aim and the standard for success. The label alone tells you nothing about botanical kinship."
     },
@@ -1154,8 +1154,8 @@
        ]
       }
      ],
-     "task": "Picture ten sightings of one kind beside six sightings split among three kinds. Name the winner twice, changing only the question.",
-     "check": "Which record has higher abundance and which has higher richness?",
+     "task": "Set ten sightings of one kind beside six sightings split among three kinds. Name the winner twice, changing only the question.",
+     "check": "Which count has higher abundance and which has higher richness?",
      "answer": "The ten sightings give the larger count of individuals, assuming each sighting was a different bee. The second record contains more kinds. A bee that returns is a repeat visit, not a new individual."
     },
     {
@@ -1199,7 +1199,7 @@
        ]
       }
      ],
-     "task": "Take two invented counts. One is eight, one, one. The other is four, three, three. Spread ten marks over three columns for each record.",
+     "task": "Take two invented counts. One is eight, one, one. The other is four, three, three. Spread ten marks over three columns for each count.",
      "check": "If totals and species counts agree, what difference remains?",
      "answer": "The second set is more evenly spread. In the first, eight marks belong to one kind. Tell the reader which property your choice rewards.",
      "flashback": "How does the counting problem in Unit 1 apply to a bee that returns?",
@@ -1253,7 +1253,7 @@
    ],
    "case": {
     "title": "A vote on the green",
-    "text": "A council is comparing two equal strips. One has twelve flower heads and six visits by three visitor kinds. The other has eight heads and eleven visits by one kind. Both were watched for ten minutes. Which strip deserves another week of observation?"
+    "text": "A council is comparing two equal strips. One has twelve flower heads and six visits by three visitor kinds. The other has eight heads and eleven visits by one kind. Both were watched for ten minutes. Which strip deserves another week of watching?"
    },
    "case_answer": "Choose the first if variety matters and the second if you care about how often flowers are visited. Watch both again at a different time if you can. You cannot equate eleven visits with eleven individuals.",
    "recap": [
@@ -1264,7 +1264,7 @@
     "4.5a",
     "4.6a"
    ],
-   "boss": "A shared lawn must keep an open play area and support flower visitors. Propose two schedules or layouts. Choose one and say what evidence would make you switch.",
+   "boss": "A shared lawn must keep an open play area and support flower visitors. Propose two schedules or layouts. Choose one and say what result would make you switch.",
    "boss_answer": "Mow the center short and try less frequent cutting at the edge. Count flowers and visits there, record play space lost and reverse the change if access suffers. Rotate the cut among matched edge strips while the center stays open for play. Compare visitor kinds and repeat counts at equal effort. Do not set one interval for every lawn on the strength of one experiment.",
    "flags": {
     "before_guess": true,
@@ -1280,7 +1280,7 @@
    "prompt": "You watch a visitor land and leave. What would persuade you that the flower received pollen?",
    "notebook": "Sketch two visits. Let one brush an anther and miss the next stigma. Let the other touch both. Put a question mark wherever you lack a grain count.",
    "opening_answer": "You erase the very difference you set out to explain. Give each plant its own row and judge visits by the same standard before combining them.",
-   "clue_task": "Picture two notebook pages. One shows every visitor leaving a measurable deposit. The other shows only a few doing so. What goes wrong if you apply the study average to both pages?",
+   "clue_task": "You have two notebook pages. One shows every visitor leaving a measurable deposit. The other shows only a few doing so. What goes wrong if you apply the study average to both pages?",
    "clue": [
     {
      "id": "5.0",
@@ -1382,7 +1382,7 @@
      ],
      "task": "Draw two flowers side by side. Add a visitor brushing an anther in the first and only a petal in the second. Add a dotted line for the missing contact.",
      "check": "What part of this route would you need to see before claiming pollen reached its destination?",
-     "answer": "Look for a deposit on the stigma. A petal touch gives you no evidence that a grain arrived there."
+     "answer": "Look for a deposit on the stigma. A petal touch does not show that a grain arrived there."
     },
     {
      "code": "5.3",
@@ -1425,7 +1425,7 @@
        ]
       }
      ],
-     "task": "Imagine a record of pollen on three stigmas beside a blank visitor log. Write one explanation involving wind and another involving gaps in observation. Decide what each predicts during a longer watch.",
+     "task": "You have pollen on three stigmas and a blank visitor log. Write one explanation involving wind and another involving gaps in the watching. Decide what each predicts during a longer watch.",
      "check": "Do small petals and an empty log prove wind transfer?",
      "answer": "No. Ask for pollen counts from flowers with and without animal access, with air free to move around both. Treat the plain flowers as a clue."
     },
@@ -1471,7 +1471,7 @@
       }
      ],
      "task": "Sketch two clocks beside two stigmas. Give the longer visit fewer grains. Now cover the clocks and rank the visits by your chosen measure.",
-     "check": "One visitor stays a minute and another stays five seconds. Which would you select on that evidence?",
+     "check": "One visitor stays a minute and another stays five seconds. Which would you pick on that basis?",
      "answer": "Keep both in play. Ask for grain counts after single visits to fresh flowers, and check them against flowers that get no visit."
     },
     {
@@ -1517,7 +1517,7 @@
        ]
       }
      ],
-     "task": "Imagine a frequent visitor leaving a few grains and a rare one leaving many. Decide which one your prediction was meant to identify before you score it.",
+     "task": "Take a frequent visitor that leaves a few grains and a rare one that leaves many. Decide which one your prediction was meant to identify before you score it.",
      "check": "Why would you hesitate to call one study a refutation of the other?",
      "answer": "The two studies measured different outcomes in different samples. You could test both predictions on the same flowers by recording frequency and deposition separately.",
      "flashback": "Which two rankings in Unit 4 warned you about choosing an outcome?",
@@ -1566,12 +1566,12 @@
      ],
      "task": "Draw a grain on the stigma, a route down the style and a target inside the ovary. Stop your pencil at the last event you actually observed.",
      "check": "Your record ends with a pollen grain on a stigma. Which later event remains unconfirmed?",
-     "answer": "Leave fertilization open. You would need evidence from a later stage. In your caption stop at pollen arrival."
+     "answer": "Leave fertilization open. You would need to see a later stage. In your caption stop at pollen arrival."
     }
    ],
    "case": {
     "title": "The visitor who stayed",
-    "text": "Use these invented records. Visitor A stays forty seconds and leaves two grains. Visitor B stays four seconds and leaves seven. An unvisited comparison averages two. Predict which visitor to study next, then explain why you cannot announce a winner."
+    "text": "These counts are invented. Visitor A stays forty seconds and leaves two grains. Visitor B stays four seconds and leaves seven. An unvisited comparison averages two. Predict which visitor to study next, then explain why you cannot announce a winner."
    },
    "case_answer": "Start with B, because it left five more grains than the unvisited flowers average. Repeat across flowers and check which grains match the plant. A single visit gives no estimate of variability and no evidence of later seed production.",
    "recap": [
@@ -1596,9 +1596,9 @@
    "title": "Seeds and How They Travel",
    "pdf_page": 56,
    "prompt": "You see a line of wings along a fence. How did they get there, and why do so few seedlings follow the same line?",
-   "notebook": "Map one source, a landing line and two new shoots. Use a dotted route for a journey you infer and a solid mark for a position you observe.",
+   "notebook": "Map one source, a landing line and two new shoots. Use a dotted line for a route you infer and a solid mark for a position you see.",
    "opening_answer": "The distant fruit challenges the rule if you can link it to that tree. A wing at your feet cannot by itself identify its parent. Mark the difference between a prediction and a recorded flight.",
-   "clue_task": "Give a fictional crown a width of six metres. One fruit lands a metre from the trunk and one lands twelve metres away. Which finding would challenge a rule that every fruit stays under the parent? What would you still need to know?",
+   "clue_task": "Give a fictional crown a width of six meters. One fruit lands a meter from the trunk and one lands twelve meters away. Which finding would challenge a rule that every fruit stays under the parent? What would you still need to know?",
    "clue": [
     {
      "id": "6.0",
@@ -1698,7 +1698,7 @@
        ]
       }
      ],
-     "task": "Picture a slow spin in still air and a faster descent in a breeze. Draw the two paths from the same height. Keep the landing point separate from the time on your clock.",
+     "task": "Compare a slow spin in still air and a faster descent in a breeze. Draw the two paths from the same height. Keep the landing point separate from the time on your clock.",
      "check": "Why would a still air contest leave the travel question open?",
      "answer": "You would still need sideways distance under measured wind conditions. A time of descent by itself does not tell you where to put the landing mark."
     },
@@ -1743,9 +1743,9 @@
        ]
       }
      ],
-     "task": "Use invented values. Let the air move two metres each second for three seconds. Place the fruit four metres along the wind line and your imaginary traveler at the calculated point.",
+     "task": "Use invented values. Let the air move two meters each second for three seconds. Place the fruit four meters along the wind line and a reference mark at the calculated point.",
      "check": "What fraction of the model distance did your fruit travel?",
-     "answer": "Your reference covers six metres. Four divided by six gives two thirds. Try changing the time while holding speed fixed before applying this model elsewhere."
+     "answer": "Your reference covers six meters. Four divided by six gives two thirds. Try changing the time while holding speed fixed before applying this model elsewhere."
     },
     {
      "code": "6.4",
@@ -1788,7 +1788,7 @@
        ]
       }
      ],
-     "task": "Draw a curved hook beside a spreading tuft. Add a fabric loop and an arrow for wind. Mark each proposed contact with a dotted line until a record confirms it.",
+     "task": "Draw a curved hook beside a spreading tuft. Add a fabric loop and an arrow for wind. Mark each proposed contact with a dotted line until a photo confirms it.",
      "check": "A hooked object lies on a path. Can you name the animal that carried it?",
      "answer": "No. Propose attachment as one route and ask for a sequence showing contact and release. Leave the identity of any carrier open."
     },
@@ -1833,9 +1833,9 @@
        ]
       }
      ],
-     "task": "Work only from this imagined map. A plant stands above a channel. One group of seeds lies just below it and another lies beyond a bend. Draw a short initial movement and a possible second journey.",
-     "check": "What record would tell an initial drop apart from later movement by water?",
-     "answer": "Request dated images from before and after flow. Look for the same marked objects changing position. Two final clusters leave the order unresolved."
+     "task": "Work only from this invented map. A plant stands above a channel. One group of seeds lies just below it and another lies beyond a bend. Draw a short initial movement and a possible second move.",
+     "check": "What would tell an initial drop apart from later movement by water?",
+     "answer": "Request dated photos from before and after flow. Look for the same marked objects changing position. Two final clusters leave the order unresolved."
     },
     {
      "code": "6.6",
@@ -1878,7 +1878,7 @@
        ]
       }
      ],
-     "task": "Draw two rows for ground condition. In each row imagine several replicate patches. Compare variation within rows first and differences between rows second.",
+     "task": "Draw two rows for ground condition. Put several replicate patches in each row. Compare variation within rows first and differences between rows second.",
      "check": "Can added seeds make patches both more alike and more different?",
      "answer": "Yes, because the two effects show up in different comparisons. Repeats of one treatment can converge while different treatments diverge. Say which comparison you mean.",
      "flashback": "How could the old garden boundary in Unit 3 complicate a landing map?",
@@ -1887,7 +1887,7 @@
    ],
    "case": {
     "title": "A line of wings",
-    "text": "Two fence sections are the same length. Ten winged fruits arrive at each. Six seedlings later appear at the shaded end and none at the bright end. No traveler carries an individual mark. What can you conclude about shade?"
+    "text": "Two fence sections are the same length. Ten winged fruits arrive at each. Six seedlings later appear at the shaded end and none at the bright end. None of the fruits was marked. What can you conclude about shade?"
    },
    "case_answer": "Report an association between the shaded end and seedlings. You have not linked individual seedlings to the observed fruits. Check earlier arrivals and compare additional shaded and bright sections before proposing an effect of shade.",
    "recap": [
@@ -1898,7 +1898,7 @@
     "6.5a",
     "6.6a"
    ],
-   "boss": "Winged fruits lie in a line beside a fence. Seedlings appear only at one end. Tell two stories about the gap between arrival and establishment. What record would distinguish them?",
+   "boss": "Winged fruits lie in a line beside a fence. Seedlings appear only at one end. Give two explanations for the gap between arrival and establishment. What would you record to tell them apart?",
    "boss_answer": "Perhaps the fence concentrated arrivals at one end before your first visit. Ask for repeated counts soon after windy periods and a map of where fruits first touched down. Perhaps arrivals were similar but only one end supported establishment. Set first landings beside later emergence under matched light or moisture. Reject a single landing map as proof of successful growth.",
    "flags": {
     "before_guess": true,
@@ -2060,7 +2060,7 @@
        ]
       }
      ],
-     "task": "Imagine two identical shoots with the same water supply. Give one humid still air and one drier moving air. Predict a difference and then redesign the comparison to vary just one condition.",
+     "task": "Take two identical shoots with the same water supply. Give one humid still air and one drier moving air. Predict a difference and then redesign the comparison to vary just one condition.",
      "check": "How would you isolate the effect of air movement?",
      "answer": "Keep humidity, temperature, light and starting water supply alike. Change air movement alone and compare water loss over equal intervals."
     },
@@ -2151,8 +2151,8 @@
       }
      ],
      "task": "Make two drawings at home. Put a blade on a horizontal water line and another below it. Extend the first stalk down to the bottom. Mark the surface exposed to air.",
-     "check": "How can you tell a rooted floating plant from one drifting freely in a picture?",
-     "answer": "Ask for a wider picture from the side that shows whether the stalk continues to a fixed base. Seen from above, the connection can be hidden.",
+     "check": "How can you tell a rooted floating plant from one drifting freely in a photo?",
+     "answer": "Ask for a wider photo from the side that shows whether the stalk continues to a fixed base. Seen from above, the connection can be hidden.",
      "flashback": "How does the crowded leaf problem from Unit 2 return in a top view of water?",
      "flashback_answer": "Trace each stalk before grouping blades. Leave hidden connections open rather than assuming that touching leaves share a base."
     },
@@ -2204,9 +2204,9 @@
    ],
    "case": {
     "title": "The upside down diagnosis",
-    "text": "Two soil records were taken after equal rain. Bed A keeps water in most pores and shows low root oxygen. Bed B drains quickly and shows higher oxygen. Only A droops. Choose a mechanism. Then suppose a second record shows equal oxygen in both beds. What would you ask next?"
+    "text": "Two beds were sampled after equal rain. Bed A keeps water in most pores and shows low root oxygen. Bed B drains quickly and shows higher oxygen. Only A droops. Choose a mechanism. Then a second reading shows equal oxygen in both beds. What would you ask next?"
    },
-   "case_answer": "Poor aeration fits the first record. If oxygen readings converge, ask when each reading was taken and whether the roots were affected earlier. Compare water loss and exposure before dropping the first explanation.",
+   "case_answer": "Poor aeration fits the first readings. If oxygen readings converge, ask when each reading was taken and whether the roots were affected earlier. Compare water loss and exposure before dropping the first explanation.",
    "recap": [
     "7.1a",
     "7.2a",
@@ -2364,9 +2364,9 @@
        ]
       }
      ],
-     "task": "Imagine a pale band and a dark band repeated three times. Put a bracket around each proposed season before you count.",
+     "task": "Draw a pale band and a dark band, repeated three times. Put a bracket around each proposed season before you count.",
      "check": "Would six contrasting bands necessarily give six years?",
-     "answer": "No. In this example you could group them into three pairs. Check them against other records before assigning dates."
+     "answer": "No. In this example you could group them into three pairs. Check them against a sample of known age before assigning dates."
     },
     {
      "code": "8.4",
@@ -2501,16 +2501,16 @@
        ]
       }
      ],
-     "task": "Use this imaginary pair. One shoot reaches two metres with six contacts on a frame. A second reaches two metres with no visible contacts. Trace a route down each without changing anything outside.",
+     "task": "Take this invented pair. One shoot reaches two meters with six contacts on a frame. A second reaches two meters with no visible contacts. Trace a route down each without changing anything outside.",
      "check": "If a frame disappears in a later photograph, which comparison would you make?",
      "answer": "Compare the height of the same tip, stem curvature and remaining contacts. A lower tip with the same stem length would support bending."
     }
    ],
    "case": {
     "title": "The frame comes down",
-    "text": "A climbing shoot stands 180 centimetres tall against a frame. In a later image the frame is gone. The stem still traces 210 centimetres along its curves, but its highest point is now 95 centimetres. Did the shoot shrink?"
+    "text": "A climbing shoot stands 180 centimeters tall against a frame. In a later photo the frame is gone. The stem still traces 210 centimeters along its curves, but its highest point is now 95 centimeters. Did the shoot shrink?"
    },
-   "case_answer": "No. Its highest point fell by 85 centimetres. If you followed the same stem both times, its length did not change. Compare the positions of surviving attachment points.",
+   "case_answer": "No. Its highest point fell by 85 centimeters. If you followed the same stem both times, its length did not change. Compare the positions of surviving attachment points.",
    "recap": [
     "8.1a",
     "8.2a",
@@ -2824,7 +2824,7 @@
     "9.6a"
    ],
    "boss": "A young tree gains dry mass while the soil loses very little. Build two accounts of the missing input and choose a measurement that would decide between them.",
-   "boss_answer": "To test a contribution from the air, set the carbon held in dry tissue against the net carbon dioxide exchange summed over the whole period. Weigh the roots too and include the hours of darkness. Test whether unrecorded dissolved inputs could explain some of the increase by checking the input record and dry residue. Then see whether that upper bound could cover the gain. A soil only account would need evidence of replacement or another uncounted source.",
+   "boss_answer": "To test a contribution from the air, set the carbon held in dry tissue against the net carbon dioxide exchange summed over the whole period. Weigh the roots too and include the hours of darkness. Test whether unrecorded dissolved inputs could explain some of the increase by checking the watering log and dry residue. Then see whether that upper bound could cover the gain. A soil only account would need evidence of replacement or another uncounted source.",
    "flags": {
     "before_guess": true,
     "boss_two_answers": true,
@@ -2927,7 +2927,7 @@
      ],
      "task": "Cover a yellow pencil mark with a paper strip colored green. Slide the strip away. Identify the part of the analogy that represents a chemical change.",
      "check": "Does seeing yellow for the first time establish when it was made?",
-     "answer": "No. Compare pigment records from before and after the color change. Seeing it tells you only when it became visible.",
+     "answer": "No. Compare pigment measurements from before and after the color change. Seeing it tells you only when it became visible.",
      "flashback": "Which pigment did you put inside a chloroplast in Unit 9?",
      "flashback_answer": "Return to chlorophyll. Ask which other colors its presence could have obscured."
     },
@@ -3017,7 +3017,7 @@
        ]
       }
      ],
-     "task": "Draw the line where the leaf will separate. Keep a nearby bud on the stem side. Compare this sketch with an imagined break through the middle of a blade.",
+     "task": "Draw the line where the leaf will separate. Keep a nearby bud on the stem side. Compare this sketch with a break through the middle of a blade.",
      "check": "Which picture would lead you to investigate normal leaf separation first?",
      "answer": "Choose the repeated breaks at stalk bases. A torn blade calls for another explanation. Hold both as possibilities until you see a sequence.",
      "flashback": "What did Unit 2 teach you to find at the base of a whole leaf?",
@@ -3109,7 +3109,7 @@
        ]
       }
      ],
-     "task": "Use three invented views. A shows closed scales. B shows a green point. C shows a small blade with its base visible. Put them in order and label two transitions.",
+     "task": "Use three invented photos. A shows closed scales. B shows a green point. C shows a small blade with its base visible. Put them in order and label two transitions.",
      "check": "If you missed B, did you establish the day of bud opening?",
      "answer": "No. Put it after A and no later than C. Record the first unfolded leaf you saw as a separate entry."
     }
@@ -3127,8 +3127,8 @@
     "10.5a",
     "10.6a"
    ],
-   "boss": "Two bare branches look alike. A neighbor wants to replace both plants. What sequence of observations would justify waiting, and what would change your advice?",
-   "boss_answer": "Follow the same buds through the local growing season. Keep waiting if they enlarge or show green. If they stay unchanged long after comparable shoots have opened, ask someone independent to take a closer look. Check B against its own earlier records under similar conditions. If its usual opening time has passed and several shoots are visibly deteriorating, seek a qualified assessment. Do not decide on replacement from a single date.",
+   "boss": "Two bare branches look alike. A neighbor wants to replace both plants. What sequence of visits would justify waiting, and what would change your advice?",
+   "boss_answer": "Follow the same buds through the local growing season. Keep waiting if they enlarge or show green. If they stay unchanged long after comparable shoots have opened, ask someone independent to take a closer look. Check B against its own earlier photos under similar conditions. If its usual opening time has passed and several shoots are visibly deteriorating, seek a qualified assessment. Do not decide on replacement from a single date.",
    "flags": {
     "before_guess": true,
     "boss_two_answers": true,
@@ -3141,7 +3141,7 @@
    "title": "People Who Figured It Out",
    "pdf_page": 86,
    "prompt": "Who would vanish from the history of a discovery if you kept only the name on a paper?",
-   "notebook": "Make a credit record with separate spaces for the person who asked, grew, counted, drew, preserved and interpreted. Leave unsupported entries blank.",
+   "notebook": "Make a credit list with separate spaces for the person who asked, grew, counted, drew, preserved and interpreted. Leave unsupported entries blank.",
    "lessons": [
     {
      "code": "11.1",
@@ -3184,7 +3184,7 @@
        ]
       }
      ],
-     "task": "Imagine two trays. One has sharply contrasting shapes. The other has a continuous range of sizes. Write a sorting rule a second observer can use without seeing your totals.",
+     "task": "Take two trays. One has sharply contrasting shapes. The other has a continuous range of sizes. Write a sorting rule someone else can use without seeing your totals.",
      "check": "Which tray makes it easier to audit a two category count?",
      "answer": "Use the tray of sharply contrasting shapes. Set aside borderline cases and report their number before comparing counts."
     },
@@ -3230,7 +3230,7 @@
       }
      ],
      "task": "Draw a family tree with two starting shapes, one visible form in their hybrids and two forms among later descendants. Mark where appearance alone can mislead.",
-     "check": "Why keep records of a form that you cannot see in the hybrid generation?",
+     "check": "Why keep track of a form that you cannot see in the hybrid generation?",
      "answer": "Keep the ancestry and check the offspring. A drawing of the hybrid alone cannot settle what it can transmit.",
      "flashback": "Which earlier lesson warned you that an invisible feature might still matter?",
      "flashback_answer": "Recall the masked pigment in Unit 10. Use the analogy only for visibility. The mechanisms differ."
@@ -3276,7 +3276,7 @@
        ]
       }
      ],
-     "task": "Divide the larger number by the smaller. Then imagine a pod of eight round seeds. Decide which count tests a claim about every pod and which tests an overall tendency.",
+     "task": "Divide the larger number by the smaller. Then take a pod of eight round seeds. Decide which count tests a claim about every pod and which tests an overall tendency.",
      "check": "Would that pod overturn an overall ratio near three to one?",
      "answer": "No. The pooled ratio is about 2.96 to one. Ask about the distribution across many pods before making claims about individual pods."
     },
@@ -3312,7 +3312,7 @@
        ]
       }
      ],
-     "task": "Imagine a signed image with a second name beside a locality. Make three spaces for artist, source and grower. Fill only those supported by the wording.",
+     "task": "A signed painting has a second name beside a locality. Make three spaces for artist, source and grower. Fill only those supported by the wording.",
      "check": "Do two names prove two painters worked on the sheet?",
      "answer": "No. Check the signature and the origin note separately. A property owner may be neither painter nor grower.",
      "flashback": "Which distinction from Unit 6 should a fruit illustration preserve?",
@@ -3360,7 +3360,7 @@
        ]
       }
      ],
-     "task": "Imagine a clear digital image of a carefully mounted specimen with a faint handwritten note. Give separate credit for preparation, photography and interpretation. Flag the unreadable line.",
+     "task": "You have a clear digital photo of a mounted specimen with a faint handwritten note. Give separate credit for preparation, photography and interpretation. Flag the unreadable line.",
      "check": "Would the photographer automatically deserve credit for the original identification?",
      "answer": "No. Credit the photographer for the image. Look for a dated determination to learn who made the identification. Ask who preserved the specimen before it reached the camera."
     },
@@ -3405,7 +3405,7 @@
        ]
       }
      ],
-     "task": "Picture two catalogs with different filing paths to the same accession. Write a credit for the reorganization and a separate one for a new interpretation, if supported.",
+     "task": "Two catalogs give different filing paths to the same accession. Write a credit for the reorganization and a separate one for a new interpretation, if supported.",
      "check": "What would you check before announcing a newly discovered plant?",
      "answer": "Match stable identifiers, read the annotation history and ask why the filing changed. A new shelf location alone gives you no discovery date."
     }
@@ -3414,7 +3414,7 @@
     "title": "Three hands on one plate",
     "text": "A journal figure bears one signature. A dated drawing by another person shows the same distinctive missing petal. A third person’s garden log gives the flowering date. Which connection would you check before writing a caption?"
    },
-   "case_answer": "Match the plant number or another stable detail across all three records. A shared blemish suggests a link but cannot establish authorship of the analysis.",
+   "case_answer": "Match the plant number or another stable detail across the figure, the drawing and the log. A shared blemish suggests a link but cannot establish authorship of the analysis.",
    "recap": [
     "11.1a",
     "11.2a",
@@ -3436,7 +3436,7 @@
    "kind": "core",
    "title": "Modern Tools",
    "pdf_page": 92,
-   "prompt": "When a name changes, what observation survives the change?",
+   "prompt": "When a name changes, which of your notes survives the change?",
    "notebook": "Write down a feature, the decision it supports and one way the decision could be wrong. Mark which entries depend on the label.",
    "lessons": [
     {
@@ -3482,7 +3482,7 @@
      ],
      "task": "Try this invented key. Paired leaves send you to step four. Single leaves send you to step two. At step four, a continuous blade leads to form P and separate leaflets to form Q.",
      "check": "Where do paired compound leaves take you?",
-     "answer": "Go to step four and then Q. Write the path as well as the letter so another observer can check the first decision.",
+     "answer": "Go to step four and then Q. Write the path as well as the letter so someone else can check the first decision.",
      "flashback": "How did Unit 2 tell opposite leaves from nearly opposite ones?",
      "flashback_answer": "Check whether they attach at the same level. Ignore how symmetrical the tips look."
     },
@@ -3619,7 +3619,7 @@
        ]
       }
      ],
-     "task": "Imagine two sets of ten photographs of the same plants. Use one view per organ and label each file with a code. Decide what to keep fixed when comparing the two sets.",
+     "task": "Take two sets of ten photographs of the same plants. Use one view per organ and label each file with a code. Decide what to keep fixed when comparing the two sets.",
      "check": "Would the result justify a claim about every woody plant?",
      "answer": "No. Describe the plants and images tested. Request a separate evaluation on woody plants before extending the result."
     },
@@ -3710,9 +3710,9 @@
        ]
       }
      ],
-     "task": "Your fictional key requires a flower. You have a leaf image, an old name and two ranked guesses. Write the most specific description you can support without the missing view.",
+     "task": "Your fictional key requires a flower. You have a leaf image, an old name and two ranked guesses. Write the most specific description you can support without the flower.",
      "check": "What could justify moving from a group to a species?",
-     "answer": "Get a clear view of the deciding feature and a matching description on an independently checked record. Keep the two ranked guesses listed as candidates."
+     "answer": "Get a clear photo of the deciding feature and a matching description on an independently checked specimen. Keep the two ranked guesses listed as candidates."
     }
    ],
    "case": {
@@ -3830,8 +3830,8 @@
        ]
       }
      ],
-     "task": "Draw four equal circles close together. Then spread the same circles across a page. Use a paper strip as an imaginary movement limit. Try a longer strip too.",
-     "check": "Which map works for every traveler?",
+     "task": "Draw four equal circles close together. Then spread the same circles across a page. Use a paper strip to stand for how far an animal can move. Try a longer strip too.",
+     "check": "Which map works for every animal moving between patches?",
      "answer": "You cannot say without a movement estimate. Show how the answer changes with the length of the strip."
     },
     {
@@ -3875,7 +3875,7 @@
        ]
       }
      ],
-     "task": "Give an imaginary patch three columns for shoots, flowers and fruits. Put a rise in the first column and zeros in the last. Ask which parts of the story you can tell.",
+     "task": "Give an invented patch three columns for shoots, flowers and fruits. Put a rise in the first column and zeros in the last. Ask which stages you can actually document.",
      "check": "Does a rise in shoots prove successful seed production?",
      "answer": "No. Check fruit development and then recruitment. A shoot count cannot tell you whether new shoots came from seed or from tubers.",
      "flashback": "Which step from Unit 5 comes between a visit and fertilization?",
@@ -3922,9 +3922,9 @@
        ]
       }
      ],
-     "task": "Suppose a flower opens on day two and closes after day six. A visitor appears on days five through nine. Shift only flowering two days earlier and recount shared days.",
+     "task": "A flower opens on day two and closes after day six. A visitor appears on days five through nine. Shift only flowering two days earlier and recount shared days.",
      "check": "How does the possible overlap change?",
-     "answer": "It falls from two days to none in your example. You still need records of actual contact to infer transfer."
+     "answer": "It falls from two days to none in your example. You still need to see actual contact to infer transfer."
     },
     {
      "code": "13.5",
@@ -4021,7 +4021,7 @@
    ],
    "case": {
     "title": "Whose refuge is it?",
-    "text": "A garden edge trial doubles visible blooms. A group using the path reports less room to pass. An equally watched comparison strip has no change in flowers. Give a decision that takes both observations seriously."
+    "text": "A garden edge trial doubles visible blooms. A group using the path reports less room to pass. An equally watched comparison strip has no change in flowers. Give a decision that accounts for both the bloom count and the complaint."
    },
    "case_answer": "Keep the comparison strip. Consider moving the trial away from the path and ask whether the gain persists while access returns. Avoid equating bloom counts with reproductive success.",
    "recap": [
@@ -4032,8 +4032,8 @@
     "13.5a",
     "13.6a"
    ],
-   "boss": "Your patch can keep its present care or trial one change. Who benefits under each option, and which observation would justify reversing your decision?",
-   "boss_answer": "Keep current care along the path for people who need the space. Try a small interior change if there is room. Reverse it if safe access falls or repeat records show no gain. Or try a longer interval in a section that is already easy to reach, and monitor flowers, actual visits and what users say. Change course if visits decline despite higher bloom counts or users lose access.",
+   "boss": "Your patch can keep its present care or trial one change. Who benefits under each option, and which result would justify reversing your decision?",
+   "boss_answer": "Keep current care along the path for people who need the space. Try a small interior change if there is room. Reverse it if safe access falls or repeat counts show no gain. Or try a longer interval in a section that is already easy to reach, and monitor flowers, actual visits and what users say. Change course if visits decline despite higher bloom counts or users lose access.",
    "flags": {
     "before_guess": true,
     "boss_two_answers": true,
@@ -4224,9 +4224,9 @@
        ]
       }
      ],
-     "task": "Draw an underside view with repeated dark groups. Enlarge one group on the page and mark which detail you still lack.",
+     "task": "Draw the underside of a frond with repeated dark groups. Enlarge one group on the page and mark which detail you still lack.",
      "check": "Is one dark patch enough to diagnose a disease?",
-     "answer": "No. Compare its position with repeated groups on other fronds. Ask for evidence of spore structures before deciding."
+     "answer": "No. Compare its position with repeated groups on other fronds. Look for spore structures before deciding."
     },
     {
      "code": "B1.5",
@@ -4325,7 +4325,7 @@
    ],
    "case": {
     "title": "Two greens in one frame",
-    "text": "A small heart shaped body sits next to a young fern. Another image shows a stalk above green moss. Which record would help establish continuity in each example?"
+    "text": "A small heart shaped body sits next to a young fern. Another photo shows a stalk above green moss. What would show that the two stages are connected in each example?"
    },
    "case_answer": "Seek a dated sequence linking the young fern to the small body and a close side view showing how the stalk meets the moss. Proximity alone can mislead in either frame.",
    "recap": [
@@ -4336,7 +4336,7 @@
     "B1.5a",
     "B1.6a"
    ],
-   "boss": "Two reproductive stages occur together in an image. How could you test whether they belong to one life cycle or two?",
+   "boss": "Two reproductive stages occur together in a photo. How could you test whether they belong to one life cycle or two?",
    "boss_answer": "Track one marked position through an archived sequence from spore to gametophyte to young sporophyte. Check for missing frames where a different plant could have entered. Compare the structures and their reproductive roles with independently documented stages. A mismatch in the expected sequence or an unattached neighbor should keep the possibility of two life cycles open.",
    "flags": {
     "before_guess": true,
@@ -4350,7 +4350,7 @@
    "title": "What Counts as One Plant?",
    "pdf_page": 110,
    "prompt": "What would disappear if you erased a stem from your map?",
-   "notebook": "Keep a map of visible shoots, a map of physical connections and a map of genetic matches. Do not fill the gaps between them from imagination.",
+   "notebook": "Keep a map of visible shoots, a map of physical connections and a map of genetic matches. Do not fill the gaps between them by guessing.",
    "lessons": [
     {
      "code": "B2.1",
@@ -4440,7 +4440,7 @@
      ],
      "task": "Draw a chain with three nodes and hide the middle with a paper square. Give the visible parts names without inventing the hidden connection.",
      "check": "How many genetic individuals can you prove from this outline?",
-     "answer": "Leave that count unresolved. Report the visible centers and what evidence a wider image could supply.",
+     "answer": "Leave that count unresolved. Report the visible centers and what a wider photo could show.",
      "flashback": "Which count did you keep separate from rooted centers in Unit 1?",
      "flashback_answer": "Count visible connected sets and show any hidden links."
     },
@@ -4486,7 +4486,7 @@
       }
      ],
      "task": "Draw a square of sixteen points. Give twelve one marker profile and four a second. Enclose the matches lightly and note the gaps between points.",
-     "check": "Where would you request another archived record?",
+     "check": "Where would you request another archived sample?",
      "answer": "Choose a point between different profiles or in an unsampled gap. A smooth line around distant matches assumes what it should test."
     },
     {
@@ -4506,7 +4506,7 @@
       {
        "id": "B2.4b",
        "mark": "supported",
-       "text": "Most genets in the aspen study appeared at only one or a few points at a spacing of fifty metres.",
+       "text": "Most genets in the aspen study appeared at only one or a few points at a spacing of fifty meters.",
        "src": [
         "S37"
        ]
@@ -4530,7 +4530,7 @@
        ]
       }
      ],
-     "task": "Mark points at zero, fifty and one hundred metres. Now draw a small patch centered at twenty five that reaches none of them.",
+     "task": "Mark points at zero, fifty and one hundred meters. Now draw a small patch centered at twenty five that reaches none of them.",
      "check": "What does a missing marker profile at the three points exclude?",
      "answer": "It excludes a recorded match at those points. It cannot rule out the patch you drew between them."
     },
@@ -4577,7 +4577,7 @@
      ],
      "task": "Draw two equally wide patches. Assign different imagined rates of expansion. Work backward and identify what the width fails to specify.",
      "check": "Can a map settle the date of origin?",
-     "answer": "No. Ask for independent timing evidence and a supported history of expansion. Report both readings without giving the clone a birth date."
+     "answer": "No. Ask for an independent date and a supported history of expansion. Report both readings without giving the clone a birth date."
     },
     {
      "code": "B2.6",
@@ -4620,7 +4620,7 @@
        ]
       }
      ],
-     "task": "Imagine one matching profile at both ends of a gap. Draw a past continuous patch and a second history with an unsampled bridge. Choose a record that would tell them apart.",
+     "task": "One matching profile turns up at both ends of a gap. Draw a past continuous patch and a second history with an unsampled bridge. Choose a sample that would tell them apart.",
      "check": "Which outcome matters for a shade survey?",
      "answer": "Measure current cover for shade. For persistence, follow the profile through time. Neither count answers both questions."
     }
@@ -4629,7 +4629,7 @@
     "title": "The vanishing fourth shoot",
     "text": "A survey maps four shoots of profile X and six of Y. A return shows three X and nine Y. The team says the population grew by twenty percent. Which population?"
    },
-   "case_answer": "The visible count rose from ten to twelve. Two profiles remain in both records. You cannot tell which individual stems survived from totals alone.",
+   "case_answer": "The visible count rose from ten to twelve. Two profiles remain in both surveys. You cannot tell which individual stems survived from totals alone.",
    "recap": [
     "B2.1a",
     "B2.2a",
@@ -4639,7 +4639,7 @@
     "B2.6a"
    ],
    "boss": "Two surveys count three plants and thirty shoots. Decide what to count for a survival study and for a cover survey. What would make each count misleading?",
-   "boss_answer": "For survival of genetic individuals follow persistent marker profiles with mapped positions. State the limits of your grid and the possibility of missed matches. For cover compare area occupied in matched images. You can count shoots as a separate measure, but a few broad shoots could cover more than many narrow ones. Check overlap before adding areas.",
+   "boss_answer": "For survival of genetic individuals follow persistent marker profiles with mapped positions. State the limits of your grid and the possibility of missed matches. For cover compare area occupied in matched photos. You can count shoots as a separate measure, but a few broad shoots could cover more than many narrow ones. Check overlap before adding areas.",
    "flags": {
     "before_guess": true,
     "boss_two_answers": true,
@@ -4651,7 +4651,7 @@
    "kind": "bonus",
    "title": "Roots Beyond Sight",
    "pdf_page": 116,
-   "prompt": "What lies beyond the shadow of the crown?",
+   "prompt": "How far past the edge of the crown do the roots go?",
    "notebook": "Give two profiles the same surface but different layers beneath it. Draw possible root distributions in pencil so you can revise them.",
    "lessons": [
     {
@@ -4696,7 +4696,7 @@
       }
      ],
      "task": "Sketch one thick axis with short branches and then a network with no obvious leader. Label what a single drawing shows and what would need a time sequence.",
-     "check": "Which view best supports a taproot interpretation?",
+     "check": "Which drawing best supports reading it as a taproot?",
      "answer": "The dominant central axis supports it. Look for an early drawing to check that it continued from the primary root."
     },
     {
@@ -4831,7 +4831,7 @@
       }
      ],
      "task": "Draw the same plant over two columns. In one put a continuous dense layer near the surface. In the other put gaps in it. Sketch two plausible routes.",
-     "check": "What evidence would separate a physical barrier from poor aeration?",
+     "check": "What measurement would separate a physical barrier from poor aeration?",
      "answer": "Measure soil resistance and oxygen at the same depths. The two explanations can coexist.",
      "flashback": "Why did the wet bed in Unit 7 make you ask about oxygen?",
      "flashback_answer": "Insufficient air in the root zone was a competing explanation for wilting."
@@ -4923,7 +4923,7 @@
       }
      ],
      "task": "Draw matching damp surfaces. Place a saturated layer near the top of one column and much deeper in the other. Predict the distribution of fine roots for the same sensitive species.",
-     "check": "What observation would challenge your first prediction?",
+     "check": "What finding would challenge your first prediction?",
      "answer": "Abundant active roots in the supposedly oxygen poor zone would prompt you to check actual oxygen, duration of saturation and the plant’s tolerance."
     }
    ],
@@ -4940,7 +4940,7 @@
     "B3.5a",
     "B3.6a"
    ],
-   "boss": "Two soil profiles have similar surface moisture. Predict two root distributions and choose a record that would challenge your prediction.",
+   "boss": "Two soil profiles have similar surface moisture. Predict two root distributions and choose a measurement that would challenge your prediction.",
    "boss_answer": "Propose a barrier model and check rooting depth against soil resistance at several positions. A dense layer beneath the roots supports the model only if it is continuous where the roots stop. For an oxygen model, measure saturation and oxygen at each depth. If those profiles agree while root depth differs, look at root architecture, available space and the resource map.",
    "flags": {
     "before_guess": true,
@@ -4953,7 +4953,7 @@
    "kind": "bonus",
    "title": "The Record in Wood",
    "pdf_page": 122,
-   "prompt": "How would you put a year back into a record that seems to have skipped one?",
+   "prompt": "How would you put a year back into a ring sequence that seems to have skipped one?",
    "notebook": "Draw two strips of wide and narrow marks. Test several alignments and keep the uncertainty visible where your matches fail.",
    "lessons": [
     {
@@ -5044,7 +5044,7 @@
        ]
       }
      ],
-     "task": "Compare a dark stripe fading into pale wood with a sharp break repeated in other records. Mark the gradual edge as provisional.",
+     "task": "Compare a dark stripe fading into pale wood with a sharp break repeated in other samples. Mark the gradual edge as provisional.",
      "check": "Why leave that stripe unnumbered for now?",
      "answer": "You might count a temporary slowdown as a complete year. Look at the same stretch in other samples."
     },
@@ -5224,14 +5224,14 @@
        ]
       }
      ],
-     "task": "Imagine two narrow records beside three ordinary ones. Group them by slope and then by age. Look for a grouping that changes your reading.",
+     "task": "Set two samples with a narrow ring beside three ordinary ones. Group them by slope and then by age. Look for a grouping that changes your reading.",
      "check": "What would weaken a claim of a region wide event?",
      "answer": "A mismatch in dates or an effect confined to one exposure would weaken it. Check alignment before arguing about the cause."
     }
    ],
    "case": {
     "title": "The unmatched notch",
-    "text": "Of five records, two have a narrow ring assigned to the same year. Those two came from the same slope. One has a faint extra line before that ring. What would you verify first?"
+    "text": "Of five samples, two have a narrow ring assigned to the same year. Those two came from the same slope. One has a faint extra line before that ring. What would you verify first?"
    },
    "case_answer": "Check the extra line against a longer shared sequence. If it is a false boundary, the proposed calendar match may change.",
    "recap": [
@@ -5242,7 +5242,7 @@
     "B4.5a",
     "B4.6a"
    ],
-   "boss": "A narrow band appears in only two of five wood records. Propose a shared cause and a local cause. Which comparison would you make next?",
+   "boss": "A narrow band appears in only two of five wood samples. Propose a shared cause and a local cause. Which comparison would you make next?",
    "boss_answer": "For a shared cause, try a dry spell that hit the exposed slope harder. Look for the same date in independent moisture records and more trees on comparable exposures. For a local cause, try an interruption at those trees or a dating error. Examine a second radius and samples from the other slope. Reconsider a shared cause if the two dates separate after alignment.",
    "flags": {
     "before_guess": true,
@@ -5256,7 +5256,7 @@
    "title": "A Flower’s Family Tree",
    "pdf_page": 128,
    "prompt": "How far back do you have to go to explain a shared color?",
-   "notebook": "Draw a branching diagram and trace a single color by two possible routes. Label the additional evidence you would need to choose.",
+   "notebook": "Draw a branching diagram and trace a single color by two possible routes. Label what else you would need to know to choose.",
    "lessons": [
     {
      "code": "B5.1",
@@ -5480,7 +5480,7 @@
       }
      ],
      "task": "Give three fictional red petals separate ingredient cards. Use one pigment, the other, then both. Cover the cards and try to sort by visible color alone.",
-     "check": "What evidence would separate your three explanations?",
+     "check": "What would separate your three explanations?",
      "answer": "Ask for pigment analyses alongside the relationship tree. A photograph showing only the endpoint cannot identify every route.",
      "flashback": "Which change in Unit 10 warned you about interpreting color alone?",
      "flashback_answer": "Loss of a masking pigment changed the visible color. Test chemistry independently here."
@@ -5527,7 +5527,7 @@
        ]
       }
      ],
-     "task": "Imagine a red pair far apart in a sequence tree. Give one plant a different pigment record. Then suppose that one sequence label was misplaced. Specify a check for each possibility.",
+     "task": "Place a red pair far apart in a sequence tree. Give one plant a different pigment profile. Then allow that one sequence label was misplaced. Specify a check for each possibility.",
      "check": "What would make you revise the tree first?",
      "answer": "A demonstrated label error or independent sequence evidence for a different grouping would justify a new analysis. Similar color alone leaves convergence plausible."
     }
@@ -5558,7 +5558,7 @@
    "kind": "bonus",
    "title": "How a Bud Opens",
    "pdf_page": 134,
-   "prompt": "If two shoots share a room, do they share a past?",
+   "prompt": "If two shoots share a room, have they had the same winter?",
    "notebook": "Set up a comparison on paper. Keep separate columns for earlier conditions, current conditions, first movement and unfolding.",
    "lessons": [
     {
@@ -5604,7 +5604,7 @@
      ],
      "task": "Draw two closed buds with different outlines. Give both provisional labels. Add a second frame showing what opens and revise the labels only then.",
      "check": "Does a rounded bud prove you will see a flower?",
-     "answer": "No. Shape suggests a possibility. Ask for a later view of what develops."
+     "answer": "No. Shape suggests a possibility. Ask for a later photo of what develops."
     },
     {
      "code": "B6.2",
@@ -5848,7 +5848,7 @@
     "B6.6a"
    ],
    "boss": "Two buds open at different times under the same light. Propose a prior condition and a current condition that could explain the difference. How would you separate them?",
-   "boss_answer": "For the prior condition, give shoots different chilling histories and the same later temperature. A consistent difference would support an earlier effect. Check whether the size of that effect changes with later warmth. For the current condition, match earlier conditions and then try different later temperature regimes. Rotate positions in the imagined design so that a chamber effect cannot pass for a treatment effect. Keep species and stage definitions fixed.",
+   "boss_answer": "For the prior condition, give shoots different chilling histories and the same later temperature. A consistent difference would support an earlier effect. Check whether the size of that effect changes with later warmth. For the current condition, match earlier conditions and then try different later temperature regimes. Rotate positions in the design so that a chamber effect cannot pass for a treatment effect. Keep species and stage definitions fixed.",
    "flags": {
     "before_guess": true,
     "boss_two_answers": true,
@@ -5860,7 +5860,7 @@
    "kind": "bonus",
    "title": "A Flora in Your Hands",
    "pdf_page": 140,
-   "prompt": "Can another reader recover your answer without knowing the name you chose?",
+   "prompt": "Can someone else reach your answer without knowing the name you chose?",
    "notebook": "Leave a decision trail for the four fictional forms in this unit. Circle the step that depends on the least visible feature.",
    "lessons": [
     {
@@ -5997,7 +5997,7 @@
        ]
       }
      ],
-     "task": "Write a fictional split at ten millimetres. Give one choice less than ten and the other greater than ten. Test nine, ten and eleven. Rewrite your own key to cover equality.",
+     "task": "Write a fictional split at ten millimeters. Give one choice less than ten and the other greater than ten. Test nine, ten and eleven. Rewrite your own key to cover equality.",
      "check": "What should you do with an exact boundary in a published key?",
      "answer": "Check its definitions and measurement precision. If the gap remains, follow both paths provisionally and flag the ambiguity."
     },
@@ -6043,7 +6043,7 @@
        ]
       }
      ],
-     "task": "Your drawing shows paired leaves but the lower blade tissue is cropped. Go back to P and Q. Name the one view that would tell them apart without a species name.",
+     "task": "Your drawing shows paired leaves but the lower blade tissue is cropped. Go back to P and Q. Name the one photo that would tell them apart without a species name.",
      "check": "Is it defensible to record P or Q?",
      "answer": "Yes. State the unresolved feature and ask for the whole blade and its base. A hidden cut is neither confirmed nor ruled out."
     },
@@ -6088,8 +6088,8 @@
        ]
       }
      ],
-     "task": "Write a mock record with an original name, an updated name and an equals sign under the Florida convention. Keep both dates and the source of the convention.",
-     "check": "Should you erase the earlier name from your record?",
+     "task": "Write a mock entry with an original name, an updated name and an equals sign under the Florida convention. Keep both dates and the source of the convention.",
+     "check": "Should you erase the earlier name from your notes?",
      "answer": "Keep both. Explain the proposed link between them and leave the original route through the key intact."
     },
     {
@@ -6134,7 +6134,7 @@
        ]
       }
      ],
-     "task": "Describe R using the four forms. Hide the letter. Give another reader only the two features you used and ask which feature they would check first.",
+     "task": "Describe R using the four forms. Hide the letter. Give someone else only the two features you used and ask which feature they would check first.",
      "check": "Which two features should the reader recover?",
      "answer": "A single leaf at each successive level and a continuous blade. These identify R within this practice set only."
     }
@@ -6153,7 +6153,7 @@
     "B7.6a"
    ],
    "boss": "A key stops at a feature missing from your photograph. Give two honest ways to proceed and a reason to prefer one.",
-   "boss_answer": "Stop at the last supported step and request a complete view. Prefer this when the record will inform a decision that depends on identity. Follow both choices provisionally and look for a second visible distinction. This suits cases where no new view is possible. Keep both candidates if neither path can be excluded.",
+   "boss_answer": "Stop at the last supported step and request a complete photo. Prefer this when the identification will inform a decision that depends on identity. Follow both choices provisionally and look for a second visible distinction. This suits cases where no new photo is possible. Keep both candidates if neither path can be excluded.",
    "flags": {
     "before_guess": true,
     "boss_two_answers": true,
@@ -6166,7 +6166,7 @@
    "title": "A Calendar for One Branch",
    "pdf_page": 146,
    "prompt": "How precisely can you date a change between visits?",
-   "notebook": "Choose your branch and a view you can repeat. Use the invented records here or what you can see from a seat at home. Leave skipped entries blank and note uncertainty separately.",
+   "notebook": "Choose your branch and a spot you can return to. Use the invented entries here or what you can see from a seat at home. Leave skipped entries blank and note uncertainty separately.",
    "lessons": [
     {
      "code": "B8.1",
@@ -6299,7 +6299,7 @@
        ]
       }
      ],
-     "task": "Imagine repeated counts of two, three, ten and eleven. Retain exact counts beside the classes. Identify which changes cross a category boundary.",
+     "task": "Take repeated counts of two, three, ten and eleven. Retain exact counts beside the classes. Identify which changes cross a category boundary.",
      "check": "Do three and ten mean the same count?",
      "answer": "No. They share a category. Keep the original counts so a later reader can see the difference within it."
     },
@@ -6344,9 +6344,9 @@
        ]
       }
      ],
-     "task": "Imagine a form marked yes for open flowers and no for flowers or buds on the same plant at the same time. Circle the conflict and describe the evidence you need.",
+     "task": "A form is marked yes for open flowers and no for flowers or buds on the same plant at the same time. Circle the conflict and say what you would need to resolve it.",
      "check": "Which entry should you change automatically?",
-     "answer": "Neither. Return to the observation or flag the conflict. The logic identifies an error without telling you which box was mistaken.",
+     "answer": "Neither. Return to the plant or flag the conflict. The logic identifies an error without telling you which box was mistaken.",
      "flashback": "What separate counting units did the flower lesson in Unit 5 give you?",
      "flashback_answer": "Decide whether you mean the cluster or the single floret before recording open flowers."
     },
@@ -6438,13 +6438,13 @@
       }
      ],
      "task": "Give your patch a name. Draw where you sit, mark your branch and write your next question. Choose your return interval. Leave space for a surprise and one reason you might be wrong.",
-     "check": "What would let a new observer challenge your conclusion?",
-     "answer": "Leave the original views, dates, missing visits, boundary and decision rule. Invite the observer to repeat the count before reading your prediction."
+     "check": "What would let someone else challenge your conclusion?",
+     "answer": "Leave the original views, dates, missing visits, boundary and decision rule. Ask them to repeat the count before reading your prediction."
     }
    ],
    "case": {
     "title": "The missing week",
-    "text": "A clear negative is followed by three missed visits and one positive. A later observer enters the middle missed date as the first sighting. How would you repair the record?"
+    "text": "A clear negative is followed by three missed visits and one positive. A later volunteer enters the middle missed date as the first sighting. How would you repair the record?"
    },
    "case_answer": "Restore the first positive to its actual observation date. Preserve the missing visits and label any estimated midpoint as an estimate. Keep the original entry in a correction log.",
    "recap": [
@@ -6455,7 +6455,7 @@
     "B8.5a",
     "B8.6a"
    ],
-   "boss": "A volunteer missed three visits just as a shoot changed. What can you still date, and how would you show the uncertainty to the next observer?",
+   "boss": "A volunteer missed three visits just as a shoot changed. What can you still date, and how would you show the uncertainty to the next volunteer?",
    "boss_answer": "Show the interval from just after the last negative through the first positive. Explain the assumption that the new state persisted until you saw it. If the stage can appear and vanish between visits, report only observed states and their dates. Visit more often next time. A guessed exact date would hide that uncertainty.",
    "flags": {
     "before_guess": true,
@@ -6467,22 +6467,22 @@
  "walk": {
   "field": {
    "title": "Your patch, twice",
-   "intro": "Allow 45 to 90 minutes. You decide whether two neighboring patches deserve the same care. Bring back one page another observer could use to challenge your decision. Complete the Walk after Unit 13. You need no bonus units.",
+   "intro": "Allow 45 to 90 minutes. The question is whether two neighboring patches deserve the same care. Bring back one page that someone else could use to challenge your answer. Do the Walk after Unit 13. The bonus units are not needed.",
    "parts": [
     {
      "t": "Choose your view",
      "sub": "5 to 10 minutes",
-     "x": "Stay on a dry public path well away from water and traffic, or choose a seat with a view of two patches. Leave everything in place. At home use the two records below. Give each patch the same area and observation time. Draw the boundary and an arrow showing your view. Write one prediction before you compare them."
+     "x": "Stay on a dry public path well away from water and traffic, or choose a seat with a view of two patches. Leave everything in place. At home, use the two invented squares below. Give each patch the same area and the same number of minutes. Draw the boundary and an arrow showing where you stood. Write one prediction before you compare them."
     },
     {
      "t": "Read the plants",
      "sub": "15 to 30 minutes",
-     "x": "Sketch one shoot per patch. Mark an attachment point, a possible growing tip and a feature you cannot resolve. Choose one count you could repeat. Record the light now and one sign of past change. Separate what you see from what you infer. If no flowers are visible, keep that zero in your record."
+     "x": "Sketch one shoot per patch. Mark an attachment point, a possible growing tip and a feature you cannot resolve. Choose one count you could repeat. Record the light now and one sign of past change. Separate what you see from what you infer. If no flowers are visible, write down the zero."
     },
     {
      "t": "Explain the difference",
      "sub": "15 to 30 minutes",
-     "x": "Trace a possible route for water or a seed. Connect that route to a visible clue. Offer a competing explanation involving care, shade or season. Decide what a tool or an older record could settle. Now examine a second view or uncover the return record. Revise one sentence of your explanation."
+     "x": "Trace a possible route for water or a seed. Connect that route to a visible clue. Offer a competing explanation involving care, shade or season. Decide what a tool or an older photo could settle. Then look from a second angle or uncover the return record. Revise one sentence of your explanation."
     },
     {
      "t": "Make a decision",
@@ -6498,22 +6498,22 @@
     {
      "t": "Your indoor record",
      "sub": "Invented for practice",
-     "x": "Draw two adjacent squares of equal area. Put a path below both and a wall along the right of B. Each observation lasted ten minutes. A is bright. Draw three pairs of blades along one upright stem with a blunt top. You see eight flat stem ends, two flower heads and no visible fruit. B is shaded. Draw three single blades at successive heights, alternating sides, with a pointed bud above the last. You see one flat end, eight heads and two winged fruits. In both squares the soil surface is dark. Keep the following record covered until you have written both explanations."
+     "x": "Draw two adjacent squares of equal area. Put a path below both and a wall along the right of B. Each count lasted ten minutes. A is bright. Draw three pairs of blades along one upright stem with a blunt top. You see eight flat stem ends, two flower heads and no visible fruit. B is shaded. Draw three single blades at successive heights, alternating sides, with a pointed bud above the last. You see one flat end, eight heads and two winged fruits. In both squares the soil surface is dark. Keep the following record covered until you have written both explanations."
     },
     {
      "t": "Return record",
      "sub": "One growing interval later",
-     "x": "A care log shows both squares were cut together just before the first count, at different heights. A later image shows A in shade and B in light. With equal effort you now count six heads in A and seven in B. A new path barrier has appeared beside A. You have no soil moisture reading."
+     "x": "A care log shows both squares were cut together just before the first count, at different heights. A later photo shows A in shade and B in light. With equal effort you now count six heads in A and seven in B. A new path barrier has appeared beside A. You have no soil moisture reading."
     },
     {
      "t": "How to judge your work",
      "sub": "",
-     "x": "Give yourself one point for each of five things you can show. Your boundaries and effort can be repeated. Your drawing separates observation from inference. Your two explanations predict different outcomes. Your return evidence changes or qualifies a claim. Your decision names a tradeoff and a test. Rework any missing part. A species name earns no extra credit."
+     "x": "Give yourself one point for each of five things you can show. Your boundaries and effort can be repeated. Your drawing separates observation from inference. Your two explanations predict different outcomes. What you found on the return visit changes or qualifies a claim. Your decision names a tradeoff and a test. Rework any missing part. A species name earns no extra credit."
     },
     {
      "t": "One defensible indoor response",
      "sub": "",
-     "x": "You could test whether cutting height affects the number of visible heads. The log weakens a claim about different cutting dates. The later view weakens a claim of constant shade. You might keep the path edge short and ask for a comparison farther back at equal light. You would change course if repeated counts converged before each cut. You could instead keep both schedules while measuring light across a day. Your record cannot isolate the barrier’s effect."
+     "x": "You could test whether cutting height affects the number of visible heads. The log weakens a claim about different cutting dates. The later photo weakens a claim of constant shade. You might keep the path edge short and ask for a comparison farther back at equal light. You would change course if repeated counts converged before each cut. You could instead keep both schedules while measuring light across a day. Your record cannot isolate the barrier’s effect."
     }
    ]
   }
