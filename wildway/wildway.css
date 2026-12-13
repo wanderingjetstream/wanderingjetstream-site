@@ -235,3 +235,22 @@ footer{padding:28px 0 48px}
 .card.region .card.row{margin:8px 0 0}
 .wmap{margin:0}
 .wmap img{width:100%;height:auto;border-radius:16px;display:block}
+
+/* Catalog courses: lessons, claims, tables */
+.claim{margin:0 0 10px}
+.claim .ctext,.claim .p-body{margin:10px 0 2px}
+.claim .src{margin-top:0}
+.ev{display:inline-block;font:600 12px/1.3 var(--sans);border-radius:6px;padding:1px 6px;background:var(--gold-soft);color:var(--text);border:1px solid var(--gold);vertical-align:2px}
+.ev-popular{background:var(--sage);border-color:var(--border)}
+.tbl{margin:10px 0;max-width:100%}
+.tbl table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:14px;line-height:1.35}
+.tbl th,.tbl td{border:1px solid var(--border);padding:6px;text-align:left;vertical-align:top;overflow-wrap:anywhere;word-break:break-word}
+.tbl th{background:var(--sage);color:var(--text);font-weight:700}
+.tbl td{background:var(--surface);color:var(--text)}
+.recap{margin:0;padding-left:1.2em}.recap li{margin:0 0 6px;font-size:15px}
+.walk-t{display:block;font-family:var(--serif);font-size:18px;color:var(--text)}
+.reveal{margin:10px 0}.reveal .kind{margin-bottom:4px}
+button.chip{font:600 13px var(--sans);color:var(--text);cursor:pointer;padding:5px 12px}
+button.chip[aria-pressed="true"]{background:var(--forest);color:var(--on-forest);border-color:var(--forest)}
+.p-screen .card p,.p-screen .ctext,.p-screen .note{overflow-wrap:anywhere}
+.list-row>span{min-width:0;overflow-wrap:anywhere}

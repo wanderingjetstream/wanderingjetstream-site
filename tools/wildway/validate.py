@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""Check Wildway's generated catalog and lesson bundles. Exits 1 on any problem.
+
+Run from the repo root:  python3 -I tools/wildway/validate.py
+
+Checks the schema, ids, tags against the vocabulary, that the catalog and each bundle
+agree, that every claim's source code is in the course's source list, the access rules
+(a paid course never ships its lessons in the static site), and the house copy rules.
+"""
+import hashlib
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+SITE = os.path.join(ROOT, "wildway")
+problems = []
+
+
+def bad(where, msg):
+    problems.append("%s: %s" % (where, msg))
+
+
+def read_js(path):
+    s = open(path, encoding="utf-8").read()
+    if "Do not edit" not in s.splitlines()[0]:
+        bad(path, "missing generated header")
+    return json.loads(s[re.search(r"=\s*\{", s).end() - 1:s.rindex("}") + 1])
+
+
+BANNED = ["seamless", "curated", "immersive", "dive in", "your journey", "empower", "elevate", "delve",
+          "tapestry", "embark", "vibrant", "leverage", "game-changer", "unlock your"]
+DASH = re.compile(r"[–—]| - | -- ")
+LEADIN = re.compile(r"^(Tip|Note|Pro tip|Remember|Important):", re.I)
+MARKS = {"supported", "disputed", "popular"}
+ID = re.compile(r"^[a-z]+(/[A-Z]\d{2}(/\d+)?)?$")
+
+
+# A sourced claim may use a banned word in its technical sense. Each exception is listed with its reason.
+ALLOW = {
+    ("curated", "fungi:6.5c"): "a curated collection is the taxonomic term for checked reference material",
+}
+
+
+def text_ok(where, t, claim=""):
+    if not isinstance(t, str):
+        return
+    if DASH.search(t):
+        bad(where, "dash used as punctuation: " + t[max(0, DASH.search(t).start() - 30):][:70])
+    low = t.lower()
+    for w in BANNED:
+        if re.search(r"\b" + re.escape(w) + r"\b", low) and (w, claim) not in ALLOW:
+            bad(where, "banned word '%s'" % w)
+    if LEADIN.match(t):
+        bad(where, "label lead-in")
+    if re.search(r"https?://", t):
+        bad(where, "web address in lesson text")
+
+
+def walk_text(where, o, claim=""):
+    if isinstance(o, str):
+        text_ok(where, o, claim)
+    elif isinstance(o, list):
+        for i, v in enumerate(o):
+            walk_text("%s[%d]" % (where, i), v)
+    elif isinstance(o, dict):
+        if "mark" in o and "id" in o:
+            claim = "%s:%s" % (where.split("/")[1].split(".")[0], o["id"])
+        for k, v in o.items():
+            if k in ("id", "src", "mark", "flags", "url"):
+                continue
+            walk_text(where + "." + k, v, claim)
+
+
+def main():
+    cat = read_js(os.path.join(SITE, "catalog.js"))
+    regions = read_js(os.path.join(SITE, "regions.js"))
+    V = cat["vocab"]
+    if cat.get("schema") != 1:
+        bad("catalog", "unknown schema %r" % cat.get("schema"))
+    if cat["regions"] != [r["id"] for r in regions["regions"]]:
+        bad("catalog", "region list differs from regions.js")
+    seen = set()
+    for c in cat["courses"]:
+        w = "catalog/" + c["id"]
+        for k in ("id", "title", "author", "edition", "access", "tags", "units", "counts", "bundle", "format"):
+            if k not in c:
+                bad(w, "missing " + k)
+        if c["id"] in seen:
+            bad(w, "duplicate course id")
+        seen.add(c["id"])
+        a = c["access"]
+        if a["tier"] not in V["access"]:
+            bad(w, "access tier %r" % a["tier"])
+        if c["author"]["kind"] not in V["author"]:
+            bad(w, "author kind")
+        t = c["tags"]
+        for r in t["regions"]:
+            if r != "anywhere" and r not in cat["regions"]:
+                bad(w, "unknown region " + r)
+        for k in ("habitat", "setting", "season"):
+            for x in t[k]:
+                if x not in V[k]:
+                    bad(w, "%s tag %r not in vocabulary" % (k, x))
+        if t["level"] not in V["level"]:
+            bad(w, "level tag")
+        ids = set()
+        for u in c["units"]:
+            if not ID.match(u["id"]) or u["id"] in ids:
+                bad(w, "bad or duplicate unit id " + u["id"])
+            ids.add(u["id"])
+            for l in u["lessons"]:
+                if l["id"] in ids:
+                    bad(w, "duplicate lesson id " + l["id"])
+                ids.add(l["id"])
+        if set(a["open_units"]) - {u["code"] for u in c["units"]}:
+            bad(w, "open_units names a unit that does not exist")
+        n = sum(len(u["lessons"]) for u in c["units"])
+        if c["counts"]["lessons"] != n or c["counts"]["units"] != len(c["units"]):
+            bad(w, "counts do not match units")
+        walk_text(w, {k: c.get(k) for k in ("title", "subtitle", "intro")})
+        # Lessons of a paid course are served by the app after purchase, never from this static site.
+        if a["tier"] == "paid":
+            bad(w, "a paid course must not ship a lesson bundle on the static site")
+        if c["format"] == "stops":
+            continue
+        path = os.path.join(SITE, c["bundle"]["src"])
+        data = open(path, "rb").read()
+        if len(data) != c["bundle"]["bytes"] or hashlib.sha256(data).hexdigest()[:16] != c["bundle"]["sha256"]:
+            bad(w, "bundle size or hash is stale; run build_catalog.py")
+        b = read_js(path)
+        wb = "bundle/" + c["id"]
+        if b["id"] != c["id"] or b["edition"] != c["edition"]:
+            bad(wb, "id or edition differs from catalog")
+        if [u["id"] for u in b["units"]] != [u["id"] for u in c["units"]]:
+            bad(wb, "units differ from catalog")
+        src = b["sources"]
+        for code, s in src.items():
+            if not re.match(r"^[SGE]\d{2,3}$", code) or not s.get("text"):
+                bad(wb, "bad source " + code)
+            if s.get("url") and not s["url"].startswith("https://"):
+                bad(wb, "source %s is not https" % code)
+
+        def claim(where, cl):
+            if cl.get("mark") not in MARKS:
+                bad(where, "claim mark %r" % cl.get("mark"))
+            if not cl.get("text") or not cl.get("id"):
+                bad(where, "claim without text or id")
+            for s in cl.get("src", []):
+                if s not in src:
+                    bad(where, "claim %s cites %s, which is not in the source list" % (cl.get("id"), s))
+        for u, cu in zip(b["units"], c["units"]):
+            wu = "%s/%s" % (wb, u["code"])
+            for k in ("title", "prompt", "case", "case_answer", "boss", "boss_answer", "lessons"):
+                if not u.get(k):
+                    bad(wu, "missing " + k)
+            if u["title"] != cu["t"]:
+                bad(wu, "title differs from catalog")
+            for cl in u.get("clue", []) + u["case"].get("claims", []):
+                claim(wu, cl)
+            if [l["id"] for l in u["lessons"]] != [l["id"] for l in cu["lessons"]]:
+                bad(wu, "lesson ids differ from catalog")
+            for l in u["lessons"]:
+                wl = "%s/%s" % (wu, l["code"])
+                for k in ("title", "big", "task", "check", "answer"):
+                    if not l.get(k):
+                        bad(wl, "missing " + k)
+                if bool(l.get("flashback")) != bool(l.get("flashback_answer")):
+                    bad(wl, "flashback without its answer")
+                for k in ("big", "hook", "points"):
+                    for cl in l.get(k, []):
+                        claim(wl, cl)
+            walk_text(wu, u)
+        for k in ("field",):
+            if not b["walk"].get(k, {}).get("parts"):
+                bad(wb, "walk has no %s parts" % k)
+        walk_text(wb + ".walk", b["walk"])
+    for p in problems[:200]:
+        print(p)
+    print("courses %d, lessons %d, problems %d" % (len(cat["courses"]), sum(c["counts"]["lessons"] for c in cat["courses"]), len(problems)))
+    sys.exit(1 if problems else 0)
+
+
+if __name__ == "__main__":
+    main()
