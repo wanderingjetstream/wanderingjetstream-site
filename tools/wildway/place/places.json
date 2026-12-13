@@ -1,0 +1,407 @@
+{
+ "schema": 1,
+ "edition": "2026.12",
+ "about": "Place keys for Wildway. A person's place is a list of keys from broad to fine. A piece of content matches if any key in its where list is in that list, and the finest match ranks first.",
+ "kinds": [
+  {
+   "kind": "world",
+   "example": "world",
+   "standard": "Matches everyone."
+  },
+  {
+   "kind": "realm",
+   "example": "realm:nearctic",
+   "standard": "RESOLVE Ecoregions 2017 biogeographic realm."
+  },
+  {
+   "kind": "biome",
+   "example": "biome:4",
+   "standard": "RESOLVE Ecoregions 2017 biome number."
+  },
+  {
+   "kind": "country",
+   "example": "country:US",
+   "standard": "ISO 3166-1 alpha-2."
+  },
+  {
+   "kind": "region",
+   "example": "region:mid-atlantic",
+   "standard": "Wildway display region, as painted on the map. Not an official boundary."
+  },
+  {
+   "kind": "sub",
+   "example": "sub:US-DC",
+   "standard": "ISO 3166-2 subdivision: a state, province or district."
+  },
+  {
+   "kind": "eco",
+   "example": "eco:us-l3-64 or eco:resolve-<ECO_ID>",
+   "standard": "Ecoregion. US EPA Level III where it exists, RESOLVE Ecoregions 2017 anywhere on Earth."
+  }
+ ],
+ "rank": [
+  "eco",
+  "sub",
+  "region",
+  "country",
+  "biome",
+  "realm",
+  "world"
+ ],
+ "regions": [
+  {
+   "id": "mid-atlantic",
+   "country": "US",
+   "keys": [
+    "world",
+    "country:US",
+    "region:mid-atlantic"
+   ],
+   "subs": [
+    {
+     "key": "sub:US-DC",
+     "name": "Washington DC"
+    },
+    {
+     "key": "sub:US-MD",
+     "name": "Maryland"
+    },
+    {
+     "key": "sub:US-VA",
+     "name": "Virginia"
+    },
+    {
+     "key": "sub:US-DE",
+     "name": "Delaware"
+    },
+    {
+     "key": "sub:US-PA",
+     "name": "Pennsylvania"
+    },
+    {
+     "key": "sub:US-NJ",
+     "name": "New Jersey"
+    },
+    {
+     "key": "sub:US-WV",
+     "name": "West Virginia"
+    }
+   ],
+   "ecoregions": [
+    {
+     "key": "eco:us-l3-45",
+     "name": "Piedmont"
+    },
+    {
+     "key": "eco:us-l3-64",
+     "name": "Northern Piedmont"
+    },
+    {
+     "key": "eco:us-l3-63",
+     "name": "Middle Atlantic Coastal Plain"
+    },
+    {
+     "key": "eco:us-l3-65",
+     "name": "Southeastern Plains"
+    },
+    {
+     "key": "eco:us-l3-66",
+     "name": "Blue Ridge"
+    },
+    {
+     "key": "eco:us-l3-67",
+     "name": "Ridge and Valley"
+    }
+   ]
+  },
+  {
+   "id": "northeast",
+   "country": "US",
+   "keys": [
+    "world",
+    "country:US",
+    "region:northeast"
+   ],
+   "subs": [
+    {
+     "key": "sub:US-CT",
+     "name": "Connecticut"
+    },
+    {
+     "key": "sub:US-MA",
+     "name": "Massachusetts"
+    },
+    {
+     "key": "sub:US-ME",
+     "name": "Maine"
+    },
+    {
+     "key": "sub:US-NH",
+     "name": "New Hampshire"
+    },
+    {
+     "key": "sub:US-NY",
+     "name": "New York"
+    },
+    {
+     "key": "sub:US-RI",
+     "name": "Rhode Island"
+    },
+    {
+     "key": "sub:US-VT",
+     "name": "Vermont"
+    }
+   ],
+   "ecoregions": []
+  },
+  {
+   "id": "southeast",
+   "country": "US",
+   "keys": [
+    "world",
+    "country:US",
+    "region:southeast"
+   ],
+   "subs": [
+    {
+     "key": "sub:US-AL",
+     "name": "Alabama"
+    },
+    {
+     "key": "sub:US-AR",
+     "name": "Arkansas"
+    },
+    {
+     "key": "sub:US-FL",
+     "name": "Florida"
+    },
+    {
+     "key": "sub:US-GA",
+     "name": "Georgia"
+    },
+    {
+     "key": "sub:US-KY",
+     "name": "Kentucky"
+    },
+    {
+     "key": "sub:US-LA",
+     "name": "Louisiana"
+    },
+    {
+     "key": "sub:US-MS",
+     "name": "Mississippi"
+    },
+    {
+     "key": "sub:US-NC",
+     "name": "North Carolina"
+    },
+    {
+     "key": "sub:US-SC",
+     "name": "South Carolina"
+    },
+    {
+     "key": "sub:US-TN",
+     "name": "Tennessee"
+    }
+   ],
+   "ecoregions": []
+  },
+  {
+   "id": "midwest",
+   "country": "US",
+   "keys": [
+    "world",
+    "country:US",
+    "region:midwest"
+   ],
+   "subs": [
+    {
+     "key": "sub:US-IA",
+     "name": "Iowa"
+    },
+    {
+     "key": "sub:US-IL",
+     "name": "Illinois"
+    },
+    {
+     "key": "sub:US-IN",
+     "name": "Indiana"
+    },
+    {
+     "key": "sub:US-MI",
+     "name": "Michigan"
+    },
+    {
+     "key": "sub:US-MN",
+     "name": "Minnesota"
+    },
+    {
+     "key": "sub:US-MO",
+     "name": "Missouri"
+    },
+    {
+     "key": "sub:US-OH",
+     "name": "Ohio"
+    },
+    {
+     "key": "sub:US-WI",
+     "name": "Wisconsin"
+    }
+   ],
+   "ecoregions": []
+  },
+  {
+   "id": "southwest",
+   "country": "US",
+   "keys": [
+    "world",
+    "country:US",
+    "region:southwest"
+   ],
+   "subs": [
+    {
+     "key": "sub:US-AZ",
+     "name": "Arizona"
+    },
+    {
+     "key": "sub:US-NM",
+     "name": "New Mexico"
+    },
+    {
+     "key": "sub:US-OK",
+     "name": "Oklahoma"
+    },
+    {
+     "key": "sub:US-TX",
+     "name": "Texas"
+    }
+   ],
+   "ecoregions": []
+  },
+  {
+   "id": "rockies",
+   "country": "US",
+   "keys": [
+    "world",
+    "country:US",
+    "region:rockies"
+   ],
+   "subs": [
+    {
+     "key": "sub:US-CO",
+     "name": "Colorado"
+    },
+    {
+     "key": "sub:US-ID",
+     "name": "Idaho"
+    },
+    {
+     "key": "sub:US-MT",
+     "name": "Montana"
+    },
+    {
+     "key": "sub:US-UT",
+     "name": "Utah"
+    },
+    {
+     "key": "sub:US-WY",
+     "name": "Wyoming"
+    }
+   ],
+   "ecoregions": []
+  },
+  {
+   "id": "west-coast",
+   "country": "US",
+   "keys": [
+    "world",
+    "country:US",
+    "region:west-coast"
+   ],
+   "subs": [
+    {
+     "key": "sub:US-CA",
+     "name": "California"
+    },
+    {
+     "key": "sub:US-OR",
+     "name": "Oregon"
+    },
+    {
+     "key": "sub:US-WA",
+     "name": "Washington"
+    }
+   ],
+   "ecoregions": []
+  },
+  {
+   "id": "alaska",
+   "country": "US",
+   "keys": [
+    "world",
+    "country:US",
+    "region:alaska"
+   ],
+   "subs": [
+    {
+     "key": "sub:US-AK",
+     "name": "Alaska"
+    }
+   ],
+   "ecoregions": []
+  },
+  {
+   "id": "canada-east",
+   "country": "CA",
+   "keys": [
+    "world",
+    "country:CA",
+    "region:canada-east"
+   ],
+   "subs": [
+    {
+     "key": "sub:CA-NB",
+     "name": "New Brunswick"
+    },
+    {
+     "key": "sub:CA-NL",
+     "name": "Newfoundland and Labrador"
+    },
+    {
+     "key": "sub:CA-NS",
+     "name": "Nova Scotia"
+    },
+    {
+     "key": "sub:CA-ON",
+     "name": "Ontario"
+    },
+    {
+     "key": "sub:CA-PE",
+     "name": "Prince Edward Island"
+    },
+    {
+     "key": "sub:CA-QC",
+     "name": "Quebec"
+    }
+   ],
+   "ecoregions": []
+  },
+  {
+   "id": "hawaii",
+   "country": "US",
+   "keys": [
+    "world",
+    "country:US",
+    "region:hawaii"
+   ],
+   "subs": [
+    {
+     "key": "sub:US-HI",
+     "name": "Hawaii"
+    }
+   ],
+   "ecoregions": []
+  }
+ ],
+ "notes": "The states listed for each display region approximate its painted area. Ecoregion choices are listed only where Wildway has content that uses them. In the app, a bundled lookup can set sub and eco from the phone's location without a network request."
+}

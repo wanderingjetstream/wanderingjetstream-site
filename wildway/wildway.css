@@ -256,3 +256,13 @@ button.chip{font:600 13px var(--sans);color:var(--text);cursor:pointer;padding:5
 button.chip[aria-pressed="true"]{background:var(--forest);color:var(--on-forest);border-color:var(--forest)}
 .p-screen .card p,.p-screen .ctext,.p-screen .note{overflow-wrap:anywhere}
 .list-row>span{min-width:0;overflow-wrap:anywhere}
+/* Review, Near me and Garden */
+.rate button small{display:block;font:500 11px var(--sans);color:var(--text-2);margin-top:2px}
+.link{background:none;border:0;padding:0;color:var(--forest);font:600 inherit var(--sans);font-size:inherit;text-decoration:underline;cursor:pointer}
+.card.row[disabled]{opacity:.55;cursor:default}
+.card.row .mark{flex:none}
+.bloom{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:6px 0 10px}
+.bloom span{border-radius:10px;padding:6px 4px;text-align:center;font-size:13px;color:var(--text);background:color-mix(in srgb,var(--forest) calc(var(--n) * 6%),var(--surface));border:1px solid var(--border)}
+.bloom span b{display:block;font-size:12px;color:var(--text-2)}
+.bloom span.gap{background:var(--surface);border-style:dashed}
+.choice .p-sm{color:var(--text-2)}

@@ -10,14 +10,19 @@ This folder is where the Wildway courses live as data, and where the files the w
 | `catalog.config.json` | What the text doesn't say: tier, tags, artwork and the tag vocabulary. |
 | `build_catalog.py` | Writes `wildway/catalog.js` and `wildway/courses/<id>.js`. Same input, same bytes out. |
 | `validate.py` | Checks the built files. Run it before every commit. |
+| `build_app_data.py` | Writes `wildway/app-data.js`, the lazy garden bundles in `wildway/garden/` and the plain JSON in `wildway/data/`. Run it after `build_catalog.py`. |
+| `design/`, `garden/`, `place/`, `local/` | The data behind Review, Near me and Garden. `design/README.md` explains it. |
+| `test/` | Node scripts that play through the demo with no packages. |
 | `import/` | The scripts that pulled the PDF apart and applied the copy edit, kept so the import can be audited or rerun. `import/EDIT_BRIEF.md` is the brief the copy edit followed. |
 
 ```
 python3 -I tools/wildway/build_catalog.py
+python3 -I tools/wildway/build_app_data.py
 python3 -I tools/wildway/validate.py
+node tools/wildway/test/play.js
 ```
 
-The validator checks the schema, that every id is unique and well formed, that every tag is in the vocabulary, that the catalog and each bundle agree (including byte size and hash), that every claim points to a listed source with an https link, the access rule below, and the house copy rules (no dashes as punctuation, no banned marketing words, no label lead-ins). It exits non-zero on any problem.
+The validator checks the schema, that every id is unique and well formed, that every tag is in the vocabulary, that the catalog and each bundle agree (including byte size and hash), that every claim points to a listed source with an https link, the access rule below, and the house copy rules (no dashes as punctuation, no banned marketing words, no label lead-ins, US spelling). It also checks the app layer: local examples carry no contact details and are marked as examples, garden and local text follows the same copy rules, and every file in `wildway/data/` matches its hash in the manifest. It exits non-zero on any problem.
 
 ## How the website uses it
 
@@ -73,9 +78,9 @@ Every course's `review.fact_flags` is now empty. `review.fact_flag_log` lists ea
 
 ## Tags and place
 
-`regions` holds region ids from `regions.js`, or `anywhere`. The nine new courses are tagged `anywhere` because they teach ways of looking that work in any patch, so the region card on the map lists them for every region. Birds stays regional through `regions.js`. A future local course, for example a naturalist's course on Southwest desert plants, would list `southwest`, and the map would offer it only there. Grey parts of the map become regions when a course needs them.
+`regions` holds region ids from `regions.js`, or `anywhere`. The nine new courses are tagged `anywhere` because they teach ways of looking that work in any patch, so the region card on the map lists them for every region. Birds stays regional through `regions.js`. A future local course, for example a naturalist's course on Southwest desert plants, would list `southwest`, and the map would offer it only there. Gray parts of the map become regions when a course needs them.
 
-`habitat` drives the "Courses by place" filter in Explore. The habitat tags on the nine courses are editorial picks made while importing them, not something the PDF states. `setting` (outdoor, window, seated) and `season` are in the data for filters later. Every course is `season: any` for now.
+`habitat` shows on each course card in Learn and is kept for a filter later. (The old Explore tab filtered on it; Near me replaced that tab.) The habitat tags on the nine courses are editorial picks made while importing them, not something the PDF states. `setting` (outdoor, window, seated) and `season` are in the data for filters later. Every course is `season: any` for now.
 
 `regions.js` still counts places for the old plants and fish courses. Those counts no longer match anything, so the region card no longer shows those two rows. The next time bird-data's `build_site_map.py` runs, it should drop plants and fish, or count from the catalog instead.
 
@@ -89,7 +94,7 @@ The same data works in the app with no change of shape:
 4. Key progress and spaced review on the stable ids.
 5. Bump `schema` for any breaking change. An app that meets a newer schema than it knows keeps its current data.
 
-For the app it would be tidier to emit plain JSON beside the `.js` files. That is a small addition to `build_catalog.py`, not done yet.
+`build_app_data.py` also writes the same content as plain JSON in `wildway/data/`, with a manifest of hashes. See `design/README.md`.
 
 ## Where this pipeline should end up
 
@@ -100,5 +105,5 @@ For the app it would be tidier to emit plain JSON beside the `.js` files. That i
 - 30 exercises mention a practice drawing that isn't on the site yet.
 - The PDF's Notes on Accuracy and Who's Who sections aren't imported.
 - The walks were imported as written and not line-edited.
-- The demo has Learn, Right Now, Field Guide, Explore and You. The Near me and Garden tabs, decks you can add single cards or whole classes to, and real local listings are planned and not built.
-- The course text uses US spelling and the rest of the site uses British spelling.
+- Near me and Garden run on made-up examples. Real local lessons, walks and listings, and garden plant lists outside the Mid-Atlantic, are not built.
+- The bird course in `course.js` still uses British spelling (colour, centre). It is generated in the private bird-data repo, so it wasn't changed here.

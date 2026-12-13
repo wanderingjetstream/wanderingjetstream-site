@@ -1,0 +1,1212 @@
+{
+ "schema": 1,
+ "edition": "2026.12",
+ "region": "mid-atlantic",
+ "about": "Garden practices, keystone plant groups and wildlife needs for the Mid-Atlantic pilot. Every line carries a source. Practices link to the lessons that explain them.",
+ "where": [
+  "region:mid-atlantic",
+  "sub:US-DC",
+  "sub:US-MD",
+  "sub:US-VA",
+  "sub:US-DE"
+ ],
+ "keystone_scope": "Number of moth and butterfly species recorded using each plant group as a caterpillar host in the mid-Atlantic states, from a Doug Tallamy handout. The counts are usually attributed to Tallamy and Shropshire 2009, whose table was not read directly.",
+ "practices": [
+  {
+   "id": "keystone-first",
+   "title": "Start with keystone plants",
+   "summary": "A few groups of native plants, oaks above all, feed most of the caterpillars that birds need.",
+   "goals": [
+    "butterflies",
+    "seed-birds",
+    "songbirds"
+   ],
+   "lessons": [
+    "ecology/C05",
+    "plants/C13"
+   ],
+   "claims": [
+    {
+     "id": "keystone-first/c1",
+     "mark": "supported",
+     "text": "A study of 83 US counties in 25 states found that about 14 percent of local native plant genera support more than 90 percent of native butterfly and moth species.",
+     "src": [
+      "NTS2020"
+     ]
+    },
+    {
+     "id": "keystone-first/c2",
+     "mark": "supported",
+     "text": "The top keystone genera in that study were oaks (Quercus), willows (Salix), cherries and plums (Prunus), pines (Pinus) and poplars (Populus).",
+     "src": [
+      "NTS2020"
+     ]
+    },
+    {
+     "id": "keystone-first/c3",
+     "mark": "supported",
+     "text": "Landscapes without keystone genera may support on average about half as many butterfly and moth species.",
+     "src": [
+      "NTS2020"
+     ]
+    },
+    {
+     "id": "keystone-first/c4",
+     "mark": "supported",
+     "text": "Woody plants supported more species of moths and butterflies than herbaceous plants in a ranking of all 1,385 plant genera in the mid-Atlantic states.",
+     "src": [
+      "CB2009"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "insects-for-nestlings",
+   "title": "Grow insects to feed young birds",
+   "summary": "Most songbirds raise their young on insects, so a yard that feeds birds is one that feeds caterpillars.",
+   "goals": [
+    "butterflies",
+    "seed-birds",
+    "songbirds"
+   ],
+   "lessons": [
+    "invertebrates/C04",
+    "birds/U06"
+   ],
+   "claims": [
+    {
+     "id": "insects-for-nestlings/c1",
+     "mark": "supported",
+     "text": "96 percent of terrestrial North American birds raise their young on insects.",
+     "src": [
+      "AUD-YARD"
+     ]
+    },
+    {
+     "id": "insects-for-nestlings/c2",
+     "mark": "supported",
+     "text": "Caterpillars are rich in fat and protein, which makes them a key food for birds feeding nestlings.",
+     "src": [
+      "AUD-YARD"
+     ]
+    },
+    {
+     "id": "insects-for-nestlings/c3",
+     "mark": "supported",
+     "text": "One family of chickadees needs 6,000 to 9,000 caterpillars to raise a brood to fledging.",
+     "src": [
+      "PBS"
+     ]
+    },
+    {
+     "id": "insects-for-nestlings/c4",
+     "mark": "supported",
+     "text": "In a study of Washington DC-area yards, Carolina chickadees kept their numbers up only where native plants made up at least 70 percent of the plant biomass.",
+     "src": [
+      "UD2018",
+      "SI2018"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leave-leaves",
+   "title": "Leave the leaves",
+   "summary": "Rake leaves into beds instead of bagging them. Insects spend the winter in them.",
+   "goals": [
+    "bees",
+    "butterflies",
+    "songbirds"
+   ],
+   "lessons": [
+    "fungi/C03",
+    "invertebrates/C04/4"
+   ],
+   "claims": [
+    {
+     "id": "leave-leaves/c1",
+     "mark": "supported",
+     "text": "Many butterflies and moths overwinter in the landscape as eggs, caterpillars, chrysalises or adults, some disguised as dried leaves.",
+     "src": [
+      "XER-LEAVES"
+     ]
+    },
+    {
+     "id": "leave-leaves/c2",
+     "mark": "supported",
+     "text": "Leaves can be raked into garden beds or around tree bases rather than removed. Shredded leaves give less cover than whole ones.",
+     "src": [
+      "XER-LEAVES"
+     ]
+    },
+    {
+     "id": "leave-leaves/c3",
+     "mark": "supported",
+     "text": "Bumble bee queens have typically been found overwintering under a few inches of soil or leaf litter.",
+     "src": [
+      "XER-BUMBLE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leave-stems",
+   "title": "Cut stems in spring, not fall",
+   "summary": "Some bees nest in last year's hollow stems.",
+   "goals": [
+    "bees",
+    "butterflies",
+    "songbirds"
+   ],
+   "lessons": [
+    "invertebrates/C13/3"
+   ],
+   "claims": [
+    {
+     "id": "leave-stems/c1",
+     "mark": "supported",
+     "text": "Some bees, including yellow-faced bees and leaf-cutter bees, nest in the hollow stems of last year's plants.",
+     "src": [
+      "VDWR"
+     ]
+    },
+    {
+     "id": "leave-stems/c2",
+     "mark": "supported",
+     "text": "Cutting stems too early in spring can destroy bees nesting in them.",
+     "src": [
+      "XER-PRUNERS"
+     ]
+    },
+    {
+     "id": "leave-stems/c3",
+     "mark": "supported",
+     "text": "Virginia DWR advises cutting stems in spring, not fall, leaving 8 to 24 inches standing.",
+     "src": [
+      "VDWR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seed-heads",
+   "title": "Leave seed heads standing",
+   "summary": "Finches and other seed eaters feed on them into winter.",
+   "goals": [
+    "seed-birds",
+    "songbirds"
+   ],
+   "lessons": [
+    "plants/C06"
+   ],
+   "claims": [
+    {
+     "id": "seed-heads/c1",
+     "mark": "supported",
+     "text": "Seed heads of Joe-pye weed, black-eyed Susan, bergamot and blazing star left standing provide food for birds and other wildlife.",
+     "src": [
+      "VDWR"
+     ]
+    },
+    {
+     "id": "seed-heads/c2",
+     "mark": "supported",
+     "text": "American goldfinches eat seeds almost exclusively, mainly from composite plants such as sunflowers, thistles and asters.",
+     "src": [
+      "CL-AMGO"
+     ]
+    },
+    {
+     "id": "seed-heads/c3",
+     "mark": "supported",
+     "text": "American goldfinches do not nest until midsummer, when thistles and other plants have gone to seed.",
+     "src": [
+      "CL-AMGO"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no-pesticides",
+   "title": "Skip the pesticides",
+   "summary": "Insecticides kill the insects the rest of this plan is meant to feed.",
+   "goals": [
+    "bees",
+    "butterflies",
+    "seed-birds",
+    "songbirds"
+   ],
+   "lessons": [
+    "invertebrates/C13"
+   ],
+   "claims": [
+    {
+     "id": "no-pesticides/c1",
+     "mark": "supported",
+     "text": "Neonicotinoids and other systemic insecticides can persist in plants and the environment for months to years after an application.",
+     "src": [
+      "XER-HOME"
+     ]
+    },
+    {
+     "id": "no-pesticides/c2",
+     "mark": "supported",
+     "text": "Xerces advises avoiding nursery plants grown with neonicotinoids and asking nurseries how their plants were treated.",
+     "src": [
+      "XER-NURSERY",
+      "XER-HOME"
+     ]
+    },
+    {
+     "id": "no-pesticides/c3",
+     "mark": "supported",
+     "text": "Audubon advises minimizing or eliminating pesticide use in yards for hummingbirds.",
+     "src": [
+      "AUD-HUMMER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "title": "Add shallow water",
+   "summary": "A shallow birdbath, cleaned often, draws birds a planting alone may not.",
+   "goals": [
+    "seed-birds",
+    "songbirds"
+   ],
+   "lessons": [],
+   "claims": [
+    {
+     "id": "water/c1",
+     "mark": "supported",
+     "text": "Birdbath water should be no deeper than 1 inch at the edges, sloping to a maximum of 2 inches in the middle.",
+     "src": [
+      "CL-BATH"
+     ]
+    },
+    {
+     "id": "water/c2",
+     "mark": "supported",
+     "text": "Birdbath water should be changed every day or two.",
+     "src": [
+      "CL-BATH"
+     ]
+    },
+    {
+     "id": "water/c3",
+     "mark": "supported",
+     "text": "Leave open ground between a birdbath and the nearest dense shrubs.",
+     "src": [
+      "CL-BATH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bloom-sequence",
+   "title": "Keep something in bloom",
+   "summary": "Bees need flowers from early spring to late fall, not only in June.",
+   "goals": [
+    "bees",
+    "butterflies"
+   ],
+   "lessons": [
+    "ecology/B06",
+    "plants/C05"
+   ],
+   "claims": [
+    {
+     "id": "bloom-sequence/c1",
+     "mark": "supported",
+     "text": "Plant so that something is blooming from early spring through fall.",
+     "src": [
+      "UMN-BEE"
+     ]
+    },
+    {
+     "id": "bloom-sequence/c2",
+     "mark": "supported",
+     "text": "Choose plants with bloom times that overlap through the growing season, including some that bloom early and late.",
+     "src": [
+      "XER-HOME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bare-ground",
+   "title": "Leave some bare ground",
+   "summary": "Most native bees nest in the ground, in sunny soil nobody digs.",
+   "goals": [
+    "bees"
+   ],
+   "lessons": [
+    "invertebrates/C13"
+   ],
+   "claims": [
+    {
+     "id": "bare-ground/c1",
+     "mark": "supported",
+     "text": "About 70 percent of native bee species in the United States nest in the ground.",
+     "src": [
+      "XER-GROUND",
+      "XER-WILDBEES"
+     ]
+    },
+    {
+     "id": "bare-ground/c2",
+     "mark": "supported",
+     "text": "Ground-nesting bees dig tunnels in bare or sparsely vegetated, well-drained soil and are drawn to sunny spots.",
+     "src": [
+      "XER-WILDBEES",
+      "XER-GROUND",
+      "XER-YARDS"
+     ]
+    },
+    {
+     "id": "bare-ground/c3",
+     "mark": "supported",
+     "text": "Do not turn the soil in a nesting area. Bees need stable soil.",
+     "src": [
+      "XER-GROUND"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hummingbirds",
+   "title": "Plant red and orange tubes",
+   "summary": "Hummingbirds feed at tubular red and orange flowers, and on small insects.",
+   "goals": [
+    "hummingbirds"
+   ],
+   "lessons": [
+    "plants/C05/5"
+   ],
+   "claims": [
+    {
+     "id": "hummingbirds/c1",
+     "mark": "supported",
+     "text": "Ruby-throated hummingbirds feed on nectar of red or orange tubular flowers such as trumpet creeper, cardinal flower, jewelweed, bee balm and red buckeye.",
+     "src": [
+      "CL-RTHU"
+     ]
+    },
+    {
+     "id": "hummingbirds/c2",
+     "mark": "supported",
+     "text": "They also eat small insects and spiders, including gnats, mosquitoes, fruit flies, small caterpillars and aphids.",
+     "src": [
+      "CL-RTHU"
+     ]
+    },
+    {
+     "id": "hummingbirds/c3",
+     "mark": "supported",
+     "text": "Feeder solution is four parts water to one part white sugar, with no honey, artificial sweetener or red dye.",
+     "src": [
+      "AUD-HUMMER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monarchs",
+   "title": "Plant milkweed",
+   "summary": "Monarch caterpillars eat nothing else.",
+   "goals": [
+    "butterflies",
+    "monarchs"
+   ],
+   "lessons": [
+    "invertebrates/C04"
+   ],
+   "claims": [
+    {
+     "id": "monarchs/c1",
+     "mark": "supported",
+     "text": "Monarch caterpillars eat only milkweed leaves, so females lay eggs on milkweed.",
+     "src": [
+      "MJV"
+     ]
+    },
+    {
+     "id": "monarchs/c2",
+     "mark": "supported",
+     "text": "For the Mid-Atlantic, including DC, Xerces lists common milkweed (Asclepias syriaca), swamp milkweed (A. Incarnata) and butterfly milkweed (A. Tuberosa).",
+     "src": [
+      "XER-MON-MA"
+     ]
+    },
+    {
+     "id": "monarchs/c3",
+     "mark": "supported",
+     "text": "The same three milkweeds are listed for the Northeast.",
+     "src": [
+      "XER-MON-NE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lawn",
+   "title": "Shrink the lawn",
+   "summary": "Mown grass gives wildlife almost nothing. Any bed you cut out of it helps.",
+   "goals": [
+    "bees",
+    "butterflies",
+    "seed-birds",
+    "songbirds"
+   ],
+   "lessons": [
+    "plants/C04"
+   ],
+   "claims": [
+    {
+     "id": "lawn/c1",
+     "mark": "supported",
+     "text": "Nearly 40 million acres in the United States are planted in turfgrass, an area about the size of Wisconsin.",
+     "src": [
+      "HNP-LAWN"
+     ]
+    },
+    {
+     "id": "lawn/c2",
+     "mark": "supported",
+     "text": "Lawns offer almost no food or shelter for birds, pollinators or other wildlife.",
+     "src": [
+      "HNP-LAWN"
+     ]
+    }
+   ]
+  }
+ ],
+ "wildlife": [
+  {
+   "id": "ruby-throated-hummingbird",
+   "common": "Ruby-throated Hummingbird",
+   "sci": "Archilochus colubris",
+   "needs": [
+    {
+     "id": "ruby-throated-hummingbird/n1",
+     "mark": "supported",
+     "text": "Nectar from red or orange tubular flowers, for example trumpet creeper, cardinal flower, honeysuckle, jewelweed, bee balm, red buckeye and red morning glory.",
+     "src": [
+      "CL-RTHU"
+     ]
+    },
+    {
+     "id": "ruby-throated-hummingbird/n2",
+     "mark": "supported",
+     "text": "Small insects and spiders: mosquitoes, gnats, fruit flies, small bees, small caterpillars and aphids, some pulled from spider webs.",
+     "src": [
+      "CL-RTHU"
+     ]
+    },
+    {
+     "id": "ruby-throated-hummingbird/n3",
+     "mark": "supported",
+     "text": "Native flowering plants, vines, shrubs and trees, and few or no pesticides.",
+     "src": [
+      "AUD-HUMMER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carolina-chickadee",
+   "common": "Carolina Chickadee",
+   "sci": "Poecile carolinensis",
+   "needs": [
+    {
+     "id": "carolina-chickadee/n1",
+     "mark": "supported",
+     "text": "Outside winter, 80 to 90 percent of the diet is animal, mostly insects and spiders. In winter about half plant, half animal.",
+     "src": [
+      "CL-CACH"
+     ]
+    },
+    {
+     "id": "carolina-chickadee/n2",
+     "mark": "supported",
+     "text": "A tree cavity 2 to 25 feet up, excavated or reused, or a nest box.",
+     "src": [
+      "CL-CACH"
+     ]
+    },
+    {
+     "id": "carolina-chickadee/n3",
+     "mark": "supported",
+     "text": "Yards where native plants make up at least 70 percent of the plant biomass, which a DC-area study found the population needs to keep its numbers up.",
+     "src": [
+      "UD2018",
+      "SI2018"
+     ]
+    },
+    {
+     "id": "carolina-chickadee/n4",
+     "mark": "supported",
+     "text": "Caterpillars for the young: 6,000 to 9,000 per brood.",
+     "src": [
+      "PBS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "american-goldfinch",
+   "common": "American Goldfinch",
+   "sci": "Spinus tristis",
+   "needs": [
+    {
+     "id": "american-goldfinch/n1",
+     "mark": "supported",
+     "text": "Seeds, mainly from composite plants such as sunflowers, thistles and asters, plus tree seeds such as alder, birch and elm.",
+     "src": [
+      "CL-AMGO"
+     ]
+    },
+    {
+     "id": "american-goldfinch/n2",
+     "mark": "supported",
+     "text": "Seed heads available in midsummer, when pairs begin nesting.",
+     "src": [
+      "CL-AMGO"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monarch",
+   "common": "Monarch",
+   "sci": "Danaus plexippus",
+   "needs": [
+    {
+     "id": "monarch/n1",
+     "mark": "supported",
+     "text": "Milkweed for caterpillars, which eat only milkweed leaves.",
+     "src": [
+      "MJV"
+     ]
+    },
+    {
+     "id": "monarch/n2",
+     "mark": "supported",
+     "text": "In the Mid-Atlantic: common, swamp or butterfly milkweed.",
+     "src": [
+      "XER-MON-MA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bumble-bees",
+   "common": "Bumble bees",
+   "sci": "Bombus spp.",
+   "needs": [
+    {
+     "id": "bumble-bees/n1",
+     "mark": "supported",
+     "text": "Undisturbed soil or leaf litter for overwintering queens. Avoid tilling where queens may be.",
+     "src": [
+      "XER-BUMBLE"
+     ]
+    },
+    {
+     "id": "bumble-bees/n2",
+     "mark": "supported",
+     "text": "Nest sites such as abandoned vole nests at the ground surface.",
+     "src": [
+      "XER-BUMBLE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ground-nesting-bees",
+   "common": "Ground-nesting native bees",
+   "sci": "various (about 70% of North American bee species)",
+   "needs": [
+    {
+     "id": "ground-nesting-bees/n1",
+     "mark": "supported",
+     "text": "Sunny, bare or sparsely vegetated, well-drained soil left untilled.",
+     "src": [
+      "XER-GROUND",
+      "XER-WILDBEES"
+     ]
+    },
+    {
+     "id": "ground-nesting-bees/n2",
+     "mark": "supported",
+     "text": "Flowers blooming from early spring through fall.",
+     "src": [
+      "UMN-BEE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stem-nesting-bees",
+   "common": "Stem-nesting bees (yellow-faced, leaf-cutter)",
+   "sci": "Hylaeus, Megachile and others",
+   "needs": [
+    {
+     "id": "stem-nesting-bees/n1",
+     "mark": "supported",
+     "text": "Hollow or pithy stems from last year's plants left standing until spring.",
+     "src": [
+      "VDWR",
+      "XER-HOME"
+     ]
+    }
+   ]
+  }
+ ],
+ "keystone_genera": [
+  {
+   "genus": "Quercus",
+   "common": "oaks",
+   "form": "woody",
+   "lepidoptera_species": 534,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Prunus",
+   "common": "cherries, plums",
+   "form": "woody",
+   "lepidoptera_species": 456,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Salix",
+   "common": "willows",
+   "form": "woody",
+   "lepidoptera_species": 455,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Betula",
+   "common": "birches",
+   "form": "woody",
+   "lepidoptera_species": 413,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Populus",
+   "common": "poplars",
+   "form": "woody",
+   "lepidoptera_species": 368,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Malus",
+   "common": "crabapples",
+   "form": "woody",
+   "lepidoptera_species": 311,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Vaccinium",
+   "common": "blueberries",
+   "form": "woody",
+   "lepidoptera_species": 288,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Acer",
+   "common": "maples",
+   "form": "woody",
+   "lepidoptera_species": 285,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Ulmus",
+   "common": "elms",
+   "form": "woody",
+   "lepidoptera_species": 213,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Pinus",
+   "common": "pines",
+   "form": "woody",
+   "lepidoptera_species": 203,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Carya",
+   "common": "hickories",
+   "form": "woody",
+   "lepidoptera_species": 200,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Crataegus",
+   "common": "hawthorns",
+   "form": "woody",
+   "lepidoptera_species": 159,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Picea",
+   "common": "spruces",
+   "form": "woody",
+   "lepidoptera_species": 156,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Alnus",
+   "common": "alders",
+   "form": "woody",
+   "lepidoptera_species": 156,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Tilia",
+   "common": "basswood",
+   "form": "woody",
+   "lepidoptera_species": 150,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Fraxinus",
+   "common": "ashes",
+   "form": "woody",
+   "lepidoptera_species": 150,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Rosa",
+   "common": "roses",
+   "form": "woody",
+   "lepidoptera_species": 139,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Corylus",
+   "common": "filberts",
+   "form": "woody",
+   "lepidoptera_species": 131,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Juglans",
+   "common": "walnuts",
+   "form": "woody",
+   "lepidoptera_species": 130,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Fagus",
+   "common": "beech",
+   "form": "woody",
+   "lepidoptera_species": 126,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Castanea",
+   "common": "chestnuts",
+   "form": "woody",
+   "lepidoptera_species": 125,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Solidago",
+   "common": "goldenrods",
+   "form": "herbaceous",
+   "lepidoptera_species": 115,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Symphyotrichum",
+   "common": "asters",
+   "form": "herbaceous",
+   "lepidoptera_species": 112,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Helianthus",
+   "common": "sunflowers",
+   "form": "herbaceous",
+   "lepidoptera_species": 73,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Eupatorium",
+   "common": "Joe-pye weed, boneset",
+   "form": "herbaceous",
+   "lepidoptera_species": 42,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Ipomoea",
+   "common": "morning glories",
+   "form": "herbaceous",
+   "lepidoptera_species": 39,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Carex",
+   "common": "sedges",
+   "form": "herbaceous",
+   "lepidoptera_species": 36,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Lonicera",
+   "common": "honeysuckles",
+   "form": "herbaceous",
+   "lepidoptera_species": 36,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Lupinus",
+   "common": "lupines",
+   "form": "herbaceous",
+   "lepidoptera_species": 33,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Viola",
+   "common": "violets",
+   "form": "herbaceous",
+   "lepidoptera_species": 29,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Geranium",
+   "common": "geraniums",
+   "form": "herbaceous",
+   "lepidoptera_species": 23,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Rudbeckia",
+   "common": "black-eyed Susans",
+   "form": "herbaceous",
+   "lepidoptera_species": 17,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Iris",
+   "common": "irises",
+   "form": "herbaceous",
+   "lepidoptera_species": 17,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Oenothera",
+   "common": "evening primroses",
+   "form": "herbaceous",
+   "lepidoptera_species": 16,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Asclepias",
+   "common": "milkweeds",
+   "form": "herbaceous",
+   "lepidoptera_species": 12,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Verbena",
+   "common": "verbenas",
+   "form": "herbaceous",
+   "lepidoptera_species": 11,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Penstemon",
+   "common": "beardtongues",
+   "form": "herbaceous",
+   "lepidoptera_species": 8,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Phlox",
+   "common": "phlox",
+   "form": "herbaceous",
+   "lepidoptera_species": 8,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Monarda",
+   "common": "bee balms",
+   "form": "herbaceous",
+   "lepidoptera_species": 7,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Veronica",
+   "common": "speedwells",
+   "form": "herbaceous",
+   "lepidoptera_species": 6,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Schizachyrium",
+   "common": "little bluestem",
+   "form": "herbaceous",
+   "lepidoptera_species": 6,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  },
+  {
+   "genus": "Lobelia",
+   "common": "cardinal flower",
+   "form": "herbaceous",
+   "lepidoptera_species": 4,
+   "src": [
+    "TALLAMY-20",
+    "CB2009"
+   ]
+  }
+ ],
+ "sources": {
+  "NTS2020": {
+   "text": "Narango, Tallamy & Shropshire 2020 • Few keystone plant genera support the majority of Lepidoptera species, Nature Communications 11:5751 • Abstract, Results, Methods",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7666120"
+  },
+  "SI2018": {
+   "text": "Smithsonian's National Zoo & Conservation Biology Institute • New Smithsonian Study Links Declines in Suburban Backyard Birds to Presence of Nonnative Plants (Oct 2018), on Narango, Marra & Tallamy, PNAS 2018 • news release body",
+   "url": "https://nationalzoo.si.edu/news/new-smithsonian-study-links-declines-suburban-backyard-birds-presence-nonnative-plants"
+  },
+  "UD2018": {
+   "text": "University of Delaware UDaily • Biodiversity for the birds (22 Oct 2018), on Narango, Tallamy & Marra, PNAS 2018 • article body",
+   "url": "https://www.udel.edu/udaily/2018/october/non-native-plants-birds-insects-washington-chickadee-desiree-narango-doug-tallamy/"
+  },
+  "AUD-YARD": {
+   "text": "Audubon magazine (Jul-Aug 2013, Rene Ebersole) • How to Create a Bird-Friendly Yard • article body",
+   "url": "https://www.audubon.org/magazine/how-create-bird-friendly-yard"
+  },
+  "PBS": {
+   "text": "PBS Nature blog • New research shapes author's advice for wildlife gardeners • article body",
+   "url": "https://www.pbs.org/wnet/nature/blog/new-research-shapes-authors-advice-for-wildlife-gardeners"
+  },
+  "XER-LEAVES": {
+   "text": "Xerces Society • Leave the Leaves (blog) • article body",
+   "url": "https://xerces.org/blog/leave-the-leaves"
+  },
+  "XER-GROUND": {
+   "text": "Xerces Society • Ground Nesting Bees (blog) • article body",
+   "url": "https://xerces.org/blog/ground-nesting-bees"
+  },
+  "XER-WILDBEES": {
+   "text": "Xerces Society • Wild Bees (endangered species program page) • overview text",
+   "url": "https://xerces.org/endangered-species/wild-bees"
+  },
+  "XER-PRUNERS": {
+   "text": "Xerces Society • Put Down Those Pruners: Pollinators Need Your Garden Garbage (blog) • article body",
+   "url": "https://www.xerces.org/blog/put-down-those-pruners-pollinators-need-your-garden-garbage"
+  },
+  "XER-NURSERY": {
+   "text": "Xerces Society • To Protect Pollinators, Talk to Your Nursery (blog) • article body",
+   "url": "https://www.xerces.org/blog/to-protect-pollinators-talk-to-your-nursery"
+  },
+  "XER-HOME": {
+   "text": "Xerces Society (2019) • Making Your Yard a Safe Place for Pollinators / Protecting Pollinators at Home (PDF) • body text",
+   "url": "https://xerces.org/sites/default/files/2019-09/19-034_01_Protecting%20Pollinators%20at%20Home_web.pdf"
+  },
+  "XER-YARDS": {
+   "text": "Xerces Society • Pollinator Conservation in Yards and Gardens • overview text",
+   "url": "https://xerces.org/pollinator-conservation/yards-and-gardens"
+  },
+  "XER-BUMBLE": {
+   "text": "Xerces Society Bug Banter • Secret lives of bumble bees: nesting and overwintering • episode notes",
+   "url": "https://xerces.org/bug-banter/secret-lives-of-bumble-bees-nesting-and-overwintering"
+  },
+  "VDWR": {
+   "text": "Virginia Department of Wildlife Resources (Stephen Living, 13 Oct 2023) • Not Dead Yet! (blog) • article body",
+   "url": "https://dwr.virginia.gov/blog/not-dead-yet/"
+  },
+  "UMN-BEE": {
+   "text": "University of Minnesota Bee Lab • Plant Flowers • page body",
+   "url": "https://beelab.umn.edu/node/531"
+  },
+  "CL-BATH": {
+   "text": "Cornell Lab of Ornithology, All About Birds • Attract Birds With Birdbaths • article body",
+   "url": "https://www.allaboutbirds.org/attract-birds-with-birdbaths/"
+  },
+  "CL-RTHU": {
+   "text": "Cornell Lab of Ornithology, All About Birds • Ruby-throated Hummingbird • Food section",
+   "url": "https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/food"
+  },
+  "CL-AMGO": {
+   "text": "Cornell Lab of Ornithology, All About Birds • American Goldfinch • Food section",
+   "url": "https://www.allaboutbirds.org/guide/American_Goldfinch/food"
+  },
+  "CL-CACH": {
+   "text": "Cornell Lab of Ornithology, All About Birds • Carolina Chickadee • Food and Nesting sections",
+   "url": "https://www.allaboutbirds.org/guide/carolina_chickadee/food"
+  },
+  "AUD-HUMMER": {
+   "text": "National Audubon Society • How to Create a Hummingbird-Friendly Yard • page body",
+   "url": "https://www.audubon.org/hummingbird-friendly-yards"
+  },
+  "XER-MON-MA": {
+   "text": "Xerces Society (funded by Monarch Joint Venture and USDA NRCS) • Monarch Nectar Plants: Mid-Atlantic (NC, VA, WV, MD, DE, NJ, SE PA, DC) • milkweed section",
+   "url": "https://www.xerces.org/sites/default/files/2018-05/16-042_01_XercesSoc_MonarchNectarPlants_Mid-Atlantic_web-3page_0.pdf"
+  },
+  "XER-MON-NE": {
+   "text": "Xerces Society • Monarch Nectar Plants: Northeast (ME, NH, VT, MA, RI, CT, eastern NY), copy hosted by SARE • milkweed section",
+   "url": "https://projects.sare.org/media/pdf/1/6/0/16-044_02_MNPL_Northeast_web-print.pdf"
+  },
+  "MJV": {
+   "text": "Monarch Joint Venture • Gardening for Monarchs: Creating habitat for monarch butterflies and other pollinators (PDF) • body text",
+   "url": "https://mjv.nyc3.cdn.digitaloceanspaces.com/documents/GardeningforMonarchs_2023-05-03-184631_ihyt.pdf"
+  },
+  "HNP-LAWN": {
+   "text": "Homegrown National Park (8 Sep 2025) • Yes, the Era of the American Lawn Is Over. Here's What Comes Next. • article body",
+   "url": "https://homegrownnationalpark.org/news/stories/the-american-lawn-is-over/"
+  },
+  "TALLAMY-20": {
+   "text": "Doug Tallamy, hosted by Maine DACF (Master Gardener materials) • 20 most valuable woody and perennial native plant genera in terms of supporting biodiversity in the mid-Atlantic region • both tables",
+   "url": "https://www.maine.gov/DACF/php/pesticides/documents2/master%20gardeners/20_Most_Valuable_Plant_Genera_for_Supporting_Biodiversity.pdf"
+  },
+  "CB2009": {
+   "text": "PubMed • Ranking lepidopteran use of native versus introduced plants, Conservation Biology 23(4):941-947, 2009, doi:10.1111/j.1523-1739.2009.01202.x • abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19627321/"
+  }
+ },
+ "unverified": [
+  "Narango, Tallamy & Marra 2018 PNAS: read only through Smithsonian, UD and Audubon summaries; the PNAS page itself, volume and page numbers were not fetched. The Smithsonian release words the 70% threshold as share of plants; UD says native plant biomass.",
+  "No fetched page states that milkweeds are the 'only' larval host in those words; MJV says monarch caterpillars only eat milkweed leaves, Xerces says caterpillars are completely dependent on milkweed.",
+  "No Monarch Joint Venture page listing Northeast/Mid-Atlantic milkweed species was fetched; species come from the Xerces Monarch Nectar Plants guides.",
+  "The mid-Atlantic counts (Quercus 534 etc.) were read from a Tallamy handout hosted by Maine DACF, not from the Tallamy & Shropshire 2009 paper; the paper's abstract (PubMed) confirms the mid-Atlantic ranking but its table was not read.",
+  "Homegrown National Park's 'replace half of lawns / 20 million acres' goal was not found on the fetched page.",
+  "Washington DC hardiness zone was not read from the USDA zip-code lookup directly (a programmatic lookup was not run); 7b/8a comes from WJLA and a USDA-derived third-party site.",
+  "No EPA page in prose naming the Level III ecoregions of DC's suburbs; suburb assignments are my point-in-polygon lookups on EPA shapefiles. The EPA Level IV codes for DC (64c, 65n) come from a third-party map citing EPA.",
+  "The Dinerstein et al. 2017 BioScience article page itself was not fetched; citation details come from Google Earth Engine and RESOLVE pages.",
+  "RESOLVE ECO_IDs for DC were derived by my point-in-polygon lookup; no fetched page states which RESOLVE ecoregions cover DC.",
+  "Pollinator Partnership was not used; no fetched Pollinator Partnership page was read for bloom sequence.",
+  "Shallow water for insects/pollinators (as opposed to birds) was not found in a fetched source.",
+  "No source found stating that other countries' hardiness maps use the identical USDA 10 F / 5 F banding; WUR follows Daly et al. 2012 method but zone widths were not stated on the page.",
+  "Seed heads: no Xerces page fetched mentions seed heads for birds; the claim comes from Virginia DWR and Cornell.",
+  "Whether NWF's Ecoregion 8 list is keyed to EPA Level I is stated on the NWF landing page, not in the PDF itself.",
+  "Bidens caterpillar count in the NWF Ecoregion 8 PDF is ambiguous in the extracted text."
+ ]
+}

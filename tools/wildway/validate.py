@@ -32,6 +32,7 @@ def read_js(path):
 BANNED = ["seamless", "curated", "immersive", "dive in", "your journey", "empower", "elevate", "delve",
           "tapestry", "embark", "vibrant", "leverage", "game-changer", "unlock your"]
 DASH = re.compile(r"[–—]| - | -- ")
+BRITISH = re.compile(r"\b(colour\w*|(kilo|centi|milli)?metres?|centres?|programmes?|labell(ed|ing)|organis(er|ers|ed|ing|ation)|grey(ish)?|signalling|crystallised|favourite\w*|neighbour\w*|behaviour\w*)\b", re.I)
 LEADIN = re.compile(r"^(Tip|Note|Pro tip|Remember|Important):", re.I)
 MARKS = {"supported", "disputed", "popular"}
 ID = re.compile(r"^[a-z]+(/[A-Z]\d{2}(/\d+)?)?$")
@@ -52,6 +53,9 @@ def text_ok(where, t, claim=""):
     for w in BANNED:
         if re.search(r"\b" + re.escape(w) + r"\b", low) and (w, claim) not in ALLOW:
             bad(where, "banned word '%s'" % w)
+    m = BRITISH.search(t)
+    if m:
+        bad(where, "British spelling '%s'" % m.group(0))
     if LEADIN.match(t):
         bad(where, "label lead-in")
     if re.search(r"https?://", t):
@@ -176,10 +180,61 @@ def main():
             if not b["walk"].get(k, {}).get("parts"):
                 bad(wb, "walk has no %s parts" % k)
         walk_text(wb + ".walk", b["walk"])
+    app_checks()
     for p in problems[:200]:
         print(p)
     print("courses %d, lessons %d, problems %d" % (len(cat["courses"]), sum(c["counts"]["lessons"] for c in cat["courses"]), len(problems)))
     sys.exit(1 if problems else 0)
+
+
+CONTACT = re.compile(r"https?://|www\.|@[a-z0-9-]+\.|\(?\b\d{3}\)?[ .-]\d{3}[ .-]\d{4}\b", re.I)
+
+
+def strip_sources(o):
+    if isinstance(o, dict):
+        return {k: strip_sources(v) for k, v in o.items() if k not in ("sources", "src", "unverified")}
+    if isinstance(o, list):
+        return [strip_sources(v) for v in o]
+    return o
+
+
+def app_checks():
+    """The app layer: app-data.js, the garden bundles and the plain JSON for the iOS app."""
+    import glob, hashlib
+    app = read_js(os.path.join(SITE, "app-data.js"))
+    for it in app.get("local", []):
+        w = "local/" + it.get("id", "?")
+        if it.get("example") is not True:
+            bad(w, "local item not marked as an example")
+        for k in ("url", "website", "phone", "email", "address"):
+            if k in it or k in it.get("listing", {}) or k in it.get("author", {}):
+                bad(w, "contact field '%s' on an example" % k)
+        blob = json.dumps(it, ensure_ascii=False)
+        if CONTACT.search(blob):
+            bad(w, "contact detail in an example: " + CONTACT.search(blob).group(0))
+        walk_text(w, strip_sources(it))
+    walk_text("garden.flow", strip_sources(app.get("garden", {}).get("flow", {})))
+    walk_text("garden.principles", strip_sources(app.get("garden", {}).get("principles", [])))
+    for f in sorted(glob.glob(os.path.join(SITE, "garden", "*.js"))):
+        G = read_js(f)
+        rid = G.get("region")
+        if rid + ".js" != os.path.basename(f):
+            bad(f, "garden bundle region does not match its file name")
+        if True:
+            for p in G.get("plants", []):
+                walk_text("garden/%s/%s" % (rid, p.get("id")), strip_sources({k: v for k, v in p.items() if k in ("common", "notes")}))
+            walk_text("garden/%s.practices" % rid, strip_sources(G.get("practices", [])))
+    man_path = os.path.join(SITE, "data", "manifest.json")
+    if not os.path.exists(man_path):
+        bad("data", "manifest.json missing")
+        return
+    man = json.load(open(man_path, encoding="utf-8"))
+    for f in man.get("files", []):
+        fp = os.path.join(SITE, "data", f["path"])
+        if not os.path.exists(fp):
+            bad("data/" + f["path"], "listed in manifest but missing")
+        elif hashlib.sha256(open(fp, "rb").read()).hexdigest() != f["sha256"]:
+            bad("data/" + f["path"], "hash does not match manifest")
 
 
 if __name__ == "__main__":

@@ -29,16 +29,16 @@
       mission: { title: 'Read a tide pool', time: 20, where: 'A rocky shore at low tide, from above the tide line', steps: ['Check the tide times first. Never turn your back on the waves.', 'Stay on dry rock above the water and look down into one pool.', 'Count the different shapes you can see without touching.'], alt: 'Use the marine plate above: count the shapes from home.', prompt: 'Which shape moved, and which stayed put?' } },
     { id: 'geology', name: 'Geology', plate: 66,
       intro: 'Many rocks form in layers. In undisturbed layers, the ones lower down are generally older than the ones above.',
-      mission: { title: 'Read the exposed layers', time: 10, where: 'A road cut seen from the sidewalk, or a stone wall', steps: ['Stand somewhere safe, back from traffic or edges.', 'Count the bands you can see.', 'Note which is thickest and which is a different colour.'], alt: 'Building stone and countertops often show layers too.', prompt: 'Which layer would you guess is oldest?' } },
+      mission: { title: 'Read the exposed layers', time: 10, where: 'A road cut seen from the sidewalk, or a stone wall', steps: ['Stand somewhere safe, back from traffic or edges.', 'Count the bands you can see.', 'Note which is thickest and which is a different color.'], alt: 'Building stone and countertops often show layers too.', prompt: 'Which layer would you guess is oldest?' } },
     { id: 'ecology', name: 'Ecology', plate: 65,
       intro: 'A microhabitat is a small patch with its own conditions. The shady side of a wall can be cooler and damper than the sunny side a step away.',
       mission: { title: 'Compare two microhabitats', time: 10, where: 'Any wall, tree or fence with a sunny and a shady side', steps: ['Stand on the sunny side, then the shady side.', 'Compare warmth, dampness and what is growing.', 'Write one difference you could test again next week.'], alt: 'Two windowsills, one sunny and one shady, work too.', prompt: 'What grew on one side and not the other?' } }
   ];
-  var BIRD_MISSION = { title: 'Listen in layers', time: 10, where: 'A woodland edge, courtyard or park', steps: ['Stand or sit a few metres from trees or shrubs.', 'Listen for one phrase that repeats, then for a different call.', 'Count the phrases. Leave any sound you can\'t place unnamed.'], alt: 'Open a window for ten minutes and do the same.', prompt: 'How did the sound change when you listened a second time?' };
+  var BIRD_MISSION = { title: 'Listen in layers', time: 10, where: 'A woodland edge, courtyard or park', steps: ['Stand or sit a few meters from trees or shrubs.', 'Listen for one phrase that repeats, then for a different call.', 'Count the phrases. Leave any sound you can\'t place unnamed.'], alt: 'Open a window for ten minutes and do the same.', prompt: 'How did the sound change when you listened a second time?' };
   var SPECIES = [
     { id: 'blja', name: 'Blue Jay', sci: 'Cyanocitta cristata', pic: { n: 83 }, marks: ['Crest', 'Black necklace', 'Barred blue wings', 'White wing patches'], look: 'Northern Cardinal. It also has a crest, but it is red, with a thick orange-red bill and no necklace.' },
     { id: 'noca', name: 'Northern Cardinal', sci: 'Cardinalis cardinalis', pic: { n: 85, crop: 'card' }, marks: ['Crest', 'Thick orange-red bill', 'Black face (male)'], look: 'Summer Tanager. Males are also red, but they have no crest and no black face.' },
-    { id: 'bcch', name: 'Black-capped Chickadee', sci: 'Poecile atricapillus', pic: { n: 85, crop: 'chick' }, marks: ['Black cap and bib', 'White cheeks', 'Grey back'], look: 'Carolina Chickadee. The two are very similar, but a Black-capped shows brighter white edges on its wing feathers.' },
+    { id: 'bcch', name: 'Black-capped Chickadee', sci: 'Poecile atricapillus', pic: { n: 85, crop: 'chick' }, marks: ['Black cap and bib', 'White cheeks', 'Gray back'], look: 'Carolina Chickadee. The two are very similar, but a Black-capped shows brighter white edges on its wing feathers.' },
     { id: 'lbdo', name: 'Long-billed Dowitcher', sci: 'Limnodromus scolopaceus', pic: { n: 86 }, marks: ['Long straight bill', 'Rusty underparts in breeding plumage', 'White wedge up the back in flight'], look: 'Short-billed Dowitcher. The two look nearly identical, and the call is the surest way to tell them apart.' }
   ];
   var RG = window.WILDWAY_REGIONS || { regions: [], totals: {} };
@@ -71,13 +71,19 @@
   var S;
   function fresh() {
     return { onboard: 0, tab: 'learn', route: [], view: 'map', subject: '', interests: [], level: 0, minutes: 10, home: false, region: '', mapSel: '',
-      done: {}, pts: 0, unlocked: false, li: 0, lq: 0, lans: {}, walk: {}, walkDone: false, mission: 'none', journal: [], seen: {}, studied: {}, review: 0, flipped: false, cs: 0, pendingUnit: null, cshow: {}, cwalk: {}, walkMode: 'field', hab: '' };
+      done: {}, pts: 0, unlocked: false, li: 0, lq: 0, lans: {}, walk: {}, walkDone: false, mission: 'none', journal: [], seen: {}, flipped: false, cs: 0, pendingUnit: null, cshow: {}, cwalk: {}, walkMode: 'field', hab: '',
+      sched: {}, decks: [], log: [], rv: 'due', rdeck: '', gf: 'all', psub: '', peco: '', pedit: false, gq: {}, gs: 0, gplan: null };
   }
   function load() { try { var s = JSON.parse(localStorage.getItem(KEY)); if (s && typeof s === 'object') return Object.assign(fresh(), s); } catch (e) {} return fresh(); }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
   S = load();
   S.interests = S.interests.filter(function (id) { return SUBJECTS.some(function (x) { return x.id === id; }); });
   if (!SUBJECTS.some(function (x) { return x.id === S.subject; })) S.subject = S.interests[0] || '';
+  /* Older saves: Field Guide and Explore were tabs, and Seen was keyed by a short bird code. */
+  if (S.tab === 'guide') { S.tab = 'review'; S.rv = 'guide'; }
+  if (S.tab === 'explore') S.tab = 'near';
+  ['blja', 'noca', 'bcch', 'lbdo'].forEach(function (k) { var t = { blja: 'taxon:cyanocitta-cristata', noca: 'taxon:cardinalis-cardinalis', bcch: 'taxon:poecile-atricapillus', lbdo: 'taxon:limnodromus-scolopaceus' }[k]; if (S.seen[k]) { S.seen[t] = 1; delete S.seen[k]; } });
+  if (['learn', 'review', 'near', 'garden', 'you'].indexOf(S.tab) < 0) S.tab = 'learn';
 
   /* ---------- helpers ---------- */
   function esc(t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -92,7 +98,6 @@
   function back() { S.route.pop(); }
   function backBtn(label) { return '<button class="back" data-act="back">‹ ' + (label || 'Back') + '</button>'; }
   function mins(t) { return t + ' min'; }
-  function state(id) { return S.seen[id] ? 'Seen in the wild' : (id === 'blja' && S.learnedJay) ? 'Learned' : S.studied[id] ? 'Studied' : 'Not studied'; }
   function units(sid) { return C[sid] || []; }
   function lessonsOf(u) { var a = []; u.stops.forEach(function (s) { s.lessons.forEach(function (l) { a.push(l); }); }); return a; }
   function playable(u) { return lessonsOf(u).filter(function (l) { return C.play[l.id]; }); }
@@ -110,15 +115,6 @@
     if (!started) return cunitMeta(c.id, startCode(c));
     return c.units.filter(function (u) { return !(cdone(u) === u.lessons.length && S.done[u.id + '/boss']); })[0] || c.units[0];
   }
-  function dueCards() {
-    var a = []; Object.keys(C.play).forEach(function (id) { if (S.done[id]) C.play[id].qs.forEach(function (q) { a.push({ q: q.p, a: q.o[q.a], l: C.play[id].t }); }); });
-    CAT.courses.forEach(function (c) {
-      if (c.format !== 'lessons' || !c.units.some(function (u) { return cdone(u); })) return;
-      var b = bundle(c.id); if (!b) return;
-      b.units.forEach(function (u) { u.lessons.forEach(function (l) { if (S.done[l.id]) a.push({ q: l.check, a: l.answer, l: l.title }); }); });
-    });
-    return a;
-  }
 
   function mapHtml(sel) {
     var r = reg(sel), t = '';
@@ -128,7 +124,7 @@
         cy = Math.min(RG.h - RG.h / (2 * k), Math.max(RG.h / (2 * k), (b[1] + b[3]) / 2));
       t = ' style="transform:scale(' + k.toFixed(2) + ') translate(' + ((RG.w / 2 - cx) / RG.w * 100).toFixed(1) + '%,' + ((RG.h / 2 - cy) / RG.h * 100).toFixed(1) + '%)"';
     }
-    var h = '<div class="map"><div class="in"' + t + '><img src="img/map-na-800.webp" alt="Painted map of North America. Regions with courses are in colour; the rest is grey."><svg viewBox="0 0 ' + RG.w + ' ' + RG.h + '" data-act="map-miss">';
+    var h = '<div class="map"><div class="in"' + t + '><img src="img/map-na-800.webp" alt="Painted map of North America. Regions with courses are in color; the rest is gray."><svg viewBox="0 0 ' + RG.w + ' ' + RG.h + '" data-act="map-miss">';
     RG.regions.forEach(function (x) { h += '<path class="rg' + (x.id === sel ? ' on' : '') + '" d="' + x.d + '" data-act="map-pick" data-id="' + x.id + '" role="button" tabindex="0" aria-label="' + esc(x.name) + '" aria-pressed="' + (x.id === sel) + '"><title>' + esc(x.name) + '</title></path>'; });
     return h + '</svg></div>' + (r ? '<button class="map-out" data-act="map-clear">Whole map</button>' : '') + '</div>';
   }
@@ -140,7 +136,7 @@
     });
     var any = CAT.courses.filter(function (c) { return c.format === 'lessons' && (c.tags.regions.indexOf(r.id) > -1 || c.tags.regions.indexOf('anywhere') > -1); });
     if (any.length) h += '<p class="p-sm" style="margin:10px 0 4px">These ' + any.length + ' courses work here and anywhere else:</p><div class="chips">' + any.map(function (c) { return '<button class="chip" data-act="subject" data-id="' + c.id + '">' + esc(subj(c.id) ? subj(c.id).name : c.title) + '</button>'; }).join('') + '</div>';
-    h += S.region === r.id ? '<p class="p-sm"><b>This is your region.</b> Right Now uses it for what is around this month.</p>' : '<button class="btn ghost" data-act="my-region" data-id="' + r.id + '">Make this my region</button>';
+    h += S.region === r.id ? '<p class="p-sm"><b>This is your region.</b> Near me and Garden use it.</p>' : '<button class="btn ghost" data-act="my-region" data-id="' + r.id + '">Make this my region</button>';
     return h + '</div></div>';
   }
 
@@ -167,8 +163,8 @@
       h += '<label class="switch">I\'ll mostly do missions from home or seated<input type="checkbox" data-act="home"' + (S.home ? ' checked' : '') + '></label><button class="btn" data-act="ob-next">Continue</button>';
     } else if (n === 4) {
       var rr = reg(S.region);
-      h += '<div class="p-h">Where are you, roughly?</div><p class="p-sm">Tap your region on the map. You choose it yourself, and Wildway never reads your location.</p>' + mapHtml(S.region);
-      h += '<p class="p-sm">' + (rr ? '<b>' + esc(rr.name) + '.</b> Right Now will use it for what is around each month.' : 'Coloured regions have a regional bird course. Every other course works anywhere, so you can skip this.') + '</p>';
+      h += '<div class="p-h">Where are you, roughly?</div><p class="p-sm">Tap your region on the map. You choose it yourself, and Wildway never reads your location. Near me and Garden use it.</p>' + mapHtml(S.region);
+      h += '<p class="p-sm">' + (rr ? '<b>' + esc(rr.name) + '.</b> Near me and Garden will use it.' : 'Colored regions have a regional bird course. Every course works anywhere, so you can skip this.') + '</p>';
       h += '<button class="btn" data-act="ob-next">' + (rr ? 'Continue' : 'Skip for now') + '</button>';
     } else {
       var first = picks()[0] || 'birds', rest = picks().slice(1), fc = course(first);
@@ -199,7 +195,7 @@
       var sel = S.mapSel || S.region;
       h += '<div class="p-h" style="margin-top:0">Where to learn</div>' + mapHtml(sel);
       if (reg(sel)) h += regionCard(reg(sel));
-      else h += '<p>Tap a region to see what you can learn there. The coloured regions have courses. The grey ones don\'t have any yet.</p><p class="p-sm">Every course also works from anywhere, and each field mission has a version you can do at home.</p>';
+      else h += '<p>Tap a region to see what you can learn there. The colored regions have courses. The gray ones don\'t have any yet.</p><p class="p-sm">Every course also works from anywhere, and each field mission has a version you can do at home.</p>';
       return h + '</div>';
     }
     if (S.view === 'now') {
@@ -219,8 +215,8 @@
         }
       });
       if (picked('birds')) h += '<div class="p-h2">Out there now' + (reg(S.region) ? ' in the ' + esc(reg(S.region).name) : '') + '</div><button class="card row" data-act="lesson" data-id="L-1B-2"><img src="' + thumb(83) + '" alt=""><div><b>Red and blue</b><span>Garden hedge and lawn · Blue Jays are around all year in much of eastern North America.</span></div></button>';
-      var due = dueCards().length;
-      h += '<div class="p-h2">Today\'s review</div><button class="card row" data-act="tab" data-t="review"><img src="' + thumb(74) + '" alt=""><div><b>' + (due ? due + ' cards due' : 'Nothing due yet') + '</b><span>' + (due ? 'About two minutes' : 'Finish a lesson and its questions show up here') + '</span></div></button>';
+      var due = dueIds('').length;
+      h += '<div class="p-h2">Today\'s review</div><button class="card row" data-act="tab" data-t="review"><img src="' + thumb(74) + '" alt=""><div><b>' + (due ? due + ' cards due' : 'Nothing due yet') + '</b><span>' + (due ? 'From ' + decks().length + (decks().length === 1 ? ' deck' : ' decks') : 'Finish a lesson and its question shows up here') + '</span></div></button>';
       if (S.mission === 'deferred') h += '<div class="p-h2">Finish what you started</div><button class="card row" data-act="open-mission" data-id="birds"><img src="' + thumb(59) + '" alt=""><div><b>' + BIRD_MISSION.title + '</b><span>Field mission · ' + mins(BIRD_MISSION.time) + '</span></div></button>';
       return h + '</div>';
     }
@@ -264,6 +260,7 @@
         h += '<button class="card row lesson" data-act="' + (can ? 'lesson' : 'toast') + '" data-id="' + l.id + '" data-msg="This lesson is in the app. The web demo plays five bird lessons. Look for the play button."><span class="mark' + (dn ? ' gold' : can ? '' : ' dim') + '">' + (dn ? '✓' : can ? '▶' : '·') + '</span><div><b>' + esc(l.t) + '</b><span>' + l.cards + ' cards · ' + (dn ? 'Done · +10' : can ? 'Play' : 'In the app') + '</span></div></button>';
       });
     });
+    if (setBy('set:unit:birds/U' + (u.n < 10 ? '0' : '') + u.n)) h += '<button class="btn small ghost" data-act="pick" data-id="set:unit:birds/U' + (u.n < 10 ? '0' : '') + u.n + '">Add this unit\'s quiz cards to a deck</button>';
     var n = u.n, len = units(r.s).length;
     h += '<div class="two" style="margin-top:14px">' + (n > 1 ? '<button class="btn ghost" data-act="unit-nav" data-s="' + r.s + '" data-n="' + (n - 1) + '">‹ Unit ' + (n - 1) + '</button>' : '<span></span>') + (n < len ? '<button class="btn ghost" data-act="unit-nav" data-s="' + r.s + '" data-n="' + (n + 1) + '">Unit ' + (n + 1) + ' ›</button>' : '<span></span>') + '</div>';
     return h + '</div>';
@@ -295,7 +292,7 @@
       return h + '</div>';
     }
     var rk = rank();
-    return h + '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Lesson complete</div><p>+10 field points.' + (L.birds.length ? ' ' + L.birds.map(esc).join(' and ') + (L.birds.length > 1 ? ' are' : ' is') + ' now in the Field Guide.' : '') + '</p>' + (rk ? '<p><b>Rank: ' + rk + '</b><br><span class="p-sm">In the app a rank takes the whole unit. This demo counts the lessons you can play here.</span></p>' : '') + '</div><button class="btn" data-act="open-mission" data-id="birds">Do the field mission</button><button class="btn ghost" data-act="l-exit">Back to Unit ' + L.unit + '</button></div>';
+    return h + '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Lesson complete</div><p>+10 field points.' + (L.birds.length ? ' ' + L.birds.map(esc).join(' and ') + (L.birds.length > 1 ? ' are' : ' is') + ' now in the Field Guide.' : '') + '</p>' + (rk ? '<p><b>Rank: ' + rk + '</b><br><span class="p-sm">In the app a rank takes the whole unit. This demo counts the lessons you can play here.</span></p>' : '') + '</div>' + nearBox('birds/U' + (L.unit < 10 ? '0' : '') + L.unit, 'birds') + '<button class="btn" data-act="open-mission" data-id="birds">Do the field mission</button><button class="btn ghost" data-act="l-exit">Back to Unit ' + L.unit + '</button></div>';
   };
   V.walk = function () {
     var n = 0, h = '<div class="pad">' + backBtn('Birds course') + '<p class="kind">Level 3 · Walk</p><div class="p-h">' + WALK.title + '</div><p class="p-sm" style="margin-top:0">' + WALK.time + ' · ' + WALK.where + ' · self-guided, offline</p><p>There are eight things to find, one from each part of the course, and you can do them in any order. Each has a version for home or a seat.</p>';
@@ -338,75 +335,15 @@
     return '<div class="pad"><div class="p-h">Mission done</div><p>' + m.prompt + '</p><textarea id="jr" rows="3" maxlength="200" aria-label="One line for your journal" placeholder="One line is enough"></textarea><button class="btn" data-act="journal-save" data-id="' + id + '">Save to journal</button><button class="btn ghost" data-act="journal-skip">Skip</button></div>';
   };
 
-  V.review = function () {
-    var h = '<div class="pad"><div class="p-h">Review</div>', cards = dueCards();
-    if (!cards.length) return h + '<div class="card"><p style="margin-top:0"><b>Nothing due yet.</b></p><p class="p-sm">Finish a lesson in Learn and its questions come back here on a spaced schedule.</p><button class="btn" data-act="tab" data-t="learn">Go to Learn</button></div></div>';
-    if (S.review >= cards.length) return h + '<div class="card flip"><div class="p-h" style="font-size:22px">Done for today</div><p class="p-sm">These come back in a few days, then less and less often. A bird counts as learned in the Field Guide once it has come back right.</p><button class="btn small ghost" data-act="review-reset">Go again</button></div></div>';
-    var c = cards[S.review];
-    h += '<p class="p-sm">' + (S.review + 1) + ' of ' + cards.length + ' · from ' + esc(c.l) + '</p><div class="card flip"><p><b>' + esc(c.q) + '</b></p>' + (S.flipped ? '<p class="ans">' + esc(c.a) + '</p>' : '<button class="btn small" data-act="flip">Show answer</button>') + '</div>';
-    if (S.flipped) h += '<div class="rate">' + ['Again', 'Hard', 'Good', 'Easy'].map(function (r, i) { return '<button data-act="rate" data-i="' + i + '">' + r + '</button>'; }).join('') + '</div>';
-    return h + '</div>';
-  };
-  V.guide = function () {
-    var h = '<div class="pad"><div class="p-h">Field Guide</div><div class="seg" style="grid-template-columns:1fr 1fr"><button aria-pressed="true">All</button><button aria-pressed="false" data-act="toast" data-msg="This demo shows four birds. The app holds every illustrated species.">Birds</button></div>';
-    SPECIES.forEach(function (s) {
-      var st = state(s.id);
-      h += '<button class="card row" data-act="species" data-id="' + s.id + '"><span style="width:64px;flex:none">' + pic(s.pic, '') + '</span><div><b>' + s.name + '</b><span' + (st === 'Seen in the wild' ? ' style="color:var(--gold-text);font-weight:700"' : '') + '>' + st + '</span></div></button>';
-    });
-    return h + '</div>';
-  };
-  V.species = function (id) {
-    var s = sp(id), seen = !!S.seen[id];
-    S.studied[id] = 1;
-    return '<div class="pad">' + backBtn('Field Guide') + pic(s.pic, 'Painted ' + s.name) + '<div class="p-h" style="margin-top:12px">' + s.name + '</div><p style="margin-top:0"><i>' + s.sci + '</i> · ' + state(id) + '</p><div class="p-h2">Field marks</div><div class="chips">' + s.marks.map(function (m) { return '<span class="chip">' + m + '</span>'; }).join('') + '</div><div class="p-h2">Look-alike</div><p>' + s.look + '</p><p class="src">Source: Cornell Lab of Ornithology, All About Birds. AI illustration.</p><button class="btn' + (seen ? ' ghost' : '') + '" data-act="seen" data-id="' + id + '">' + (seen ? '★ Seen in the wild' : 'I\'ve seen one in the wild') + '</button></div>';
-  };
-
   var GUIDES = {
-    walks: ['Walks and field trips', 'Nature centres, park systems, bird clubs and native plant societies run walks. A listing usually gives the distance, terrain, pace and any fee. If it doesn\'t say whether the walk suits beginners or has restrooms on the route, ask the organiser.'],
-    classes: ['Classes', 'Many US states run Master Naturalist programmes through university extension: a set of classes plus volunteer hours. Nature centres, botanic gardens and community colleges run shorter courses.'],
+    walks: ['Walks and field trips', 'Nature centers, park systems, bird clubs and native plant societies run walks. A listing usually gives the distance, terrain, pace and any fee. If it doesn\'t say whether the walk suits beginners or has restrooms on the route, ask the organizer.'],
+    classes: ['Classes', 'Many US states run Master Naturalist programs through university extension: a set of classes plus volunteer hours. Nature centers, botanic gardens and community colleges run shorter courses.'],
     stays: ['Stays and reserves', 'Field stations, reserves and research projects sometimes host volunteers. Ask what the work is, what is provided, who pays for travel, and what a typical day looks like.'],
-    gear: ['Gear basics', 'Binoculars are labelled like 8×42: 8 times magnification, 42 mm front lenses. An 8× pair is steadier in the hand and shows a wider view than 10×. Divide the second number by the first for the exit pupil (42 ÷ 8 ≈ 5 mm): bigger looks brighter in dim light. If you want butterflies and dragonflies, check the close-focus distance. A first pair doesn\'t need to be expensive.']
-  };
-  var LANDSCAPERS = [
-    ['Native plant garden design', 'Plans and plants beds of local species for birds and pollinators', '10% off a first design visit', 90],
-    ['Lawn to meadow', 'Converts part of a lawn to native grasses and wildflowers', 'Free site assessment', 92],
-    ['Tree planting and care', 'Plants native trees and checks on them for the first two years', '15% off a first tree', 87]];
-  V.explore = function () {
-    var h = '<div class="pad"><div class="p-h">Explore</div><div class="p-h2" style="margin-top:0">Guides</div>';
-    [['walks', 19], ['classes', 42], ['stays', 12], ['gear', 18]].forEach(function (g) {
-      h += '<button class="card row" data-act="guide" data-id="' + g[0] + '"><img src="' + thumb(g[1]) + '" alt=""><div><b>' + GUIDES[g[0]][0] + '</b><span>Written guide</span></div></button>';
-    });
-    h += '<div class="p-h2">Missions</div>';
-    var ms = [['birds', BIRD_MISSION, 59]].concat(SUBJECTS.filter(function (s) { return s.mission; }).map(function (s) { return [s.id, s.mission, s.plate]; }));
-    ms.forEach(function (m) {
-      h += '<button class="card row" data-act="open-mission" data-id="' + m[0] + '"><img src="' + thumb(m[2]) + '" alt=""><div><b>' + m[1].title + '</b><span>' + mins(m[1].time) + (m[0] === 'birds' && S.mission === 'deferred' ? ' · saved for later' : '') + '</span></div></button>';
-    });
-    var habs = []; CAT.courses.forEach(function (c) { c.tags.habitat.forEach(function (x) { if (habs.indexOf(x) < 0) habs.push(x); }); });
-    habs.sort(function (a, b) { return CAT.vocab.habitat.indexOf(a) - CAT.vocab.habitat.indexOf(b); });
-    if (habs.length) {
-      var hs = habs.indexOf(S.hab) > -1 ? S.hab : habs[0];
-      h += '<div class="p-h2">Courses by place</div><div class="chips" role="group" aria-label="Pick a kind of place">' + habs.map(function (x) { return '<button class="chip" data-act="hab" data-h="' + x + '" aria-pressed="' + (x === hs) + '">' + (HAB[x] || x) + '</button>'; }).join('') + '</div>';
-      CAT.courses.filter(function (c) { return c.tags.habitat.indexOf(hs) > -1; }).forEach(function (c) {
-        h += '<button class="card row" data-act="subject" data-id="' + c.id + '"><img src="' + thumb(c.plate) + '" alt=""><div><b>' + esc(c.title) + '</b><span>' + (c.access.tier === 'paid' ? 'Paid · ' : '') + esc(c.subtitle || '') + '</span></div></button>';
-      });
-    }
-    h += '<div class="p-h2">Courses by naturalists <span class="tag beta">Coming later</span></div>';
-    [['Woodland fungi, from the path', 'Field mycologist', 40], ['Warblers by ear', 'Migration educator', 74]].forEach(function (c) {
-      h += '<div class="card row" style="cursor:default"><img src="' + thumb(c[2]) + '" alt=""><div><b>' + c[0] + '</b><span>Example · ' + c[1] + '</span></div></div>';
-    });
-    h += '<div class="p-h2">Local garden help <span class="tag beta">Examples</span></div><p class="p-sm" style="margin-top:0">These businesses are made up. They show how local landscapers could list a discount here. None is real, and Wildway has no business partners.</p>';
-    LANDSCAPERS.forEach(function (c) {
-      h += '<div class="card row" style="cursor:default"><img src="' + thumb(c[3]) + '" alt=""><div style="flex:1"><b>' + c[0] + '</b><span>Example · ' + c[1] + '<br>' + c[2] + '</span></div></div>';
-    });
-    h += '<div class="p-h2">Community <span class="tag beta">Coming later</span></div>';
-    [['Saturday field circle', 'All ages, step-free route', 79], ['Binocular lending shelf', 'Borrow a pair for a month', 18]].forEach(function (c) {
-      h += '<div class="card row" style="cursor:default"><img src="' + thumb(c[2]) + '" alt=""><div style="flex:1"><b>' + c[0] + '</b><span>Example · ' + c[1] + '</span></div><button class="btn small ghost" data-act="toast" data-msg="This is a preview, so nothing is sent.">Join</button></div>';
-    });
-    return h + '</div>';
+    gear: ['Gear basics', 'Binoculars are labeled like 8×42: 8 times magnification, 42 mm front lenses. An 8× pair is steadier in the hand and shows a wider view than 10×. Divide the second number by the first for the exit pupil (42 ÷ 8 ≈ 5 mm): bigger looks brighter in dim light. If you want butterflies and dragonflies, check the close-focus distance. A first pair doesn\'t need to be expensive.']
   };
   V.guidepage = function (id) {
     var g = GUIDES[id];
-    return '<div class="pad">' + backBtn('Explore') + '<div class="p-h">' + g[0] + '</div><p>' + g[1] + '</p><p class="p-sm">This guide names no shops and has no paid links.</p></div>';
+    return '<div class="pad">' + backBtn('Near me') + '<div class="p-h">' + g[0] + '</div><p>' + g[1] + '</p><p class="p-sm">This guide names no shops and has no paid links.</p></div>';
   };
 
   V.you = function () {
@@ -491,7 +428,7 @@
     var wd = S.cwalk[c.id];
     h += '<div class="lvl"><b>Level 3 · Walk</b><span>The course ends outside</span></div>';
     h += '<button class="tstop unit' + (wd ? ' done' : '') + '" data-act="cwalk" data-c="' + c.id + '"><span class="mark">' + (wd ? '✓' : '★') + '</span><div><b>' + esc(c.walk.title) + '</b><span class="p-sm">Self-guided · 45 to 90 minutes · or seated: ' + esc(c.walk.seated) + '</span></div><span class="chev">›</span></button>';
-    h += '</div><p class="p-sm">Every fact in this course shows its source. A few are marked as disputed or as a popular account, so you can see where the record is less settled. The course was drafted with AI and checked by automated review, not by a named expert.</p><button class="btn ghost" data-act="csources" data-c="' + c.id + '">All sources for this course</button>';
+    h += '</div><p class="p-sm">Every fact in this course shows its source. A few are marked as disputed or as a popular account, so you can see where the record is less settled. The course was drafted with AI and checked by automated review, not by a named expert.</p><button class="btn ghost" data-act="pick" data-id="set:course:' + c.id + '">Add the whole course to a deck</button><button class="btn ghost" data-act="csources" data-c="' + c.id + '">All sources for this course</button>';
     return h;
   }
 
@@ -522,6 +459,7 @@
       var dn = S.done[l.id];
       h += '<button class="card row" data-act="clesson" data-c="' + r.c + '" data-u="' + r.u + '" data-i="' + j + '"><span class="mark' + (dn ? ' gold' : '') + '">' + (dn ? '✓' : j + 1) + '</span><div><b>' + esc(l.title) + '</b><span>' + (dn ? 'Done · +10' : 'About five minutes') + '</span></div></button>';
     });
+    h += '<button class="btn small ghost" data-act="pick" data-id="set:unit:' + m.id + '">Add this unit\'s ' + u.lessons.length + ' cards to a deck</button>';
     h += '<div class="p-h2">Put it together</div>';
     h += '<button class="card row" data-act="ccase" data-c="' + r.c + '" data-u="' + r.u + '"><span class="mark' + (S.done[u.id + '/case'] ? ' gold' : ' dim') + '">' + (S.done[u.id + '/case'] ? '✓' : '?') + '</span><div><b>' + esc(u.case.title) + '</b><span>Case study</span></div></button>';
     h += '<button class="card row" data-act="cboss" data-c="' + r.c + '" data-u="' + r.u + '"><span class="mark' + (S.done[u.id + '/boss'] ? ' gold' : ' dim') + '">' + (S.done[u.id + '/boss'] ? '✓' : '★') + '</span><div><b>Boss question</b><span>One question that draws on the whole unit</span></div></button>';
@@ -538,7 +476,7 @@
     h += '<div class="progress"><i style="width:' + Math.round(Math.min(S.cs + 1, st.length) / st.length * 100) + '%"></i></div>';
     if (S.cs >= st.length) {
       var nx = u.lessons[r.i + 1];
-      return h + '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Lesson complete</div><p>+10 field points. Its quick check now comes back in Review.</p></div>' + (nx ? '<button class="btn" data-act="clesson" data-c="' + r.c + '" data-u="' + r.u + '" data-i="' + (r.i + 1) + '">Next: ' + esc(nx.title) + '</button>' : '<button class="btn" data-act="ccase" data-c="' + r.c + '" data-u="' + r.u + '">Go to the case study</button>') + '<button class="btn ghost" data-act="back">Back to ' + cunitMeta(r.c, r.u).label + '</button></div>';
+      return h + '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Lesson complete</div><p>+10 field points. Its quick check is now in your From lessons deck in Review.</p></div>' + nearBox(r.c + '/' + r.u, r.c) + (nx ? '<button class="btn" data-act="clesson" data-c="' + r.c + '" data-u="' + r.u + '" data-i="' + (r.i + 1) + '">Next: ' + esc(nx.title) + '</button>' : '<button class="btn" data-act="ccase" data-c="' + r.c + '" data-u="' + r.u + '">Go to the case study</button>') + '<button class="btn ghost" data-act="back">Back to ' + cunitMeta(r.c, r.u).label + '</button></div>';
     }
     var label = { hook: 'Start here', points: 'What we know', task: 'Your turn', check: 'Quick check', flashback: 'Looking back', big: 'The big idea' }[k];
     h += '<p class="kind">' + label + ' · Lesson ' + (r.i + 1) + ' of ' + u.lessons.length + '</p>';
@@ -605,6 +543,438 @@
     return '<div class="pad">' + backBtn() + '<div class="safety"><h3>Look, don\'t touch or taste</h3><p>Wildway teaches how fungi live and grow. It never tells you whether a fungus is safe to eat, and no picture can.</p><button class="btn" data-act="safe" data-id="' + id + '">I understand</button></div></div>';
   };
 
+  /* ---------- cards, decks and review ----------
+     A card is content only, with a stable id. The schedule is kept once per card id, so a card
+     reviewed in one deck counts in every deck that holds it. Decks hold card ids and nothing else.
+     The scheduler follows the one in Wayword: ratings Again, Hard, Good and Easy, intervals in minutes. */
+  var APP = window.WILDWAY_APP || { cards: { learned_days: 21 }, concepts: {}, themes: [], places: { regions: [], rank: [] }, local: [], garden: { flow: { questions: [], quotas: {}, rules: {} }, regions: {}, principles: [] }, sets: [] };
+  var DAYM = 1440, LEARNED = (APP.cards.learned_days || 21) * DAYM, MAXM = 365 * DAYM;
+  var BIRD_TAXA = { blja: 'taxon:cyanocitta-cristata', noca: 'taxon:cardinalis-cardinalis', bcch: 'taxon:poecile-atricapillus', lbdo: 'taxon:limnodromus-scolopaceus' };
+  function nextInterval(iv, ms, reps, r) {
+    if (iv <= 0 || reps <= 0) return [1, 5, DAYM, 2 * DAYM][r];
+    var b = 1 + ms / 1000;
+    if (r === 0) return 1;
+    if (r === 1) return Math.max(1, iv * 0.15);
+    if (r === 2) return iv < DAYM ? Math.max(iv * 1.8 * b, DAYM) : Math.max(iv * 1.8 * b, 1);
+    return iv < 120 ? Math.max(iv * 2.5 * b, 4 * DAYM) : Math.max(iv * 2.5 * b, 2 * DAYM);
+  }
+  function rateCard(c, r, now) {
+    c = c || { st: 'new', iv: 0, ms: 0, rp: 0, lp: 0 };
+    var iv = Math.min(MAXM, Math.max(1, nextInterval(c.iv, c.ms, c.rp, r)));
+    var n = { st: c.st, iv: Math.round(iv * 100) / 100, ms: Math.min(100, Math.max(0, c.ms + [-20, -10, 5, 15][r])), rp: c.rp, lp: c.lp, due: Math.round(now + iv * 60000) };
+    if (r === 0) { n.lp++; n.rp = 0; n.st = c.st === 'review' ? 'relearning' : 'learning'; }
+    else if (r === 1) { n.rp++; if (c.st === 'new') n.st = 'learning'; }
+    else if (r === 2) { n.rp++; n.st = n.rp >= 2 ? 'review' : 'learning'; }
+    else { n.rp++; n.st = 'review'; }
+    return n;
+  }
+
+  /* Garden bundles load the same way as course bundles: from this site, when first needed. */
+  var GLOADING = {}, GFAILED = {};
+  function garden(rid) {
+    var B = window.WILDWAY_GARDEN || {}, g = APP.garden.regions[rid];
+    if (B[rid]) return B[rid];
+    if (!g || !/^garden\/[a-z-]+\.js$/.test(g.src)) return null;
+    if (!GLOADING[rid] && !GFAILED[rid]) {
+      GLOADING[rid] = 1;
+      var sc = document.createElement('script');
+      sc.src = g.src + '?v=' + g.sha256;
+      sc.onload = function () { GLOADING[rid] = 0; if (!(window.WILDWAY_GARDEN || {})[rid]) GFAILED[rid] = 1; render(); };
+      sc.onerror = function () { GLOADING[rid] = 0; GFAILED[rid] = 1; render(); };
+      document.head.appendChild(sc);
+    }
+    return null;
+  }
+  function gardens() { return Object.keys(APP.garden.regions).map(garden).filter(Boolean); }
+  function plant(id) { var p = null; gardens().forEach(function (g) { g.plants.forEach(function (x) { if (x.id === id) p = x; }); }); return p; }
+  function birdOf(id) { var k = Object.keys(BIRD_TAXA).filter(function (x) { return BIRD_TAXA[x] === id; })[0]; return k ? sp(k) : null; }
+  var MON = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+  var MONN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  var LAYER = { tree: 'Trees', 'small-tree': 'Small trees', shrub: 'Shrubs', vine: 'Vines', perennial: 'Flowers', 'grass-sedge': 'Grasses and sedges', fern: 'Ferns' };
+  var LAYER1 = { tree: 'Tree', 'small-tree': 'Small tree', shrub: 'Shrub', vine: 'Vine', perennial: 'Flower', 'grass-sedge': 'Grass or sedge', fern: 'Fern' };
+  var SUP = { caterpillars: 'caterpillars', 'native-bees': 'native bees', 'bumble-bees': 'bumble bees', 'specialist-bees': 'specialist bees', butterflies: 'butterflies', 'monarch-host': 'monarch caterpillars', hummingbirds: 'hummingbirds', 'seed-birds': 'seed-eating birds', 'fruit-birds': 'fruit-eating birds', 'nesting-cover': 'nesting birds' };
+  function v(o) { return o && o.v; }
+  function months(list) {
+    if (!list || !list.length) return '';
+    var ix = list.map(function (m) { return MON.indexOf(m); }).sort(function (a, b) { return a - b; });
+    return MONN[ix[0]] + (ix.length > 1 ? ' to ' + MONN[ix[ix.length - 1]] : '');
+  }
+  function andList(a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; }
+
+  function card(id) {
+    var k = id.split(':')[0], rest = id.slice(k.length + 1);
+    if (k === 'lesson') {
+      var cid = rest.split('/')[0], b = bundle(cid);
+      if (!course(cid)) return null;
+      if (!b) return { id: id, wait: cid };
+      var u = b.units.filter(function (x) { return x.code === rest.split('/')[1]; })[0], l = u && u.lessons.filter(function (x) { return x.id === rest; })[0];
+      return l ? { id: id, front: l.check, back: l.answer, from: course(cid).title + ': ' + l.title } : null;
+    }
+    if (k === 'quiz') {
+      var p = rest.split('/'), L = C.play[p[0]], q = L && L.qs[+p[1]];
+      return q ? { id: id, front: q.p, back: q.o[q.a], from: 'Birds: ' + L.t } : null;
+    }
+    if (k === 'taxon') {
+      var s = birdOf(id);
+      if (s) return { id: id, front: 'Which bird has these marks? ' + andList(s.marks.map(function (m) { return m.toLowerCase(); })) + '.', back: s.name + ', ' + s.sci + '.', from: 'Field Guide' };
+      var pl = plant(id);
+      if (!pl) return Object.keys(APP.garden.regions).some(function (r) { return !GFAILED[r]; }) ? { id: id, wait: 'garden' } : null;
+      var sup = (v(pl.supports) || []).map(function (x) { return SUP[x]; });
+      return { id: id, front: pl.common + ': what kind of plant is it, and what does it feed?', back: pl.sci + '. ' + LAYER1[pl.layer] + (v(pl.bloom) ? ', in bloom ' + months(v(pl.bloom)) : '') + '. ' + (sup.length ? 'Feeds ' + andList(sup) + '.' : ''), from: 'Field Guide' };
+    }
+    return null;
+  }
+  function decks() { if (!S.decks.length) S.decks.push({ id: 'from-lessons', name: 'From lessons', cards: [], auto: 1 }); return S.decks; }
+  function deckBy(id) { return decks().filter(function (d) { return d.id === id; })[0]; }
+  function addCards(d, ids) { var n = 0; ids.forEach(function (x) { if (d.cards.indexOf(x) < 0) { d.cards.push(x); n++; } }); return n; }
+  function inDeck(id) { return decks().some(function (d) { return d.cards.indexOf(id) > -1; }); }
+  function setBy(id) {
+    var s = APP.sets.filter(function (x) { return x.id === id; })[0], m;
+    if (s) return s;
+    gardens().forEach(function (g) { (g.sets || []).forEach(function (x) { if (x.id === id) s = x; }); });
+    if (s) return s;
+    if ((m = /^set:unit:([a-z]+)\/([A-Z]\d\d)$/.exec(id))) {
+      var u = cunitMeta(m[1], m[2]);
+      return u ? { id: id, kind: 'unit', title: course(m[1]).title + ', ' + u.label + ': ' + u.t, cards: u.lessons.map(function (l) { return 'lesson:' + l.id; }) } : null;
+    }
+    if ((m = /^set:course:([a-z]+)$/.exec(id)) && course(m[1])) return { id: id, kind: 'course', title: 'The whole ' + course(m[1]).title.toLowerCase() + ' course', parts: cunits(m[1]).map(function (u) { return 'set:unit:' + u.id; }) };
+    if (id === 'set:plan' && S.gplan) return { id: id, kind: 'garden', title: 'My garden plan', cards: S.gplan };
+    return null;
+  }
+  function setCards(s) {
+    if (!s) return [];
+    if (s.cards) return s.cards;
+    var a = []; (s.parts || []).forEach(function (p) { setCards(setBy(p)).forEach(function (x) { if (a.indexOf(x) < 0) a.push(x); }); });
+    return a;
+  }
+  function deckCards(did) {
+    var a = []; decks().forEach(function (d) { if (!did || d.id === did) d.cards.forEach(function (x) { if (a.indexOf(x) < 0) a.push(x); }); });
+    return a;
+  }
+  function dueIds(did) { var now = Date.now(); return deckCards(did).filter(function (id) { var s = S.sched[id]; return !s || s.due <= now; }); }
+  function cardState(id) { var s = S.sched[id]; return !s && !inDeck(id) ? 'Not studied' : s && s.iv >= LEARNED ? 'Learned' : 'Studied'; }
+  function ivLabel(m) { return m < 60 ? Math.max(1, Math.round(m)) + ' min' : m < DAYM ? Math.round(m / 60) + ' h' : Math.round(m / DAYM) + (Math.round(m / DAYM) === 1 ? ' day' : ' days'); }
+
+  /* ---------- place ---------- */
+  function placeRegion() { return APP.places.regions.filter(function (r) { return r.id === S.region; })[0]; }
+  function placeKeys() {
+    var r = placeRegion(); if (!r) return ['world'];
+    var k = r.keys.slice(); if (S.psub) k.push(S.psub); if (S.peco) k.push(S.peco); return k;
+  }
+  function placeName() {
+    var r = placeRegion(); if (!r) return '';
+    var a = [reg(r.id).name];
+    r.subs.forEach(function (x) { if (x.key === S.psub) a.push(x.name); });
+    r.ecoregions.forEach(function (x) { if (x.key === S.peco) a.push(x.name); });
+    return a.join(', ');
+  }
+  function fine(x) { var mine = placeKeys(), best = 99; x.where.forEach(function (k) { if (mine.indexOf(k) > -1) best = Math.min(best, APP.places.rank.indexOf(k.split(':')[0])); }); return best; }
+  function localFor(kinds) {
+    return APP.local.filter(function (x) { return kinds.indexOf(x.kind) > -1 && fine(x) < 99; }).sort(function (a, b) { return fine(a) - fine(b) || (a.title < b.title ? -1 : 1); });
+  }
+  function nextDate(w) {
+    var now = new Date(), t = w.time.split(':');
+    for (var m = 0; m < 3; m++) {
+      var d = new Date(now.getFullYear(), now.getMonth() + m, 1);
+      d.setDate(1 + (w.weekday - d.getDay() + 7) % 7 + (w.nth - 1) * 7); d.setHours(+t[0], +t[1], 0, 0);
+      if (d >= now) return d;
+    }
+    return null;
+  }
+  function when(x) {
+    var d = x.when && nextDate(x.when); if (!d) return '';
+    var h = d.getHours(), mm = d.getMinutes();
+    return MONN[d.getMonth()] + ' ' + d.getDate() + ', ' + ((h + 11) % 12 + 1) + (mm ? ':' + (mm < 10 ? '0' : '') + mm : '') + (h < 12 ? ' AM' : ' PM');
+  }
+  function bySoonest(a) { return a.slice().sort(function (x, y) { return nextDate(x.when) - nextDate(y.when); }); }
+  function exTag() { return ' <span class="tag beta">Example</span>'; }
+  function localRow(x) {
+    var sub = x.kind === 'listing' ? x.listing.offer : x.when ? when(x) + ' · ' + x.when.repeat : x.author.name;
+    return '<button class="card row" data-act="local" data-id="' + esc(x.id) + '"><span class="mark dim">' + { lesson: '✎', walk: '⛰', event: '◷', group: '☺', listing: '%', place: '◎' }[x.kind] + '</span><div><b>' + esc(x.title) + '</b><span>Example · ' + esc(sub) + '</span></div></button>';
+  }
+  /* After a lesson: at most one local lesson, one walk or event in the next 60 days, and one thing to find. */
+  function nearAfter(unit, cid) {
+    var th = (APP.concepts[unit] || []).slice(1);
+    function score(x) { var s = 0; x.extends.forEach(function (e) { if (e === 'unit:' + unit) s += 3; else if (e === 'course:' + cid) s += 2; else if (e.indexOf('theme:') === 0 && th.indexOf(e.slice(6)) > -1) s += 1; }); return s; }
+    function best(list) { return list.filter(function (x) { return score(x) > 0; }).sort(function (a, b) { return score(b) - score(a) || fine(a) - fine(b); })[0]; }
+    var soon = Date.now() + 60 * DAYM * 60000;
+    var out = { lesson: best(localFor(['lesson'])), walk: best(bySoonest(localFor(['walk', 'event'])).filter(function (x) { return nextDate(x.when) <= soon; })), find: null };
+    if (['plants', 'invertebrates', 'ecology'].indexOf(cid) > -1 && placeRegion() && APP.garden.regions[S.region]) {
+      var g = garden(S.region), mo = MON[new Date().getMonth()];
+      if (g) out.find = g.plants.filter(function (p) { return (v(p.bloom) || []).indexOf(mo) > -1 || p.layer === 'tree'; }).sort(function (a, b) { return (v(b.keystone) ? 1 : 0) - (v(a.keystone) ? 1 : 0) || (a.sci < b.sci ? -1 : 1); })[0] || null;
+    }
+    return out;
+  }
+  function nearBox(unit, cid) {
+    var n = nearAfter(unit, cid), h = '';
+    if (n.lesson) h += localRow(n.lesson);
+    if (n.walk) h += localRow(n.walk);
+    if (n.find) h += '<button class="card row" data-act="taxon" data-id="' + n.find.id + '"><span class="mark dim">⌕</span><div><b>Find ' + esc(n.find.common.toLowerCase()) + '</b><span>' + (v(n.find.bloom) && v(n.find.bloom).indexOf(MON[new Date().getMonth()]) > -1 ? 'In bloom this month' : 'Easy to spot all year') + ' · ' + esc(n.find.sci) + '</span></div></button>';
+    if (!h) {
+      var m = subj(cid) && subj(cid).mission || (cid === 'birds' ? BIRD_MISSION : null);
+      if (m) h = '<button class="card row" data-act="open-mission" data-id="' + cid + '"><span class="mark dim">★</span><div><b>' + esc(m.title) + '</b><span>Field mission · ' + mins(m.time) + ' · works anywhere</span></div></button>';
+      if (h) h = '<p class="p-sm" style="margin-top:0">' + (placeRegion() ? 'Nothing local is listed for ' + esc(placeName()) + ' yet. This works anywhere:' : 'Set your place in Near me to see local lessons and walks. This works anywhere:') + '</p>' + h;
+    }
+    return h ? '<div class="p-h2">Near you</div>' + h : '';
+  }
+
+  /* ---------- garden plan ---------- */
+  function gardenPlan(a, G) {
+    var F = APP.garden.flow, R = F.rules, goalQ = F.questions.filter(function (q) { return q.id === 'goals'; })[0];
+    var goals = (a.goals && a.goals.length ? a.goals : goalQ.options.map(function (o) { return o.id; }));
+    var sup = {}; goalQ.options.forEach(function (o) { sup[o.id] = o.supports; });
+    var lim = a.limits || [], shape = a.space === 'containers' || a.space === 'window' ? a.space : (a.size || 'small');
+    var quota = Object.assign({}, F.quotas[shape]);
+    if (lim.indexOf('renting') > -1) { quota.tree = 0; quota['small-tree'] = 0; quota.shrub = Math.min(1, quota.shrub || 0); }
+    if (lim.indexOf('upkeep') > -1) quota.perennial = Math.max(2, Math.round(quota.perennial * 0.7));
+    var sun = a.sun && a.sun.length ? a.sun : ['full', 'part', 'shade'], wet = a.moisture && a.moisture.length ? a.moisture : ['average'];
+    var skipped = [];
+    function fits(p) {
+      if (!v(p.sun) || !v(p.moisture)) { skipped.push(p); return false; }
+      if (!v(p.sun).some(function (x) { return sun.indexOf(x) > -1; }) || !v(p.moisture).some(function (x) { return wet.indexOf(x) > -1; })) return false;
+      if ((shape === 'containers' || shape === 'window') && !(v(p.height) && v(p.height)[1] <= R.containers_max_height_ft)) return false;
+      return true;
+    }
+    function why(p) {
+      var w = [], s = v(p.supports) || [];
+      goals.forEach(function (g) { var hit = s.filter(function (x) { return sup[g].indexOf(x) > -1; }); if (hit.length) w.push(SUP[hit[0]]); });
+      return w.filter(function (x, i) { return w.indexOf(x) === i; });
+    }
+    function score(p) {
+      var s = 0, t = v(p.supports) || [];
+      goals.forEach(function (g) { if (t.some(function (x) { return sup[g].indexOf(x) > -1; })) s += 2; });
+      if (v(p.keystone)) s += R.keystone_bonus;
+      if (lim.indexOf('deer') > -1) s += R.deer_score[v(p.deer) || 'unknown'];
+      return s;
+    }
+    var cands = G.plants.filter(fits);
+    function order(list) { return list.slice().sort(function (x, y) { return score(y) - score(x) || (x.sci < y.sci ? -1 : 1); }); }
+    var picks = [], missing = [];
+    Object.keys(LAYER).forEach(function (ly) { order(cands.filter(function (p) { return p.layer === ly; })).slice(0, quota[ly] || 0).forEach(function (p) { picks.push(p); }); });
+    Object.keys(R.must_have).forEach(function (g) {
+      var tag = R.must_have[g];
+      if (goals.indexOf(g) < 0 || picks.some(function (p) { return (v(p.supports) || []).indexOf(tag) > -1; })) return;
+      var add = order(cands.filter(function (p) { return (v(p.supports) || []).indexOf(tag) > -1 && (quota[p.layer] || 0) > 0; }))[0];
+      if (add) picks.push(add); else missing.push(g);
+    });
+    var extra = 0;
+    R.bloom_months.forEach(function (m) {
+      if (extra >= 3 || picks.some(function (p) { return (v(p.bloom) || []).indexOf(m) > -1; })) return;
+      var add = order(cands.filter(function (p) { return picks.indexOf(p) < 0 && (v(p.bloom) || []).indexOf(m) > -1 && (quota[p.layer] || 0) > 0; }))[0];
+      if (add) { picks.push(add); extra++; }
+    });
+    var cover = {}; R.bloom_months.forEach(function (m) { cover[m] = picks.filter(function (p) { return (v(p.bloom) || []).indexOf(m) > -1; }).length; });
+    var prac = G.practices.filter(function (p) { return p.goals.some(function (g) { return goals.indexOf(g) > -1; }); });
+    return { picks: picks.map(function (p) { return { p: p, why: why(p) }; }), cover: cover, practices: prac, skipped: skipped.length, goals: goals, missing: missing };
+  }
+
+  /* ---------- Review: due cards, decks and the Field Guide ---------- */
+  function rvSeg() {
+    return '<div class="seg" style="grid-template-columns:1fr 1fr 1fr" role="group" aria-label="Review view">' + [['due', 'Due'], ['decks', 'Decks'], ['guide', 'Field Guide']].map(function (x) { return '<button data-act="rv" data-v="' + x[0] + '" aria-pressed="' + (S.rv === x[0]) + '">' + x[1] + '</button>'; }).join('') + '</div>';
+  }
+  V.review = function () {
+    var h = '<div class="pad"><div class="p-h">Review</div>' + rvSeg();
+    if (S.rv === 'decks') return h + decksHtml() + '</div>';
+    if (S.rv === 'guide') return h + guideHtml() + '</div>';
+    var dk = S.rdeck && deckBy(S.rdeck), ids = dueIds(dk ? dk.id : ''), c = null, waitFor = '';
+    for (var i = 0; i < ids.length && !c; i++) { var x = card(ids[i]); if (x && x.wait) waitFor = waitFor || x.wait; else if (x) c = x; }
+    if (dk) h += '<p class="p-sm" style="margin-top:0">Reviewing ' + esc(dk.name) + ' only. <button class="link" data-act="rdeck" data-id="">Review every deck</button></p>';
+    if (!c && waitFor) return h + '<p class="p-sm">Opening your cards.</p></div>';
+    if (!c) {
+      if (!deckCards().length) return h + '<div class="card"><p style="margin-top:0"><b>No cards yet.</b></p><p class="p-sm">Finish a lesson and its question comes back here. You can also add a whole unit, a course or a set of plants from Decks.</p><button class="btn" data-act="rv" data-v="decks">Open Decks</button></div></div>';
+      return h + '<div class="card flip"><div class="p-h" style="font-size:22px">Nothing due</div><p class="p-sm">Each card comes back after a gap that grows every time you get it right. A card counts as learned once that gap reaches ' + Math.round(LEARNED / DAYM) + ' days.</p></div></div>';
+    }
+    h += '<p class="p-sm">' + ids.length + ' due · from ' + esc(c.from) + '</p><div class="card flip"><p><b>' + esc(c.front) + '</b></p>' + (S.flipped ? '<p class="ans">' + esc(c.back) + '</p>' : '<button class="btn small" data-act="flip">Show answer</button>') + '</div>';
+    if (S.flipped) {
+      var now = Date.now(), cur = S.sched[c.id];
+      h += '<div class="rate">' + ['Again', 'Hard', 'Good', 'Easy'].map(function (r, i) { return '<button data-act="rate" data-id="' + esc(c.id) + '" data-i="' + i + '">' + r + '<small>' + ivLabel(rateCard(cur, i, now).iv) + '</small></button>'; }).join('') + '</div>';
+    }
+    return h + '</div>';
+  };
+  function decksHtml() {
+    var h = '<div class="p-h2" style="margin-top:0">Your decks</div>';
+    decks().forEach(function (d) {
+      h += '<button class="card row" data-act="deck" data-id="' + esc(d.id) + '"><span class="mark dim">' + d.cards.length + '</span><div><b>' + esc(d.name) + '</b><span>' + d.cards.length + ' cards · ' + dueIds(d.id).length + ' due' + (d.auto ? ' · lessons you finish land here' : '') + '</span></div></button>';
+    });
+    h += '<button class="btn ghost" data-act="new-deck">New empty deck</button>';
+    h += '<div class="p-h2">Ready-made sets</div><p class="p-sm" style="margin-top:0">Add a whole course or a set of plants in one tap. A card can sit in as many decks as you like, and its progress is shared.</p>';
+    var list = [];
+    picks().forEach(function (id) { var s = setBy('set:course:' + id); if (s) list.push(s); });
+    gardens().forEach(function (g) { (g.sets || []).forEach(function (s) { list.push(s); }); });
+    if (!list.length) CAT.courses.slice(0, 3).forEach(function (c) { var s = setBy('set:course:' + c.id); if (s) list.push(s); });
+    list.forEach(function (s) { h += setRow(s); });
+    h += '<p class="p-sm">Each unit has its own set too, on the unit page.</p>';
+    return h;
+  }
+  function setRow(s) {
+    var n = setCards(s).length;
+    return '<div class="card row" style="cursor:default"><div style="flex:1"><b>' + esc(s.title) + '</b><span>' + n + ' cards</span></div><button class="btn small ghost" data-act="pick" data-id="' + esc(s.id) + '">Add</button></div>';
+  }
+  V.deck = function (id) {
+    var d = deckBy(id); if (!d) return '<div class="pad">' + backBtn('Decks') + '<p>This deck was deleted.</p></div>';
+    var h = '<div class="pad">' + backBtn('Decks') + '<div class="p-h">' + esc(d.name) + '</div><p class="p-sm" style="margin-top:0">' + d.cards.length + ' cards · ' + dueIds(d.id).length + ' due</p>';
+    if (d.cards.length) h += '<button class="btn" data-act="rdeck" data-id="' + esc(d.id) + '">Review this deck</button>';
+    var shown = 0;
+    d.cards.slice(0, 40).forEach(function (cid) {
+      var c = card(cid); if (!c) return; shown++;
+      h += '<div class="card row" style="cursor:default"><div style="flex:1"><b>' + esc(c.wait ? 'Loading' : c.front.length > 90 ? c.front.slice(0, 88) + '…' : c.front) + '</b><span>' + esc(c.from || '') + ' · ' + cardState(cid) + '</span></div><button class="btn small ghost" data-act="deck-rm" data-d="' + esc(d.id) + '" data-id="' + esc(cid) + '" aria-label="Remove from this deck">Remove</button></div>';
+    });
+    if (d.cards.length > 40) h += '<p class="p-sm">And ' + (d.cards.length - 40) + ' more.</p>';
+    if (!d.cards.length) h += '<p class="p-sm">This deck is empty. Add cards from a lesson, a unit page, the Field Guide or a garden plan.</p>';
+    if (!d.auto) h += '<button class="btn ghost" data-act="deck-del" data-id="' + esc(d.id) + '">Delete this deck</button><p class="p-sm">Deleting a deck keeps each card\'s progress.</p>';
+    return h + '</div>';
+  };
+  V.pick = function (id) {
+    var s = setBy(id), ids = s ? setCards(s) : [id], c = !s && card(id), name = s ? s.title : c && !c.wait ? c.from : 'this card';
+    var h = '<div class="pad">' + backBtn() + '<div class="p-h">Add to a deck</div><p class="p-sm" style="margin-top:0">' + esc(name) + ' · ' + ids.length + (ids.length === 1 ? ' card' : ' cards') + '</p>';
+    decks().forEach(function (d) {
+      var have = ids.filter(function (x) { return d.cards.indexOf(x) > -1; }).length;
+      h += '<button class="card row" data-act="pick-deck" data-d="' + esc(d.id) + '" data-id="' + esc(id) + '"' + (have === ids.length ? ' disabled' : '') + '><span class="mark dim">' + d.cards.length + '</span><div><b>' + esc(d.name) + '</b><span>' + (have === ids.length ? 'Already has ' + (ids.length === 1 ? 'it' : 'all of them') : have ? 'Has ' + have + ' already' : d.cards.length + ' cards') + '</span></div></button>';
+    });
+    return h + '<button class="btn ghost" data-act="pick-new" data-id="' + esc(id) + '">New deck' + (s ? ' called ' + esc(s.title) : '') + '</button></div>';
+  };
+  function guideHtml() {
+    var f = S.gf || 'all', h = '<div class="seg" style="grid-template-columns:1fr 1fr 1fr" role="group" aria-label="Field Guide filter">' + [['all', 'All'], ['birds', 'Birds'], ['plants', 'Plants']].map(function (x) { return '<button data-act="gf" data-v="' + x[0] + '" aria-pressed="' + (f === x[0]) + '">' + x[1] + '</button>'; }).join('') + '</div>';
+    if (f !== 'plants') SPECIES.forEach(function (s) { h += taxonRow(BIRD_TAXA[s.id], s.name, s.sci, pic(s.pic, '')); });
+    if (f !== 'birds') {
+      var rs = Object.keys(APP.garden.regions), g = rs.length && garden(rs[0]);
+      if (g) g.plants.forEach(function (p) { h += taxonRow(p.id, p.common, p.sci, '<span class="mark dim">' + LAYER1[p.layer].charAt(0) + '</span>'); });
+      else if (rs.length) h += '<p class="p-sm">Opening the plant list.</p>';
+    }
+    return h + '<p class="p-sm">Not studied, Studied and Learned follow your review cards. Seen is yours to mark, when you find one outside.</p>';
+  }
+  function taxonRow(id, name, sci, art) {
+    var st = cardState(id), seen = S.seen[id];
+    return '<button class="card row" data-act="taxon" data-id="' + id + '"><span style="width:56px;flex:none">' + art + '</span><div><b>' + esc(name) + '</b><span><i>' + esc(sci) + '</i> · ' + st + (seen ? ' · <span style="color:var(--gold-text);font-weight:700">Seen</span>' : '') + '</span></div></button>';
+  }
+  V.taxon = function (id) {
+    var s = birdOf(id), h = '<div class="pad">' + backBtn(), seen = !!S.seen[id], st = cardState(id);
+    if (s) {
+      h += pic(s.pic, 'Painted ' + s.name) + '<div class="p-h" style="margin-top:12px">' + s.name + '</div><p style="margin-top:0"><i>' + s.sci + '</i> · ' + st + (seen ? ' · Seen' : '') + '</p><div class="p-h2">Field marks</div><div class="chips">' + s.marks.map(function (m) { return '<span class="chip">' + m + '</span>'; }).join('') + '</div><div class="p-h2">Look-alike</div><p>' + s.look + '</p><p class="src">Source: Cornell Lab of Ornithology, All About Birds. AI illustration.</p>';
+    } else {
+      var p = plant(id), g = gardens()[0];
+      if (!p) return h + '<p class="p-sm">Opening the plant list.</p></div>';
+      var src = function (o) { return o && o.src ? '<p class="src">Source: ' + o.src.map(function (k) { return esc(g.sources[k] ? g.sources[k].text.replace(/ • /g, ', ') : k); }).join('; ') + '</p>' : ''; };
+      var sup = (v(p.supports) || []).map(function (x) { return SUP[x]; });
+      h += '<p class="kind">' + LAYER1[p.layer] + ' · ' + esc(p.family) + '</p><div class="p-h">' + esc(p.common) + '</div><p style="margin-top:0"><i>' + esc(p.sci) + '</i> · ' + st + (seen ? ' · Seen' : '') + '</p><div class="card">';
+      var rows = [['Native', v(p.native) ? (p.native.note || 'Yes') : 'Not native here', p.native], ['Sun', (v(p.sun) || []).map(function (x) { return { full: 'Full sun', part: 'Part sun', shade: 'Shade' }[x]; }).join(', ') || 'No data', p.sun], ['Soil', (v(p.moisture) || []).join(', ') || 'No data', p.moisture], ['Height', v(p.height) ? (v(p.height)[0] ? v(p.height)[0] + ' to ' : 'Up to ') + v(p.height)[1] + ' feet' : 'No data', p.height], ['In bloom', months(v(p.bloom)) || 'No data', p.bloom], ['Feeds', sup.length ? andList(sup) : 'No data', p.supports], ['Deer', v(p.deer) ? { rarely: 'Rarely damaged', seldom: 'Seldom badly damaged', occasionally: 'Sometimes badly damaged', frequently: 'Often badly damaged' }[v(p.deer)] : 'No rating', p.deer]];
+      if (v(p.keystone)) rows.push(['Keystone', 'Yes. It hosts more caterpillars than most plants', p.keystone]);
+      rows.forEach(function (r, i) { h += '<div class="list-row"' + (i === rows.length - 1 ? ' style="border:0;display:block"' : ' style="display:block"') + '><span>' + r[0] + '</span> <b>' + esc(r[1]) + '</b>' + src(r[2]) + '</div>'; });
+      h += '</div>' + claims2(p.notes, g);
+    }
+    h += '<button class="btn' + (seen ? ' ghost' : '') + '" data-act="seen" data-id="' + id + '">' + (seen ? 'Seen. Tap to undo' : 'I saw one outside') + '</button>';
+    return h + '<button class="btn ghost" data-act="pick" data-id="' + id + '">Add to a deck</button></div>';
+  };
+  function claims2(list, g) {
+    return (list || []).map(function (c) { return '<div class="claim"><p class="ctext">' + esc(c.text) + '</p><p class="src">Source: ' + c.src.map(function (k) { return esc(g.sources[k] ? g.sources[k].text.replace(/ • /g, ', ') : k); }).join('; ') + '</p></div>'; }).join('');
+  }
+
+  /* ---------- Near me ---------- */
+  function placePicker() {
+    var r = placeRegion(), h = '<div class="card"><p class="p-sm" style="margin-top:0">Pick your region. Wildway never reads your location.</p><div class="chips">' + APP.places.regions.map(function (x) { return '<button class="chip" data-act="p-region" data-id="' + x.id + '" aria-pressed="' + (x.id === S.region) + '">' + esc(reg(x.id).name) + '</button>'; }).join('') + '</div>';
+    if (r) {
+      h += '<p class="p-sm">State or province, if you like:</p><div class="chips">' + r.subs.map(function (x) { return '<button class="chip" data-act="p-sub" data-id="' + x.key + '" aria-pressed="' + (x.key === S.psub) + '">' + esc(x.name) + '</button>'; }).join('') + '</div>';
+      if (r.ecoregions.length) h += '<p class="p-sm">Landscape, if you know it. This narrows the list further.</p><div class="chips">' + r.ecoregions.map(function (x) { return '<button class="chip" data-act="p-eco" data-id="' + x.key + '" aria-pressed="' + (x.key === S.peco) + '">' + esc(x.name) + '</button>'; }).join('') + '</div>';
+    }
+    return h + '<button class="btn small" data-act="p-done">Done</button></div>';
+  }
+  V.near = function () {
+    var h = '<div class="pad"><div class="p-h">Near me</div>';
+    if (!placeRegion() || S.pedit) h += placePicker();
+    else h += '<p class="p-sm" style="margin-top:0">' + esc(placeName()) + ' · <button class="link" data-act="p-edit">Change</button></p>';
+    var L = localFor(['lesson']), W = bySoonest(localFor(['walk', 'event'])), G = localFor(['group']), B = localFor(['listing']);
+    if (placeRegion() && (L.length || W.length || G.length || B.length)) {
+      h += '<p class="note">Everything below is a made-up example. It shows how local naturalists, groups and businesses could list lessons, walks and offers. None of it is real.</p>';
+      if (L.length) { h += '<div class="p-h2">Lessons by local naturalists' + exTag() + '</div>'; L.forEach(function (x) { h += localRow(x); }); }
+      if (W.length) { h += '<div class="p-h2">Walks and events' + exTag() + '</div>'; W.forEach(function (x) { h += localRow(x); }); }
+      if (G.length) { h += '<div class="p-h2">Groups' + exTag() + '</div>'; G.forEach(function (x) { h += localRow(x); }); }
+      if (B.length) { h += '<div class="p-h2">Store' + exTag() + '</div><p class="p-sm" style="margin-top:0">Local businesses with an offer for Wildway users. Wildway has no business partners yet.</p>'; B.forEach(function (x) { h += localRow(x); }); }
+    } else if (placeRegion()) {
+      h += '<div class="card"><p style="margin-top:0"><b>Nothing local is listed for ' + esc(placeName()) + ' yet.</b></p><p class="p-sm" style="margin-bottom:0">Local lessons, walks and listings are added area by area. Everything below works anywhere.</p></div>';
+    }
+    h += '<div class="p-h2">Anywhere</div>';
+    var ms = [['birds', BIRD_MISSION, 59]].concat(SUBJECTS.filter(function (s) { return s.mission; }).map(function (s) { return [s.id, s.mission, s.plate]; }));
+    ms.filter(function (m) { return !picks().length || picked(m[0]); }).forEach(function (m) {
+      h += '<button class="card row" data-act="open-mission" data-id="' + m[0] + '"><img src="' + thumb(m[2]) + '" alt=""><div><b>' + m[1].title + '</b><span>Field mission · ' + mins(m[1].time) + (m[0] === 'birds' && S.mission === 'deferred' ? ' · saved for later' : '') + '</span></div></button>';
+    });
+    picks().forEach(function (id) { var c = course(id); if (c) h += '<button class="card row" data-act="cwalk" data-c="' + id + '"><img src="' + thumb(c.plate) + '" alt=""><div><b>' + esc(c.walk.title) + '</b><span>The walk that ends the ' + esc(c.title.toLowerCase()) + ' course</span></div></button>'; });
+    h += '<div class="p-h2">Guides</div>';
+    [['walks', 19], ['classes', 42], ['stays', 12], ['gear', 18]].forEach(function (g) {
+      h += '<button class="card row" data-act="guide" data-id="' + g[0] + '"><img src="' + thumb(g[1]) + '" alt=""><div><b>' + GUIDES[g[0]][0] + '</b><span>Written guide</span></div></button>';
+    });
+    return h + '<p class="p-sm">Courses by working naturalists, the walks they lead, and local listings are planned for the app. How these are funded, and whether some cost money, isn\'t decided yet.</p></div>';
+  };
+  V.local = function (id) {
+    var x = APP.local.filter(function (y) { return y.id === id; })[0];
+    if (!x) return '<div class="pad">' + backBtn() + '<p>This listing is gone.</p></div>';
+    var h = '<div class="pad">' + backBtn() + '<p class="kind">' + { lesson: 'Local lesson', walk: 'Walk', event: 'Event', group: 'Group', listing: 'Store', place: 'Place' }[x.kind] + exTag() + '</p><div class="p-h">' + esc(x.title) + '</div><p class="p-sm" style="margin-top:0">' + esc(x.author.name) + '</p><p>' + esc(x.summary) + '</p>';
+    if (x.when) h += '<div class="card"><div class="list-row"><span>Next</span><b>' + esc(when(x)) + '</b></div><div class="list-row"' + (x.walk ? '' : ' style="border:0"') + '><span>Repeats</span><b>' + esc(x.when.repeat) + '</b></div>' + (x.walk ? [['Distance', x.walk.distance_km ? x.walk.distance_km + ' km (' + (Math.round(x.walk.distance_km * 6.2137) / 10) + ' miles)' : 'No walking'], ['Ground', x.walk.terrain], ['Seats', x.walk.seating], ['Restrooms', x.walk.restrooms], ['Pace', x.walk.pace], ['Cost', x.walk.cost_note]].map(function (r, i, a) { return '<div class="list-row"' + (i === a.length - 1 ? ' style="border:0"' : '') + '><span>' + r[0] + '</span><b>' + esc(r[1]) + '</b></div>'; }).join('') : '') + '</div>';
+    if (x.listing) h += '<div class="card"><div class="list-row" style="border:0"><span>Offer</span><b>' + esc(x.listing.offer) + '</b></div></div>';
+    (x.taxa || []).forEach(function (t) { var p = plant(t); if (p) h += '<button class="card row" data-act="taxon" data-id="' + t + '"><span class="mark dim">⌕</span><div><b>' + esc(p.common) + '</b><span>In the Field Guide</span></div></button>'; });
+    if (x.taxa) gardens();
+    h += '<p class="note">This is an example. The person, group or business is made up, so there is nothing to book or contact.</p>';
+    return h + '</div>';
+  };
+
+  /* ---------- Garden ---------- */
+  V.garden = function () {
+    var F = APP.garden.flow, h = '<div class="pad"><div class="p-h">Garden</div>';
+    if (!placeRegion() || S.pedit) return h + '<p class="p-sm" style="margin-top:0">A few questions about your yard, balcony or window box, then a planting plan for birds, bees and butterflies. First, where is it?</p>' + placePicker() + '</div>';
+    var hasData = !!APP.garden.regions[S.region], G = hasData && garden(S.region);
+    if (!hasData) {
+      h += '<p class="p-sm" style="margin-top:0">' + esc(placeName()) + ' · <button class="link" data-act="p-edit">Change</button></p><div class="card"><p style="margin-top:0"><b>' + esc(F.fallback.split('. ')[0]) + '.</b></p><p class="p-sm" style="margin-bottom:0">' + esc(F.fallback.split('. ').slice(1).join('. ')) + '</p></div><div class="p-h2">What works almost anywhere</div>';
+      APP.garden.principles.forEach(function (p) { h += principle(p, null); });
+      return h + '</div>';
+    }
+    if (!G) return h + '<p class="p-sm">' + (GFAILED[S.region] ? 'The plant list didn\'t load. Check your connection and open Garden again.' : 'Opening the plant list.') + '</p></div>';
+    var qs = F.questions.filter(function (q) { return !q.skip_if || !Object.keys(q.skip_if).some(function (k) { return q.skip_if[k].indexOf(S.gq[k]) > -1; }); });
+    if (S.gs >= qs.length) return h + planHtml(G) + '</div>';
+    var q = qs[S.gs], a = S.gq[q.id];
+    h += '<div class="progress"><i style="width:' + Math.round((S.gs + 1) / (qs.length + 1) * 100) + '%"></i></div><p class="kind">Question ' + (S.gs + 1) + ' of ' + qs.length + ' · ' + esc(placeName()) + '</p><div class="p-h">' + esc(q.q) + '</div>' + (q.hint ? '<p class="p-sm" style="margin-top:0">' + esc(q.hint) + '</p>' : '');
+    q.options.forEach(function (o) {
+      var on = q.type === 'one' ? a === o.id : (a || []).indexOf(o.id) > -1;
+      h += '<button class="choice" data-act="g-ans" data-q="' + q.id + '" data-id="' + o.id + '" aria-pressed="' + on + '">' + esc(o.label) + (o.hint ? '<br><span class="p-sm">' + esc(o.hint) + '</span>' : '') + '</button>';
+    });
+    if (q.type === 'many') h += '<button class="btn" data-act="g-next"' + (!q.optional && !(a && a.length) ? ' disabled' : '') + '>' + (q.optional && !(a && a.length) ? 'None of these' : 'Continue') + '</button>';
+    if (S.gs > 0) h += '<button class="btn ghost" data-act="g-back">Back</button>';
+    return h + '</div>';
+  };
+  function principle(p, G) {
+    var h = '<div class="card"><b>' + esc(p.title) + '</b><p class="p-sm" style="margin:4px 0 0">' + esc(p.summary) + '</p>';
+    if (G) h += claims2(p.claims, G);
+    var ls = p.lessons.map(function (u) { var c = u.split('/')[0], m = cunitMeta(c, u.split('/')[1]); return m ? '<button class="chip" data-act="cunit" data-c="' + c + '" data-u="' + m.code + '">' + esc(course(c).title + ': ' + m.t) + '</button>' : ''; }).join('');
+    return h + (ls ? '<p class="p-sm" style="margin:8px 0 4px">The lesson behind it:</p><div class="chips">' + ls + '</div>' : '') + '</div>';
+  }
+  function planHtml(G) {
+    var P = gardenPlan(S.gq, G), h = '<p class="kind">Your plan · ' + esc(placeName()) + '</p>';
+    S.gplan = P.picks.map(function (x) { return x.p.id; });
+    if (!P.picks.length) return h + '<div class="card"><p style="margin-top:0"><b>No plants on the list fit those answers.</b></p><p class="p-sm">Try adding another sun or soil choice.</p></div><button class="btn" data-act="g-restart">Change my answers</button>';
+    h += '<div class="p-h">' + P.picks.length + ' plants for ' + esc(andList(P.goals.map(function (g) { return { songbirds: 'songbirds', 'seed-birds': 'seed eaters', hummingbirds: 'hummingbirds', butterflies: 'butterflies and moths', monarchs: 'monarchs', bees: 'native bees' }[g]; }))) + '</div>';
+    h += '<p class="p-sm" style="margin-top:0">All are native to the region. Keystone plants come first because they feed the most caterpillars, which most songbirds feed their young.</p>';
+    Object.keys(LAYER).forEach(function (ly) {
+      var ps = P.picks.filter(function (x) { return x.p.layer === ly; }); if (!ps.length) return;
+      h += '<div class="p-h2">' + LAYER[ly] + '</div>';
+      ps.forEach(function (x) {
+        h += '<button class="card row" data-act="taxon" data-id="' + x.p.id + '"><span class="mark' + (v(x.p.keystone) ? ' gold' : ' dim') + '">' + (v(x.p.keystone) ? 'K' : LAYER1[ly].charAt(0)) + '</span><div><b>' + esc(x.p.common) + '</b><span>' + (x.why.length ? 'Feeds ' + esc(andList(x.why)) : esc(x.p.sci)) + (v(x.p.bloom) ? ' · blooms ' + months(v(x.p.bloom)) : '') + '</span></div></button>';
+      });
+    });
+    var MISS = { monarchs: 'Monarch caterpillars eat only milkweed, and no milkweed on the list fits your sun, soil and space. Butterfly weed and common milkweed need full sun. Swamp milkweed takes part sun but wants damp soil and room to grow about 5 ft tall.', hummingbirds: 'No plant on the list that hummingbirds feed from fits your sun, soil and space.' };
+    (P.missing || []).forEach(function (g) { h += '<div class="card"><p class="p-sm" style="margin:0">' + MISS[g] + '</p></div>'; });
+    h += '<div class="p-h2">In bloom, month by month</div><div class="bloom">' + Object.keys(P.cover).map(function (m) { var n = P.cover[m]; return '<span class="' + (n ? 'on' : 'gap') + '" style="--n:' + Math.min(n, 6) + '"><b>' + MONN[MON.indexOf(m)] + '</b>' + n + '</span>'; }).join('') + '</div>';
+    var gaps = Object.keys(P.cover).filter(function (m) { return !P.cover[m]; });
+    if (gaps.length) h += '<p class="p-sm">Nothing on the list fits your answers and blooms in ' + andList(gaps.map(function (m) { return MONN[MON.indexOf(m)]; })) + '.</p>';
+    h += '<button class="btn" data-act="pick" data-id="set:plan">Add these plants to a deck</button>';
+    h += '<div class="p-h2">How to look after it</div>';
+    P.practices.forEach(function (p) { h += principle(p, G); });
+    h += '<div class="p-h2">Before you buy</div><div class="card"><p class="p-sm" style="margin:0">Ask the nursery for the straight species, not a named variety, and whether the plants were treated with neonicotinoids. Each plant\'s page shows where its sun and soil needs come from.' + (P.skipped ? ' ' + P.skipped + ' plants on the list were left out because a source gave no sun or soil range for them.' : '') + '</p></div>';
+    var B = localFor(['listing']);
+    if (B.length) { h += '<div class="p-h2">Local help' + exTag() + '</div><p class="p-sm" style="margin-top:0">Made-up examples of how local businesses could list an offer here.</p>'; B.forEach(function (x) { h += localRow(x); }); }
+    return h + '<button class="btn ghost" data-act="g-restart">Change my answers</button><p class="p-sm">Every fact in this plan shows its source. The plant list covers the Mid-Atlantic and was compiled with AI from the sources shown, then checked by automated review, not by a named expert.</p>';
+  }
+
+  /* Reference for the iOS app and the tests: the same scheduler and garden plan the demo uses. */
+  window.WILDWAY_REF = { rate: rateCard, next: nextInterval, gardenPlan: gardenPlan };
+
   /* ---------- render ---------- */
   var phone = document.getElementById('phone'), screen = document.getElementById('p-screen'), tabs = document.getElementById('p-tabs'), toastT;
   function render() {
@@ -633,7 +1003,11 @@
     go(clocked(m) ? { k: 'unlock', c: c, u: code } : { k: 'cunit', c: c, u: code });
   }
   function finishLesson(id) {
-    if (!S.done[id]) { S.done[id] = 1; S.pts += 10; S.review = 0; if (id === 'L-1B-2') { S.studied.blja = 1; S.studied.noca = 1; } }
+    if (S.done[id]) return;
+    S.done[id] = 1; S.pts += 10;
+    var d = decks()[0], L = C.play[id];
+    if (L) { addCards(d, L.qs.map(function (q, i) { return 'quiz:' + id + '/' + i; })); if (id === 'L-1B-2') addCards(d, [BIRD_TAXA.blja, BIRD_TAXA.noca]); }
+    else addCards(d, ['lesson:' + id]);
   }
 
   phone.addEventListener('click', function (e) {
@@ -653,9 +1027,9 @@
       case 'level': S.level = +d.i; keep = true; break;
       case 'minutes': S.minutes = +d.m; keep = true; break;
       case 'map-pick': if (S.onboard < 6) S.region = d.id; else S.mapSel = d.id; break;
-      case 'map-miss': toast('No course here yet. Tap one of the coloured regions.'); return;
+      case 'map-miss': toast('No course here yet. Tap one of the colored regions.'); return;
       case 'map-clear': S.mapSel = ''; if (S.onboard < 6) S.region = ''; else if (S.region) S.mapSel = '-'; break;
-      case 'my-region': S.region = d.id; toast('Saved. Right Now follows this region.'); break;
+      case 'my-region': S.region = d.id; S.psub = ''; S.peco = ''; toast('Saved. Near me and Garden use this region.'); break;
       case 'tab': S.tab = d.t; S.route = []; break;
       case 'view': S.view = d.v; break;
       case 'sheet': go({ k: 'sheet' }); break;
@@ -703,10 +1077,33 @@
         back(); toast(v ? 'Saved to your journal (in You).' : 'Nothing to save.'); break;
       case 'journal-skip': back(); break;
       case 'flip': S.flipped = true; keep = true; break;
-      case 'rate': if (+d.i > 1) S.pts += 5; S.review++; S.flipped = false; if (S.review >= dueCards().length && S.done['L-1B-2']) S.learnedJay = 1; break;
-      case 'review-reset': S.review = 0; break;
-      case 'species': go({ k: 'species', id: d.id }); break;
-      case 'seen': S.seen[d.id] = !S.seen[d.id]; keep = true; break;
+      case 'rate': var now = Date.now(); S.sched[d.id] = rateCard(S.sched[d.id], +d.i, now); S.log.push([d.id, +d.i, now]); if (S.log.length > 500) S.log.shift(); if (+d.i > 1) S.pts += 5; S.flipped = false; break;
+      case 'rv': S.rv = d.v; S.route = []; S.tab = 'review'; break;
+      case 'rdeck': S.rdeck = d.id; S.rv = 'due'; S.tab = 'review'; S.route = []; S.flipped = false; break;
+      case 'gf': S.gf = d.v; keep = true; break;
+      case 'deck': go({ k: 'deck', id: d.id }); break;
+      case 'new-deck': var nd = { id: 'd' + Date.now().toString(36), name: 'Deck ' + decks().length, cards: [] }; S.decks.push(nd); go({ k: 'deck', id: nd.id }); break;
+      case 'deck-rm': var dk = deckBy(d.d); if (dk) dk.cards = dk.cards.filter(function (x) { return x !== d.id; }); keep = true; break;
+      case 'deck-del': S.decks = S.decks.filter(function (x) { return x.id !== d.id || x.auto; }); if (S.rdeck === d.id) S.rdeck = ''; back(); break;
+      case 'pick': go({ k: 'pick', id: d.id }); break;
+      case 'pick-deck': case 'pick-new':
+        var ps = setBy(d.id), ids = ps ? setCards(ps) : [d.id], tgt = deckBy(d.d);
+        if (a === 'pick-new') { tgt = { id: 'd' + Date.now().toString(36), name: ps ? ps.title : 'Deck ' + decks().length, cards: [] }; S.decks.push(tgt); }
+        var added = addCards(tgt, ids); back(); toast(added ? 'Added ' + added + (added === 1 ? ' card' : ' cards') + ' to ' + tgt.name + '.' : 'Already in ' + tgt.name + '.'); break;
+      case 'taxon': case 'species': go({ k: 'taxon', id: d.id.indexOf(':') > -1 ? d.id : BIRD_TAXA[d.id] }); break;
+      case 'local': go({ k: 'local', id: d.id }); break;
+      case 'p-region': if (S.region !== d.id) { S.region = d.id; S.psub = ''; S.peco = ''; S.gs = 0; } S.pedit = true; keep = true; break;
+      case 'p-sub': S.psub = S.psub === d.id ? '' : d.id; keep = true; break;
+      case 'p-eco': S.peco = S.peco === d.id ? '' : d.id; keep = true; break;
+      case 'p-done': S.pedit = false; break;
+      case 'p-edit': S.pedit = true; break;
+      case 'g-ans': var gq = APP.garden.flow.questions.filter(function (q) { return q.id === d.q; })[0];
+        if (gq.type === 'one') { S.gq[d.q] = d.id; S.gs++; }
+        else { var ga = S.gq[d.q] || []; S.gq[d.q] = ga.indexOf(d.id) > -1 ? ga.filter(function (x) { return x !== d.id; }) : ga.concat([d.id]); keep = true; } break;
+      case 'g-next': S.gs++; break;
+      case 'g-back': S.gs = Math.max(0, S.gs - 1); break;
+      case 'g-restart': S.gs = 0; break;
+      case 'seen': if (S.seen[d.id]) delete S.seen[d.id]; else S.seen[d.id] = 1; keep = true; break;
       case 'guide': go({ k: 'guidepage', id: d.id }); break;
       case 'toast': toast(d.msg); return;
       case 'back': back(); break;

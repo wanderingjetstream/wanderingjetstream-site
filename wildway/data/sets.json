@@ -1,0 +1,2963 @@
+{
+ "schema": 1,
+ "sets": [
+  {
+   "id": "set:unit:birds/U01",
+   "kind": "unit",
+   "title": "Birds, Unit 1: Backyard and Feeder",
+   "cards": [
+    "quiz:L-1B-2/0",
+    "quiz:L-1B-2/1",
+    "quiz:L-1C-1/0",
+    "quiz:L-1C-1/1"
+   ]
+  },
+  {
+   "id": "set:unit:birds/U05",
+   "kind": "unit",
+   "title": "Birds, Unit 5: Song School",
+   "cards": [
+    "quiz:L-5B-1/0",
+    "quiz:L-5B-1/1"
+   ]
+  },
+  {
+   "id": "set:unit:birds/U07",
+   "kind": "unit",
+   "title": "Birds, Unit 7: Migration",
+   "cards": [
+    "quiz:L-7B-2/0",
+    "quiz:L-7B-2/1",
+    "quiz:L-7B-2/2"
+   ]
+  },
+  {
+   "id": "set:unit:birds/U10",
+   "kind": "unit",
+   "title": "Birds, Unit 10: Lost and Saved",
+   "cards": [
+    "quiz:L-10B-2/0",
+    "quiz:L-10B-2/1"
+   ]
+  },
+  {
+   "id": "set:course:birds",
+   "kind": "course",
+   "title": "The whole birds course",
+   "parts": [
+    "set:unit:birds/U01",
+    "set:unit:birds/U05",
+    "set:unit:birds/U07",
+    "set:unit:birds/U10"
+   ]
+  },
+  {
+   "id": "set:unit:plants/C01",
+   "kind": "unit",
+   "title": "Plants, Unit 1: Looking at Plants",
+   "cards": [
+    "lesson:plants/C01/1",
+    "lesson:plants/C01/2",
+    "lesson:plants/C01/3",
+    "lesson:plants/C01/4",
+    "lesson:plants/C01/5",
+    "lesson:plants/C01/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/C02",
+   "kind": "unit",
+   "title": "Plants, Unit 2: The Language of Leaves",
+   "cards": [
+    "lesson:plants/C02/1",
+    "lesson:plants/C02/2",
+    "lesson:plants/C02/3",
+    "lesson:plants/C02/4",
+    "lesson:plants/C02/5",
+    "lesson:plants/C02/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/C03",
+   "kind": "unit",
+   "title": "Plants, Unit 3: Disturbance: Why Cities Have These Plants",
+   "cards": [
+    "lesson:plants/C03/1",
+    "lesson:plants/C03/2",
+    "lesson:plants/C03/3",
+    "lesson:plants/C03/4",
+    "lesson:plants/C03/5",
+    "lesson:plants/C03/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/C04",
+   "kind": "unit",
+   "title": "Plants, Unit 4: Weeds, Lawns and Human Choices",
+   "cards": [
+    "lesson:plants/C04/1",
+    "lesson:plants/C04/2",
+    "lesson:plants/C04/3",
+    "lesson:plants/C04/4",
+    "lesson:plants/C04/5",
+    "lesson:plants/C04/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/C05",
+   "kind": "unit",
+   "title": "Plants, Unit 5: Flowers and Who They're For",
+   "cards": [
+    "lesson:plants/C05/1",
+    "lesson:plants/C05/2",
+    "lesson:plants/C05/3",
+    "lesson:plants/C05/4",
+    "lesson:plants/C05/5",
+    "lesson:plants/C05/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/C06",
+   "kind": "unit",
+   "title": "Plants, Unit 6: Seeds and How They Travel",
+   "cards": [
+    "lesson:plants/C06/1",
+    "lesson:plants/C06/2",
+    "lesson:plants/C06/3",
+    "lesson:plants/C06/4",
+    "lesson:plants/C06/5",
+    "lesson:plants/C06/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/C07",
+   "kind": "unit",
+   "title": "Plants, Unit 7: Water, and Plants That Live In It",
+   "cards": [
+    "lesson:plants/C07/1",
+    "lesson:plants/C07/2",
+    "lesson:plants/C07/3",
+    "lesson:plants/C07/4",
+    "lesson:plants/C07/5",
+    "lesson:plants/C07/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/C08",
+   "kind": "unit",
+   "title": "Plants, Unit 8: Growing Tall: Wood, Bark and Climbing",
+   "cards": [
+    "lesson:plants/C08/1",
+    "lesson:plants/C08/2",
+    "lesson:plants/C08/3",
+    "lesson:plants/C08/4",
+    "lesson:plants/C08/5",
+    "lesson:plants/C08/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/C09",
+   "kind": "unit",
+   "title": "Plants, Unit 9: Light and Shade",
+   "cards": [
+    "lesson:plants/C09/1",
+    "lesson:plants/C09/2",
+    "lesson:plants/C09/3",
+    "lesson:plants/C09/4",
+    "lesson:plants/C09/5",
+    "lesson:plants/C09/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/C10",
+   "kind": "unit",
+   "title": "Plants, Unit 10: Season, Loss and Return",
+   "cards": [
+    "lesson:plants/C10/1",
+    "lesson:plants/C10/2",
+    "lesson:plants/C10/3",
+    "lesson:plants/C10/4",
+    "lesson:plants/C10/5",
+    "lesson:plants/C10/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/C11",
+   "kind": "unit",
+   "title": "Plants, Unit 11: People Who Figured It Out",
+   "cards": [
+    "lesson:plants/C11/1",
+    "lesson:plants/C11/2",
+    "lesson:plants/C11/3",
+    "lesson:plants/C11/4",
+    "lesson:plants/C11/5",
+    "lesson:plants/C11/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/C12",
+   "kind": "unit",
+   "title": "Plants, Unit 12: Modern Tools",
+   "cards": [
+    "lesson:plants/C12/1",
+    "lesson:plants/C12/2",
+    "lesson:plants/C12/3",
+    "lesson:plants/C12/4",
+    "lesson:plants/C12/5",
+    "lesson:plants/C12/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/C13",
+   "kind": "unit",
+   "title": "Plants, Unit 13: Threats and Conservation",
+   "cards": [
+    "lesson:plants/C13/1",
+    "lesson:plants/C13/2",
+    "lesson:plants/C13/3",
+    "lesson:plants/C13/4",
+    "lesson:plants/C13/5",
+    "lesson:plants/C13/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/B01",
+   "kind": "unit",
+   "title": "Plants, Bonus 1: Before the Seed",
+   "cards": [
+    "lesson:plants/B01/1",
+    "lesson:plants/B01/2",
+    "lesson:plants/B01/3",
+    "lesson:plants/B01/4",
+    "lesson:plants/B01/5",
+    "lesson:plants/B01/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/B02",
+   "kind": "unit",
+   "title": "Plants, Bonus 2: What Counts as One Plant?",
+   "cards": [
+    "lesson:plants/B02/1",
+    "lesson:plants/B02/2",
+    "lesson:plants/B02/3",
+    "lesson:plants/B02/4",
+    "lesson:plants/B02/5",
+    "lesson:plants/B02/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/B03",
+   "kind": "unit",
+   "title": "Plants, Bonus 3: Roots Beyond Sight",
+   "cards": [
+    "lesson:plants/B03/1",
+    "lesson:plants/B03/2",
+    "lesson:plants/B03/3",
+    "lesson:plants/B03/4",
+    "lesson:plants/B03/5",
+    "lesson:plants/B03/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/B04",
+   "kind": "unit",
+   "title": "Plants, Bonus 4: The Record in Wood",
+   "cards": [
+    "lesson:plants/B04/1",
+    "lesson:plants/B04/2",
+    "lesson:plants/B04/3",
+    "lesson:plants/B04/4",
+    "lesson:plants/B04/5",
+    "lesson:plants/B04/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/B05",
+   "kind": "unit",
+   "title": "Plants, Bonus 5: A Flower’s Family Tree",
+   "cards": [
+    "lesson:plants/B05/1",
+    "lesson:plants/B05/2",
+    "lesson:plants/B05/3",
+    "lesson:plants/B05/4",
+    "lesson:plants/B05/5",
+    "lesson:plants/B05/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/B06",
+   "kind": "unit",
+   "title": "Plants, Bonus 6: How a Bud Opens",
+   "cards": [
+    "lesson:plants/B06/1",
+    "lesson:plants/B06/2",
+    "lesson:plants/B06/3",
+    "lesson:plants/B06/4",
+    "lesson:plants/B06/5",
+    "lesson:plants/B06/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/B07",
+   "kind": "unit",
+   "title": "Plants, Bonus 7: A Flora in Your Hands",
+   "cards": [
+    "lesson:plants/B07/1",
+    "lesson:plants/B07/2",
+    "lesson:plants/B07/3",
+    "lesson:plants/B07/4",
+    "lesson:plants/B07/5",
+    "lesson:plants/B07/6"
+   ]
+  },
+  {
+   "id": "set:unit:plants/B08",
+   "kind": "unit",
+   "title": "Plants, Bonus 8: A Calendar for One Branch",
+   "cards": [
+    "lesson:plants/B08/1",
+    "lesson:plants/B08/2",
+    "lesson:plants/B08/3",
+    "lesson:plants/B08/4",
+    "lesson:plants/B08/5",
+    "lesson:plants/B08/6"
+   ]
+  },
+  {
+   "id": "set:course:plants",
+   "kind": "course",
+   "title": "The whole plants course",
+   "parts": [
+    "set:unit:plants/C01",
+    "set:unit:plants/C02",
+    "set:unit:plants/C03",
+    "set:unit:plants/C04",
+    "set:unit:plants/C05",
+    "set:unit:plants/C06",
+    "set:unit:plants/C07",
+    "set:unit:plants/C08",
+    "set:unit:plants/C09",
+    "set:unit:plants/C10",
+    "set:unit:plants/C11",
+    "set:unit:plants/C12",
+    "set:unit:plants/C13",
+    "set:unit:plants/B01",
+    "set:unit:plants/B02",
+    "set:unit:plants/B03",
+    "set:unit:plants/B04",
+    "set:unit:plants/B05",
+    "set:unit:plants/B06",
+    "set:unit:plants/B07",
+    "set:unit:plants/B08"
+   ]
+  },
+  {
+   "id": "set:unit:fish/C01",
+   "kind": "unit",
+   "title": "Fish, Unit 1: What Makes a Fish",
+   "cards": [
+    "lesson:fish/C01/1",
+    "lesson:fish/C01/2",
+    "lesson:fish/C01/3",
+    "lesson:fish/C01/4",
+    "lesson:fish/C01/5",
+    "lesson:fish/C01/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/C02",
+   "kind": "unit",
+   "title": "Fish, Unit 2: Shape Tells You Where It Lives",
+   "cards": [
+    "lesson:fish/C02/1",
+    "lesson:fish/C02/2",
+    "lesson:fish/C02/3",
+    "lesson:fish/C02/4",
+    "lesson:fish/C02/5",
+    "lesson:fish/C02/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/C03",
+   "kind": "unit",
+   "title": "Fish, Unit 3: Mouths and Meals",
+   "cards": [
+    "lesson:fish/C03/1",
+    "lesson:fish/C03/2",
+    "lesson:fish/C03/3",
+    "lesson:fish/C03/4",
+    "lesson:fish/C03/5",
+    "lesson:fish/C03/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/C04",
+   "kind": "unit",
+   "title": "Fish, Unit 4: Fresh, Salt and In Between",
+   "cards": [
+    "lesson:fish/C04/1",
+    "lesson:fish/C04/2",
+    "lesson:fish/C04/3",
+    "lesson:fish/C04/4",
+    "lesson:fish/C04/5",
+    "lesson:fish/C04/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/C05",
+   "kind": "unit",
+   "title": "Fish, Unit 5: Journeys",
+   "cards": [
+    "lesson:fish/C05/1",
+    "lesson:fish/C05/2",
+    "lesson:fish/C05/3",
+    "lesson:fish/C05/4",
+    "lesson:fish/C05/5",
+    "lesson:fish/C05/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/C06",
+   "kind": "unit",
+   "title": "Fish, Unit 6: Out of Sight",
+   "cards": [
+    "lesson:fish/C06/1",
+    "lesson:fish/C06/2",
+    "lesson:fish/C06/3",
+    "lesson:fish/C06/4",
+    "lesson:fish/C06/5",
+    "lesson:fish/C06/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/C07",
+   "kind": "unit",
+   "title": "Fish, Unit 7: A Breath Underwater",
+   "cards": [
+    "lesson:fish/C07/1",
+    "lesson:fish/C07/2",
+    "lesson:fish/C07/3",
+    "lesson:fish/C07/4",
+    "lesson:fish/C07/5",
+    "lesson:fish/C07/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/C08",
+   "kind": "unit",
+   "title": "Fish, Unit 8: Reading a Moving World",
+   "cards": [
+    "lesson:fish/C08/1",
+    "lesson:fish/C08/2",
+    "lesson:fish/C08/3",
+    "lesson:fish/C08/4",
+    "lesson:fish/C08/5",
+    "lesson:fish/C08/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/C09",
+   "kind": "unit",
+   "title": "Fish, Unit 9: The Next Generation",
+   "cards": [
+    "lesson:fish/C09/1",
+    "lesson:fish/C09/2",
+    "lesson:fish/C09/3",
+    "lesson:fish/C09/4",
+    "lesson:fish/C09/5",
+    "lesson:fish/C09/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/C10",
+   "kind": "unit",
+   "title": "Fish, Unit 10: When a School Turns",
+   "cards": [
+    "lesson:fish/C10/1",
+    "lesson:fish/C10/2",
+    "lesson:fish/C10/3",
+    "lesson:fish/C10/4",
+    "lesson:fish/C10/5",
+    "lesson:fish/C10/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/C11",
+   "kind": "unit",
+   "title": "Fish, Unit 11: People Who Figured It Out",
+   "cards": [
+    "lesson:fish/C11/1",
+    "lesson:fish/C11/2",
+    "lesson:fish/C11/3",
+    "lesson:fish/C11/4",
+    "lesson:fish/C11/5",
+    "lesson:fish/C11/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/C12",
+   "kind": "unit",
+   "title": "Fish, Unit 12: Modern Tools",
+   "cards": [
+    "lesson:fish/C12/1",
+    "lesson:fish/C12/2",
+    "lesson:fish/C12/3",
+    "lesson:fish/C12/4",
+    "lesson:fish/C12/5",
+    "lesson:fish/C12/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/C13",
+   "kind": "unit",
+   "title": "Fish, Unit 13: Threats and Conservation",
+   "cards": [
+    "lesson:fish/C13/1",
+    "lesson:fish/C13/2",
+    "lesson:fish/C13/3",
+    "lesson:fish/C13/4",
+    "lesson:fish/C13/5",
+    "lesson:fish/C13/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/B01",
+   "kind": "unit",
+   "title": "Fish, Bonus 1: A Skeleton of Cartilage",
+   "cards": [
+    "lesson:fish/B01/1",
+    "lesson:fish/B01/2",
+    "lesson:fish/B01/3",
+    "lesson:fish/B01/4",
+    "lesson:fish/B01/5",
+    "lesson:fish/B01/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/B02",
+   "kind": "unit",
+   "title": "Fish, Bonus 2: Built for the Bottom",
+   "cards": [
+    "lesson:fish/B02/1",
+    "lesson:fish/B02/2",
+    "lesson:fish/B02/3",
+    "lesson:fish/B02/4",
+    "lesson:fish/B02/5",
+    "lesson:fish/B02/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/B03",
+   "kind": "unit",
+   "title": "Fish, Bonus 3: Life in a Current",
+   "cards": [
+    "lesson:fish/B03/1",
+    "lesson:fish/B03/2",
+    "lesson:fish/B03/3",
+    "lesson:fish/B03/4",
+    "lesson:fish/B03/5",
+    "lesson:fish/B03/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/B04",
+   "kind": "unit",
+   "title": "Fish, Bonus 4: The Cost of Buoyancy",
+   "cards": [
+    "lesson:fish/B04/1",
+    "lesson:fish/B04/2",
+    "lesson:fish/B04/3",
+    "lesson:fish/B04/4",
+    "lesson:fish/B04/5",
+    "lesson:fish/B04/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/B05",
+   "kind": "unit",
+   "title": "Fish, Bonus 5: Light in the Dark",
+   "cards": [
+    "lesson:fish/B05/1",
+    "lesson:fish/B05/2",
+    "lesson:fish/B05/3",
+    "lesson:fish/B05/4",
+    "lesson:fish/B05/5",
+    "lesson:fish/B05/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/B06",
+   "kind": "unit",
+   "title": "Fish, Bonus 6: A Nursery in Motion",
+   "cards": [
+    "lesson:fish/B06/1",
+    "lesson:fish/B06/2",
+    "lesson:fish/B06/3",
+    "lesson:fish/B06/4",
+    "lesson:fish/B06/5",
+    "lesson:fish/B06/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/B07",
+   "kind": "unit",
+   "title": "Fish, Bonus 7: Signals in the Water",
+   "cards": [
+    "lesson:fish/B07/1",
+    "lesson:fish/B07/2",
+    "lesson:fish/B07/3",
+    "lesson:fish/B07/4",
+    "lesson:fish/B07/5",
+    "lesson:fish/B07/6"
+   ]
+  },
+  {
+   "id": "set:unit:fish/B08",
+   "kind": "unit",
+   "title": "Fish, Bonus 8: Families Across Oceans",
+   "cards": [
+    "lesson:fish/B08/1",
+    "lesson:fish/B08/2",
+    "lesson:fish/B08/3",
+    "lesson:fish/B08/4",
+    "lesson:fish/B08/5",
+    "lesson:fish/B08/6"
+   ]
+  },
+  {
+   "id": "set:course:fish",
+   "kind": "course",
+   "title": "The whole fish course",
+   "parts": [
+    "set:unit:fish/C01",
+    "set:unit:fish/C02",
+    "set:unit:fish/C03",
+    "set:unit:fish/C04",
+    "set:unit:fish/C05",
+    "set:unit:fish/C06",
+    "set:unit:fish/C07",
+    "set:unit:fish/C08",
+    "set:unit:fish/C09",
+    "set:unit:fish/C10",
+    "set:unit:fish/C11",
+    "set:unit:fish/C12",
+    "set:unit:fish/C13",
+    "set:unit:fish/B01",
+    "set:unit:fish/B02",
+    "set:unit:fish/B03",
+    "set:unit:fish/B04",
+    "set:unit:fish/B05",
+    "set:unit:fish/B06",
+    "set:unit:fish/B07",
+    "set:unit:fish/B08"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/C01",
+   "kind": "unit",
+   "title": "Fungi, Unit 1: Not a Plant",
+   "cards": [
+    "lesson:fungi/C01/1",
+    "lesson:fungi/C01/2",
+    "lesson:fungi/C01/3",
+    "lesson:fungi/C01/4",
+    "lesson:fungi/C01/5",
+    "lesson:fungi/C01/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/C02",
+   "kind": "unit",
+   "title": "Fungi, Unit 2: What It Grows On",
+   "cards": [
+    "lesson:fungi/C02/1",
+    "lesson:fungi/C02/2",
+    "lesson:fungi/C02/3",
+    "lesson:fungi/C02/4",
+    "lesson:fungi/C02/5",
+    "lesson:fungi/C02/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/C03",
+   "kind": "unit",
+   "title": "Fungi, Unit 3: The Recyclers",
+   "cards": [
+    "lesson:fungi/C03/1",
+    "lesson:fungi/C03/2",
+    "lesson:fungi/C03/3",
+    "lesson:fungi/C03/4",
+    "lesson:fungi/C03/5",
+    "lesson:fungi/C03/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/C04",
+   "kind": "unit",
+   "title": "Fungi, Unit 4: Partners",
+   "cards": [
+    "lesson:fungi/C04/1",
+    "lesson:fungi/C04/2",
+    "lesson:fungi/C04/3",
+    "lesson:fungi/C04/4",
+    "lesson:fungi/C04/5",
+    "lesson:fungi/C04/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/C05",
+   "kind": "unit",
+   "title": "Fungi, Unit 5: Spores and Surfaces",
+   "cards": [
+    "lesson:fungi/C05/1",
+    "lesson:fungi/C05/2",
+    "lesson:fungi/C05/3",
+    "lesson:fungi/C05/4",
+    "lesson:fungi/C05/5",
+    "lesson:fungi/C05/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/C06",
+   "kind": "unit",
+   "title": "Fungi, Unit 6: Why Identification Is Hard",
+   "cards": [
+    "lesson:fungi/C06/1",
+    "lesson:fungi/C06/2",
+    "lesson:fungi/C06/3",
+    "lesson:fungi/C06/4",
+    "lesson:fungi/C06/5",
+    "lesson:fungi/C06/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/C07",
+   "kind": "unit",
+   "title": "Fungi, Unit 7: When to Appear",
+   "cards": [
+    "lesson:fungi/C07/1",
+    "lesson:fungi/C07/2",
+    "lesson:fungi/C07/3",
+    "lesson:fungi/C07/4",
+    "lesson:fungi/C07/5",
+    "lesson:fungi/C07/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/C08",
+   "kind": "unit",
+   "title": "Fungi, Unit 8: Where Does One End?",
+   "cards": [
+    "lesson:fungi/C08/1",
+    "lesson:fungi/C08/2",
+    "lesson:fungi/C08/3",
+    "lesson:fungi/C08/4",
+    "lesson:fungi/C08/5",
+    "lesson:fungi/C08/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/C09",
+   "kind": "unit",
+   "title": "Fungi, Unit 9: More Than One Life Stage",
+   "cards": [
+    "lesson:fungi/C09/1",
+    "lesson:fungi/C09/2",
+    "lesson:fungi/C09/3",
+    "lesson:fungi/C09/4",
+    "lesson:fungi/C09/5",
+    "lesson:fungi/C09/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/C10",
+   "kind": "unit",
+   "title": "Fungi, Unit 10: When a Relationship Changes",
+   "cards": [
+    "lesson:fungi/C10/1",
+    "lesson:fungi/C10/2",
+    "lesson:fungi/C10/3",
+    "lesson:fungi/C10/4",
+    "lesson:fungi/C10/5",
+    "lesson:fungi/C10/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/C11",
+   "kind": "unit",
+   "title": "Fungi, Unit 11: People Who Figured It Out",
+   "cards": [
+    "lesson:fungi/C11/1",
+    "lesson:fungi/C11/2",
+    "lesson:fungi/C11/3",
+    "lesson:fungi/C11/4",
+    "lesson:fungi/C11/5",
+    "lesson:fungi/C11/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/C12",
+   "kind": "unit",
+   "title": "Fungi, Unit 12: Modern Tools",
+   "cards": [
+    "lesson:fungi/C12/1",
+    "lesson:fungi/C12/2",
+    "lesson:fungi/C12/3",
+    "lesson:fungi/C12/4",
+    "lesson:fungi/C12/5",
+    "lesson:fungi/C12/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/C13",
+   "kind": "unit",
+   "title": "Fungi, Unit 13: Threats and Conservation",
+   "cards": [
+    "lesson:fungi/C13/1",
+    "lesson:fungi/C13/2",
+    "lesson:fungi/C13/3",
+    "lesson:fungi/C13/4",
+    "lesson:fungi/C13/5",
+    "lesson:fungi/C13/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/B01",
+   "kind": "unit",
+   "title": "Fungi, Bonus 1: A Closer Look at Lichens",
+   "cards": [
+    "lesson:fungi/B01/1",
+    "lesson:fungi/B01/2",
+    "lesson:fungi/B01/3",
+    "lesson:fungi/B01/4",
+    "lesson:fungi/B01/5",
+    "lesson:fungi/B01/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/B02",
+   "kind": "unit",
+   "title": "Fungi, Bonus 2: A Forest Below Ground",
+   "cards": [
+    "lesson:fungi/B02/1",
+    "lesson:fungi/B02/2",
+    "lesson:fungi/B02/3",
+    "lesson:fungi/B02/4",
+    "lesson:fungi/B02/5",
+    "lesson:fungi/B02/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/B03",
+   "kind": "unit",
+   "title": "Fungi, Bonus 3: Life as a Single Cell",
+   "cards": [
+    "lesson:fungi/B03/1",
+    "lesson:fungi/B03/2",
+    "lesson:fungi/B03/3",
+    "lesson:fungi/B03/4",
+    "lesson:fungi/B03/5",
+    "lesson:fungi/B03/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/B04",
+   "kind": "unit",
+   "title": "Fungi, Bonus 4: The Architecture of Decay",
+   "cards": [
+    "lesson:fungi/B04/1",
+    "lesson:fungi/B04/2",
+    "lesson:fungi/B04/3",
+    "lesson:fungi/B04/4",
+    "lesson:fungi/B04/5",
+    "lesson:fungi/B04/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/B05",
+   "kind": "unit",
+   "title": "Fungi, Bonus 5: A Spore on the Move",
+   "cards": [
+    "lesson:fungi/B05/1",
+    "lesson:fungi/B05/2",
+    "lesson:fungi/B05/3",
+    "lesson:fungi/B05/4",
+    "lesson:fungi/B05/5",
+    "lesson:fungi/B05/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/B06",
+   "kind": "unit",
+   "title": "Fungi, Bonus 6: Fungi in Fresh Water",
+   "cards": [
+    "lesson:fungi/B06/1",
+    "lesson:fungi/B06/2",
+    "lesson:fungi/B06/3",
+    "lesson:fungi/B06/4",
+    "lesson:fungi/B06/5",
+    "lesson:fungi/B06/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/B07",
+   "kind": "unit",
+   "title": "Fungi, Bonus 7: The Trouble with Old Names",
+   "cards": [
+    "lesson:fungi/B07/1",
+    "lesson:fungi/B07/2",
+    "lesson:fungi/B07/3",
+    "lesson:fungi/B07/4",
+    "lesson:fungi/B07/5",
+    "lesson:fungi/B07/6"
+   ]
+  },
+  {
+   "id": "set:unit:fungi/B08",
+   "kind": "unit",
+   "title": "Fungi, Bonus 8: A Year of Vanishing Acts",
+   "cards": [
+    "lesson:fungi/B08/1",
+    "lesson:fungi/B08/2",
+    "lesson:fungi/B08/3",
+    "lesson:fungi/B08/4",
+    "lesson:fungi/B08/5",
+    "lesson:fungi/B08/6"
+   ]
+  },
+  {
+   "id": "set:course:fungi",
+   "kind": "course",
+   "title": "The whole fungi course",
+   "parts": [
+    "set:unit:fungi/C01",
+    "set:unit:fungi/C02",
+    "set:unit:fungi/C03",
+    "set:unit:fungi/C04",
+    "set:unit:fungi/C05",
+    "set:unit:fungi/C06",
+    "set:unit:fungi/C07",
+    "set:unit:fungi/C08",
+    "set:unit:fungi/C09",
+    "set:unit:fungi/C10",
+    "set:unit:fungi/C11",
+    "set:unit:fungi/C12",
+    "set:unit:fungi/C13",
+    "set:unit:fungi/B01",
+    "set:unit:fungi/B02",
+    "set:unit:fungi/B03",
+    "set:unit:fungi/B04",
+    "set:unit:fungi/B05",
+    "set:unit:fungi/B06",
+    "set:unit:fungi/B07",
+    "set:unit:fungi/B08"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/C01",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Unit 1: Small Bodies, Useful Clues",
+   "cards": [
+    "lesson:invertebrates/C01/1",
+    "lesson:invertebrates/C01/2",
+    "lesson:invertebrates/C01/3",
+    "lesson:invertebrates/C01/4",
+    "lesson:invertebrates/C01/5",
+    "lesson:invertebrates/C01/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/C02",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Unit 2: Support Without a Backbone",
+   "cards": [
+    "lesson:invertebrates/C02/1",
+    "lesson:invertebrates/C02/2",
+    "lesson:invertebrates/C02/3",
+    "lesson:invertebrates/C02/4",
+    "lesson:invertebrates/C02/5",
+    "lesson:invertebrates/C02/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/C03",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Unit 3: How Do You Outgrow a Skeleton?",
+   "cards": [
+    "lesson:invertebrates/C03/1",
+    "lesson:invertebrates/C03/2",
+    "lesson:invertebrates/C03/3",
+    "lesson:invertebrates/C03/4",
+    "lesson:invertebrates/C03/5",
+    "lesson:invertebrates/C03/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/C04",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Unit 4: One Life, Several Shapes",
+   "cards": [
+    "lesson:invertebrates/C04/1",
+    "lesson:invertebrates/C04/2",
+    "lesson:invertebrates/C04/3",
+    "lesson:invertebrates/C04/4",
+    "lesson:invertebrates/C04/5",
+    "lesson:invertebrates/C04/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/C05",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Unit 5: Walking, Gliding and Flying",
+   "cards": [
+    "lesson:invertebrates/C05/1",
+    "lesson:invertebrates/C05/2",
+    "lesson:invertebrates/C05/3",
+    "lesson:invertebrates/C05/4",
+    "lesson:invertebrates/C05/5",
+    "lesson:invertebrates/C05/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/C06",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Unit 6: A Mouth for the Job",
+   "cards": [
+    "lesson:invertebrates/C06/1",
+    "lesson:invertebrates/C06/2",
+    "lesson:invertebrates/C06/3",
+    "lesson:invertebrates/C06/4",
+    "lesson:invertebrates/C06/5",
+    "lesson:invertebrates/C06/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/C07",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Unit 7: Messages in Motion",
+   "cards": [
+    "lesson:invertebrates/C07/1",
+    "lesson:invertebrates/C07/2",
+    "lesson:invertebrates/C07/3",
+    "lesson:invertebrates/C07/4",
+    "lesson:invertebrates/C07/5",
+    "lesson:invertebrates/C07/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/C08",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Unit 8: Alone or Together",
+   "cards": [
+    "lesson:invertebrates/C08/1",
+    "lesson:invertebrates/C08/2",
+    "lesson:invertebrates/C08/3",
+    "lesson:invertebrates/C08/4",
+    "lesson:invertebrates/C08/5",
+    "lesson:invertebrates/C08/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/C09",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Unit 9: Reading the Traces",
+   "cards": [
+    "lesson:invertebrates/C09/1",
+    "lesson:invertebrates/C09/2",
+    "lesson:invertebrates/C09/3",
+    "lesson:invertebrates/C09/4",
+    "lesson:invertebrates/C09/5",
+    "lesson:invertebrates/C09/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/C10",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Unit 10: A History of Body Plans",
+   "cards": [
+    "lesson:invertebrates/C10/1",
+    "lesson:invertebrates/C10/2",
+    "lesson:invertebrates/C10/3",
+    "lesson:invertebrates/C10/4",
+    "lesson:invertebrates/C10/5",
+    "lesson:invertebrates/C10/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/C11",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Unit 11: People Who Figured It Out",
+   "cards": [
+    "lesson:invertebrates/C11/1",
+    "lesson:invertebrates/C11/2",
+    "lesson:invertebrates/C11/3",
+    "lesson:invertebrates/C11/4",
+    "lesson:invertebrates/C11/5",
+    "lesson:invertebrates/C11/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/C12",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Unit 12: Modern Tools",
+   "cards": [
+    "lesson:invertebrates/C12/1",
+    "lesson:invertebrates/C12/2",
+    "lesson:invertebrates/C12/3",
+    "lesson:invertebrates/C12/4",
+    "lesson:invertebrates/C12/5",
+    "lesson:invertebrates/C12/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/C13",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Unit 13: Threats and Conservation",
+   "cards": [
+    "lesson:invertebrates/C13/1",
+    "lesson:invertebrates/C13/2",
+    "lesson:invertebrates/C13/3",
+    "lesson:invertebrates/C13/4",
+    "lesson:invertebrates/C13/5",
+    "lesson:invertebrates/C13/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/B01",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Bonus 1: A Web as an Instrument",
+   "cards": [
+    "lesson:invertebrates/B01/1",
+    "lesson:invertebrates/B01/2",
+    "lesson:invertebrates/B01/3",
+    "lesson:invertebrates/B01/4",
+    "lesson:invertebrates/B01/5",
+    "lesson:invertebrates/B01/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/B02",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Bonus 2: The Shape of a Shell",
+   "cards": [
+    "lesson:invertebrates/B02/1",
+    "lesson:invertebrates/B02/2",
+    "lesson:invertebrates/B02/3",
+    "lesson:invertebrates/B02/4",
+    "lesson:invertebrates/B02/5",
+    "lesson:invertebrates/B02/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/B03",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Bonus 3: A Worm in Motion",
+   "cards": [
+    "lesson:invertebrates/B03/1",
+    "lesson:invertebrates/B03/2",
+    "lesson:invertebrates/B03/3",
+    "lesson:invertebrates/B03/4",
+    "lesson:invertebrates/B03/5",
+    "lesson:invertebrates/B03/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/B04",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Bonus 4: Two Lives of a Dragonfly",
+   "cards": [
+    "lesson:invertebrates/B04/1",
+    "lesson:invertebrates/B04/2",
+    "lesson:invertebrates/B04/3",
+    "lesson:invertebrates/B04/4",
+    "lesson:invertebrates/B04/5",
+    "lesson:invertebrates/B04/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/B05",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Bonus 5: A Colony Decides",
+   "cards": [
+    "lesson:invertebrates/B05/1",
+    "lesson:invertebrates/B05/2",
+    "lesson:invertebrates/B05/3",
+    "lesson:invertebrates/B05/4",
+    "lesson:invertebrates/B05/5",
+    "lesson:invertebrates/B05/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/B06",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Bonus 6: Hidden in a Leaf",
+   "cards": [
+    "lesson:invertebrates/B06/1",
+    "lesson:invertebrates/B06/2",
+    "lesson:invertebrates/B06/3",
+    "lesson:invertebrates/B06/4",
+    "lesson:invertebrates/B06/5",
+    "lesson:invertebrates/B06/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/B07",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Bonus 7: Visitors to One Flower",
+   "cards": [
+    "lesson:invertebrates/B07/1",
+    "lesson:invertebrates/B07/2",
+    "lesson:invertebrates/B07/3",
+    "lesson:invertebrates/B07/4",
+    "lesson:invertebrates/B07/5",
+    "lesson:invertebrates/B07/6"
+   ]
+  },
+  {
+   "id": "set:unit:invertebrates/B08",
+   "kind": "unit",
+   "title": "Insects and other invertebrates, Bonus 8: The Night Shift",
+   "cards": [
+    "lesson:invertebrates/B08/1",
+    "lesson:invertebrates/B08/2",
+    "lesson:invertebrates/B08/3",
+    "lesson:invertebrates/B08/4",
+    "lesson:invertebrates/B08/5",
+    "lesson:invertebrates/B08/6"
+   ]
+  },
+  {
+   "id": "set:course:invertebrates",
+   "kind": "course",
+   "title": "The whole insects and other invertebrates course",
+   "parts": [
+    "set:unit:invertebrates/C01",
+    "set:unit:invertebrates/C02",
+    "set:unit:invertebrates/C03",
+    "set:unit:invertebrates/C04",
+    "set:unit:invertebrates/C05",
+    "set:unit:invertebrates/C06",
+    "set:unit:invertebrates/C07",
+    "set:unit:invertebrates/C08",
+    "set:unit:invertebrates/C09",
+    "set:unit:invertebrates/C10",
+    "set:unit:invertebrates/C11",
+    "set:unit:invertebrates/C12",
+    "set:unit:invertebrates/C13",
+    "set:unit:invertebrates/B01",
+    "set:unit:invertebrates/B02",
+    "set:unit:invertebrates/B03",
+    "set:unit:invertebrates/B04",
+    "set:unit:invertebrates/B05",
+    "set:unit:invertebrates/B06",
+    "set:unit:invertebrates/B07",
+    "set:unit:invertebrates/B08"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/C01",
+   "kind": "unit",
+   "title": "Mammals, Unit 1: What Makes a Mammal?",
+   "cards": [
+    "lesson:mammals/C01/1",
+    "lesson:mammals/C01/2",
+    "lesson:mammals/C01/3",
+    "lesson:mammals/C01/4",
+    "lesson:mammals/C01/5",
+    "lesson:mammals/C01/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/C02",
+   "kind": "unit",
+   "title": "Mammals, Unit 2: A Trail Without a Name",
+   "cards": [
+    "lesson:mammals/C02/1",
+    "lesson:mammals/C02/2",
+    "lesson:mammals/C02/3",
+    "lesson:mammals/C02/4",
+    "lesson:mammals/C02/5",
+    "lesson:mammals/C02/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/C03",
+   "kind": "unit",
+   "title": "Mammals, Unit 3: The Ground Beneath a Foot",
+   "cards": [
+    "lesson:mammals/C03/1",
+    "lesson:mammals/C03/2",
+    "lesson:mammals/C03/3",
+    "lesson:mammals/C03/4",
+    "lesson:mammals/C03/5",
+    "lesson:mammals/C03/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/C04",
+   "kind": "unit",
+   "title": "Mammals, Unit 4: What Teeth Can Tell You",
+   "cards": [
+    "lesson:mammals/C04/1",
+    "lesson:mammals/C04/2",
+    "lesson:mammals/C04/3",
+    "lesson:mammals/C04/4",
+    "lesson:mammals/C04/5",
+    "lesson:mammals/C04/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/C05",
+   "kind": "unit",
+   "title": "Mammals, Unit 5: The Cost of Staying Warm",
+   "cards": [
+    "lesson:mammals/C05/1",
+    "lesson:mammals/C05/2",
+    "lesson:mammals/C05/3",
+    "lesson:mammals/C05/4",
+    "lesson:mammals/C05/5",
+    "lesson:mammals/C05/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/C06",
+   "kind": "unit",
+   "title": "Mammals, Unit 6: A World of Sound and Scent",
+   "cards": [
+    "lesson:mammals/C06/1",
+    "lesson:mammals/C06/2",
+    "lesson:mammals/C06/3",
+    "lesson:mammals/C06/4",
+    "lesson:mammals/C06/5",
+    "lesson:mammals/C06/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/C07",
+   "kind": "unit",
+   "title": "Mammals, Unit 7: Before and After Birth",
+   "cards": [
+    "lesson:mammals/C07/1",
+    "lesson:mammals/C07/2",
+    "lesson:mammals/C07/3",
+    "lesson:mammals/C07/4",
+    "lesson:mammals/C07/5",
+    "lesson:mammals/C07/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/C08",
+   "kind": "unit",
+   "title": "Mammals, Unit 8: Who Stays Together?",
+   "cards": [
+    "lesson:mammals/C08/1",
+    "lesson:mammals/C08/2",
+    "lesson:mammals/C08/3",
+    "lesson:mammals/C08/4",
+    "lesson:mammals/C08/5",
+    "lesson:mammals/C08/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/C09",
+   "kind": "unit",
+   "title": "Mammals, Unit 9: Time, Rest and Range",
+   "cards": [
+    "lesson:mammals/C09/1",
+    "lesson:mammals/C09/2",
+    "lesson:mammals/C09/3",
+    "lesson:mammals/C09/4",
+    "lesson:mammals/C09/5",
+    "lesson:mammals/C09/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/C10",
+   "kind": "unit",
+   "title": "Mammals, Unit 10: A Family Tree in Fragments",
+   "cards": [
+    "lesson:mammals/C10/1",
+    "lesson:mammals/C10/2",
+    "lesson:mammals/C10/3",
+    "lesson:mammals/C10/4",
+    "lesson:mammals/C10/5",
+    "lesson:mammals/C10/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/C11",
+   "kind": "unit",
+   "title": "Mammals, Unit 11: People Who Figured It Out",
+   "cards": [
+    "lesson:mammals/C11/1",
+    "lesson:mammals/C11/2",
+    "lesson:mammals/C11/3",
+    "lesson:mammals/C11/4",
+    "lesson:mammals/C11/5",
+    "lesson:mammals/C11/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/C12",
+   "kind": "unit",
+   "title": "Mammals, Unit 12: Modern Tools",
+   "cards": [
+    "lesson:mammals/C12/1",
+    "lesson:mammals/C12/2",
+    "lesson:mammals/C12/3",
+    "lesson:mammals/C12/4",
+    "lesson:mammals/C12/5",
+    "lesson:mammals/C12/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/C13",
+   "kind": "unit",
+   "title": "Mammals, Unit 13: Threats and Conservation",
+   "cards": [
+    "lesson:mammals/C13/1",
+    "lesson:mammals/C13/2",
+    "lesson:mammals/C13/3",
+    "lesson:mammals/C13/4",
+    "lesson:mammals/C13/5",
+    "lesson:mammals/C13/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/B01",
+   "kind": "unit",
+   "title": "Mammals, Bonus 1: Flight After Dark",
+   "cards": [
+    "lesson:mammals/B01/1",
+    "lesson:mammals/B01/2",
+    "lesson:mammals/B01/3",
+    "lesson:mammals/B01/4",
+    "lesson:mammals/B01/5",
+    "lesson:mammals/B01/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/B02",
+   "kind": "unit",
+   "title": "Mammals, Bonus 2: Back to Water",
+   "cards": [
+    "lesson:mammals/B02/1",
+    "lesson:mammals/B02/2",
+    "lesson:mammals/B02/3",
+    "lesson:mammals/B02/4",
+    "lesson:mammals/B02/5",
+    "lesson:mammals/B02/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/B03",
+   "kind": "unit",
+   "title": "Mammals, Bonus 3: The Smallest Night Visitor",
+   "cards": [
+    "lesson:mammals/B03/1",
+    "lesson:mammals/B03/2",
+    "lesson:mammals/B03/3",
+    "lesson:mammals/B03/4",
+    "lesson:mammals/B03/5",
+    "lesson:mammals/B03/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/B04",
+   "kind": "unit",
+   "title": "Mammals, Bonus 4: Builders and Their Neighbors",
+   "cards": [
+    "lesson:mammals/B04/1",
+    "lesson:mammals/B04/2",
+    "lesson:mammals/B04/3",
+    "lesson:mammals/B04/4",
+    "lesson:mammals/B04/5",
+    "lesson:mammals/B04/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/B05",
+   "kind": "unit",
+   "title": "Mammals, Bonus 5: A Long Childhood",
+   "cards": [
+    "lesson:mammals/B05/1",
+    "lesson:mammals/B05/2",
+    "lesson:mammals/B05/3",
+    "lesson:mammals/B05/4",
+    "lesson:mammals/B05/5",
+    "lesson:mammals/B05/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/B06",
+   "kind": "unit",
+   "title": "Mammals, Bonus 6: The Shape of a Herd",
+   "cards": [
+    "lesson:mammals/B06/1",
+    "lesson:mammals/B06/2",
+    "lesson:mammals/B06/3",
+    "lesson:mammals/B06/4",
+    "lesson:mammals/B06/5",
+    "lesson:mammals/B06/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/B07",
+   "kind": "unit",
+   "title": "Mammals, Bonus 7: Reading a Trackway",
+   "cards": [
+    "lesson:mammals/B07/1",
+    "lesson:mammals/B07/2",
+    "lesson:mammals/B07/3",
+    "lesson:mammals/B07/4",
+    "lesson:mammals/B07/5",
+    "lesson:mammals/B07/6"
+   ]
+  },
+  {
+   "id": "set:unit:mammals/B08",
+   "kind": "unit",
+   "title": "Mammals, Bonus 8: Sharing a Boundary",
+   "cards": [
+    "lesson:mammals/B08/1",
+    "lesson:mammals/B08/2",
+    "lesson:mammals/B08/3",
+    "lesson:mammals/B08/4",
+    "lesson:mammals/B08/5",
+    "lesson:mammals/B08/6"
+   ]
+  },
+  {
+   "id": "set:course:mammals",
+   "kind": "course",
+   "title": "The whole mammals course",
+   "parts": [
+    "set:unit:mammals/C01",
+    "set:unit:mammals/C02",
+    "set:unit:mammals/C03",
+    "set:unit:mammals/C04",
+    "set:unit:mammals/C05",
+    "set:unit:mammals/C06",
+    "set:unit:mammals/C07",
+    "set:unit:mammals/C08",
+    "set:unit:mammals/C09",
+    "set:unit:mammals/C10",
+    "set:unit:mammals/C11",
+    "set:unit:mammals/C12",
+    "set:unit:mammals/C13",
+    "set:unit:mammals/B01",
+    "set:unit:mammals/B02",
+    "set:unit:mammals/B03",
+    "set:unit:mammals/B04",
+    "set:unit:mammals/B05",
+    "set:unit:mammals/B06",
+    "set:unit:mammals/B07",
+    "set:unit:mammals/B08"
+   ]
+  },
+  {
+   "id": "set:unit:herps/C01",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Unit 1: A Second Look at Shape",
+   "cards": [
+    "lesson:herps/C01/1",
+    "lesson:herps/C01/2",
+    "lesson:herps/C01/3",
+    "lesson:herps/C01/4",
+    "lesson:herps/C01/5",
+    "lesson:herps/C01/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/C02",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Unit 2: The Boundary of the Body",
+   "cards": [
+    "lesson:herps/C02/1",
+    "lesson:herps/C02/2",
+    "lesson:herps/C02/3",
+    "lesson:herps/C02/4",
+    "lesson:herps/C02/5",
+    "lesson:herps/C02/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/C03",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Unit 3: Choosing a Temperature",
+   "cards": [
+    "lesson:herps/C03/1",
+    "lesson:herps/C03/2",
+    "lesson:herps/C03/3",
+    "lesson:herps/C03/4",
+    "lesson:herps/C03/5",
+    "lesson:herps/C03/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/C04",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Unit 4: Moving Without the Usual Legs",
+   "cards": [
+    "lesson:herps/C04/1",
+    "lesson:herps/C04/2",
+    "lesson:herps/C04/3",
+    "lesson:herps/C04/4",
+    "lesson:herps/C04/5",
+    "lesson:herps/C04/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/C05",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Unit 5: How Life Begins",
+   "cards": [
+    "lesson:herps/C05/1",
+    "lesson:herps/C05/2",
+    "lesson:herps/C05/3",
+    "lesson:herps/C05/4",
+    "lesson:herps/C05/5",
+    "lesson:herps/C05/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/C06",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Unit 6: What Was That Call For?",
+   "cards": [
+    "lesson:herps/C06/1",
+    "lesson:herps/C06/2",
+    "lesson:herps/C06/3",
+    "lesson:herps/C06/4",
+    "lesson:herps/C06/5",
+    "lesson:herps/C06/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/C07",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Unit 7: Seen or Overlooked",
+   "cards": [
+    "lesson:herps/C07/1",
+    "lesson:herps/C07/2",
+    "lesson:herps/C07/3",
+    "lesson:herps/C07/4",
+    "lesson:herps/C07/5",
+    "lesson:herps/C07/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/C08",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Unit 8: What Counts as Care?",
+   "cards": [
+    "lesson:herps/C08/1",
+    "lesson:herps/C08/2",
+    "lesson:herps/C08/3",
+    "lesson:herps/C08/4",
+    "lesson:herps/C08/5",
+    "lesson:herps/C08/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/C09",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Unit 9: When the Chorus Stops",
+   "cards": [
+    "lesson:herps/C09/1",
+    "lesson:herps/C09/2",
+    "lesson:herps/C09/3",
+    "lesson:herps/C09/4",
+    "lesson:herps/C09/5",
+    "lesson:herps/C09/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/C10",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Unit 10: Branches Through Time",
+   "cards": [
+    "lesson:herps/C10/1",
+    "lesson:herps/C10/2",
+    "lesson:herps/C10/3",
+    "lesson:herps/C10/4",
+    "lesson:herps/C10/5",
+    "lesson:herps/C10/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/C11",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Unit 11: People Who Figured It Out",
+   "cards": [
+    "lesson:herps/C11/1",
+    "lesson:herps/C11/2",
+    "lesson:herps/C11/3",
+    "lesson:herps/C11/4",
+    "lesson:herps/C11/5",
+    "lesson:herps/C11/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/C12",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Unit 12: Modern Tools",
+   "cards": [
+    "lesson:herps/C12/1",
+    "lesson:herps/C12/2",
+    "lesson:herps/C12/3",
+    "lesson:herps/C12/4",
+    "lesson:herps/C12/5",
+    "lesson:herps/C12/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/C13",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Unit 13: Threats and Conservation",
+   "cards": [
+    "lesson:herps/C13/1",
+    "lesson:herps/C13/2",
+    "lesson:herps/C13/3",
+    "lesson:herps/C13/4",
+    "lesson:herps/C13/5",
+    "lesson:herps/C13/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/B01",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Bonus 1: A Shell in Motion",
+   "cards": [
+    "lesson:herps/B01/1",
+    "lesson:herps/B01/2",
+    "lesson:herps/B01/3",
+    "lesson:herps/B01/4",
+    "lesson:herps/B01/5",
+    "lesson:herps/B01/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/B02",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Bonus 2: The Mechanics of a Strike",
+   "cards": [
+    "lesson:herps/B02/1",
+    "lesson:herps/B02/2",
+    "lesson:herps/B02/3",
+    "lesson:herps/B02/4",
+    "lesson:herps/B02/5",
+    "lesson:herps/B02/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/B03",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Bonus 3: A Tail Lost and Regained",
+   "cards": [
+    "lesson:herps/B03/1",
+    "lesson:herps/B03/2",
+    "lesson:herps/B03/3",
+    "lesson:herps/B03/4",
+    "lesson:herps/B03/5",
+    "lesson:herps/B03/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/B04",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Bonus 4: The Many Ways to Be a Salamander",
+   "cards": [
+    "lesson:herps/B04/1",
+    "lesson:herps/B04/2",
+    "lesson:herps/B04/3",
+    "lesson:herps/B04/4",
+    "lesson:herps/B04/5",
+    "lesson:herps/B04/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/B05",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Bonus 5: Hidden Limbs and Burrowing",
+   "cards": [
+    "lesson:herps/B05/1",
+    "lesson:herps/B05/2",
+    "lesson:herps/B05/3",
+    "lesson:herps/B05/4",
+    "lesson:herps/B05/5",
+    "lesson:herps/B05/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/B06",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Bonus 6: A Chorus by Ear",
+   "cards": [
+    "lesson:herps/B06/1",
+    "lesson:herps/B06/2",
+    "lesson:herps/B06/3",
+    "lesson:herps/B06/4",
+    "lesson:herps/B06/5",
+    "lesson:herps/B06/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/B07",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Bonus 7: Parents on the Move",
+   "cards": [
+    "lesson:herps/B07/1",
+    "lesson:herps/B07/2",
+    "lesson:herps/B07/3",
+    "lesson:herps/B07/4",
+    "lesson:herps/B07/5",
+    "lesson:herps/B07/6"
+   ]
+  },
+  {
+   "id": "set:unit:herps/B08",
+   "kind": "unit",
+   "title": "Reptiles and amphibians, Bonus 8: A Crossing Through Time",
+   "cards": [
+    "lesson:herps/B08/1",
+    "lesson:herps/B08/2",
+    "lesson:herps/B08/3",
+    "lesson:herps/B08/4",
+    "lesson:herps/B08/5",
+    "lesson:herps/B08/6"
+   ]
+  },
+  {
+   "id": "set:course:herps",
+   "kind": "course",
+   "title": "The whole reptiles and amphibians course",
+   "parts": [
+    "set:unit:herps/C01",
+    "set:unit:herps/C02",
+    "set:unit:herps/C03",
+    "set:unit:herps/C04",
+    "set:unit:herps/C05",
+    "set:unit:herps/C06",
+    "set:unit:herps/C07",
+    "set:unit:herps/C08",
+    "set:unit:herps/C09",
+    "set:unit:herps/C10",
+    "set:unit:herps/C11",
+    "set:unit:herps/C12",
+    "set:unit:herps/C13",
+    "set:unit:herps/B01",
+    "set:unit:herps/B02",
+    "set:unit:herps/B03",
+    "set:unit:herps/B04",
+    "set:unit:herps/B05",
+    "set:unit:herps/B06",
+    "set:unit:herps/B07",
+    "set:unit:herps/B08"
+   ]
+  },
+  {
+   "id": "set:unit:marine/C01",
+   "kind": "unit",
+   "title": "Marine life, Unit 1: What Kind of Life Is That?",
+   "cards": [
+    "lesson:marine/C01/1",
+    "lesson:marine/C01/2",
+    "lesson:marine/C01/3",
+    "lesson:marine/C01/4",
+    "lesson:marine/C01/5",
+    "lesson:marine/C01/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/C02",
+   "kind": "unit",
+   "title": "Marine life, Unit 2: Seeing Through Water",
+   "cards": [
+    "lesson:marine/C02/1",
+    "lesson:marine/C02/2",
+    "lesson:marine/C02/3",
+    "lesson:marine/C02/4",
+    "lesson:marine/C02/5",
+    "lesson:marine/C02/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/C03",
+   "kind": "unit",
+   "title": "Marine life, Unit 3: Layers in Motion",
+   "cards": [
+    "lesson:marine/C03/1",
+    "lesson:marine/C03/2",
+    "lesson:marine/C03/3",
+    "lesson:marine/C03/4",
+    "lesson:marine/C03/5",
+    "lesson:marine/C03/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/C04",
+   "kind": "unit",
+   "title": "Marine life, Unit 4: The Rhythm of Exposure",
+   "cards": [
+    "lesson:marine/C04/1",
+    "lesson:marine/C04/2",
+    "lesson:marine/C04/3",
+    "lesson:marine/C04/4",
+    "lesson:marine/C04/5",
+    "lesson:marine/C04/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/C05",
+   "kind": "unit",
+   "title": "Marine life, Unit 5: Going with the Flow",
+   "cards": [
+    "lesson:marine/C05/1",
+    "lesson:marine/C05/2",
+    "lesson:marine/C05/3",
+    "lesson:marine/C05/4",
+    "lesson:marine/C05/5",
+    "lesson:marine/C05/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/C06",
+   "kind": "unit",
+   "title": "Marine life, Unit 6: Where the Energy Begins",
+   "cards": [
+    "lesson:marine/C06/1",
+    "lesson:marine/C06/2",
+    "lesson:marine/C06/3",
+    "lesson:marine/C06/4",
+    "lesson:marine/C06/5",
+    "lesson:marine/C06/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/C07",
+   "kind": "unit",
+   "title": "Marine life, Unit 7: Living Architecture",
+   "cards": [
+    "lesson:marine/C07/1",
+    "lesson:marine/C07/2",
+    "lesson:marine/C07/3",
+    "lesson:marine/C07/4",
+    "lesson:marine/C07/5",
+    "lesson:marine/C07/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/C08",
+   "kind": "unit",
+   "title": "Marine life, Unit 8: Where the Young Settle",
+   "cards": [
+    "lesson:marine/C08/1",
+    "lesson:marine/C08/2",
+    "lesson:marine/C08/3",
+    "lesson:marine/C08/4",
+    "lesson:marine/C08/5",
+    "lesson:marine/C08/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/C09",
+   "kind": "unit",
+   "title": "Marine life, Unit 9: Life Beyond Daylight",
+   "cards": [
+    "lesson:marine/C09/1",
+    "lesson:marine/C09/2",
+    "lesson:marine/C09/3",
+    "lesson:marine/C09/4",
+    "lesson:marine/C09/5",
+    "lesson:marine/C09/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/C10",
+   "kind": "unit",
+   "title": "Marine life, Unit 10: An Ocean Through Time",
+   "cards": [
+    "lesson:marine/C10/1",
+    "lesson:marine/C10/2",
+    "lesson:marine/C10/3",
+    "lesson:marine/C10/4",
+    "lesson:marine/C10/5",
+    "lesson:marine/C10/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/C11",
+   "kind": "unit",
+   "title": "Marine life, Unit 11: People Who Figured It Out",
+   "cards": [
+    "lesson:marine/C11/1",
+    "lesson:marine/C11/2",
+    "lesson:marine/C11/3",
+    "lesson:marine/C11/4",
+    "lesson:marine/C11/5",
+    "lesson:marine/C11/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/C12",
+   "kind": "unit",
+   "title": "Marine life, Unit 12: Modern Tools",
+   "cards": [
+    "lesson:marine/C12/1",
+    "lesson:marine/C12/2",
+    "lesson:marine/C12/3",
+    "lesson:marine/C12/4",
+    "lesson:marine/C12/5",
+    "lesson:marine/C12/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/C13",
+   "kind": "unit",
+   "title": "Marine life, Unit 13: Threats and Conservation",
+   "cards": [
+    "lesson:marine/C13/1",
+    "lesson:marine/C13/2",
+    "lesson:marine/C13/3",
+    "lesson:marine/C13/4",
+    "lesson:marine/C13/5",
+    "lesson:marine/C13/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/B01",
+   "kind": "unit",
+   "title": "Marine life, Bonus 1: Inside a Coral Colony",
+   "cards": [
+    "lesson:marine/B01/1",
+    "lesson:marine/B01/2",
+    "lesson:marine/B01/3",
+    "lesson:marine/B01/4",
+    "lesson:marine/B01/5",
+    "lesson:marine/B01/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/B02",
+   "kind": "unit",
+   "title": "Marine life, Bonus 2: A Forest That Bends",
+   "cards": [
+    "lesson:marine/B02/1",
+    "lesson:marine/B02/2",
+    "lesson:marine/B02/3",
+    "lesson:marine/B02/4",
+    "lesson:marine/B02/5",
+    "lesson:marine/B02/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/B03",
+   "kind": "unit",
+   "title": "Marine life, Bonus 3: Small Lives in a Drop",
+   "cards": [
+    "lesson:marine/B03/1",
+    "lesson:marine/B03/2",
+    "lesson:marine/B03/3",
+    "lesson:marine/B03/4",
+    "lesson:marine/B03/5",
+    "lesson:marine/B03/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/B04",
+   "kind": "unit",
+   "title": "Marine life, Bonus 4: Signals Across Distance",
+   "cards": [
+    "lesson:marine/B04/1",
+    "lesson:marine/B04/2",
+    "lesson:marine/B04/3",
+    "lesson:marine/B04/4",
+    "lesson:marine/B04/5",
+    "lesson:marine/B04/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/B05",
+   "kind": "unit",
+   "title": "Marine life, Bonus 5: The Ocean’s Daily Commute",
+   "cards": [
+    "lesson:marine/B05/1",
+    "lesson:marine/B05/2",
+    "lesson:marine/B05/3",
+    "lesson:marine/B05/4",
+    "lesson:marine/B05/5",
+    "lesson:marine/B05/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/B06",
+   "kind": "unit",
+   "title": "Marine life, Bonus 6: An Island of Energy",
+   "cards": [
+    "lesson:marine/B06/1",
+    "lesson:marine/B06/2",
+    "lesson:marine/B06/3",
+    "lesson:marine/B06/4",
+    "lesson:marine/B06/5",
+    "lesson:marine/B06/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/B07",
+   "kind": "unit",
+   "title": "Marine life, Bonus 7: Following a Current",
+   "cards": [
+    "lesson:marine/B07/1",
+    "lesson:marine/B07/2",
+    "lesson:marine/B07/3",
+    "lesson:marine/B07/4",
+    "lesson:marine/B07/5",
+    "lesson:marine/B07/6"
+   ]
+  },
+  {
+   "id": "set:unit:marine/B08",
+   "kind": "unit",
+   "title": "Marine life, Bonus 8: A Survey from Inland",
+   "cards": [
+    "lesson:marine/B08/1",
+    "lesson:marine/B08/2",
+    "lesson:marine/B08/3",
+    "lesson:marine/B08/4",
+    "lesson:marine/B08/5",
+    "lesson:marine/B08/6"
+   ]
+  },
+  {
+   "id": "set:course:marine",
+   "kind": "course",
+   "title": "The whole marine life course",
+   "parts": [
+    "set:unit:marine/C01",
+    "set:unit:marine/C02",
+    "set:unit:marine/C03",
+    "set:unit:marine/C04",
+    "set:unit:marine/C05",
+    "set:unit:marine/C06",
+    "set:unit:marine/C07",
+    "set:unit:marine/C08",
+    "set:unit:marine/C09",
+    "set:unit:marine/C10",
+    "set:unit:marine/C11",
+    "set:unit:marine/C12",
+    "set:unit:marine/C13",
+    "set:unit:marine/B01",
+    "set:unit:marine/B02",
+    "set:unit:marine/B03",
+    "set:unit:marine/B04",
+    "set:unit:marine/B05",
+    "set:unit:marine/B06",
+    "set:unit:marine/B07",
+    "set:unit:marine/B08"
+   ]
+  },
+  {
+   "id": "set:unit:geology/C01",
+   "kind": "unit",
+   "title": "Geology, Unit 1: Seeing the Pieces",
+   "cards": [
+    "lesson:geology/C01/1",
+    "lesson:geology/C01/2",
+    "lesson:geology/C01/3",
+    "lesson:geology/C01/4",
+    "lesson:geology/C01/5",
+    "lesson:geology/C01/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/C02",
+   "kind": "unit",
+   "title": "Geology, Unit 2: Beyond Color",
+   "cards": [
+    "lesson:geology/C02/1",
+    "lesson:geology/C02/2",
+    "lesson:geology/C02/3",
+    "lesson:geology/C02/4",
+    "lesson:geology/C02/5",
+    "lesson:geology/C02/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/C03",
+   "kind": "unit",
+   "title": "Geology, Unit 3: From Grains to Layers",
+   "cards": [
+    "lesson:geology/C03/1",
+    "lesson:geology/C03/2",
+    "lesson:geology/C03/3",
+    "lesson:geology/C03/4",
+    "lesson:geology/C03/5",
+    "lesson:geology/C03/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/C04",
+   "kind": "unit",
+   "title": "Geology, Unit 4: Cooling into Rock",
+   "cards": [
+    "lesson:geology/C04/1",
+    "lesson:geology/C04/2",
+    "lesson:geology/C04/3",
+    "lesson:geology/C04/4",
+    "lesson:geology/C04/5",
+    "lesson:geology/C04/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/C05",
+   "kind": "unit",
+   "title": "Geology, Unit 5: Change Under Pressure",
+   "cards": [
+    "lesson:geology/C05/1",
+    "lesson:geology/C05/2",
+    "lesson:geology/C05/3",
+    "lesson:geology/C05/4",
+    "lesson:geology/C05/5",
+    "lesson:geology/C05/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/C06",
+   "kind": "unit",
+   "title": "Geology, Unit 6: Many Routes Through Rock",
+   "cards": [
+    "lesson:geology/C06/1",
+    "lesson:geology/C06/2",
+    "lesson:geology/C06/3",
+    "lesson:geology/C06/4",
+    "lesson:geology/C06/5",
+    "lesson:geology/C06/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/C07",
+   "kind": "unit",
+   "title": "Geology, Unit 7: Which Came First?",
+   "cards": [
+    "lesson:geology/C07/1",
+    "lesson:geology/C07/2",
+    "lesson:geology/C07/3",
+    "lesson:geology/C07/4",
+    "lesson:geology/C07/5",
+    "lesson:geology/C07/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/C08",
+   "kind": "unit",
+   "title": "Geology, Unit 8: A Moving Crust",
+   "cards": [
+    "lesson:geology/C08/1",
+    "lesson:geology/C08/2",
+    "lesson:geology/C08/3",
+    "lesson:geology/C08/4",
+    "lesson:geology/C08/5",
+    "lesson:geology/C08/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/C09",
+   "kind": "unit",
+   "title": "Geology, Unit 9: What Shaped This Surface?",
+   "cards": [
+    "lesson:geology/C09/1",
+    "lesson:geology/C09/2",
+    "lesson:geology/C09/3",
+    "lesson:geology/C09/4",
+    "lesson:geology/C09/5",
+    "lesson:geology/C09/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/C10",
+   "kind": "unit",
+   "title": "Geology, Unit 10: The Time That Is Missing",
+   "cards": [
+    "lesson:geology/C10/1",
+    "lesson:geology/C10/2",
+    "lesson:geology/C10/3",
+    "lesson:geology/C10/4",
+    "lesson:geology/C10/5",
+    "lesson:geology/C10/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/C11",
+   "kind": "unit",
+   "title": "Geology, Unit 11: People Who Figured It Out",
+   "cards": [
+    "lesson:geology/C11/1",
+    "lesson:geology/C11/2",
+    "lesson:geology/C11/3",
+    "lesson:geology/C11/4",
+    "lesson:geology/C11/5",
+    "lesson:geology/C11/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/C12",
+   "kind": "unit",
+   "title": "Geology, Unit 12: Modern Tools",
+   "cards": [
+    "lesson:geology/C12/1",
+    "lesson:geology/C12/2",
+    "lesson:geology/C12/3",
+    "lesson:geology/C12/4",
+    "lesson:geology/C12/5",
+    "lesson:geology/C12/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/C13",
+   "kind": "unit",
+   "title": "Geology, Unit 13: Threats and Conservation",
+   "cards": [
+    "lesson:geology/C13/1",
+    "lesson:geology/C13/2",
+    "lesson:geology/C13/3",
+    "lesson:geology/C13/4",
+    "lesson:geology/C13/5",
+    "lesson:geology/C13/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/B01",
+   "kind": "unit",
+   "title": "Geology, Bonus 1: A Fossil Out of Place",
+   "cards": [
+    "lesson:geology/B01/1",
+    "lesson:geology/B01/2",
+    "lesson:geology/B01/3",
+    "lesson:geology/B01/4",
+    "lesson:geology/B01/5",
+    "lesson:geology/B01/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/B02",
+   "kind": "unit",
+   "title": "Geology, Bonus 2: Reading a Thin Section",
+   "cards": [
+    "lesson:geology/B02/1",
+    "lesson:geology/B02/2",
+    "lesson:geology/B02/3",
+    "lesson:geology/B02/4",
+    "lesson:geology/B02/5",
+    "lesson:geology/B02/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/B03",
+   "kind": "unit",
+   "title": "Geology, Bonus 3: A River Changes Course",
+   "cards": [
+    "lesson:geology/B03/1",
+    "lesson:geology/B03/2",
+    "lesson:geology/B03/3",
+    "lesson:geology/B03/4",
+    "lesson:geology/B03/5",
+    "lesson:geology/B03/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/B04",
+   "kind": "unit",
+   "title": "Geology, Bonus 4: Ice Leaves a Record",
+   "cards": [
+    "lesson:geology/B04/1",
+    "lesson:geology/B04/2",
+    "lesson:geology/B04/3",
+    "lesson:geology/B04/4",
+    "lesson:geology/B04/5",
+    "lesson:geology/B04/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/B05",
+   "kind": "unit",
+   "title": "Geology, Bonus 5: The Ground Beneath a Spring",
+   "cards": [
+    "lesson:geology/B05/1",
+    "lesson:geology/B05/2",
+    "lesson:geology/B05/3",
+    "lesson:geology/B05/4",
+    "lesson:geology/B05/5",
+    "lesson:geology/B05/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/B06",
+   "kind": "unit",
+   "title": "Geology, Bonus 6: Ash as a Clock",
+   "cards": [
+    "lesson:geology/B06/1",
+    "lesson:geology/B06/2",
+    "lesson:geology/B06/3",
+    "lesson:geology/B06/4",
+    "lesson:geology/B06/5",
+    "lesson:geology/B06/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/B07",
+   "kind": "unit",
+   "title": "Geology, Bonus 7: The Story in Building Stone",
+   "cards": [
+    "lesson:geology/B07/1",
+    "lesson:geology/B07/2",
+    "lesson:geology/B07/3",
+    "lesson:geology/B07/4",
+    "lesson:geology/B07/5",
+    "lesson:geology/B07/6"
+   ]
+  },
+  {
+   "id": "set:unit:geology/B08",
+   "kind": "unit",
+   "title": "Geology, Bonus 8: Drawing Below the Surface",
+   "cards": [
+    "lesson:geology/B08/1",
+    "lesson:geology/B08/2",
+    "lesson:geology/B08/3",
+    "lesson:geology/B08/4",
+    "lesson:geology/B08/5",
+    "lesson:geology/B08/6"
+   ]
+  },
+  {
+   "id": "set:course:geology",
+   "kind": "course",
+   "title": "The whole geology course",
+   "parts": [
+    "set:unit:geology/C01",
+    "set:unit:geology/C02",
+    "set:unit:geology/C03",
+    "set:unit:geology/C04",
+    "set:unit:geology/C05",
+    "set:unit:geology/C06",
+    "set:unit:geology/C07",
+    "set:unit:geology/C08",
+    "set:unit:geology/C09",
+    "set:unit:geology/C10",
+    "set:unit:geology/C11",
+    "set:unit:geology/C12",
+    "set:unit:geology/C13",
+    "set:unit:geology/B01",
+    "set:unit:geology/B02",
+    "set:unit:geology/B03",
+    "set:unit:geology/B04",
+    "set:unit:geology/B05",
+    "set:unit:geology/B06",
+    "set:unit:geology/B07",
+    "set:unit:geology/B08"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/C01",
+   "kind": "unit",
+   "title": "Ecology, Unit 1: Where Does a Patch End?",
+   "cards": [
+    "lesson:ecology/C01/1",
+    "lesson:ecology/C01/2",
+    "lesson:ecology/C01/3",
+    "lesson:ecology/C01/4",
+    "lesson:ecology/C01/5",
+    "lesson:ecology/C01/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/C02",
+   "kind": "unit",
+   "title": "Ecology, Unit 2: Counting What You Cannot See",
+   "cards": [
+    "lesson:ecology/C02/1",
+    "lesson:ecology/C02/2",
+    "lesson:ecology/C02/3",
+    "lesson:ecology/C02/4",
+    "lesson:ecology/C02/5",
+    "lesson:ecology/C02/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/C03",
+   "kind": "unit",
+   "title": "Ecology, Unit 3: How Many Can Live Here?",
+   "cards": [
+    "lesson:ecology/C03/1",
+    "lesson:ecology/C03/2",
+    "lesson:ecology/C03/3",
+    "lesson:ecology/C03/4",
+    "lesson:ecology/C03/5",
+    "lesson:ecology/C03/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/C04",
+   "kind": "unit",
+   "title": "Ecology, Unit 4: Living Together",
+   "cards": [
+    "lesson:ecology/C04/1",
+    "lesson:ecology/C04/2",
+    "lesson:ecology/C04/3",
+    "lesson:ecology/C04/4",
+    "lesson:ecology/C04/5",
+    "lesson:ecology/C04/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/C05",
+   "kind": "unit",
+   "title": "Ecology, Unit 5: Pull One Thread",
+   "cards": [
+    "lesson:ecology/C05/1",
+    "lesson:ecology/C05/2",
+    "lesson:ecology/C05/3",
+    "lesson:ecology/C05/4",
+    "lesson:ecology/C05/5",
+    "lesson:ecology/C05/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/C06",
+   "kind": "unit",
+   "title": "Ecology, Unit 6: What Returns and What Moves On?",
+   "cards": [
+    "lesson:ecology/C06/1",
+    "lesson:ecology/C06/2",
+    "lesson:ecology/C06/3",
+    "lesson:ecology/C06/4",
+    "lesson:ecology/C06/5",
+    "lesson:ecology/C06/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/C07",
+   "kind": "unit",
+   "title": "Ecology, Unit 7: Many Ways to Be Diverse",
+   "cards": [
+    "lesson:ecology/C07/1",
+    "lesson:ecology/C07/2",
+    "lesson:ecology/C07/3",
+    "lesson:ecology/C07/4",
+    "lesson:ecology/C07/5",
+    "lesson:ecology/C07/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/C08",
+   "kind": "unit",
+   "title": "Ecology, Unit 8: After a Disturbance",
+   "cards": [
+    "lesson:ecology/C08/1",
+    "lesson:ecology/C08/2",
+    "lesson:ecology/C08/3",
+    "lesson:ecology/C08/4",
+    "lesson:ecology/C08/5",
+    "lesson:ecology/C08/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/C09",
+   "kind": "unit",
+   "title": "Ecology, Unit 9: A Connected World for Whom?",
+   "cards": [
+    "lesson:ecology/C09/1",
+    "lesson:ecology/C09/2",
+    "lesson:ecology/C09/3",
+    "lesson:ecology/C09/4",
+    "lesson:ecology/C09/5",
+    "lesson:ecology/C09/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/C10",
+   "kind": "unit",
+   "title": "Ecology, Unit 10: Change Across Generations",
+   "cards": [
+    "lesson:ecology/C10/1",
+    "lesson:ecology/C10/2",
+    "lesson:ecology/C10/3",
+    "lesson:ecology/C10/4",
+    "lesson:ecology/C10/5",
+    "lesson:ecology/C10/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/C11",
+   "kind": "unit",
+   "title": "Ecology, Unit 11: People Who Figured It Out",
+   "cards": [
+    "lesson:ecology/C11/1",
+    "lesson:ecology/C11/2",
+    "lesson:ecology/C11/3",
+    "lesson:ecology/C11/4",
+    "lesson:ecology/C11/5",
+    "lesson:ecology/C11/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/C12",
+   "kind": "unit",
+   "title": "Ecology, Unit 12: Modern Tools",
+   "cards": [
+    "lesson:ecology/C12/1",
+    "lesson:ecology/C12/2",
+    "lesson:ecology/C12/3",
+    "lesson:ecology/C12/4",
+    "lesson:ecology/C12/5",
+    "lesson:ecology/C12/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/C13",
+   "kind": "unit",
+   "title": "Ecology, Unit 13: Threats and Conservation",
+   "cards": [
+    "lesson:ecology/C13/1",
+    "lesson:ecology/C13/2",
+    "lesson:ecology/C13/3",
+    "lesson:ecology/C13/4",
+    "lesson:ecology/C13/5",
+    "lesson:ecology/C13/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/B01",
+   "kind": "unit",
+   "title": "Ecology, Bonus 1: A Better Comparison",
+   "cards": [
+    "lesson:ecology/B01/1",
+    "lesson:ecology/B01/2",
+    "lesson:ecology/B01/3",
+    "lesson:ecology/B01/4",
+    "lesson:ecology/B01/5",
+    "lesson:ecology/B01/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/B02",
+   "kind": "unit",
+   "title": "Ecology, Bonus 2: The Shape of a Population",
+   "cards": [
+    "lesson:ecology/B02/1",
+    "lesson:ecology/B02/2",
+    "lesson:ecology/B02/3",
+    "lesson:ecology/B02/4",
+    "lesson:ecology/B02/5",
+    "lesson:ecology/B02/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/B03",
+   "kind": "unit",
+   "title": "Ecology, Bonus 3: A Partnership Under Strain",
+   "cards": [
+    "lesson:ecology/B03/1",
+    "lesson:ecology/B03/2",
+    "lesson:ecology/B03/3",
+    "lesson:ecology/B03/4",
+    "lesson:ecology/B03/5",
+    "lesson:ecology/B03/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/B04",
+   "kind": "unit",
+   "title": "Ecology, Bonus 4: A Network of Visits",
+   "cards": [
+    "lesson:ecology/B04/1",
+    "lesson:ecology/B04/2",
+    "lesson:ecology/B04/3",
+    "lesson:ecology/B04/4",
+    "lesson:ecology/B04/5",
+    "lesson:ecology/B04/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/B05",
+   "kind": "unit",
+   "title": "Ecology, Bonus 5: Nutrients on the Move",
+   "cards": [
+    "lesson:ecology/B05/1",
+    "lesson:ecology/B05/2",
+    "lesson:ecology/B05/3",
+    "lesson:ecology/B05/4",
+    "lesson:ecology/B05/5",
+    "lesson:ecology/B05/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/B06",
+   "kind": "unit",
+   "title": "Ecology, Bonus 6: When Timing Slips",
+   "cards": [
+    "lesson:ecology/B06/1",
+    "lesson:ecology/B06/2",
+    "lesson:ecology/B06/3",
+    "lesson:ecology/B06/4",
+    "lesson:ecology/B06/5",
+    "lesson:ecology/B06/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/B07",
+   "kind": "unit",
+   "title": "Ecology, Bonus 7: What Counts as Recovery?",
+   "cards": [
+    "lesson:ecology/B07/1",
+    "lesson:ecology/B07/2",
+    "lesson:ecology/B07/3",
+    "lesson:ecology/B07/4",
+    "lesson:ecology/B07/5",
+    "lesson:ecology/B07/6"
+   ]
+  },
+  {
+   "id": "set:unit:ecology/B08",
+   "kind": "unit",
+   "title": "Ecology, Bonus 8: A Record Someone Else Can Use",
+   "cards": [
+    "lesson:ecology/B08/1",
+    "lesson:ecology/B08/2",
+    "lesson:ecology/B08/3",
+    "lesson:ecology/B08/4",
+    "lesson:ecology/B08/5",
+    "lesson:ecology/B08/6"
+   ]
+  },
+  {
+   "id": "set:course:ecology",
+   "kind": "course",
+   "title": "The whole ecology course",
+   "parts": [
+    "set:unit:ecology/C01",
+    "set:unit:ecology/C02",
+    "set:unit:ecology/C03",
+    "set:unit:ecology/C04",
+    "set:unit:ecology/C05",
+    "set:unit:ecology/C06",
+    "set:unit:ecology/C07",
+    "set:unit:ecology/C08",
+    "set:unit:ecology/C09",
+    "set:unit:ecology/C10",
+    "set:unit:ecology/C11",
+    "set:unit:ecology/C12",
+    "set:unit:ecology/C13",
+    "set:unit:ecology/B01",
+    "set:unit:ecology/B02",
+    "set:unit:ecology/B03",
+    "set:unit:ecology/B04",
+    "set:unit:ecology/B05",
+    "set:unit:ecology/B06",
+    "set:unit:ecology/B07",
+    "set:unit:ecology/B08"
+   ]
+  },
+  {
+   "id": "set:garden:mid-atlantic",
+   "kind": "garden",
+   "title": "Garden plants, Mid Atlantic",
+   "cards": [
+    "taxon:acer-rubrum",
+    "taxon:betula-nigra",
+    "taxon:ilex-opaca",
+    "taxon:liriodendron-tulipifera",
+    "taxon:nyssa-sylvatica",
+    "taxon:prunus-serotina",
+    "taxon:quercus-alba",
+    "taxon:quercus-phellos",
+    "taxon:quercus-rubra",
+    "taxon:salix-nigra",
+    "taxon:amelanchier-canadensis",
+    "taxon:asimina-triloba",
+    "taxon:cercis-canadensis",
+    "taxon:chionanthus-virginicus",
+    "taxon:cornus-florida",
+    "taxon:aronia-melanocarpa",
+    "taxon:cephalanthus-occidentalis",
+    "taxon:clethra-alnifolia",
+    "taxon:cornus-amomum",
+    "taxon:ilex-verticillata",
+    "taxon:itea-virginica",
+    "taxon:lindera-benzoin",
+    "taxon:rhus-aromatica",
+    "taxon:vaccinium-corymbosum",
+    "taxon:viburnum-dentatum",
+    "taxon:bignonia-capreolata",
+    "taxon:campsis-radicans",
+    "taxon:lonicera-sempervirens",
+    "taxon:parthenocissus-quinquefolia",
+    "taxon:passiflora-incarnata",
+    "taxon:aquilegia-canadensis",
+    "taxon:asclepias-incarnata",
+    "taxon:asclepias-syriaca",
+    "taxon:asclepias-tuberosa",
+    "taxon:chrysogonum-virginianum",
+    "taxon:eutrochium-fistulosum",
+    "taxon:geranium-maculatum",
+    "taxon:lobelia-cardinalis",
+    "taxon:mertensia-virginica",
+    "taxon:monarda-fistulosa",
+    "taxon:packera-aurea",
+    "taxon:penstemon-digitalis",
+    "taxon:pycnanthemum-muticum",
+    "taxon:rudbeckia-fulgida",
+    "taxon:rudbeckia-hirta",
+    "taxon:solidago-caesia",
+    "taxon:solidago-rugosa",
+    "taxon:symphyotrichum-cordifolium",
+    "taxon:symphyotrichum-novae-angliae",
+    "taxon:vernonia-noveboracensis",
+    "taxon:zizia-aurea",
+    "taxon:carex-appalachica",
+    "taxon:carex-pensylvanica",
+    "taxon:chasmanthium-latifolium",
+    "taxon:panicum-virgatum",
+    "taxon:schizachyrium-scoparium",
+    "taxon:dryopteris-marginalis",
+    "taxon:onoclea-sensibilis",
+    "taxon:osmunda-regalis",
+    "taxon:osmundastrum-cinnamomeum",
+    "taxon:polystichum-acrostichoides"
+   ]
+  },
+  {
+   "id": "set:garden:mid-atlantic/tree",
+   "kind": "garden",
+   "title": "Trees for a Mid Atlantic garden",
+   "cards": [
+    "taxon:acer-rubrum",
+    "taxon:betula-nigra",
+    "taxon:ilex-opaca",
+    "taxon:liriodendron-tulipifera",
+    "taxon:nyssa-sylvatica",
+    "taxon:prunus-serotina",
+    "taxon:quercus-alba",
+    "taxon:quercus-phellos",
+    "taxon:quercus-rubra",
+    "taxon:salix-nigra"
+   ]
+  },
+  {
+   "id": "set:garden:mid-atlantic/small-tree",
+   "kind": "garden",
+   "title": "Small trees for a Mid Atlantic garden",
+   "cards": [
+    "taxon:amelanchier-canadensis",
+    "taxon:asimina-triloba",
+    "taxon:cercis-canadensis",
+    "taxon:chionanthus-virginicus",
+    "taxon:cornus-florida"
+   ]
+  },
+  {
+   "id": "set:garden:mid-atlantic/shrub",
+   "kind": "garden",
+   "title": "Shrubs for a Mid Atlantic garden",
+   "cards": [
+    "taxon:aronia-melanocarpa",
+    "taxon:cephalanthus-occidentalis",
+    "taxon:clethra-alnifolia",
+    "taxon:cornus-amomum",
+    "taxon:ilex-verticillata",
+    "taxon:itea-virginica",
+    "taxon:lindera-benzoin",
+    "taxon:rhus-aromatica",
+    "taxon:vaccinium-corymbosum",
+    "taxon:viburnum-dentatum"
+   ]
+  },
+  {
+   "id": "set:garden:mid-atlantic/vine",
+   "kind": "garden",
+   "title": "Vines for a Mid Atlantic garden",
+   "cards": [
+    "taxon:bignonia-capreolata",
+    "taxon:campsis-radicans",
+    "taxon:lonicera-sempervirens",
+    "taxon:parthenocissus-quinquefolia",
+    "taxon:passiflora-incarnata"
+   ]
+  },
+  {
+   "id": "set:garden:mid-atlantic/perennial",
+   "kind": "garden",
+   "title": "Flowers for a Mid Atlantic garden",
+   "cards": [
+    "taxon:aquilegia-canadensis",
+    "taxon:asclepias-incarnata",
+    "taxon:asclepias-syriaca",
+    "taxon:asclepias-tuberosa",
+    "taxon:chrysogonum-virginianum",
+    "taxon:eutrochium-fistulosum",
+    "taxon:geranium-maculatum",
+    "taxon:lobelia-cardinalis",
+    "taxon:mertensia-virginica",
+    "taxon:monarda-fistulosa",
+    "taxon:packera-aurea",
+    "taxon:penstemon-digitalis",
+    "taxon:pycnanthemum-muticum",
+    "taxon:rudbeckia-fulgida",
+    "taxon:rudbeckia-hirta",
+    "taxon:solidago-caesia",
+    "taxon:solidago-rugosa",
+    "taxon:symphyotrichum-cordifolium",
+    "taxon:symphyotrichum-novae-angliae",
+    "taxon:vernonia-noveboracensis",
+    "taxon:zizia-aurea"
+   ]
+  },
+  {
+   "id": "set:garden:mid-atlantic/grass-sedge",
+   "kind": "garden",
+   "title": "Grasses and sedges for a Mid Atlantic garden",
+   "cards": [
+    "taxon:carex-appalachica",
+    "taxon:carex-pensylvanica",
+    "taxon:chasmanthium-latifolium",
+    "taxon:panicum-virgatum",
+    "taxon:schizachyrium-scoparium"
+   ]
+  },
+  {
+   "id": "set:garden:mid-atlantic/fern",
+   "kind": "garden",
+   "title": "Ferns for a Mid Atlantic garden",
+   "cards": [
+    "taxon:dryopteris-marginalis",
+    "taxon:onoclea-sensibilis",
+    "taxon:osmunda-regalis",
+    "taxon:osmundastrum-cinnamomeum",
+    "taxon:polystichum-acrostichoides"
+   ]
+  },
+  {
+   "id": "set:keystone:mid-atlantic",
+   "kind": "garden",
+   "title": "Keystone plants, Mid Atlantic",
+   "cards": [
+    "taxon:acer-rubrum",
+    "taxon:betula-nigra",
+    "taxon:prunus-serotina",
+    "taxon:quercus-alba",
+    "taxon:quercus-phellos",
+    "taxon:quercus-rubra",
+    "taxon:salix-nigra",
+    "taxon:vaccinium-corymbosum",
+    "taxon:rudbeckia-fulgida",
+    "taxon:rudbeckia-hirta",
+    "taxon:solidago-caesia",
+    "taxon:solidago-rugosa",
+    "taxon:symphyotrichum-cordifolium",
+    "taxon:symphyotrichum-novae-angliae"
+   ]
+  }
+ ]
+}

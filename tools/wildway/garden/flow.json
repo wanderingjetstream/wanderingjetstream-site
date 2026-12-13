@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "edition": "2026.12",
+ "about": "The garden question flow. It works in any region. Questions about zones show only where a region's plant list has zone data. Goals map to the support tags in each region's plant list.",
+ "questions": [
+  {
+   "id": "space",
+   "q": "What are you planting?",
+   "type": "one",
+   "options": [
+    {
+     "id": "yard",
+     "label": "A yard"
+    },
+    {
+     "id": "containers",
+     "label": "Pots on a balcony, porch or steps"
+    },
+    {
+     "id": "shared",
+     "label": "A plot in a shared or community garden"
+    },
+    {
+     "id": "window",
+     "label": "A window box"
+    }
+   ]
+  },
+  {
+   "id": "size",
+   "q": "How big is the space?",
+   "type": "one",
+   "skip_if": {
+    "space": [
+     "window"
+    ]
+   },
+   "options": [
+    {
+     "id": "small",
+     "label": "Small",
+     "hint": "Under about 100 square feet, or 10 square meters"
+    },
+    {
+     "id": "medium",
+     "label": "Medium",
+     "hint": "About 100 to 1,000 square feet"
+    },
+    {
+     "id": "large",
+     "label": "Large",
+     "hint": "More than about 1,000 square feet, or 100 square meters"
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "q": "How much direct sun does it get on a summer day?",
+   "type": "many",
+   "hint": "Pick more than one if parts of it differ.",
+   "options": [
+    {
+     "id": "full",
+     "label": "Six hours or more"
+    },
+    {
+     "id": "part",
+     "label": "Three to six hours"
+    },
+    {
+     "id": "shade",
+     "label": "Less than three hours"
+    }
+   ]
+  },
+  {
+   "id": "moisture",
+   "q": "How wet is the soil a day after rain?",
+   "type": "many",
+   "hint": "Pick more than one if parts of it differ.",
+   "options": [
+    {
+     "id": "dry",
+     "label": "Dry, it drains fast"
+    },
+    {
+     "id": "average",
+     "label": "Damp but not soggy"
+    },
+    {
+     "id": "wet",
+     "label": "Soggy, or water stands"
+    }
+   ]
+  },
+  {
+   "id": "goals",
+   "q": "What would you like to bring in?",
+   "type": "many",
+   "options": [
+    {
+     "id": "songbirds",
+     "label": "Songbirds",
+     "supports": [
+      "caterpillars",
+      "fruit-birds",
+      "nesting-cover"
+     ]
+    },
+    {
+     "id": "seed-birds",
+     "label": "Finches and other seed eaters",
+     "supports": [
+      "seed-birds"
+     ]
+    },
+    {
+     "id": "hummingbirds",
+     "label": "Hummingbirds",
+     "supports": [
+      "hummingbirds"
+     ]
+    },
+    {
+     "id": "butterflies",
+     "label": "Butterflies and moths",
+     "supports": [
+      "butterflies",
+      "caterpillars"
+     ]
+    },
+    {
+     "id": "monarchs",
+     "label": "Monarchs",
+     "supports": [
+      "monarch-host",
+      "butterflies"
+     ]
+    },
+    {
+     "id": "bees",
+     "label": "Native bees",
+     "supports": [
+      "native-bees",
+      "bumble-bees",
+      "specialist-bees"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "q": "Anything to plan around?",
+   "type": "many",
+   "optional": true,
+   "options": [
+    {
+     "id": "deer",
+     "label": "Deer eat things here"
+    },
+    {
+     "id": "upkeep",
+     "label": "I want it to need little work"
+    },
+    {
+     "id": "renting",
+     "label": "I rent, so nothing permanent"
+    }
+   ]
+  }
+ ],
+ "quotas": {
+  "small": {
+   "tree": 0,
+   "small-tree": 1,
+   "shrub": 2,
+   "vine": 1,
+   "perennial": 6,
+   "grass-sedge": 1,
+   "fern": 1
+  },
+  "medium": {
+   "tree": 1,
+   "small-tree": 1,
+   "shrub": 3,
+   "vine": 1,
+   "perennial": 8,
+   "grass-sedge": 2,
+   "fern": 1
+  },
+  "large": {
+   "tree": 2,
+   "small-tree": 2,
+   "shrub": 4,
+   "vine": 1,
+   "perennial": 10,
+   "grass-sedge": 2,
+   "fern": 2
+  },
+  "containers": {
+   "tree": 0,
+   "small-tree": 0,
+   "shrub": 0,
+   "vine": 1,
+   "perennial": 5,
+   "grass-sedge": 1,
+   "fern": 1
+  },
+  "window": {
+   "tree": 0,
+   "small-tree": 0,
+   "shrub": 0,
+   "vine": 0,
+   "perennial": 3,
+   "grass-sedge": 1,
+   "fern": 0
+  }
+ },
+ "rules": {
+  "containers_max_height_ft": 4,
+  "renting": "No trees and at most one shrub.",
+  "upkeep": "About 30 percent fewer perennials.",
+  "keystone_bonus": 3,
+  "deer_score": {
+   "rarely": 2,
+   "seldom": 1,
+   "occasionally": -2,
+   "frequently": -5,
+   "unknown": -1
+  },
+  "bloom_months": [
+   "mar",
+   "apr",
+   "may",
+   "jun",
+   "jul",
+   "aug",
+   "sep",
+   "oct"
+  ],
+  "must_have": {
+   "monarchs": "monarch-host",
+   "hummingbirds": "hummingbirds"
+  },
+  "ties": "Broken by scientific name, so the same answers always give the same plan."
+ },
+ "fallback": "Wildway has no plant list for your area yet. The practices below work almost anywhere. A local native plant society or extension office can name the plants."
+}
