@@ -47,7 +47,7 @@ Every course, unit and lesson has a stable id: `plants`, `plants/C03`, `plants/C
 
 A unit has an opening prompt, an optional notebook exercise (with a table and a note when its records are invented), an optional clue, six lessons, a case study, a boss question and their model answers. A lesson has a hook, key points, a task, a quick check with its answer, an optional look back at an earlier unit, and its big idea.
 
-Every factual statement is a claim: `{id, mark, text, src}`. `mark` is `supported`, `disputed` or `popular`, and the app labels the last two so a learner can see where the record is less settled. `src` lists source codes from the course's `sources`, each with a title and a link. Claims are kept word for word from the PDF. The copy edit only touched the prose around them.
+Every factual statement is a claim: `{id, mark, text, src}`. `mark` is `supported`, `disputed` or `popular`, and the app labels the last two so a learner can see where the record is less settled. `src` lists source codes from the course's `sources`, each with a title and a link. Claims are kept word for word from the PDF. The copy edit only touched the prose around them. The one exception is the fact check below.
 
 The PDF repeated the same instructions in most units ("Write one guess in pencil", "Write your first answer, then defend a different one" and so on, 154 times in all). The edit took those out of the text and turned them into flags on the unit: `before_guess`, `boss_two_answers`, `return_to_guess`, `table_prediction`, `invented` and `schematic`. The app words each instruction once, where it belongs. A field ending in `_figure` (30 of them) means the exercise depended on a practice drawing that isn't on the website yet, and the app says so.
 
@@ -57,9 +57,19 @@ The rule is simple: **the website only ever carries free lessons.** A paid cours
 
 Paid lessons would be delivered by the iPhone app after an App Store purchase, from app storage or from a small server that checks the receipt before sending the bundle. Entitlements, prices and receipts belong there, never on this static site, which stays free of payment code, accounts and third-party requests.
 
-The planned direction maps onto two fields. Courses Wildway drafts with AI are `author.kind: wildway` and `access.tier: free`. Courses by named naturalists are `author.kind: naturalist` and can be `paid`, with the author's name and a real review record. One thing to settle: the "Coming later" section on the Wildway page still says naturalists' courses would be free to learners. That text is unchanged until the decision is made.
+Courses Wildway drafts with AI are `author.kind: wildway`. Courses by named naturalists would be `author.kind: naturalist`, with the author's name and a real review record. How naturalists' courses, walks and local listings are funded, and whether some cost money, isn't decided yet. The page and the demo say exactly that, and the two fields can hold either answer.
 
-In the demo, Level 2 sits behind a one-tap free unlock. That screen is where a paid course would ask for an upgrade, so the flow is already in place.
+In the demo, Level 2 sits behind a one-tap unlock that costs nothing. That screen is where a paid course would ask for an upgrade, so the flow is already in place.
+
+## Fact check, December 2026
+
+The PDF came with 25 claims flagged as possibly wrong. Each was checked on 2026-12-13. Two were kept because they hold up: the maple samara claim in plants and the trout's 51 kilometers in fish (spelled out in US form). One was a wrong cross reference, fixed: plants C08 lesson 8.4 now looks back to Unit 1. The other 22 were removed, together with one claim that repeated a removed image, 23 in all. Where a removed claim was a lesson's only hook, the lesson now opens with a plain `hook_text` question. Where a task, answer or title leaned on a removed claim, it was rewritten so it no longer does.
+
+Every course's `review.fact_flags` is now empty. `review.fact_flag_log` lists each item with its path, what was done and why, so nothing was dropped silently.
+
+## Unit art
+
+`catalog.config.json` can give a unit an image under `unit_art`, as `{course: {unit code: image number}}`. The build copies it onto the unit as `art`, and the app shows it on the unit page with the label "AI illustration". Images 87 to 101 in `wildway/img/` are AI illustrations cut from five sheets, each as WebP at 400 and 800 pixels on the long edge. They are used in plants and ecology for now.
 
 ## Tags and place
 
@@ -89,6 +99,6 @@ For the app it would be tidier to emit plain JSON beside the `.js` files. That i
 
 - 30 exercises mention a practice drawing that isn't on the site yet.
 - The PDF's Notes on Accuracy and Who's Who sections aren't imported.
-- 25 claims are flagged as possibly wrong in each course's `review.fact_flags`. They are word for word from the PDF and were not corrected.
 - The walks were imported as written and not line-edited.
+- The demo has Learn, Right Now, Field Guide, Explore and You. The Near me and Garden tabs, decks you can add single cards or whole classes to, and real local listings are planned and not built.
 - The course text uses US spelling and the rest of the site uses British spelling.

@@ -1638,17 +1638,7 @@
        ]
       }
      ],
-     "hook": [
-      {
-       "id": "5.5b",
-       "mark": "supported",
-       "text": "Some mushrooms launch spores over much shorter distances than certain yeasts do.",
-       "src": [
-        "S20",
-        "S19"
-       ]
-      }
-     ],
+     "hook": [],
      "points": [
       {
        "id": "5.5c",
@@ -1673,7 +1663,8 @@
      "check": "Which drawing leaves a clear path down?",
      "answer": "The ten unit gap leaves room. In the three unit gap the model path hits a wall. Whether a longer launch helps depends on the width of the gap.",
      "flashback": "Why did a view from the side matter in Unit 2?",
-     "flashback_answer": "It could reveal attachment hidden by an outline. Here it can reveal depth and spacing."
+     "flashback_answer": "It could reveal attachment hidden by an outline. Here it can reveal depth and spacing.",
+     "hook_text": "A mushroom shoots each spore sideways into the gap between two gills. How far does it need to go?"
     },
     {
      "code": "5.6",
@@ -6693,13 +6684,17 @@
  },
  "review": {
   "edit_pass": "The main pattern was a small set of verbs doing all the work: compare, record, keep, request, seek and retain opened many sentences, so I replaced some with plainer exact verbs (set beside, check, note, ask for, look for, hold) and turned several Compare or Keep imperatives into sentences that say what to measure. I fixed answer fragments that answered a question with a bare noun phrase, removed curated and journey from editable prose, varied half of the identical 'Return to the opening table' and 'Start a page called' openers, and made a few abstract lines concrete (for example 'useful only in relation to the geometry'). I left the 'Practice drawing •' markers in the B01, B03 and B06 notebooks untouched in case the app uses them as separators, though they read like a label lead-in.",
-  "fact_flags": [
-   {
-    "path": "C05/5.5/hook/5.5b",
-    "text": "Some mushrooms launch spores over much shorter distances than certain yeasts do.",
-    "concern": "Smaller ballistospores generally travel shorter distances, so the direction of this mushroom versus yeast comparison should be checked against the cited launch study.",
-    "confidence": "low"
-   }
-  ]
+  "fact_flags": [],
+  "fact_flag_log": {
+   "date": "2026-12-13",
+   "rule": "Flagged claims that could not be confirmed were removed. Kept or fixed lines are noted.",
+   "items": [
+    {
+     "path": "C05/5.5/hook/5.5b",
+     "action": "removed",
+     "note": "Direction of the mushroom and yeast comparison could not be confirmed."
+    }
+   ]
+  }
  }
 }

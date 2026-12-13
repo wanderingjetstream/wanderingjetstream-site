@@ -225,16 +225,7 @@
    ],
    "clue_task": "Compare observed landings. Check watch length before interpreting totals.",
    "notebook_invented": true,
-   "clue": [
-    {
-     "id": "C02.0",
-     "mark": "supported",
-     "text": "You can get more zero counts than a simple model predicts when the species you seek is rare.",
-     "src": [
-      "E19"
-     ]
-    }
-   ],
+   "clue": [],
    "lessons": [
     {
      "code": "C02.1",
@@ -2024,20 +2015,12 @@
        ]
       }
      ],
-     "hook": [
-      {
-       "id": "C11.1b",
-       "mark": "supported",
-       "text": "Sherman studied the lives of Chimney Swifts and mentored Margaret Morse Nice.",
-       "src": [
-        "E11"
-       ]
-      }
-     ],
+     "hook": [],
      "points": [],
      "task": "Write a catalog entry with one space for the observer and another for the person who taught the method. Decide what evidence supports each credit.",
      "check": "Which contribution vanishes if you list only the author of a later work?",
-     "answer": "Sherman’s mentoring would disappear from that account."
+     "answer": "Sherman's part in teaching the method would disappear from that account.",
+     "hook_text": "A published bird study lists one author. Who else shaped the way it was done?"
     },
     {
      "code": "C11.2",
@@ -2052,20 +2035,12 @@
        ]
       }
      ],
-     "hook": [
-      {
-       "id": "C11.2b",
-       "mark": "supported",
-       "text": "Margaret Morse Nice used individual recognition in research that led to three monographs on Song Sparrows.",
-       "src": [
-        "E11"
-       ]
-      }
-     ],
+     "hook": [],
      "points": [],
      "task": "Read these archive labels in order. A returns, B arrives, A returns again. Replace all three labels with sparrow. Work only from the records.",
      "check": "What can you no longer establish from the revised list?",
-     "answer": "You cannot tell which sightings belong to the same bird or confirm A returned."
+     "answer": "You cannot tell which sightings belong to the same bird or confirm A returned.",
+     "hook_text": "Margaret Morse Nice studied Song Sparrows. How would she know she was seeing the same bird twice?"
     },
     {
      "code": "C11.3",
@@ -4426,25 +4401,27 @@
  },
  "review": {
   "edit_pass": "The main fixes were overused verbs (compare, keep, separate, record, trace) in tasks and answers, swapped for plain alternatives such as set side by side, check against, note and follow, and several answers that stated a conclusion without its reason, which now say why (C04.3, C05.4, C08.5, C09.1, B06.1, B07.1). I also turned fragment or label-like lines into full sentences (the stray 'Look again' label in C01, the 'Or use' fragment in C11), made answers to yes or no checks open with No where the question invited it, and cut filler such as 'Check the notebook carefully'.",
-  "fact_flags": [
-   {
-    "path": "C11/C11.2/hook/C11.2b",
-    "text": "Margaret Morse Nice used individual recognition in research that led to three monographs on Song Sparrows.",
-    "concern": "Nice's Song Sparrow work is usually cited as the two-volume Studies in the Life History of the Song Sparrow (1937, 1943), so three monographs looks like a miscount.",
-    "confidence": "medium"
-   },
-   {
-    "path": "C11/C11.1/hook/C11.1b",
-    "text": "Sherman studied the lives of Chimney Swifts and mentored Margaret Morse Nice.",
-    "concern": "Sherman encouraged and corresponded with Nice, but calling it mentoring may overstate a relationship that the sources describe more loosely.",
-    "confidence": "low"
-   },
-   {
-    "path": "C02/clue/C02.0",
-    "text": "You can get more zero counts than a simple model predicts when the species you seek is rare.",
-    "concern": "Excess zeros usually come from true absence at many sites or from missed detections, not from rarity alone, so tying them to rarity oversimplifies.",
-    "confidence": "low"
-   }
-  ]
+  "fact_flags": [],
+  "fact_flag_log": {
+   "date": "2026-12-13",
+   "rule": "Flagged claims that could not be confirmed were removed. Kept or fixed lines are noted.",
+   "items": [
+    {
+     "path": "C11/C11.2/hook/C11.2b",
+     "action": "removed",
+     "note": "Her Song Sparrow work is usually cited as two volumes, not three."
+    },
+    {
+     "path": "C11/C11.1/hook/C11.1b",
+     "action": "removed",
+     "note": "Calling it mentoring may overstate the relationship; answer reworded."
+    },
+    {
+     "path": "C02/clue/C02.0",
+     "action": "removed",
+     "note": "Excess zeros come from absence or missed detections, not rarity alone."
+    }
+   ]
+  }
  }
 }

@@ -438,15 +438,6 @@
         "S02",
         "S01"
        ]
-      },
-      {
-       "id": "2.1d",
-       "mark": "supported",
-       "text": "These coverings help reduce moisture loss.",
-       "src": [
-        "S02",
-        "S01"
-       ]
       }
      ],
      "task": "Give two fictional bodies ten water units each. Let one lose one unit and the other lose three. Draw outward arrows of different widths.",
@@ -877,16 +868,7 @@
        ]
       }
      ],
-     "hook": [
-      {
-       "id": "3.3b",
-       "mark": "supported",
-       "text": "The sungazers in the study heated faster when facing away from the sun.",
-       "src": [
-        "S11"
-       ]
-      }
-     ],
+     "hook": [],
      "points": [
       {
        "id": "3.3c",
@@ -905,11 +887,12 @@
        ]
       }
      ],
-     "task": "Draw a light arrow and two opposite body arrows. Put identical starting temperatures beside each. Predict which line rises more steeply in this particular study.",
+     "task": "Draw a light arrow and two opposite body arrows. Put identical starting temperatures beside each. Predict which line rises more steeply, and write down what you would measure to check.",
      "check": "Would you use that prediction for every lizard?",
      "answer": "No. It applies to the studied posture and conditions. Test other species and surfaces before extending it.",
      "flashback": "Why did you follow each limb segment in Unit 1 before judging reach?",
-     "flashback_answer": "Posture changes what the same structure can do. Here orientation can change the heating rate."
+     "flashback_answer": "Posture changes what the same structure can do. Here orientation can change the heating rate.",
+     "hook_text": "A study of sungazer lizards recorded which way they faced while basking."
     },
     {
      "code": "3.4",
@@ -3476,16 +3459,7 @@
        ]
       }
      ],
-     "hook": [
-      {
-       "id": "11.3b",
-       "mark": "supported",
-       "text": "Cochran joined the reptile and amphibian division as an aide in 1918 and became curator in 1956.",
-       "src": [
-        "S32"
-       ]
-      }
-     ],
+     "hook": [],
      "points": [
       {
        "id": "11.3c",
@@ -3496,11 +3470,12 @@
        ]
       }
      ],
-     "task": "Place both dates on a line. Add a fictional unsigned drawing from midway between them. Contrast the claim that she could have drawn it with the claim that she did.",
+     "task": "Put 1935, the year of her first field trip to Brazil, on a line. Add a fictional unsigned drawing from a year earlier. Contrast the claim that she could have drawn it with the claim that she did.",
      "check": "What would move you from possibility to attribution?",
      "answer": "Look for a signed original, a dated catalogue entry or correspondence linking that drawing to her.",
      "flashback": "What was missing from the cropped foot in Unit 1?",
-     "flashback_answer": "It lacked a complete margin and the position of the limb. A drawing also needs enough context for someone else to check the comparison."
+     "flashback_answer": "It lacked a complete margin and the position of the limb. A drawing also needs enough context for someone else to check the comparison.",
+     "hook_text": "A museum drawer holds an unsigned drawing of a frog. Doris Cochran worked in that department. Did she draw it?"
     },
     {
      "code": "11.4",
@@ -4689,16 +4664,7 @@
        ]
       }
      ],
-     "points": [
-      {
-       "id": "15.4c",
-       "mark": "supported",
-       "text": "The films showed that a target could be reached before it moved away.",
-       "src": [
-        "S39"
-       ]
-      }
-     ],
+     "points": [],
      "task": "Mark equal time positions at zero, two and six centimetres. Compare with positions at zero, three and six. Keep direction fixed and draw an arrow for each interval.",
      "check": "Which sequence shows an increase in interval speed?",
      "answer": "The first advances two and then four. Both cover six overall, so their average speeds over the whole record agree."
@@ -6823,31 +6789,32 @@
  },
  "review": {
   "edit_pass": "Most edits break up heavy reuse of compare, record, separate, keep and distinguish within each unit, using plainer verbs (set beside, check, tell apart, note, hold on to) and leaving technical uses alone. Boss answers that ran as chains of 'I would' or bare imperatives were recast so each sentence starts differently, several 'Imagine' task openings were varied, and answer fragments were merged into full sentences without dropping the reasoning. Unit spellings such as millilitre, millimetre and centimetre (and kilometres in a read-only claim) are British, against the course's US spelling; I left them because the brief says to keep units exactly.",
-  "fact_flags": [
-   {
-    "path": "C02/2.1/points/2.1d",
-    "text": "These coverings help reduce moisture loss.",
-    "concern": "Work on reptile skin (for example Roberts and Lillywhite 1980) found the lipid layer in the outer skin, not the scales themselves, is the main barrier to water loss, so the scale wording may overstate their role.",
-    "confidence": "low"
-   },
-   {
-    "path": "C11/11.3/hook/11.3b",
-    "text": "Cochran joined the reptile and amphibian division as an aide in 1918 and became curator in 1956.",
-    "concern": "Smithsonian biographical sources I recall give 1919 for Cochran's start as an aide in the Division of Reptiles and Batrachians; worth checking the year against the cited source.",
-    "confidence": "low"
-   },
-   {
-    "path": "B02/15.4/points/15.4c",
-    "text": "The films showed that a target could be reached before it moved away.",
-    "concern": "The strike study filmed snakes striking at a stimulus, and the point about prey being reached before it can react was an inference from published prey reaction times, not something the films showed.",
-    "confidence": "medium"
-   },
-   {
-    "path": "C03/3.3/hook/3.3b",
-    "text": "The sungazers in the study heated faster when facing away from the sun.",
-    "concern": "This is counterintuitive enough that the direction of the effect is worth confirming against the source before publishing.",
-    "confidence": "low"
-   }
-  ]
+  "fact_flags": [],
+  "fact_flag_log": {
+   "date": "2026-12-13",
+   "rule": "Flagged claims that could not be confirmed were removed. Kept or fixed lines are noted.",
+   "items": [
+    {
+     "path": "C02/2.1/points/2.1d",
+     "action": "removed",
+     "note": "Water loss is limited mainly by skin lipids, not the scales."
+    },
+    {
+     "path": "C11/11.3/hook/11.3b",
+     "action": "removed",
+     "note": "Start year could not be confirmed; task rewritten around the 1935 date."
+    },
+    {
+     "path": "B02/15.4/points/15.4c",
+     "action": "removed",
+     "note": "Reaching prey first was an inference, not something the films showed."
+    },
+    {
+     "path": "C03/3.3/hook/3.3b",
+     "action": "removed",
+     "note": "Direction of the heating effect could not be confirmed."
+    }
+   ]
+  }
  }
 }
