@@ -116,17 +116,7 @@
        ]
       }
      ],
-     "hook": [
-      {
-       "id": "1.2b",
-       "mark": "supported",
-       "text": "A Mexican free tailed bat pup nurses beneath a wing.",
-       "src": [
-        "S01",
-        "S06"
-       ]
-      }
-     ],
+     "hook": [],
      "points": [
       {
        "id": "1.2c",
@@ -149,7 +139,8 @@
      ],
      "task": "Sketch a wing folded over a pup. Write one caption for a hidden contact and another for a verified feeding sequence.",
      "check": "Which record better shows that this is a mammal?",
-     "answer": "Use the verified milk transfer. A sheltering wing alone leaves the kind of care uncertain."
+     "answer": "Use the verified milk transfer. A sheltering wing alone leaves the kind of care uncertain.",
+     "hook_text": "A bat pup is pressed against its mother. What would show that it is drinking milk?"
     },
     {
      "code": "1.3",
@@ -259,17 +250,7 @@
        ]
       }
      ],
-     "hook": [
-      {
-       "id": "1.5b",
-       "mark": "supported",
-       "text": "Two mammalian ear bones have ancestors in the lower jaw.",
-       "src": [
-        "S01",
-        "S02"
-       ]
-      }
-     ],
+     "hook": [],
      "points": [
       {
        "id": "1.5c",
@@ -292,7 +273,8 @@
      ],
      "task": "Draw two routes in different colors. Follow a bite to the jaw joint and a vibration from the eardrum inward.",
      "check": "Where would you place the anvil in a living mammal?",
-     "answer": "Place it in the sound pathway. Its evolutionary history does not put it at the present jaw hinge."
+     "answer": "Place it in the sound pathway. Its evolutionary history does not put it at the present jaw hinge.",
+     "hook_text": "What were the small bones of your middle ear doing in your distant ancestors?"
     },
     {
      "code": "1.6",
@@ -2339,14 +2321,6 @@
      ],
      "points": [
       {
-       "id": "7.4c",
-       "mark": "supported",
-       "text": "The pup receives rich milk beneath the wing.",
-       "src": [
-        "S06"
-       ]
-      },
-      {
        "id": "7.4d",
        "mark": "supported",
        "text": "Young can be ready for flight in about five to six weeks.",
@@ -3454,16 +3428,7 @@
        ]
       }
      ],
-     "hook": [
-      {
-       "id": "10.6b",
-       "mark": "disputed",
-       "text": "One family tree suggests as many as eight separate detachments among living mammals and their relatives descended from their last common ancestor, while alternative placements of fossils change the count.",
-       "src": [
-        "S29"
-       ]
-      }
-     ],
+     "hook": [],
      "points": [
       {
        "id": "10.6c",
@@ -3484,7 +3449,8 @@
      ],
      "task": "Draw one tree with loss at the base and another with two losses farther out. Place a fossil retaining the bridge on each.",
      "check": "Which fossil would force the biggest revision?",
-     "answer": "An adult with the bridge still attached, securely placed inside a branch assumed to have lost it, would require a new explanation. Check age and placement first."
+     "answer": "An adult with the bridge still attached, securely placed inside a branch assumed to have lost it, would require a new explanation. Check age and placement first.",
+     "hook_text": "One research team asked whether the middle ear came free of the jaw once or several times in mammal history."
     }
    ],
    "case": {
@@ -5037,17 +5003,7 @@
        ]
       }
      ],
-     "hook": [
-      {
-       "id": "15.3b",
-       "mark": "supported",
-       "text": "Gray whale flukes contain no bones.",
-       "src": [
-        "S36",
-        "S37"
-       ]
-      }
-     ],
+     "hook": [],
      "points": [
       {
        "id": "15.3c",
@@ -5072,7 +5028,8 @@
      "check": "Why compare a tail with a tail before comparing widths?",
      "answer": "A front limb and a tail occupy different positions. Similar widths alone say little about shared origin.",
      "flashback": "What did the bat wing in Unit 3 teach you to compare?",
-     "flashback_answer": "Locate the same limb parts before comparing the outline of the whole surface."
+     "flashback_answer": "Locate the same limb parts before comparing the outline of the whole surface.",
+     "hook_text": "A whale's tail and a seal's front flippers are both broad paddles. What holds each one up from inside?"
     },
     {
      "code": "15.4",
@@ -7558,31 +7515,37 @@
  },
  "review": {
   "edit_pass": "Most edits thin out compare (about 70 uses before), separate, record and keep, swapping in plain verbs such as set side by side, check, look at, tell apart, note and write down, and recasting a few abstract answers (favors a spatial sequence, establishes persistence, gives geometry) as concrete statements. I also broke up runs of identical imperatives and repeated I would/I favor openings in the boss answers, removed every use of journey from edited rows, and fixed one run-on in C11/case where a heading had merged into the text. Claims, numbers and the question each row asks are unchanged.",
-  "fact_flags": [
-   {
-    "path": "C01/1.5/hook/1.5b",
-    "text": "Two mammalian ear bones have ancestors in the lower jaw.",
-    "concern": "Only the hammer (malleus) derives from a lower jaw bone, the articular; the anvil (incus) derives from the quadrate on the skull side of the old joint, so saying two came from the lower jaw overstates it.",
-    "confidence": "medium"
-   },
-   {
-    "path": "C01/1.2/hook/1.2b",
-    "text": "A Mexican free tailed bat pup nurses beneath a wing.",
-    "concern": "Mexican free-tailed pups are usually nursed in dense creches, clinging to the mother rather than tucked beneath a wing, so the image may be more specific than the source supports; the same idea recurs in C07/7.4/points/7.4c.",
-    "confidence": "low"
-   },
-   {
-    "path": "B02/15.3/hook/15.3b",
-    "text": "Gray whale flukes contain no bones.",
-    "concern": "The fluke blades are boneless, but the tail vertebrae run into the center of the flukes, so an unqualified 'contain no bones' slightly overstates it.",
-    "confidence": "low"
-   },
-   {
-    "path": "C10/10.6/hook/10.6b",
-    "text": "One family tree suggests as many as eight separate detachments among living mammals and their relatives descended from their last common ancestor, while alternative placements of fossils change the count.",
-    "concern": "Most published estimates put independent middle ear detachment at two to four events, so 'as many as eight' should be checked against the source before it ships.",
-    "confidence": "low"
-   }
-  ]
+  "fact_flags": [],
+  "fact_flag_log": {
+   "date": "2026-12-13",
+   "rule": "Flagged claims that could not be confirmed were removed. Kept or fixed lines are noted.",
+   "items": [
+    {
+     "path": "C01/1.5/hook/1.5b",
+     "action": "removed",
+     "note": "Only the hammer comes from the lower jaw; the anvil comes from the skull side."
+    },
+    {
+     "path": "C01/1.2/hook/1.2b",
+     "action": "removed",
+     "note": "Free-tailed pups are nursed in creches; the wing image could not be confirmed."
+    },
+    {
+     "path": "C07/7.4/points/7.4c",
+     "action": "removed",
+     "note": "Same wing image as C01/1.2/hook/1.2b."
+    },
+    {
+     "path": "B02/15.3/hook/15.3b",
+     "action": "removed",
+     "note": "Tail vertebrae run into the middle of the flukes."
+    },
+    {
+     "path": "C10/10.6/hook/10.6b",
+     "action": "removed",
+     "note": "The count of eight could not be confirmed against other estimates."
+    }
+   ]
+  }
  }
 }

@@ -175,6 +175,8 @@ button.tstop{width:100%;text-align:left;background:none;border:0;font:inherit;co
 .list-row.pick{font-weight:700}
 .kind{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
 .scene{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px}
+.uart{width:100%;max-height:240px;object-fit:contain;border-radius:14px;margin-top:6px}
+.card.row img.art{object-position:50% 15%}
 .ctext{font-size:19px;line-height:1.45;color:var(--text);margin:12px 0}
 .ctext.q{font-family:var(--serif);font-size:22px}
 .note{background:var(--sage);border-radius:10px;padding:10px 12px;font-size:15px;color:var(--text)}

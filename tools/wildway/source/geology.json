@@ -476,7 +476,7 @@
     },
     {
      "code": "2.4",
-     "title": "A cube with no cleavage?",
+     "title": "Does a cube break into cubes?",
      "big": [
       {
        "id": "2.4a",
@@ -488,17 +488,7 @@
        ]
       }
      ],
-     "hook": [
-      {
-       "id": "2.4b",
-       "mark": "supported",
-       "text": "Pyrite can grow in cubes even though it lacks cleavage.",
-       "src": [
-        "S05",
-        "S06"
-       ]
-      }
-     ],
+     "hook": [],
      "points": [
       {
        "id": "2.4c",
@@ -512,7 +502,8 @@
      ],
      "task": "Draw a cube. Imagine its inner broken surface is uneven. Highlight the original outside faces in one color and the new break in another. Use only the drawing.",
      "check": "Which faces should inform a claim about cleavage?",
-     "answer": "The repeated break surfaces. The original cube faces describe only how the crystal grew."
+     "answer": "The repeated break surfaces. The original cube faces describe only how the crystal grew.",
+     "hook_text": "A mineral grew as a neat cube. Will it break into cubes too?"
     },
     {
      "code": "2.5",
@@ -1316,17 +1307,7 @@
        ]
       }
      ],
-     "points": [
-      {
-       "id": "5.2c",
-       "mark": "supported",
-       "text": "The resulting sheet pattern can record the direction of compression.",
-       "src": [
-        "S14",
-        "S15"
-       ]
-      }
-     ],
+     "points": [],
      "task": "Draw ten short marks at random angles. Make another panel where most lean the same way. Put a circle around any exception. Decide which panel shows stronger alignment.",
      "check": "Does one long grain establish foliation?",
      "answer": "No. You need a pattern shared by many grains, and you should check that it holds across the view."
@@ -5314,19 +5295,22 @@
  },
  "review": {
   "edit_pass": "The main fixes were the stock verbs request, seek, compare, record and separate, which recurred in nearly every answer and task; most became ask for, look for, check against, set beside or tell apart, while technical uses were left alone. Several answers that opened with a command instead of answering their check now answer it first (for example case answers that ask how many or whether), and a few abstract phrasings such as 'invites that test', 'laterally persistent' and 'no commitment to removal' were made concrete. Also fixed one UK spelling (travelled) and removed the singular word journey from an editable task.",
-  "fact_flags": [
-   {
-    "path": "C02/2.4/hook/2.4b",
-    "text": "Pyrite can grow in cubes even though it lacks cleavage.",
-    "concern": "Most mineral references list pyrite cleavage as indistinct or poor rather than absent, so 'lacks cleavage' may be slightly overstated.",
-    "confidence": "low"
-   },
-   {
-    "path": "C05/5.2/points/5.2c",
-    "text": "The resulting sheet pattern can record the direction of compression.",
-    "concern": "Foliation usually forms roughly perpendicular to the direction of greatest shortening, and a learner may read this as the sheets lying parallel to the push.",
-    "confidence": "low"
-   }
-  ]
+  "fact_flags": [],
+  "fact_flag_log": {
+   "date": "2026-12-13",
+   "rule": "Flagged claims that could not be confirmed were removed. Kept or fixed lines are noted.",
+   "items": [
+    {
+     "path": "C02/2.4/hook/2.4b",
+     "action": "removed",
+     "note": "Pyrite cleavage is poor rather than absent; title changed."
+    },
+    {
+     "path": "C05/5.2/points/5.2c",
+     "action": "removed",
+     "note": "Foliation forms across the push, so the line could mislead."
+    }
+   ]
+  }
  }
 }

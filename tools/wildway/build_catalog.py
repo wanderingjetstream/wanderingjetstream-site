@@ -80,8 +80,11 @@ def build():
                 b = {"id": lid}
                 b.update(l)
                 bl.append(b)
-            units.append({"id": uid, "code": u["code"], "kind": "core" if core else "bonus", "n": n,
-                          "label": ("Unit %d" if core else "Bonus %d") % n, "t": u["title"], "level": level, "lessons": lessons})
+            um = {"id": uid, "code": u["code"], "kind": "core" if core else "bonus", "n": n,
+                  "label": ("Unit %d" if core else "Bonus %d") % n, "t": u["title"], "level": level, "lessons": lessons}
+            if c.get("unit_art", {}).get(u["code"]):
+                um["art"] = c["unit_art"][u["code"]]
+            units.append(um)
             bu = {k: v for k, v in u.items() if k not in ("pdf_page", "lessons")}
             bu["id"] = uid
             bu["lessons"] = bl

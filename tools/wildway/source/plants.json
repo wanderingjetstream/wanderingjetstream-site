@@ -2412,7 +2412,7 @@
      "task": "Draw a pole with a spiral. Make one spiral continue into the main axis. In a second drawing let it end at a blade.",
      "check": "Which drawing makes you look for a petiole?",
      "answer": "Choose the one that leads to a blade. Follow the main stem as well before deciding that the whole shoot twists.",
-     "flashback": "How would the axil from Unit 2 help you identify a wrapping stalk?",
+     "flashback": "How would the axil from Unit 1 help you identify a wrapping stalk?",
      "flashback_answer": "Trace the stalk to the whole leaf and check the junction beside the bud before calling it the main stem."
     },
     {
@@ -3293,16 +3293,7 @@
        ]
       }
      ],
-     "hook": [
-      {
-       "id": "11.4b",
-       "mark": "supported",
-       "text": "The USDA collection includes roughly seven thousand fruit and nut watercolors.",
-       "src": [
-        "S29"
-       ]
-      }
-     ],
+     "hook": [],
      "points": [
       {
        "id": "11.4c",
@@ -3325,7 +3316,8 @@
      "check": "Do two names prove two painters worked on the sheet?",
      "answer": "No. Check the signature and the origin note separately. A property owner may be neither painter nor grower.",
      "flashback": "Which distinction from Unit 6 should a fruit illustration preserve?",
-     "flashback_answer": "Keep the outline of the fruit distinct from the enclosed seed."
+     "flashback_answer": "Keep the outline of the fruit distinct from the enclosed seed.",
+     "hook_text": "A painted apple in an old government collection has two names written under it. Which one is the painter?"
     },
     {
      "code": "11.5",
@@ -6694,25 +6686,27 @@
  },
  "review": {
   "edit_pass": "The main fixes were stacks of compare, record, separate, distinguish, trace and keep within single units and rows, replaced with plain verbs such as set side by side, note, tell apart, follow, measure and check against, and a run of case and task rows that all opened with Imagine. Several answers that dodged their question now answer it directly (No in C08 case, C11/11.5, B01/B1.2, B03/B3.5, a full sentence for the fragments in B01/B1.5 and B08/B8.5), and abstract phrasing in boss answers (C09, C10, C11) was made concrete. Distances stay as metres because a read-only claim in B02 uses that spelling; switching the editable rows to meters would split the course, so the author may want to settle it in both places.",
-  "fact_flags": [
-   {
-    "path": "C11/11.4/hook/11.4b",
-    "text": "The USDA collection includes roughly seven thousand fruit and nut watercolors.",
-    "concern": "The USDA Pomological Watercolor Collection is usually given as about 7,500 paintings, so roughly seven thousand understates it slightly; consider more than seven thousand.",
-    "confidence": "low"
-   },
-   {
-    "path": "C06/6.1/hook/6.1b",
-    "text": "The dry winged package of a maple is a fruit called a samara.",
-    "concern": "A maple fruit is a double samara (a schizocarp that splits into two winged halves), so calling the whole dry winged package a samara may draw a correction from a botanist.",
-    "confidence": "low"
-   },
-   {
-    "path": "C08/8.4/flashback",
-    "text": "How would the axil from Unit 2 help you identify a wrapping stalk?",
-    "concern": "The axil was introduced in Unit 1 (lesson 1.3), not Unit 2, so this cross reference may point learners to the wrong unit.",
-    "confidence": "medium"
-   }
-  ]
+  "fact_flags": [],
+  "fact_flag_log": {
+   "date": "2026-12-13",
+   "rule": "Flagged claims that could not be confirmed were removed. Kept or fixed lines are noted.",
+   "items": [
+    {
+     "path": "C11/11.4/hook/11.4b",
+     "action": "removed",
+     "note": "Count of USDA watercolors could not be confirmed as written."
+    },
+    {
+     "path": "C06/6.1/hook/6.1b",
+     "action": "kept",
+     "note": "A maple fruit is a samara (a double samara); the line stands."
+    },
+    {
+     "path": "C08/8.4/flashback",
+     "action": "fixed",
+     "note": "The axil is taught in Unit 1, lesson 1.3."
+    }
+   ]
+  }
  }
 }
