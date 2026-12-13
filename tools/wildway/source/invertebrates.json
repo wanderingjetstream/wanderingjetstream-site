@@ -1805,7 +1805,7 @@
     "5.6a"
    ],
    "boss": "A wingless animal lands below the point where it left a trunk. Weigh a fall, a directed glide and powered movement. Which observations would change your ranking?",
-   "boss_answer": "A falling body could drift with moving air. Check air movement, release direction and a passive reference in the same view. A turn away from the drift toward a target would challenge simple drift. For directed gliding look for repeated body rotations followed by corrections toward the target. For powered movement look for active propulsive strokes and associated changes in speed. A lower endpoint alone cannot decide among these.",
+   "boss_answer": "A falling body could drift with moving air. Check air movement, release direction and a passive reference in the same view. A turn away from the drift toward a target would challenge simple drift. For powered movement look for active propulsive strokes and associated changes in speed. A lower endpoint alone cannot decide among these.",
    "flags": {
     "invented": true,
     "schematic": true,
@@ -7643,13 +7643,17 @@
  },
  "review": {
   "edit_pass": "The main pattern was heavy reuse of compare, separate, record, keep, retain, request and distinguish, often several times in one boss answer or notebook; I swapped in plain verbs (check against, set beside, tell apart, note, ask for, follow) and used clip, footage or timeline where record was doing generic work. I also broke up imperative chains that opened the same way, turned a few abstract phrasings into concrete ones (for example the sectional sequence, the seated film archive and the blank record on a quiet visit), and left the precise technical terms and every number untouched. The only fact flag is a low confidence one on how directed descent in Cephalotes ants is described.",
-  "fact_flags": [
-   {
-    "path": "C05/boss_answer",
-    "text": "For directed gliding look for repeated body rotations followed by corrections toward the target.",
-    "concern": "Published accounts of directed descent in Cephalotes ants describe one rapid turn to face the trunk followed by a steered glide, so repeated rotations may overstate what to expect.",
-    "confidence": "low"
-   }
-  ]
+  "fact_flags": [],
+  "fact_flag_log": {
+   "date": "2026-12-13",
+   "rule": "Flagged claims that could not be confirmed were removed. Kept or fixed lines are noted.",
+   "items": [
+    {
+     "path": "C05/boss_answer",
+     "action": "removed",
+     "note": "Published glides show one turn then a steered descent; sentence cut."
+    }
+   ]
+  }
  }
 }

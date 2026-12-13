@@ -338,7 +338,7 @@
     "1.6a"
    ],
    "boss": "A museum drawer contains two pictures of streamlined swimmers. One has a horizontal tail and a blowhole. The other has a vertical tail and a row of gill openings. A caption calls them close relatives. Which two features would you investigate, and what would you change in the caption if one picture was misleading?",
-   "boss_answer": "Start with the blowhole and gill openings. Ask for images taken during breathing and check which belongs to which swimmer. Write that the outline is shared while the route of gas exchange appears different. Another route is to check a documented skeleton against a verified record of nursing. If the pictures are mislabeled, withdraw the proposed relationship and describe the visible characters of each animal on its own. A single tail angle is weak evidence when a body can roll.",
+   "boss_answer": "Start with the blowhole and gill openings. Ask for images taken during breathing and check which belongs to which swimmer. Write that the outline is shared while the route of gas exchange appears different. Another route is to check a documented skeleton against a verified record of nursing. If the pictures are mislabeled, withdraw the proposed relationship and describe the visible characters of each animal on its own.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -1604,7 +1604,7 @@
       {
        "id": "5.5b",
        "mark": "supported",
-       "text": "In one study rainbow trout traveled as far as 51 kilometres up tributaries to reproduce.",
+       "text": "In one study rainbow trout traveled as far as 51 kilometers up tributaries to reproduce.",
        "src": [
         "S24"
        ]
@@ -2249,17 +2249,9 @@
        "src": [
         "S04"
        ]
-      },
-      {
-       "id": "7.4d",
-       "mark": "supported",
-       "text": "Nurse sharks can use openings called spiracles to move water over the gills while resting.",
-       "src": [
-        "S04"
-       ]
       }
      ],
-     "task": "Draw one route driven by movement through water and one starting at a spiracle. Label the first ram ventilation. For each model predict what a camera would show during a pause.",
+     "task": "Draw one route where swimming pushes water over the gills and one where the shark pumps water while still. Label the first ram ventilation. For each, predict what a camera would show during a pause.",
      "check": "What observation would disprove the claim about every shark?",
      "answer": "A verified resting shark maintaining gill flow would suffice. It would leave open which other species require sustained movement."
     },
@@ -4434,16 +4426,7 @@
        ]
       }
      ],
-     "hook": [
-      {
-       "id": "B2.2b",
-       "mark": "supported",
-       "text": "Winter flounder larvae settle roughly five to six weeks after hatching.",
-       "src": [
-        "S38"
-       ]
-      }
-     ],
+     "hook": [],
      "points": [
       {
        "id": "B2.2c",
@@ -4456,7 +4439,8 @@
      ],
      "task": "Place hatching, settlement and the completed eye shift on a timeline. Leave uncertain intervals unscaled.",
      "check": "Why could two young fish near the bottom look different?",
-     "answer": "Their transformations might have progressed to different stages. Compare eyes and time since settlement."
+     "answer": "Their transformations might have progressed to different stages. Compare eyes and time since settlement.",
+     "hook_text": "A young flounder has reached the sea floor. Has its body finished changing?"
     },
     {
      "code": "B2.3",
@@ -4572,7 +4556,7 @@
      ],
      "task": "Draw an arrow from each eye pair toward the mouth using previously labeled views.",
      "check": "Which record would show that an eye actually moved?",
-     "answer": "A developmental sequence of the same type of flounder, with the sides labeled consistently."
+     "answer": "A series of records of the same individual flounder as it grows, with the sides labeled the same way each time."
     },
     {
      "code": "B2.6",
@@ -6623,37 +6607,37 @@
  },
  "review": {
   "edit_pass": "Most edits break up the heavy run of compare, separate, record, keep and request, especially where two or three of them opened consecutive sentences in a boss answer, by naming the actual action (measure, time, line up, note, tell apart). I also turned answer fragments into full sentences, cut a few abstract phrasings (\"allowing absence\", \"existing record comparison\") and changed centimetres and metres to US spelling in editable rows; one read-only claim still says kilometres.",
-  "fact_flags": [
-   {
-    "path": "C01/boss_answer",
-    "text": "A single tail angle is weak evidence when a body can roll.",
-    "concern": "Fluke versus tail orientation is usually treated as a strong field character separating cetaceans from fishes, so calling it weak may overstate the risk from a rolled pose.",
-    "confidence": "low"
-   },
-   {
-    "path": "B02/B2.5/answer",
-    "text": "A developmental sequence of the same type of flounder, with the sides labeled consistently.",
-    "concern": "Showing that an eye actually moved needs a sequence of the same individual or a tracked cohort, not just the same kind of flounder.",
-    "confidence": "medium"
-   },
-   {
-    "path": "B02/B2.2/hook/B2.2b",
-    "text": "Winter flounder larvae settle roughly five to six weeks after hatching.",
-    "concern": "Published winter flounder larval durations vary widely with temperature (often cited up to two or three months), so the source and temperature conditions are worth checking.",
-    "confidence": "low"
-   },
-   {
-    "path": "C07/7.4/points/7.4d",
-    "text": "Nurse sharks can use openings called spiracles to move water over the gills while resting.",
-    "concern": "Resting nurse sharks ventilate mainly by buccal pumping, so crediting the spiracles may overstate their role.",
-    "confidence": "low"
-   },
-   {
-    "path": "C05/5.5/hook/5.5b",
-    "text": "In one study rainbow trout traveled as far as 51 kilometres up tributaries to reproduce.",
-    "concern": "Not a factual doubt but this read-only claim uses British spelling (kilometres) while the course uses US spelling.",
-    "confidence": "low"
-   }
-  ]
+  "fact_flags": [],
+  "fact_flag_log": {
+   "date": "2026-12-13",
+   "rule": "Flagged claims that could not be confirmed were removed. Kept or fixed lines are noted.",
+   "items": [
+    {
+     "path": "C01/boss_answer",
+     "action": "removed",
+     "note": "Tail orientation is usually a strong character; sentence cut."
+    },
+    {
+     "path": "B02/B2.5/answer",
+     "action": "removed",
+     "note": "Answer rewritten to name the same individual, not the same kind."
+    },
+    {
+     "path": "B02/B2.2/hook/B2.2b",
+     "action": "removed",
+     "note": "Settlement timing varies with temperature; could not confirm five to six weeks."
+    },
+    {
+     "path": "C07/7.4/points/7.4d",
+     "action": "removed",
+     "note": "Resting nurse sharks breathe mainly by buccal pumping; task rewritten without spiracles."
+    },
+    {
+     "path": "C05/5.5/hook/5.5b",
+     "action": "kept",
+     "note": "Spelling changed to kilometers to match the course."
+    }
+   ]
+  }
  }
 }

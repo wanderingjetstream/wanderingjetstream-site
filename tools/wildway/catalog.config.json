@@ -14,6 +14,7 @@
   {"id": "birds", "legacy": "course.js", "title": "Birds", "plate": 74, "banner": 59,
    "tags": {"regions": "from-regions-js", "habitat": ["garden", "park", "woodland", "wetland", "coast"], "setting": ["outdoor", "window", "seated"], "season": ["any"], "level": "introductory"}},
   {"id": "plants", "plate": 76, "banner": 56,
+   "unit_art": {"C01": 96, "C02": 88, "C03": 94, "C04": 92, "C05": 90, "C06": 95, "C07": 97, "C08": 87, "C09": 93, "C10": 100, "C11": 101, "C12": 98, "C13": 91, "B01": 99, "B03": 96, "B04": 87, "B06": 89, "B08": 89},
    "tags": {"regions": ["anywhere"], "habitat": ["garden", "park", "street", "woodland", "meadow", "wetland"], "setting": ["outdoor", "window", "seated"], "season": ["any"], "level": "introductory"}},
   {"id": "fish", "plate": 73, "banner": 58,
    "tags": {"regions": ["anywhere"], "habitat": ["freshwater", "coast"], "setting": ["outdoor", "seated"], "season": ["any"], "level": "introductory"}},
@@ -30,6 +31,7 @@
   {"id": "geology", "plate": 66,
    "tags": {"regions": ["anywhere"], "habitat": ["rock", "street", "park"], "setting": ["outdoor", "seated"], "season": ["any"], "level": "introductory"}},
   {"id": "ecology", "plate": 65,
+   "unit_art": {"C01": 92, "C04": 91, "C05": 90, "C06": 100, "C07": 92, "C08": 99, "C13": 87, "B03": 99, "B04": 91, "B06": 90},
    "tags": {"regions": ["anywhere"], "habitat": ["garden", "park", "meadow"], "setting": ["outdoor", "window", "seated"], "season": ["any"], "level": "introductory"}}
  ]
 }

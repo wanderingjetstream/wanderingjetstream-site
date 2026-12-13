@@ -3182,7 +3182,7 @@
     },
     {
      "code": "11.5",
-     "title": "Three notches in a line",
+     "title": "Notches in a line",
      "big": [
       {
        "id": "11.5a",
@@ -3193,16 +3193,7 @@
        ]
       }
      ],
-     "hook": [
-      {
-       "id": "11.5b",
-       "mark": "supported",
-       "text": "Marie Tharp recognized a notch in three profiles across an ocean ridge.",
-       "src": [
-        "S36"
-       ]
-      }
-     ],
+     "hook": [],
      "points": [
       {
        "id": "11.5c",
@@ -3215,7 +3206,8 @@
      ],
      "task": "Draw three parallel profiles and mark one low point on each. Join them with a dotted line. Draw a competing map with three separate hollows.",
      "check": "Where should another profile go?",
-     "answer": "Between two existing crossings, where a continuous valley predicts a low and isolated hollows might not."
+     "answer": "Between two existing crossings, where a continuous valley predicts a low and isolated hollows might not.",
+     "hook_text": "Marie Tharp saw a dip near the crest of an ocean ridge in more than one depth profile. What could link them?"
     },
     {
      "code": "11.6",
@@ -5706,16 +5698,7 @@
        ]
       }
      ],
-     "hook": [
-      {
-       "id": "20.1b",
-       "mark": "supported",
-       "text": "A NOAA project uses submerged drags called drogues at 25 or 40 metres.",
-       "src": [
-        "S46"
-       ]
-      }
-     ],
+     "hook": [],
      "points": [
       {
        "id": "20.1c",
@@ -5728,7 +5711,8 @@
      ],
      "task": "Draw a surface marker with a submerged drag. Put arrows pointing in different directions at the two depths. Label the depth the team intends to follow.",
      "check": "What belongs beside every track label?",
-     "answer": "The drogue depth and times of fixes. Do not assume the visible float shows the surface current alone."
+     "answer": "The drogue depth and times of fixes. Do not assume the visible float shows the surface current alone.",
+     "hook_text": "A float on the surface is tied to a drag hanging below it. Which water is it following?"
     },
     {
      "code": "20.2",
@@ -6510,19 +6494,22 @@
  },
  "review": {
   "edit_pass": "Most edits break up the course's reflex verb 'compare', which opened many answers and tasks, using plain alternatives such as check against, set beside, measure or work out, and replace 'separate' and 'distinguish' with 'tell apart' where the meaning is everyday rather than technical. I also varied repeated 'Imagine' and 'I would' openings, merged short fragment chains in tasks, removed 'journey' wording, and made a few unclear instructions concrete (the collector split in 9.1, the blade drawings in 15.3, the station answer in B05) without changing numbers or the question each row asks.",
-  "fact_flags": [
-   {
-    "path": "C11/11.5/hook/11.5b",
-    "text": "Marie Tharp recognized a notch in three profiles across an ocean ridge.",
-    "concern": "Most historical accounts say Tharp first saw the rift notch across six North Atlantic profiles, so the count of three is worth checking against the source.",
-    "confidence": "low"
-   },
-   {
-    "path": "B07/20.1/hook/20.1b",
-    "text": "A NOAA project uses submerged drags called drogues at 25 or 40 metres.",
-    "concern": "NOAA's Global Drifter Program drogues are centered at about 15 metres, so 25 or 40 metres should be confirmed as belonging to the specific regional project cited.",
-    "confidence": "low"
-   }
-  ]
+  "fact_flags": [],
+  "fact_flag_log": {
+   "date": "2026-12-13",
+   "rule": "Flagged claims that could not be confirmed were removed. Kept or fixed lines are noted.",
+   "items": [
+    {
+     "path": "C11/11.5/hook/11.5b",
+     "action": "removed",
+     "note": "Most accounts give six profiles, not three; title changed to Notches in a line."
+    },
+    {
+     "path": "B07/20.1/hook/20.1b",
+     "action": "removed",
+     "note": "Drogue depths could not be confirmed for the project cited."
+    }
+   ]
+  }
  }
 }
