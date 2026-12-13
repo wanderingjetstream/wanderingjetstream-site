@@ -2,7 +2,7 @@
  "id": "fish",
  "title": "Fish",
  "subtitle": "Reading the water",
- "intro": "A shadow stops beside a branch. Its head stays still while its tail moves. Is it resting, waiting for a meal or swimming hard to stay in place? Start with two drawings. In one, keep the branch fixed. In the other, keep the fish fixed and show the water moving past it. By the end of this course you will have a way to test each story, even when a second watch turns up nothing.",
+ "intro": "A shadow stops beside a branch. Its head stays still while its tail moves. Is it resting, waiting for a meal or swimming hard to stay in place? Start with two drawings. In one, keep the branch fixed. In the other, keep the fish fixed and show the water moving past it. This course shows how to test each story, even when you go back and the fish is gone.",
  "imported_from": {
   "file": "Wildway-Complete.pdf",
   "pages": [
@@ -17,7 +17,7 @@
    "title": "What Makes a Fish",
    "pdf_page": 165,
    "prompt": "If a fin is the only part you see, how much of the animal can you honestly draw?",
-   "notebook": "Make two lists. In the first put structures you can see. In the second put the internal features that would test your interpretation. Draw an open circle wherever the view is blocked.",
+   "notebook": "Make two lists. In the first put structures you can see. In the second put the internal features that would settle what the animal is. Draw an open circle wherever something blocks your line of sight.",
    "notebook_table": [
     [
      "Record",
@@ -40,8 +40,8 @@
      "Several parallel slits"
     ]
    ],
-   "opening_answer": "Compare A and C for breathing. Use B as independent evidence about the animal’s biology. Make sure each record stays tied to the right individual.",
-   "clue_task": "Which two records would you set side by side to check a claim about breathing? Explain why the third might still help.",
+   "opening_answer": "Compare A and C for breathing. Use B as a separate check on the animal’s biology. Keep each entry tied to the right individual.",
+   "clue_task": "Which two entries would you set side by side to check a claim about breathing? Explain why the third might still help.",
    "clue": [
     {
      "id": "1.0",
@@ -95,8 +95,8 @@
       }
      ],
      "task": "Draw two arcs below a surface line. Add a breathing route to each. Cover the fins and see whether you can still tell the drawings apart.",
-     "check": "A triangular fin breaks the surface once. Which view would help you classify its owner?",
-     "answer": "Ask for a clear look at the head during breathing. A blowhole opening to air would support the dolphin interpretation. Leave a single splash unclassified."
+     "check": "A triangular fin breaks the surface once. What would you need to see to classify its owner?",
+     "answer": "Ask for a clear look at the head during breathing. A blowhole opening to air would point to a dolphin. Leave a single splash unclassified."
     },
     {
      "code": "1.2",
@@ -140,8 +140,8 @@
       }
      ],
      "task": "Draw a spindle on paper. Put a mark above it, one below it toward the back and one at the tail. Add a near side fin behind the head and sketch the hidden partner in dots.",
-     "check": "Your side view shows just one pectoral fin. How many attachments have you actually observed?",
-     "answer": "Note one visible attachment. Mark the other as predicted. A second view from above could test the prediction."
+     "check": "Your side view shows just one pectoral fin. How many attachments have you actually seen?",
+     "answer": "Note one visible attachment. Mark the other as predicted. A look from above could test the prediction."
     },
     {
      "code": "1.3",
@@ -231,7 +231,7 @@
      ],
      "task": "Draw five short lines behind one head and a single flap behind another. Put a question mark over each skeleton. Decide what a surface photograph cannot show.",
      "check": "Would a single visible cover prove that the skeleton is bony?",
-     "answer": "No. Treat the conclusion as tentative. Revisit the chimaera example and ask for a documented internal view before classifying the skeleton."
+     "answer": "No. A chimaera has a gill cover and a skeleton of cartilage. Ask for an X-ray or a dissection photo before you classify the skeleton."
     },
     {
      "code": "1.5",
@@ -274,8 +274,8 @@
        ]
       }
      ],
-     "task": "Sketch a fan of fine supports and then a thick base extending into a blade. Label the part you could verify only from an internal view. Ask whether outline alone gives you the branching pattern.",
-     "check": "Two silhouettes have the same fin outline. What record would tell your two models apart?",
+     "task": "Sketch a fan of fine supports and then a thick base extending into a blade. Label the part you could check only with an X-ray or a dissection. Ask whether the outline alone shows how the supports branch.",
+     "check": "Two silhouettes have the same fin outline. What image would tell the two apart?",
      "answer": "Choose a skeletal image showing how the supports attach and extend through the fin. Similar edges can hide different internal arrangements."
     },
     {
@@ -321,14 +321,14 @@
      ],
      "task": "Draw a common stem. Branch off the coelacanth first, then split the remaining line into lungfishes and the lineage that includes land vertebrates. Circle the two aquatic names. Notice which branch your circle skips.",
      "check": "Does this tree make a living lungfish the ancestor of a frog?",
-     "answer": "No. Follow the two tips back to a shared fork. Living representatives occupy the ends of the branches. You would put the common ancestor at the fork."
+     "answer": "No. Living species sit at the tips of the branches. Follow the two tips back to the fork where they join. The common ancestor sits at that fork."
     }
    ],
    "case": {
     "title": "The two fins in the catalogue",
     "text": "Two pictures show pointed snouts and triangular fins. In the first a blowhole opens above the head. In the second a close image reveals a row of slits. A catalogue editor wants one caption and one name. What could the caption safely say?"
    },
-   "case_answer": "Describe a shared swimming outline and two different openings. Treat the names as provisional until each view is matched to the right animal. A common shape is not enough to show close kinship.",
+   "case_answer": "Say that both share an outline but breathe through different openings. Hold off on names until each picture is matched to the right animal. A common shape is not enough to show close kinship.",
    "recap": [
     "1.1a",
     "1.2a",
@@ -338,7 +338,7 @@
     "1.6a"
    ],
    "boss": "A museum drawer contains two pictures of streamlined swimmers. One has a horizontal tail and a blowhole. The other has a vertical tail and a row of gill openings. A caption calls them close relatives. Which two features would you investigate, and what would you change in the caption if one picture was misleading?",
-   "boss_answer": "Start with the blowhole and gill openings. Ask for images taken during breathing and check which belongs to which swimmer. Write that the outline is shared while the route of gas exchange appears different. Another route is to check a documented skeleton against a verified record of nursing. If the pictures are mislabeled, withdraw the proposed relationship and describe the visible characters of each animal on its own.",
+   "boss_answer": "Start with the blowhole and gill openings. Ask for images taken during breathing and check which belongs to which swimmer. Write that the outline is shared but the animals appear to breathe differently. A skeleton and a confirmed report of nursing would give a second test. If the pictures are mislabeled, drop the claim that the two are related and describe what each picture shows.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -374,7 +374,7 @@
      "Two lengths upstream"
     ]
    ],
-   "opening_answer": "A stays level with the marker. Ask for the local flow and an independent measure of effort. B changes position, but the table gives no current speed.",
+   "opening_answer": "A stays level with the marker. Ask for the current speed beside it and a separate measure of effort, such as tail beats. B changes position, but the table gives no current speed.",
    "clue_task": "Which fish holds its place relative to the bank? What else would you measure before comparing their effort?",
    "clue": [
     {
@@ -429,8 +429,8 @@
       }
      ],
      "task": "Draw the tail at the two ends of a stroke. Mark the path of the head over five equally spaced frames. Leave the speed blank until you have both time and scale.",
-     "check": "Which missing detail prevents a speed estimate if the frames are timed?",
-     "answer": "You need a length scale or a defensible unit such as body lengths. The tail outline supports a prediction but cannot give a numerical speed.",
+     "check": "The frames are timed. What else do you need to estimate speed?",
+     "answer": "You need a length scale, or a unit such as body lengths. The tail shape supports a guess about speed but cannot give a number.",
      "flashback": "Where would you put the crescent on the fin map from Unit 1?",
      "flashback_answer": "Put it at the tail, on the caudal fin, not among the paired fins."
     },
@@ -477,7 +477,7 @@
      ],
      "task": "Draw five dots along a curved body. Move the bend toward the tail in three frames. Then draw a second swimmer keeping its front nearly straight. Compare the paths of the middle dots.",
      "check": "Which point would help you tell the models apart if both tails swing widely?",
-     "answer": "Track the midpoint relative to the head. A traveling bend through the middle supports the first model. Watch several strokes to rule out a single turn."
+     "answer": "Track the midpoint relative to the head. A bend that travels through the middle points to eel style swimming. Watch several strokes to rule out a single turn."
     },
     {
      "code": "2.3",
@@ -520,9 +520,9 @@
        ]
       }
      ],
-     "task": "Use an invented overhead record. At equal times the head advances six, four and one body lengths. Mark where you would ask for a close view of the paired fins. Include the current in your drawing.",
+     "task": "Use these made-up numbers from an overhead camera. At equal times the head advances six, four and one body lengths. Mark where you would ask for a close view of the paired fins. Include the current in your drawing.",
      "check": "Do the shrinking gaps establish that the fish actively braked?",
-     "answer": "They show slowing relative to your reference. Check whether flow changed and whether fin movement preceded the slowdown."
+     "answer": "They show the fish slowing relative to your fixed mark. Check whether flow changed and whether fin movement preceded the slowdown."
     },
     {
      "code": "2.4",
@@ -567,7 +567,7 @@
        ]
       }
      ],
-     "task": "Draw an open turn and a narrow bend. Measure the angle turned in one movement. Now count turns in a fixed minute. Write one reason the two rankings might differ.",
+     "task": "Draw an open turn and a narrow bend. Measure the angle turned in one movement. Then count turns in one minute. Write one reason the two rankings might differ.",
      "check": "Does a larger change of heading in a model tell you how often a living fish turns?",
      "answer": "No. Measure turning frequency in the actual setting. A swimmer able to make a sharp turn could still travel straight when the route is clear."
     },
@@ -612,9 +612,9 @@
        ]
       }
      ],
-     "task": "Draw a line of small swirls alternating behind a post. Hold the head near the same mark through four frames and move the tail. Estimate displacement along the bank.",
-     "check": "Does zero displacement mean zero swimming effort?",
-     "answer": "No. Report the frame of reference. You would need a measure of effort, such as oxygen use under matched conditions, before comparing costs."
+     "task": "Draw a line of small swirls alternating behind a post. Hold the head near the same mark through four frames and move the tail. Estimate how far the fish moved along the bank.",
+     "check": "If the fish stays in one place, is it making no effort?",
+     "answer": "No. Say what you measured position against. To compare costs you need a measure of effort, such as oxygen use under matched conditions."
     },
     {
      "code": "2.6",
@@ -658,9 +658,9 @@
        ]
       }
      ],
-     "task": "Picture two unlabeled profiles from distant oceans. Mark the shared traits. Write a question beside each proposed species, asking for a stronger character than the ocean name.",
+     "task": "Take two unlabeled profiles from distant oceans. Mark the shared traits. Write a question beside each proposed species, asking for a stronger character than the ocean name.",
      "check": "Would a tropical record automatically rule out a white shark?",
-     "answer": "No. The profile describes a broad distribution with a temperate concentration. Check a documented view and the reliability of the location before accepting or excluding it.",
+     "answer": "No. The species ranges worldwide but is reported most often in temperate seas. Check for a clear photo and a reliable location before you accept or reject the sighting.",
      "flashback": "How did the family tree in Unit 1 complicate a group based only on appearance?",
      "flashback_answer": "A shared silhouette does not establish which two branches join most recently. Test the grouping against other characters."
     }
@@ -669,7 +669,7 @@
     "title": "The bend with two customers",
     "text": "A deep body enters a patch behind a branch. A slender body follows, disappears and returns twice. Both point upstream. A volunteer calls the pocket a resting area for slow swimmers. Which part of that claim is hardest to establish?"
    },
-   "case_answer": "Position alone gives little evidence of effort. Measure tail movement and current speed both outside and inside the pocket. Repeated returns could fit feeding as well as rest. Leave both interpretations open in your notes.",
+   "case_answer": "Position alone says little about effort. Measure tail movement and current speed both outside and inside the pocket. Repeated returns could fit feeding as well as rest. Leave both readings open in your notes.",
    "recap": [
     "2.1a",
     "2.2a",
@@ -715,8 +715,8 @@
      "8"
     ]
    ],
-   "opening_answer": "The target moves one centimeter in the first interval and three in the second. Its movement alone cannot establish what pushed or pulled it.",
-   "clue_task": "Measure position in centimeters along a ruler. Which interval shows the greater contribution from movement of the target?",
+   "opening_answer": "The target moves one centimeter in the first interval and three in the second. Its movement alone cannot show what pushed or pulled it.",
+   "clue_task": "Measure position in centimeters along a ruler. In which interval did the target itself move more?",
    "clue": [
     {
      "id": "3.0",
@@ -772,7 +772,7 @@
      ],
      "task": "Sketch an upward mouth on a level fish. Rotate the whole drawing nose down. Draw a line outward from the mouth in both poses and mark where each line points relative to the bottom.",
      "check": "What would you ask for if the photograph showed only the mouth?",
-     "answer": "Request the full body and a stable reference for up and down. Mouth position on the head and the direction of the strike are two different observations."
+     "answer": "Ask for the whole body and a fixed reference for up and down. Where the mouth sits on the head and which way the strike goes are two separate things."
     },
     {
      "code": "3.2",
@@ -815,11 +815,11 @@
        ]
       }
      ],
-     "task": "Picture a mouth advancing three centimeters while a suspended speck moves two centimeters toward it. Mark the original and final positions on one ruler. Use the same time span for both.",
+     "task": "A mouth advances three centimeters while a speck in the water moves two centimeters toward it. Mark the original and final positions on one ruler. Use the same time span for both.",
      "check": "By how much did the gap shrink, and how much came from movement of the fish?",
      "answer": "The gap shrank by five centimeters. Three came from the fish. Calling the full five a measure of suction would count its forward movement too.",
      "flashback": "Which landmark did you use to judge movement in Unit 2?",
-     "flashback_answer": "Use a fixed background reference before switching to a view that travels with the mouth."
+     "flashback_answer": "A fixed point in the background. Use it before you switch to a camera that travels with the mouth."
     },
     {
      "code": "3.3",
@@ -862,9 +862,9 @@
        ]
       }
      ],
-     "task": "Imagine a narrow inlet carrying a fast stream and a broad inlet carrying more water each second. Choose a measurement for each. Then specify a target that could move away.",
+     "task": "Take a narrow inlet carrying a fast stream and a broad inlet carrying more water each second. Choose a measurement for each. Then name a target that could move away.",
      "check": "Which fish won the comparison?",
-     "answer": "Give separate answers for water acceleration, volume and approach. Ask which property predicts success against your particular target before giving one overall ranking."
+     "answer": "Give separate answers for water acceleration, volume and approach. Before you rank them overall, ask which of these predicts success against your target."
     },
     {
      "code": "3.4",
@@ -907,7 +907,7 @@
        ]
       }
      ],
-     "task": "Draw a small circle centered on a dot and a larger one with the dot near the rim. Treat these as flat views of two imagined water parcels. Compare centering and size.",
+     "task": "Draw a small circle centered on a dot and a larger one with the dot near the rim. Treat them as flat views of two gulps of water. Compare centering and size.",
      "check": "Can the larger circle guarantee the more centered strike?",
      "answer": "No. Measure the offset of the dot from the center. Then ask whether a two dimensional view hides an offset in depth."
     },
@@ -952,9 +952,9 @@
        ]
       }
      ],
-     "task": "Draw two pairs of brackets on a line. Close the front pair, slide the second pair forward and then move it back. Mark the instant at which an outside camera could lose the story.",
+     "task": "Draw two pairs of brackets on a line. Close the front pair, slide the second pair forward and then move it back. Mark the moment an outside camera would stop seeing what happens.",
      "check": "Why would a photograph of a closed mouth leave the mechanism unresolved?",
-     "answer": "It could document capture but would hide the transfer. Ask for successive internal views that show the position of both sets of jaws."
+     "answer": "It could show the capture but would hide the transfer. Ask for a sequence of images from inside the head that shows where both sets of jaws are."
     },
     {
      "code": "3.6",
@@ -997,7 +997,7 @@
        ]
       }
      ],
-     "task": "Look at two invented records. In A the jaws close around one moving object. In B a stream of small suspended particles enters an open mouth. Ask what you would need to see leaving each mouth.",
+     "task": "Compare two made-up clips. In A the jaws close around one moving object. In B a stream of small suspended particles enters an open mouth. Ask what you would need to see leaving each mouth.",
      "check": "Does the largest opening require the largest individual prey?",
      "answer": "No. A wide mouth can filter many small items. Find out what happens to the particles and to the water before naming a feeding mechanism.",
      "flashback": "Which Unit 2 shortcut would be risky with two large ocean swimmers?",
@@ -1008,7 +1008,7 @@
     "title": "A mouth turned skyward",
     "text": "A cropped frame shows a mouth angled upward. A second frame labeled bottom feeding shows the same fish with its head inclined. A third shows a speck just clear of the bottom. What might be hidden by the crop?"
    },
-   "case_answer": "Ask for a sequence with a stable horizontal reference. If the head is tilted down, the opening may point toward the bottom. If a target rises, capture might occur above it. The crop cannot settle which path it was.",
+   "case_answer": "Ask for a sequence with a stable horizontal reference. If the head is tilted down, the opening may point toward the bottom. If the prey rises, the fish might catch it above the bottom. The crop cannot settle which path it was.",
    "recap": [
     "3.1a",
     "3.2a",
@@ -1018,7 +1018,7 @@
     "3.6a"
    ],
    "boss": "A fish with an upward opening mouth appears in three bottom feeding clips. Offer two explanations. Which frames would you request before revising its feeding profile?",
-   "boss_answer": "Follow the fish. A nose down approach could aim the opening toward the substrate. Measure body angle and the direction of the strike in each complete sequence. Follow the target. A fish might intercept an item lifted from below. Track the item’s path and the mouth’s movement against the background. Repeated direct contact with the bottom would challenge that account.",
+   "boss_answer": "Follow the fish. A nose down approach could aim the opening at the bottom. Measure body angle and the direction of the strike in each complete sequence. Then follow the prey. A fish might intercept an item lifted from below. Track the item’s path and the mouth’s movement against the background. Repeated direct contact with the bottom would count against the second explanation.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -1031,7 +1031,7 @@
    "title": "Fresh, Salt and In Between",
    "pdf_page": 183,
    "prompt": "How can you tell the difference between doing nothing and replacing exactly what was lost?",
-   "notebook": "Use one set of marks for water and another for ions. Draw a boundary around the animal. Show which organs you would check when two records have the same starting and ending values.",
+   "notebook": "Use one set of marks for water and another for ions. Draw a boundary around the animal. Show which organs you would check when two fish start and end with the same values.",
    "notebook_table": [
     [
      "Record",
@@ -1108,9 +1108,9 @@
        ]
       }
      ],
-     "task": "Use a fictional log from one recorder. Salinity reads four parts per thousand, then sixteen, then seven. Draw the changes without moving the recorder on your map.",
-     "check": "Must a stationary fish experience constant salinity?",
-     "answer": "No. This record changes at one location. Ask whether the recorder covered the depth and time occupied by the fish."
+     "task": "A single fixed logger reads salinity of four parts per thousand, then sixteen, then seven. Draw the changes without moving the logger on your map.",
+     "check": "Does a fish that stays put live in constant salinity?",
+     "answer": "No. Salinity changes at this one spot. Ask whether the logger sat at the depth and times the fish was there."
     },
     {
      "code": "4.2",
@@ -1157,7 +1157,7 @@
      "check": "If both arrows point inward on a freshwater sketch, which one would you check?",
      "answer": "Check whether the salt arrow is meant to show active uptake or passive loss. Label the process before deciding its direction.",
      "flashback": "Which structure from Unit 1 sits directly in the path of much of this water exchange?",
-     "flashback_answer": "Return to the gills behind the head. Put the boundary between water and body fluids there."
+     "flashback_answer": "The gills behind the head. Put the boundary between water and body fluids there."
     },
     {
      "code": "4.3",
@@ -1247,9 +1247,9 @@
      ],
      "task": "Connect mouth, gut, body fluids and gills with arrows for water. Add salt in a second color or use circles. Show the cost of gaining water without erasing the incoming salt.",
      "check": "Why would an arrow from mouth to gut alone be incomplete?",
-     "answer": "You still have to show absorption and disposal of the added salt. Draw the water loss that created the replacement problem too.",
+     "answer": "You still have to show absorption and disposal of the added salt. Also draw the water lost across the gills, which is why the fish drinks.",
      "flashback": "Why might an open mouth be ambiguous after Unit 3?",
-     "flashback_answer": "A frame showing intake alone does not identify the fate of the water or demonstrate capture of a meal."
+     "flashback_answer": "A frame of water going in shows neither where the water goes nor whether the fish caught anything."
     },
     {
      "code": "4.5",
@@ -1292,9 +1292,9 @@
        ]
       }
      ],
-     "task": "Imagine two gill images with equal total counts of labeled cells. One has many uptake markers and the other many secretion markers. Graph the two categories separately.",
+     "task": "Two gill images have equal total counts of labeled cells. One has many uptake markers and the other many secretion markers. Graph the two categories separately.",
      "check": "Why might counting every marked cell together conceal a change?",
-     "answer": "The total could stay fixed as the proportions change. Request both marker counts and a measure of actual ion movement."
+     "answer": "The total could stay fixed as the proportions change. Ask for both marker counts and a measure of how much salt actually moves."
     },
     {
      "code": "4.6",
@@ -1337,16 +1337,16 @@
        ]
       }
      ],
-     "task": "Start a fictional index at one. Apply the two changes to the same series in order. Mark the environmental transition between them. Do not treat protein abundance as a direct estimate of energy use.",
+     "task": "Start a fictional index at one. Apply the two changes to the same series in order. Mark the move from fresh to salt water between them. Do not treat protein abundance as a direct estimate of energy use.",
      "check": "If you sampled only after entry, which part of the story could you miss?",
-     "answer": "You could miss the initial rise in fresh water. Your index goes from one to ten to twenty. It does not tell you how many units of energy were spent."
+     "answer": "You could miss the initial rise in fresh water. Your index goes from one to ten to twenty. It does not tell you how much energy was spent."
     }
    ],
    "case": {
     "title": "The unchanged number",
     "text": "Two reports show the same blood salt concentration before and after a move. A third report shows that a gill marker rose before the move. One writer says the fish ignored the change. Another says the marker proves the energy bill doubled. What would you accept?"
    },
-   "case_answer": "Accept the two measurements but reject both inferences. A stable concentration could reflect compensation. A change in a marker alone does not measure total energy expenditure. Ask how much material crossed the boundary.",
+   "case_answer": "Accept the two measurements and reject both conclusions. A steady concentration could mean the fish is working to hold it steady. A marker alone does not measure total energy spent. Ask how much salt crossed the gills.",
    "recap": [
     "4.1a",
     "4.2a",
@@ -1356,7 +1356,7 @@
     "4.6a"
    ],
    "boss": "A young fish moves into saltier water and its blood salt concentration barely changes. One observer concludes the move was effortless. Draw two ways this result could arise and choose a measurement that would tell them apart.",
-   "boss_answer": "Draw large gains balanced by large losses. Measure ion fluxes before and after the move over the same time window. More exchange at a stable concentration supports increased turnover. For the second way, draw small changes in both directions, perhaps because the exposure was brief or the actual salinity at the fish was little changed. Request a time series of salinity and body water. Cost needs its own metabolic measurement.",
+   "boss_answer": "Draw large gains balanced by large losses. Measure ion fluxes before and after the move over the same time window. More exchange at a steady concentration means faster turnover. For the second way, draw small changes in both directions, perhaps because the exposure was brief or the actual salinity at the fish was little changed. Ask for salinity and body water over time. Energy cost needs its own measurement, such as oxygen use.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -1369,7 +1369,7 @@
    "title": "Journeys",
    "pdf_page": 189,
    "prompt": "What does a map miss when every arrow points downstream?",
-   "notebook": "Draw one line for each life stage. Put a star beside any documented reproductive event and a hollow circle at each uncertain link. Include a route entirely within fresh water.",
+   "notebook": "Draw one line for each life stage. Put a star beside any confirmed spawning and a hollow circle at each uncertain link. Include a route entirely within fresh water.",
    "notebook_table": [
     [
      "Visit",
@@ -1392,8 +1392,8 @@
      "Lower channel"
     ]
    ],
-   "opening_answer": "The first and third detections share a code. The middle one does not. Check whether the code stayed attached to the same fish and look for a record linking the missing stretch.",
-   "clue_task": "Can you join all three observations into one round trip? Mark the part that is supported and one possible gap.",
+   "opening_answer": "The first and third detections share a code. The middle one does not. Check whether the code stayed attached to the same fish and look for a detection on the missing stretch.",
+   "clue_task": "Can you join all three detections into one round trip? Mark the part that is supported and one possible gap.",
    "clue": [
     {
      "id": "5.0",
@@ -1446,9 +1446,9 @@
        ]
       }
      ],
-     "task": "Draw a stream with two routes. Give one line a loop through the sea and keep the other entirely in fresh water. Write down an observation that would tell the two routes apart.",
+     "task": "Draw a stream with two routes. Give one line a loop through the sea and keep the other entirely in fresh water. Write down what you would need to see to tell the two routes apart.",
      "check": "Can a photograph of a juvenile in a stream settle which route it will follow?",
-     "answer": "Leave the future route open. Ask for a later movement record linked to that individual."
+     "answer": "Leave the future route open. Ask for later tag detections from that same fish."
     },
     {
      "code": "5.2",
@@ -1491,7 +1491,7 @@
        ]
       }
      ],
-     "task": "Place hatching and sea entry at opposite ends of two different timelines. Mark the period when you would look for evidence of salt tolerance. Avoid using a fixed calendar month.",
+     "task": "Place hatching and sea entry at opposite ends of two different timelines. Mark when you would test for salt tolerance. Avoid using a fixed calendar month.",
      "check": "Why would one age cutoff be a poor way to compare the two species?",
      "answer": "The timing differs between these examples. Match the developmental transition and compare physiology at the same stage.",
      "flashback": "When did the gill pump marker begin to rise in the Atlantic salmon record in Unit 4?",
@@ -1538,8 +1538,8 @@
        ]
       }
      ],
-     "task": "Draw two opposite loops with the same river and sea. Put a star where each life begins. Now cover the stars and look only at an upstream arrow.",
-     "check": "Does an upstream observation alone tell you which loop you saw?",
+     "task": "Draw two opposite loops with the same river and sea. Put a star where each life begins. Then cover the stars and look only at an upstream arrow.",
+     "check": "Does a fish moving upstream tell you, on its own, which loop you saw?",
      "answer": "No. A young eel entering a river and an adult steelhead returning to reproduce could both move upstream. Ask for stage and identity."
     },
     {
@@ -1583,7 +1583,7 @@
        ]
       }
      ],
-     "task": "Lay two fictional drifting paths over a channel map. Give each the same starting place and a different end. Mark where they first diverge and ask what the current was doing there.",
+     "task": "Lay two made-up drift paths over a channel map. Give each the same starting place and a different end. Mark where they first diverge and ask what the current was doing there.",
      "check": "Do different endpoints prove different choices by the animals?",
      "answer": "No. Compare flow histories and the animals’ movement relative to the water. You need more than endpoints to assign a cause."
     },
@@ -1630,7 +1630,7 @@
      ],
      "task": "Draw a main stem with two side branches. Use different symbols for a seasonal refuge, a spawning reach and a later feeding reach. Read the route forward and backward.",
      "check": "Would a survey of only the main stem tell you whether the tributary matters?",
-     "answer": "No. It could miss the spawning interval. Survey both channel types before, during and after the expected migration."
+     "answer": "No. It could miss the weeks when fish spawn in the tributary. Survey both channel types before, during and after the expected migration."
     },
     {
      "code": "5.6",
@@ -1682,9 +1682,9 @@
    ],
    "case": {
     "title": "The tag that went upstream twice",
-    "text": "A tag is heard at a lower reach and then an upper reach. Much later the same sequence repeats. Nothing was detected between the two upstream journeys. Would you publish this as two spawning migrations to the same branch?"
+    "text": "A tag is heard at a lower reach and then an upper reach. Much later the same sequence repeats. Nothing was detected between the two upstream runs. Would you publish this as two spawning migrations to the same branch?"
    },
-   "case_answer": "Report the two detection sequences. You need a record of the intervening journey, reliable identity and evidence of reproduction. Repeated upstream movement could serve several purposes.",
+   "case_answer": "Report the two detection sequences. To call them spawning runs you need detections in between, proof that it is the same fish and proof of spawning, such as a nest in the gravel. Repeated upstream movement could serve several purposes.",
    "recap": [
     "5.1a",
     "5.2a",
@@ -1694,7 +1694,7 @@
     "5.6a"
    ],
    "boss": "A receiver records adults moving upstream. A second records small fish moving toward the sea. Can you join them into a single life story? Sketch two routes and name the missing evidence that matters most.",
-   "boss_answer": "One possible loop links adults returning from sea with young of the same population heading seaward. Check species, developmental stage and independent evidence of reproduction. The young need not be offspring of those particular adults. Another account uses different populations or a freshwater loop. Track individual tags beyond the lower station, check whether the route reaches saline water and line up the timing with local reproductive records. A downstream arrow cannot settle the origin.",
+   "boss_answer": "One possible loop links adults returning from sea with young of the same population heading seaward. Check species, life stage and separate proof of spawning. The young need not be offspring of those particular adults. Another story uses different populations or a freshwater loop. Track individual tags beyond the lower station, check whether the route reaches saline water and line up the timing with local spawning surveys. A downstream arrow cannot settle the origin.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -1707,7 +1707,7 @@
    "title": "Out of Sight",
    "pdf_page": 195,
    "prompt": "When would a clear view still give you a poor count?",
-   "notebook": "Draw the footprint of a camera and shade the area hidden behind cover. Add a second column for what an independent observer saw. Note whether both observers could see the same space.",
+   "notebook": "Draw the footprint of a camera and shade the area hidden behind cover. Add a second column for what a second observer saw. Note whether both observers could see the same space.",
    "notebook_table": [
     [
      "Visit",
@@ -1730,7 +1730,7 @@
      "0"
     ]
    ],
-   "opening_answer": "Two visits have positive records. The same fish might pass repeatedly or appear in both views. The third visit gives two zeros, not proof of absence.",
+   "opening_answer": "Two visits have detections. The same fish might pass repeatedly or appear in both views. The third visit gives two zeros, not proof of absence.",
    "clue_task": "On how many visits did at least one view detect a pass? Can you say how many individual fish were present?",
    "clue": [
     {
@@ -1784,11 +1784,11 @@
        ]
       }
      ],
-     "task": "Work only with these invented records. Method A finds a fish on visits one and three. Method B detects it on visits two and three. Make one row per visit. Use a question mark where both methods are silent.",
+     "task": "Use only these made-up results. Method A finds a fish on visits one and three. Method B detects it on visits two and three. Make one row per visit. Use a question mark where both methods are silent.",
      "check": "On which visit does B demonstrate that A missed a fish?",
-     "answer": "Visit two gives a positive record from B alongside a zero from A. Avoid claiming the fish was in the exact camera frame.",
+     "answer": "On visit two, B detects the fish and A records a zero. Do not claim the fish was inside the camera frame.",
      "flashback": "What did the silent receiver in Unit 5 make you check?",
-     "flashback_answer": "Check whether the observation system worked and whether the animal could have passed outside its range."
+     "flashback_answer": "Check whether the receiver worked and whether the fish could have passed outside its range."
     },
     {
      "code": "6.2",
@@ -1833,7 +1833,7 @@
      ],
      "task": "Use invented counts of five detections in ten confirmed visits and nine detections in ten. Change the denominator to all visits, including visits of unknown occupancy. Say which question changed.",
      "check": "Which denominator would you choose to estimate detection given presence?",
-     "answer": "Use the visits with independent evidence of presence. Including every visit mixes occurrence with detectability. Treat the published values as specific to that survey."
+     "answer": "Use the visits where another method confirmed the fish was there. Counting every visit mixes up whether the fish was present with whether the camera saw it. Treat the published values as specific to that survey."
     },
     {
      "code": "6.3",
@@ -1876,8 +1876,8 @@
        ]
       }
      ],
-     "task": "Sketch two fictional records. A improves from four to eight detections in clearer water. B stays at six. Each result comes from ten confirmed visits. Treat each species on its own.",
-     "check": "Would doubling every count from a cloudy day be defensible?",
+     "task": "Sketch results for two made-up species. A improves from four to eight detections in clearer water. B stays at six. Each result comes from ten confirmed visits. Treat each species on its own.",
+     "check": "Would it be fair to double every count from a cloudy day?",
      "answer": "No. A single correction would distort B. Estimate effects under matched conditions for each group and carry the uncertainty into the comparison."
     },
     {
@@ -1921,7 +1921,7 @@
        ]
       }
      ],
-     "task": "Use a supplied practice log at home. The same camera shows one pass in six daylight minutes and five in six dark minutes. The dark recording also uses different lighting. Mark both changes.",
+     "task": "Use this practice log. The same camera shows one pass in six daylight minutes and five in six dark minutes. The dark recording also uses different lighting. Mark both changes.",
      "check": "Which explanation cannot be separated from time in this comparison?",
      "answer": "The recording conditions changed too. Run matched detection tests in both light conditions before reading the extra passes as a change in activity."
     },
@@ -1968,9 +1968,9 @@
      ],
      "task": "Draw a firm echo at 900 meters throughout a day. Add a second band at 450 meters by day and 250 by night. Keep the depth scale fixed. Circle the part you would check against another method.",
      "check": "Which feature most strongly challenges the moving seabed explanation?",
-     "answer": "The deeper line stays fixed while the shallower one moves. A repeated change with light would strengthen the case for a biological layer. Get an independent depth reading.",
+     "answer": "The deeper line stays fixed while the shallower one moves. A repeated change with light would strengthen the case for a biological layer. Check it with a second method, such as a net tow at that depth.",
      "flashback": "Which body structure would you revisit from Unit 1 before comparing a dolphin with a fish in an echo record?",
-     "flashback_answer": "Return to the breathing route. A surface breath and a deep echo need independent identification before you join them."
+     "flashback_answer": "Return to the breathing route. Identify the animal behind a surface breath and the one behind a deep echo separately before you link them."
     },
     {
      "code": "6.6",
@@ -2015,14 +2015,14 @@
      ],
      "task": "Pair the previous echo with a fictional camera covering only 400 to 500 meters. It shows many passes by day and none after dark. Draw the camera window over both bands.",
      "check": "What is a useful alternative to a claim that the animals disappeared?",
-     "answer": "The moving layer may have left the camera window. Request a synchronized shallower view and check which organisms it actually picks up. Leave total numbers unresolved."
+     "answer": "The moving layer may have left the camera window. Ask for a shallower camera running at the same time, and check which animals it actually picks up. Leave total numbers unresolved."
     }
    ],
    "case": {
     "title": "Four passes and a blank screen",
     "text": "Two equal watches produce no passes from above and four on a camera. Two passes are only a few seconds apart. Someone counts four individuals. What lower bound can you defend if each pass is a verified fish and the frames never show two together?"
    },
-   "case_answer": "The defensible lower bound is one individual. The four passes could involve the same swimmer. A frame showing two at once would improve the lower bound, provided reflections were excluded.",
+   "case_answer": "The lowest count you can defend is one fish. The four passes could involve the same swimmer. A frame showing two at once would improve the lower bound, as long as neither is a reflection.",
    "recap": [
     "6.1a",
     "6.2a",
@@ -2068,8 +2068,8 @@
      "Unknown"
     ]
    ],
-   "opening_answer": "Request the pumping view for B because water still crosses the gills in quiet surroundings. C has no flow information. A might use more than one mechanism.",
-   "clue_task": "Which record gives you the strongest reason to request a view of pumping? Which has no usable information about flow?",
+   "opening_answer": "Ask for footage of B pumping, because water still crosses the gills in still water. C says nothing about flow. A might use more than one mechanism.",
+   "clue_task": "Which entry gives you the strongest reason to ask for footage of pumping? Which has no usable information about flow?",
    "clue": [
     {
      "id": "7.0",
@@ -2122,11 +2122,11 @@
        ]
       }
      ],
-     "task": "Fold an imaginary strip into repeated pleats on the page. Follow the wet surface along the pleats with your pencil. Now draw the straight line joining its ends. Which would you use to estimate contact area?",
+     "task": "Draw a strip folded into repeated pleats. Trace the wet surface along the pleats with your pencil. Then draw the straight line joining its ends. Which would you use to estimate contact area?",
      "check": "Why is the outside length of a gill a poor measure of its exchange area?",
      "answer": "You would miss the folded surfaces. Ask for the number, spacing and dimensions of the lamellae before comparing areas.",
      "flashback": "What else crossed the gill boundary in Unit 4?",
-     "flashback_answer": "Draw water and dissolved ions beside the gas arrows. Keep their directions tied to the surrounding water."
+     "flashback_answer": "Water and dissolved salts. Draw them beside the gas arrows and keep their directions tied to the surrounding water."
     },
     {
      "code": "7.2",
@@ -2216,7 +2216,7 @@
      ],
      "task": "Sketch a narrow passage between two expanding and contracting chambers. Mark where water could be pushed toward the gills and where it could be drawn away. Keep blood flow on a separate line.",
      "check": "What would you watch in a stationary fish before concluding that water has stopped moving?",
-     "answer": "Request a sequence showing the mouth and gill covers together. Their movements can suggest pumping. A flow record would test your interpretation more directly."
+     "answer": "Ask for video of the mouth and gill covers together. Their movement can suggest pumping. Dye or a flow meter at the gills would test it more directly."
     },
     {
      "code": "7.4",
@@ -2252,8 +2252,8 @@
       }
      ],
      "task": "Draw one route where swimming pushes water over the gills and one where the shark pumps water while still. Label the first ram ventilation. For each, predict what a camera would show during a pause.",
-     "check": "What observation would disprove the claim about every shark?",
-     "answer": "A verified resting shark maintaining gill flow would suffice. It would leave open which other species require sustained movement."
+     "check": "What would disprove the claim about every shark?",
+     "answer": "One confirmed shark at rest with water still flowing over its gills would do it. It would not tell you which other species must keep moving."
     },
     {
      "code": "7.5",
@@ -2296,9 +2296,9 @@
        ]
       }
      ],
-     "task": "Use only a diagram. Draw the usual mouth route. Now leave the mouth arrow out and sketch the alternate route. Give the upper opening and the lower opening their own arrows.",
+     "task": "Work on paper. Draw the usual route through the mouth. Then leave the mouth arrow out and sketch the other route. Give the upper opening and the lower opening their own arrows.",
      "check": "Why would watching only the mouth mislead you?",
-     "answer": "You could miss entry through the upper openings. A pressure or flow record across the gill region would help you tell the two routes apart."
+     "answer": "You could miss entry through the upper openings. Pressure or flow readings across the gills would help you tell the two routes apart."
     },
     {
      "code": "7.6",
@@ -2341,18 +2341,18 @@
        ]
       }
      ],
-     "task": "Read an invented record of eight units late in daylight, five at midnight and three just before light returns. A second record stays near seven. Compare the lowest points and the timing of each measurement.",
-     "check": "Which record would you investigate first if your earlier surveys were all late in daylight?",
-     "answer": "Start with the first. Its late reading hides the largest fall. Ask for repeated oxygen and temperature readings before attributing any particular fish behavior to oxygen.",
+     "task": "A made-up oxygen log reads eight units late in the day, five at midnight and three just before dawn. A second log stays near seven. Compare the lowest points and when each reading was taken.",
+     "check": "Your earlier surveys were all late in the day. Which log would you look into first?",
+     "answer": "Start with the first. Its late afternoon reading hides the biggest drop. Ask for repeated oxygen and temperature readings before you blame oxygen for anything the fish do.",
      "flashback": "How did the daytime camera in Unit 6 warn you about a single reading?",
-     "flashback_answer": "A one time record leaves the rest of the daily cycle open. Use repeated values before describing a typical day."
+     "flashback_answer": "A single reading says nothing about the rest of the day. Take repeated readings before you describe a typical day."
     }
    ],
    "case": {
     "title": "A pause in the current",
-    "text": "An archive shows a stationary fish facing upstream. In a later clip the current weakens and its gill covers move more visibly. The time gap is unknown. Does the sequence prove the fish switched breathing methods?"
+    "text": "An archived clip shows a fish holding still, facing upstream. In a later clip the current weakens and its gill covers move more visibly. The time gap is unknown. Does the sequence prove the fish switched breathing methods?"
    },
-   "case_answer": "The two observations support a hypothesis about changed pumping. They do not establish the order of changes during the gap. Ask for continuous video, with oxygen and water flow measured over the same interval.",
+   "case_answer": "The two clips suggest the fish pumped harder. They do not show what changed first during the gap. Ask for continuous video, with oxygen and water flow measured over the same interval.",
    "recap": [
     "7.1a",
     "7.2a",
@@ -2361,8 +2361,8 @@
     "7.5a",
     "7.6a"
    ],
-   "boss": "A swimmer holds position in a current with its mouth open. Another rests in quiet water and moves its gill covers. Predict what might happen if the current slowed. Which observation would make you revise your explanation?",
-   "boss_answer": "If current supplied much of the flow, the first fish might begin pumping more actively or move to another position. Measure local speed and gill motion. Unchanged flow despite a weaker current would prompt a search for another route. Both fish may already have been pumping. The second might change little if oxygen and activity are steady. Test the same individuals under matched conditions. Do not infer oxygen uptake from the number of visible movements alone.",
+   "boss": "A swimmer holds position in a current with its mouth open. Another rests in quiet water and moves its gill covers. Predict what might happen if the current slowed. What would make you change your explanation?",
+   "boss_answer": "If current supplied much of the flow, the first fish might begin pumping more actively or move to another position. Measure local speed and gill motion. If flow at the gills holds steady as the current weakens, look for another route. Both fish may already have been pumping. The second might change little if oxygen and activity are steady. Test the same individuals under matched conditions. Counting gill cover movements does not measure oxygen uptake.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -2375,7 +2375,7 @@
    "title": "Reading a Moving World",
    "pdf_page": 207,
    "prompt": "A fish turns at a moving shadow. Did it see the shadow or feel the wake of the object that cast it?",
-   "notebook": "Start a page called “The shadow and the ripple”. Which single cue appears sufficient in these records?",
+   "notebook": "Start a page called “The shadow and the ripple”. In these trials, which cue seems enough on its own?",
    "notebook_table": [
     [
      "Cue",
@@ -2398,7 +2398,7 @@
      "Yes"
     ]
    ],
-   "opening_answer": "Each coincides with a turn alone. Add a quiet interval with neither cue and repeat before deciding.",
+   "opening_answer": "Each cue on its own comes with a turn. Add a quiet interval with neither cue and repeat before deciding.",
    "lessons": [
     {
      "code": "8.1",
@@ -2435,7 +2435,7 @@
      ],
      "task": "Sketch three headings before and after a current starts. Draw the bank too.",
      "check": "What if the head turns but the body drifts away?",
-     "answer": "Score orientation and position as two measures. The fish turned into the flow without holding position."
+     "answer": "Score heading and position separately. The fish turned into the flow without holding position."
     },
     {
      "code": "8.2",
@@ -2473,7 +2473,7 @@
        ]
       }
      ],
-     "task": "Draw two arrows pointing opposite ways. Give each route back to the observer its own ink color.",
+     "task": "Draw two arrows pointing opposite ways. Give each nerve route its own ink color.",
      "check": "What would a single combined count lose?",
      "answer": "It could hide which route was more active and therefore which direction was favored."
     },
@@ -2547,9 +2547,9 @@
        ]
       }
      ],
-     "task": "Imagine a striped backdrop moving past a stationary tank. Predict a turn before looking at the current record.",
-     "check": "What would a turn with the stripes establish?",
-     "answer": "Vision could guide that response. You still need a flow comparison to explain a river observation.",
+     "task": "A striped backdrop moves past a still tank. Predict the turn before you look at the results.",
+     "check": "What would a turn with the stripes show?",
+     "answer": "Vision could guide that response. To explain a turn in a river you still need a test with moving water.",
      "flashback": "How did you tell holding from drifting in Unit 2?",
      "flashback_answer": "Track a fixed point on the bank as well as the passing water."
     },
@@ -2586,7 +2586,7 @@
        ]
       }
      ],
-     "task": "Sort four imagined records by light and current. Keep age the same within each set.",
+     "task": "Sort four made-up trials by light and current. Keep age the same within each set.",
      "check": "Why avoid comparing young fish in light with older fish in darkness?",
      "answer": "An age difference could explain the contrast. Test both settings at each age."
     },
@@ -2635,7 +2635,7 @@
     "title": "The shadow and the ripple",
     "text": "Return to the opening table. The camera operator finds a reflection in the last trial. Which part of your argument survives?"
    },
-   "case_answer": "A shadow alone still coincides with a turn. The apparent response to water alone now has a possible visual explanation. Seek a recording without reflections.",
+   "case_answer": "A shadow alone still coincides with a turn. The turn that seemed to follow the ripple alone may have been a response to the reflection. Find a recording without reflections.",
    "recap": [
     "8.1a",
     "8.2a",
@@ -2682,7 +2682,7 @@
      "8"
     ]
    ],
-   "opening_answer": "B leads at 20 percent, then C at 10 and A at 5. A still has the largest observed number.",
+   "opening_answer": "B leads at 20 percent, then C at 10 and A at 5. A still has the highest count.",
    "lessons": [
     {
      "code": "9.1",
@@ -2717,9 +2717,9 @@
        ]
       }
      ],
-     "task": "Draw one box per deposit. Put a bracket around the entire season and reserve a column for young seen later.",
+     "task": "Draw one box per batch of eggs. Bracket the whole season and keep a column for young seen later.",
      "check": "Can you compare a seasonal total with one photograph of a clutch?",
-     "answer": "No. Match the time span and ask how many deposits the image represents."
+     "answer": "No. Match the time span and ask how many batches the photo shows."
     },
     {
      "code": "9.2",
@@ -2828,11 +2828,11 @@
        ]
       }
      ],
-     "task": "Line up an audio record with a film. Use one mark for nearby disputes and another for activity at the nest.",
+     "task": "Line up a sound recording with the video. Use one mark for nearby disputes and another for activity at the nest.",
      "check": "A call overlaps cleaning and a chase. What would you request?",
-     "answer": "Find clips with cleaning alone and chases alone. Locate the caller before assigning a role.",
+     "answer": "Find clips with cleaning alone and chases alone. Find out which fish made the call before you give the sound a role.",
      "flashback": "Why did Unit 6 treat a blank view cautiously?",
-     "flashback_answer": "A camera can miss a fish that is present. Check visibility before interpreting a loss."
+     "flashback_answer": "A camera can miss a fish that is present. Check what the camera could see before you call it a loss."
     },
     {
      "code": "9.5",
@@ -2867,9 +2867,9 @@
        ]
       }
      ],
-     "task": "In an invented ten minute film a male passes six times and inspects eggs twice for a minute each. Write down both measures.",
+     "task": "In a made-up ten minute video a male passes six times and inspects eggs twice for a minute each. Write down both measures.",
      "check": "How much inspection time can you defend?",
-     "answer": "Two minutes. The six passes alone establish neither care nor any effect on survival."
+     "answer": "Two minutes. The six passes alone show neither care nor any effect on survival."
     },
     {
      "code": "9.6",
@@ -2906,14 +2906,14 @@
      ],
      "task": "Compare 30 live larvae from 60 eggs with 45 from 150. Then hide a third of the first group's larvae from the camera.",
      "check": "Which group had the higher original fraction?",
-     "answer": "The first had 50 percent and the second had 30 percent. A partial view would shrink the apparent advantage."
+     "answer": "The first had 50 percent and the second had 30 percent. If the camera misses some larvae, the first group’s lead would look smaller."
     }
    ],
    "case": {
     "title": "Counting the survivors",
     "text": "Return to the opening table. The camera at A covered a quarter of the area. An editor proposes multiplying its count by four. Would that repair the comparison?"
    },
-   "case_answer": "Only under assumptions about distribution and detection. Young could cluster. Request matched coverage and compare the same stages before estimating losses.",
+   "case_answer": "Only if the young are spread evenly and equally easy to see. They could cluster. Ask for matched coverage and compare the same stages before estimating losses.",
    "recap": [
     "9.1a",
     "9.2a",
@@ -2923,7 +2923,7 @@
     "9.6a"
    ],
    "boss": "One record shows many eggs and few later young. Another shows a small brood with repeated adult visits. Choose two measures of investment and defend a comparison that accounts for missed losses.",
-   "boss_answer": "Use eggs per season and typical diameter. Match the number of deposits and estimate the fraction detected at both stages. A large starting count can coexist with a small fraction seen. For care, measure minutes of actual tending per hour and the share reaching a matched stage. Include gaps in coverage and avoid crediting care with a survival difference until alternatives are tested.",
+   "boss_answer": "Use eggs per season and typical diameter. Match the number of deposits and estimate the fraction detected at both stages. A large starting count can still end in a small fraction seen. For care, measure minutes of actual tending per hour and the share reaching a matched stage. Include gaps in coverage and do not credit care with a difference in survival until you have ruled out other causes.",
    "flags": {
     "invented": true,
     "table_prediction": true,
@@ -2936,7 +2936,7 @@
    "kind": "core",
    "title": "When a School Turns",
    "pdf_page": 219,
-   "prompt": "Does one swimmer control the turn or does one position matter most?",
+   "prompt": "Does one fish lead the turn, or does the front position matter most?",
    "notebook": "Start a page called “The front keeps changing”. Set the predictions of a rule favoring A beside those of a rule favoring the front.",
    "notebook_table": [
     [
@@ -2997,7 +2997,7 @@
      ],
      "task": "Draw a circle. Put five arrows around it and reverse just one. Choose a rule for a completed turn.",
      "check": "Why note the first switch and the last one separately?",
-     "answer": "Their gap gives you the duration of the change. One switch might never spread."
+     "answer": "The time between them is how long the turn took. One switch might never spread."
     },
     {
      "code": "10.2",
@@ -3032,8 +3032,8 @@
        ]
       }
      ],
-     "task": "Imagine speeds of 8, 5 and 7 lengths per minute with a reversal just after the second reading. Draw a second sequence with no turn.",
-     "check": "Which missing records test the explanation?",
+     "task": "Speeds read 8, 5 and 7 lengths per minute, and the school reverses just after the second reading. Draw a second sequence with no turn.",
+     "check": "Which missing cases would test the explanation?",
      "answer": "Look for slow spells without turns and turns without slowing. Use periods of equal length."
     },
     {
@@ -3071,7 +3071,7 @@
      ],
      "task": "Mark A, B and C on three cards. Put a different card first each round while keeping the rule that the front card turns first.",
      "check": "How many permanent leaders does your example require?",
-     "answer": "None. The position stays predictive as the individual changes."
+     "answer": "None. The front position predicts the first turn even as the fish in front changes."
     },
     {
      "code": "10.4",
@@ -3110,7 +3110,7 @@
      "check": "Can the sequence alone show copying?",
      "answer": "No. A sweeping cue could produce similar delays. Compare trials with different neighbor spacing and light timing.",
      "flashback": "What did Unit 8 teach you about identical turns?",
-     "flashback_answer": "Different sensory cues can yield a similar movement. Measure each cue on its own."
+     "flashback_answer": "Different senses can produce the same movement. Measure each cue on its own."
     },
     {
      "code": "10.5",
@@ -3145,7 +3145,7 @@
        ]
       }
      ],
-     "task": "One record shows four turns in eight minutes. Another shows six in thirty. Convert both to turns per ten minutes.",
+     "task": "One school turns four times in eight minutes. Another turns six times in thirty. Convert both to turns per ten minutes.",
      "check": "Which group turned more frequently?",
      "answer": "The first made five per ten minutes and the second made two. Raw counts would reverse the ranking."
     },
@@ -3182,9 +3182,9 @@
        ]
       }
      ],
-     "task": "Run a paper rule in which each fish follows two neighbors. Compare it with a rule in which all follow a lamp.",
+     "task": "On paper, run a rule in which each fish follows two neighbors. Compare it with a rule in which all follow a lamp.",
      "check": "Both models fit one turn. What would tell them apart?",
-     "answer": "Choose a record where the lamp changes direction and the nearby majority holds course. Predict the next move under each rule."
+     "answer": "Find a trial where the lamp changes direction and the nearby majority holds course. Predict the next move under each rule."
     }
    ],
    "case": {
@@ -3201,7 +3201,7 @@
     "10.6a"
    ],
    "boss": "A school turns twice. The first fish to turn changes position between events. How would you test whether a leader, a neighbor or a shared cue explains the turn?",
-   "boss_answer": "Track identities as positions change. Consistent starts by one individual from the rear would point to individual influence. Watch the same fish when another is in front. Measure delays by neighbor distance and by time since a common cue. A wave predicted better by local spacing supports neighbor effects. Synchronous changes after a cue suggest a shared response.",
+   "boss_answer": "Track identities as positions change. If one fish keeps starting turns from the rear, that fish matters. Watch the same fish when another is in front. Measure delays by neighbor distance and by time since a common cue. A wave predicted better by local spacing supports neighbor effects. Synchronous changes after a cue suggest a shared response.",
    "flags": {
     "invented": true,
     "table_prediction": true,
@@ -3214,8 +3214,8 @@
    "kind": "core",
    "title": "People Who Figured It Out",
    "pdf_page": 225,
-   "prompt": "Three records describe a swimmer at rest. Where would you start your account?",
-   "notebook": "Start a page called “An unsigned plate”. Which source could establish duration outdoors?",
+   "prompt": "Three sources describe a fish at rest. Which would you start with?",
+   "notebook": "Start a page called “An unsigned plate”. Which source could show how long the fish stayed still in the wild?",
    "notebook_table": [
     [
      "Source",
@@ -3238,7 +3238,7 @@
      "No field view"
     ]
    ],
-   "opening_answer": "The dated local log could document the interval. Check the observer’s definition of stillness.",
+   "opening_answer": "The dated local log could show how long it lasted. Check what the observer meant by still.",
    "lessons": [
     {
      "code": "11.1",
@@ -3310,7 +3310,7 @@
        ]
       }
      ],
-     "task": "Imagine an unsigned bulletin with a named illustrator and editor. List their documented roles and leave the author line open.",
+     "task": "An unsigned bulletin names its illustrator and editor. List their documented roles and leave the author line open.",
      "check": "May you assign the bulletin to Carson on date alone?",
      "answer": "No. Look for a draft, signature or editorial record that ties her to that particular text."
     },
@@ -3347,7 +3347,7 @@
        ]
       }
      ],
-     "task": "Place an imagined sketch of a mouth beside a pressure trace. Align the opening in the drawing with a time mark.",
+     "task": "Place a sketch of a mouth beside a pressure trace. Align the opening in the drawing with a time mark.",
      "check": "What can the sketch contribute if the timing is missing?",
      "answer": "It can preserve the arrangement of parts. It cannot establish which pressure change matched a movement."
     },
@@ -3386,7 +3386,7 @@
      ],
      "task": "Draw a single outside view and a sequence showing the internal transfer. Credit the sequence separately from the interpretation.",
      "check": "Which drawing would challenge a claim that the prey simply drifted back?",
-     "answer": "The sequence could show contact and movement together. A still image would leave the order unresolved.",
+     "answer": "The sequence could show contact and movement together. A still image would not show the order.",
      "flashback": "Which two regions did the sturgeon study in Unit 7 distinguish?",
      "flashback_answer": "It distinguished pressure from the mouth cavity and suction from behind the gills."
     },
@@ -3426,9 +3426,9 @@
        ]
       }
      ],
-     "task": "Write two captions for a deep body. Make one predict performance in a test and the other describe a watch.",
+     "task": "Write two captions for a deep body. Make one predict how the fish performs in a test and the other describe what a field observer saw.",
      "check": "Which caption would you use to predict turns per minute outside the test?",
-     "answer": "Start with the watch and match the conditions. Treat the model as evidence of what is possible."
+     "answer": "Start with what the field observer saw and match the conditions. The model shows what is possible."
     },
     {
      "code": "11.6",
@@ -3472,7 +3472,7 @@
     "title": "An unsigned plate",
     "text": "Return to the opening table. The plate was drawn from a different species. Should it be removed from every account?"
    },
-   "case_answer": "Keep it as a credited comparison, but drop it as evidence about this individual. Match the other two records by species and behavior.",
+   "case_answer": "Keep it, credited, as a comparison, but do not use it to describe this fish. Match the other two records by species and behavior.",
    "recap": [
     "11.1a",
     "11.2a",
@@ -3482,7 +3482,7 @@
     "11.6a"
    ],
    "boss": "A drawing, a local observer’s log and a laboratory report disagree about breathing at rest. What credit would you give each source, and what comparison would resolve the conflict?",
-   "boss_answer": "Credit the artist for structure, the observer for context and the laboratory for pressure. Set a timed recording of a resting animal against a matched pressure record for the same species. Test whether still meant fixed relative to shore. Pair a current record with the log and distinguish swimming in place from remaining motionless. State the uncertainties in the caption.",
+   "boss_answer": "Credit the artist for structure, the observer for context and the laboratory for pressure. Compare timed video of a resting fish with pressure readings from the same species under matched conditions. Check whether still meant fixed relative to the shore. Pair current speed readings with the log and distinguish swimming in place from remaining motionless. State the uncertainties in the caption.",
    "flags": {
     "invented": true,
     "table_prediction": true,
@@ -3496,7 +3496,7 @@
    "title": "Modern Tools",
    "pdf_page": 231,
    "prompt": "A field team wants one symbol for three instruments. What would that hide?",
-   "notebook": "Start a page called “Three kinds of presence”. Which record changes between watches?",
+   "notebook": "Start a page called “Three kinds of presence”. Which reading changes between visits?",
    "notebook_table": [
     [
      "Method",
@@ -3554,7 +3554,7 @@
        ]
       }
      ],
-     "task": "Draw three receivers and group records by transmission before drawing a path. Move one clock forward on the page.",
+     "task": "Draw three receivers and group detections by transmission before drawing a path. Move one clock forward on the page.",
      "check": "Which feature of your path becomes suspect?",
      "answer": "The position inferred from relative arrival times could shift. Check the clocks before calling the jump real."
     },
@@ -3628,9 +3628,9 @@
        ]
       }
      ],
-     "task": "Give an invented water sample a time, test target and result. Leave a separate space for a track and a count.",
+     "task": "Give a made-up water sample a time, a target species and a result. Leave a separate space for a track and a count.",
      "check": "Can a positive species test locate tag 17?",
-     "answer": "No. You need a link to that individual and a record of where it was. The species result answers a different question."
+     "answer": "No. You need something tied to that fish, such as its tag code, and a position for it. The species result answers a different question."
     },
     {
      "code": "12.4",
@@ -3709,7 +3709,7 @@
      ],
      "task": "Color two surface patches differently. Give both the same deeper reading and draw a line through the depth you sampled.",
      "check": "Which layer supports the contrast?",
-     "answer": "Only the surface layer supports it in this record. Give the depth and time before recommending a refuge."
+     "answer": "Only the surface layer shows it in this image. Give the depth and time before recommending a refuge."
     },
     {
      "code": "12.6",
@@ -3750,16 +3750,16 @@
        ]
       }
      ],
-     "task": "Make three columns for a stopped tag, moving echoes and a positive sample. Circle only observations that explicitly identify an individual tag.",
+     "task": "Make three columns for a stopped tag, moving echoes and a positive sample. Circle only entries that name a specific tag.",
      "check": "Which result establishes a living tagged fish at the sample site?",
-     "answer": "None does on its own. Check receiver coverage and look for independently confirmed movement of the same individual."
+     "answer": "None does on its own. Check receiver coverage and look for movement of the same tag confirmed by a second receiver."
     }
    ],
    "case": {
     "title": "Three kinds of presence",
     "text": "Return to the opening table. One receiver stopped recording just before the second watch. Should the team publish a map of a stationary fish?"
    },
-   "case_answer": "Check whether positions are still estimable. Plot detections and inferred locations with different symbols and mark the lost coverage.",
+   "case_answer": "Check whether positions can still be estimated. Plot detections and inferred locations with different symbols and mark the lost coverage.",
    "recap": [
     "12.1a",
     "12.2a",
@@ -3769,7 +3769,7 @@
     "12.6a"
    ],
    "boss": "A tag stops moving while an echo survey and a water DNA result remain positive. Write two accounts of the mismatch and choose one follow up observation.",
-   "boss_answer": "The tag could be detached while other animals account for the layer and the genetic result. Look for later proof that the tag is still on the animal. The tagged swimmer could still move outside effective coverage. Inspect receiver checks and clock logs first. Neither a scattering layer nor a species test rescues a missing position.",
+   "boss_answer": "The tag could be detached while other animals account for the layer and the genetic result. Look for later proof that the tag is still on the animal. The tagged swimmer could still move outside effective coverage. Inspect receiver checks and clock logs first. Neither an echo layer nor a DNA result can stand in for a missing position.",
    "flags": {
     "invented": true,
     "table_prediction": true,
@@ -3782,8 +3782,8 @@
    "kind": "core",
    "title": "Threats and Conservation",
    "pdf_page": 237,
-   "prompt": "You can request one more comparison before recommending protection. What is missing?",
-   "notebook": "Start a page called “One visit left”. Choose the record that would best test thermal refuge.",
+   "prompt": "You can ask for one more comparison before recommending protection. What is missing?",
+   "notebook": "Start a page called “One visit left”. Choose the measurement that would best test the idea of a cool refuge.",
    "notebook_table": [
     [
      "Section",
@@ -3841,9 +3841,9 @@
        ]
       }
      ],
-     "task": "Draw a journey with three possible pauses. Remove the middle one and measure the longest uninterrupted warm stretch before and after.",
+     "task": "Draw a migration route with three possible resting spots. Remove the middle one and measure the longest unbroken stretch of warm water before and after.",
      "check": "What changed even if the endpoints stayed cool?",
-     "answer": "The longest gap between possible pauses increased. You still need evidence of actual use."
+     "answer": "The longest gap between possible pauses increased. You still need to show that fish actually use the cool spots."
     },
     {
      "code": "13.2",
@@ -3878,7 +3878,7 @@
        ]
       }
      ],
-     "task": "On a supplied sketch label a deep fast route and a shallow slow route. Leave passage success blank.",
+     "task": "On the sketch, label a deep fast route and a shallow slow route. Leave passage success blank.",
      "check": "Which would you prioritize for investigation?",
      "answer": "Either is defensible. Match depth and speed to the same life stage and note successful passage under comparable flow."
     },
@@ -3952,7 +3952,7 @@
        ]
       }
      ],
-     "task": "Imagine a cool mark at dawn that vanishes by midday. Choose two times and two depths at which to check an existing record.",
+     "task": "A cool patch shows at dawn and is gone by midday. Choose two times and two depths at which to check the temperature log.",
      "check": "What would weaken the case for protection on thermal grounds alone?",
      "answer": "Repeated warmth at the relevant depth during the period of concern would weaken it. Check other possible functions too.",
      "flashback": "How would Unit 12 keep you from overreading a heat map?",
@@ -3996,7 +3996,7 @@
      ],
      "task": "Counts double after a camera is moved. A second unchanged view stays level. Sketch a timeline of the move and the habitat work.",
      "check": "Which comparison would you repeat?",
-     "answer": "Match view, effort, season and depth before and after at both the focal reach and a comparison reach. Report counts and temperatures as separate results."
+     "answer": "Match camera angle, effort, season and depth before and after at both the focal reach and a comparison reach. Report counts and temperatures as separate results."
     },
     {
      "code": "13.6",
@@ -4043,7 +4043,7 @@
     "title": "One visit left",
     "text": "Return to the opening table. New records show A stays cool near the bed. Young swimmers approach B repeatedly but disappear from view. What should change?"
    },
-   "case_answer": "Reduce confidence in a thermal emergency at A. Watch both ends of B with equal coverage before calling it blocked.",
+   "case_answer": "Lower your concern about heat at A. Watch both ends of B with equal coverage before calling it blocked.",
    "recap": [
     "13.1a",
     "13.2a",
@@ -4067,7 +4067,7 @@
    "title": "A Skeleton of Cartilage",
    "pdf_page": 243,
    "prompt": "You have two swimmers and only one side camera. What should it show?",
-   "notebook": "Start a page called “Two descents”. Which animal offers a visible change before the descent?",
+   "notebook": "Start a page called “Two descents”. Which animal shows a visible change before it descends?",
    "notebook_table": [
     [
      "Frame",
@@ -4090,7 +4090,7 @@
      "Deeper"
     ]
    ],
-   "opening_answer": "Only the shark has a recorded change in pitch. The hidden rim leaves the other sequence open.",
+   "opening_answer": "Only the shark shows a measured change in pitch. The ray’s rim is hidden, so its sequence stays open.",
    "lessons": [
     {
      "code": "B1.1",
@@ -4166,8 +4166,8 @@
       }
      ],
      "task": "Sketch a rigid wing and a curved fin. Mark the flow direction on each drawing before giving either an angle.",
-     "check": "What would challenge the older interpretation?",
-     "answer": "A measured orientation and wake inconsistent with sustained upward force in a level swim would challenge it for this species."
+     "check": "What would count against the older model?",
+     "answer": "For this species, a measured fin angle and a wake that show no steady upward force during level swimming would count against it."
     },
     {
      "code": "B1.3",
@@ -4203,7 +4203,7 @@
       }
      ],
      "task": "Draw both outlines over the same level path. Make the body axis and the path different colors.",
-     "check": "Does a nose pointing up establish a climb?",
+     "check": "Does a nose pointing up mean the shark is climbing?",
      "answer": "No. The shark can keep a level path while tilted. Track depth as well."
     },
     {
@@ -4240,9 +4240,9 @@
       }
      ],
      "task": "Number the frames showing fin motion, a change in pitch and a depth change. Place a question mark where two start together.",
-     "check": "Which view would best show pitch?",
-     "answer": "A level side view with depth marks would show it best. Pair it with a wake record to test the proposed cause.",
-     "flashback": "Why would a Unit 2 silhouette be insufficient?",
+     "check": "Which camera angle would best show pitch?",
+     "answer": "A level side view with depth marks would show it best. Pair it with a map of the wake to test the proposed cause.",
+     "flashback": "Why would a silhouette from Unit 2 not be enough?",
      "flashback_answer": "An outline preserves neither the timing of a stroke nor the angle of the body to the flow."
     },
     {
@@ -4320,7 +4320,7 @@
      ],
      "task": "Write two predictions for a ray that starts to sink. Consider a change in disc angle and a change in wave rhythm.",
      "check": "Which prediction follows directly from a depth trace alone?",
-     "answer": "Neither. Line up synchronized views of disc angle and rhythm with depth before and during descent."
+     "answer": "Neither. Line up video of disc angle and wave rhythm with depth, all recorded at the same time, before and during the descent."
     }
    ],
    "case": {
@@ -4336,8 +4336,8 @@
     "B1.5a",
     "B1.6a"
    ],
-   "boss": "A shark and a ray both descend after changing speed. Compare two ways each could have controlled the descent and identify the most useful missing view.",
-   "boss_answer": "For the shark compare a fin movement that changes pitch with a shift in whole body trim as speed changes. Request a calibrated side view and a wake trace. For the ray, weigh a tilted disc against a change in the timing of waves across it. Pair the side view with one from above to track both margins. Do not assume a change in speed explains a dive.",
+   "boss": "A shark and a ray both descend after changing speed. Compare two ways each could have controlled the descent and name the camera angle you most need.",
+   "boss_answer": "For the shark compare a fin movement that changes pitch with a shift in whole body trim as speed changes. Ask for calibrated side video and a map of the wake. For the ray, weigh a tilted disc against a change in the timing of waves across it. Add a camera above to track both edges of the disc. Do not assume a change in speed explains a dive.",
    "flags": {
     "invented": true,
     "table_prediction": true,
@@ -4351,7 +4351,7 @@
    "title": "Built for the Bottom",
    "pdf_page": 249,
    "prompt": "A folder contains three images with the names erased. Which pair might belong together?",
-   "notebook": "Start a page called “Two upper surfaces”. Which record gives the strongest clue to a flounder body plan?",
+   "notebook": "Start a page called “Two upper surfaces”. Which image gives the strongest clue to a flounder body plan?",
    "notebook_table": [
     [
      "Image",
@@ -4374,7 +4374,7 @@
      "Side labeled"
     ]
    ],
-   "opening_answer": "C labels the anatomical side. A leaves orientation open.",
+   "opening_answer": "C labels which side of the body faces up. A does not say.",
    "lessons": [
     {
      "code": "B2.1",
@@ -4439,7 +4439,7 @@
      ],
      "task": "Place hatching, settlement and the completed eye shift on a timeline. Leave uncertain intervals unscaled.",
      "check": "Why could two young fish near the bottom look different?",
-     "answer": "Their transformations might have progressed to different stages. Compare eyes and time since settlement.",
+     "answer": "One may be further through its change than the other. Compare eyes and time since settlement.",
      "hook_text": "A young flounder has reached the sea floor. Has its body finished changing?"
     },
     {
@@ -4516,7 +4516,7 @@
      "check": "Could a top image show where the mouth opens in this example?",
      "answer": "It would hide the opening. Match an underside image to the same body.",
      "flashback": "How did Unit 1 handle a hidden opening?",
-     "flashback_answer": "Leave it unscored until another angle shows the relevant surface."
+     "flashback_answer": "It left the opening unscored until a photo from another angle showed that surface."
     },
     {
      "code": "B2.5",
@@ -4554,9 +4554,9 @@
        ]
       }
      ],
-     "task": "Draw an arrow from each eye pair toward the mouth using previously labeled views.",
-     "check": "Which record would show that an eye actually moved?",
-     "answer": "A series of records of the same individual flounder as it grows, with the sides labeled the same way each time."
+     "task": "Draw an arrow from each eye pair toward the mouth using the images you labeled earlier.",
+     "check": "What would show that an eye actually moved?",
+     "answer": "A series of photos of the same flounder as it grows, with the sides labeled the same way each time."
     },
     {
      "code": "B2.6",
@@ -4594,7 +4594,7 @@
        ]
       }
      ],
-     "task": "Imagine a cropped image showing only a mottled patch and an eye. Ask for a wider shot and an image from another angle.",
+     "task": "A cropped image shows only a mottled patch and an eye. Ask for a wider shot and an image from another angle.",
      "check": "Which two parts would you request first?",
      "answer": "Ask for the full tail and the mouth with nearby openings. Then check which body surface bears both eyes."
     }
@@ -4603,7 +4603,7 @@
     "title": "Two upper surfaces",
     "text": "Return to the opening table. The tail in B belongs to a second animal crossing the frame. Can you still link B to A?"
    },
-   "case_answer": "Keep the visible mouth and slits as evidence for a skate candidate. Look for an unbroken sequence before assigning either image to the same animal.",
+   "case_answer": "The visible mouth and slits still point to a skate. Look for an unbroken sequence before you tie the two images to one animal.",
    "recap": [
     "B2.1a",
     "B2.2a",
@@ -4612,8 +4612,8 @@
     "B2.5a",
     "B2.6a"
    ],
-   "boss": "Two flattened fish appear identical from above. What additional views would let you tell a rotated body from a flattened underside? Defend two interpretations.",
-   "boss_answer": "Request a labeled view showing both eyes relative to the right side and an earlier developmental record. An eye shift supports the flounder interpretation. For the skate, ask for an underside view of mouth and slits plus a full outline of fins joining the snout. That combination points to a skate. Verify that all views show the same individual.",
+   "boss": "Two flattened fish appear identical from above. What additional views would let you tell a rotated body from a flattened underside? Make the case for each.",
+   "boss_answer": "Ask for a labeled photo showing both eyes relative to the right side, and an earlier photo of the same fish when young. An eye that has moved points to a flounder. For the skate, ask for an underside view of mouth and slits plus a full outline of fins joining the snout. That combination points to a skate. Check that every photo shows the same fish.",
    "flags": {
     "invented": true,
     "table_prediction": true,
@@ -4626,7 +4626,7 @@
    "kind": "bonus",
    "title": "Life in a Current",
    "pdf_page": 255,
-   "prompt": "A fish leaves a pocket on three occasions. Did the water or a passing target draw it out?",
+   "prompt": "A fish leaves a pocket three times. Did the water or a passing target draw it out?",
    "notebook": "Start a page called “A break in the rhythm”. Which departure is least useful for telling the explanations apart?",
    "notebook_table": [
     [
@@ -4650,7 +4650,7 @@
      "Yes"
     ]
    ],
-   "opening_answer": "The third has both changes. The first two let you tell them apart if the record is complete.",
+   "opening_answer": "The third has both changes. The first two let you tell them apart if nothing is missing from the log.",
    "lessons": [
     {
      "code": "B3.1",
@@ -4687,7 +4687,7 @@
      ],
      "task": "Mark the nose against a stationary line in three frames. Then draw the path of a passing fleck.",
      "check": "The nose stays still and the fleck moves. Is the water still?",
-     "answer": "The fleck indicates motion where it passed. You need a closer track for flow at the nose."
+     "answer": "The fleck shows the water moving where it passed. To know the flow at the nose you need a fleck tracked closer to it."
     },
     {
      "code": "B3.2",
@@ -4761,7 +4761,7 @@
      ],
      "task": "Use a width of 21 centimeters with lengths of 8, 14 and 22 centimeters. Divide width by each length.",
      "check": "Which swimmer sits exactly at the study value?",
-     "answer": "The 14 centimeter swimmer. Use the result as a prediction for comparable conditions only."
+     "answer": "The 14 centimeter fish. Treat that as a prediction for similar conditions only."
     },
     {
      "code": "B3.4",
@@ -4799,8 +4799,8 @@
      "task": "Draw dots one second apart at positions 0, 3, 4 and 2 along a line. Join them in order.",
      "check": "Where does the direction change?",
      "answer": "After position 4 the dot heads back toward 2. One track alone cannot map the whole swirl.",
-     "flashback": "Which unit taught you to distinguish a mouth from a menu?",
-     "flashback_answer": "Unit 3 asked you to check a target and its motion before assigning a meal."
+     "flashback": "Which unit taught you to check the prey before deciding what a fish ate?",
+     "flashback_answer": "Unit 3 had you check the target and how it moved before deciding what the fish ate."
     },
     {
      "code": "B3.5",
@@ -4837,7 +4837,7 @@
      ],
      "task": "Sketch a long slow wave and a short quick one. Keep track of how far the tail travels in each.",
      "check": "What would turn that suggestion into a stronger test?",
-     "answer": "Measure energy use independently for the same fish in both flows at matched speeds."
+     "answer": "Measure oxygen use for the same fish in both flows at matched speeds."
     },
     {
      "code": "B3.6",
@@ -4884,7 +4884,7 @@
     "title": "A break in the rhythm",
     "text": "Return to the opening table. Targets pass ten times without a departure. The swirl changes only twice in total. How does that change your prediction?"
    },
-   "case_answer": "The two recorded swirl changes both accompany departures. Only two of twelve target passes do. Lean toward the flow hypothesis for now and look for more independent events.",
+   "case_answer": "The two recorded swirl changes both accompany departures. Only two of twelve target passes do. For now, favor the flow explanation and look for more departures.",
    "recap": [
     "B3.1a",
     "B3.2a",
@@ -5042,7 +5042,7 @@
      ],
      "task": "Draw an arrow for the sinking tendency and a second for an opposing swimming force. Make a second drawing with neither arrow.",
      "check": "Could both sketches produce a level track?",
-     "answer": "Yes. You need a record of activity or buoyancy to distinguish balance from active compensation."
+     "answer": "Yes. To tell a balanced fish from one swimming to hold depth, you need a measure of tail activity or buoyancy."
     },
     {
      "code": "B4.4",
@@ -5077,11 +5077,11 @@
        ]
       }
      ],
-     "task": "Draw a boundary around the final crossing. Enlarge it to include the gland and circulation.",
+     "task": "Draw a boundary around the last step, where gas crosses into the bladder. Then enlarge it to include the gas gland and the blood supply.",
      "check": "Why do the two drawings suggest different energy budgets?",
-     "answer": "The small one omits the work that establishes the gradient. Include that work in the whole animal budget.",
+     "answer": "The small one leaves out the work that builds the gradient. Include that work in the whole animal budget.",
      "flashback": "What confused the depth reading in Unit 6?",
-     "flashback_answer": "An echo band from organisms could resemble the bed. Check what the instrument measures."
+     "flashback_answer": "A band of echoes from animals could look like the bottom. Check what the instrument measures."
     },
     {
      "code": "B4.5",
@@ -5116,7 +5116,7 @@
        ]
       }
      ],
-     "task": "Draw the route in reverse order starting with the surrounding water. Now point the arrows in the direction of removal.",
+     "task": "Draw the route in reverse order starting with the surrounding water. Then point the arrows the way the gas leaves.",
      "check": "Which connection is missing from a sketch linking the bladder directly to the gills?",
      "answer": "The blood pathway between the resorbing surface and the gills is missing."
     },
@@ -5156,16 +5156,16 @@
        ]
       }
      ],
-     "task": "Draw two journeys back to the same depth in four and twelve minutes. Leave effort blank. Add one column for fin motion and one for gas volume.",
-     "check": "Does the quicker return establish higher energy use?",
+     "task": "Draw two returns to the same depth, one in four minutes and one in twelve. Leave effort blank. Add one column for fin motion and one for gas volume.",
+     "check": "Does the quicker return mean the fish used more energy?",
      "answer": "No. Check starting buoyancy, propulsion and gas adjustment before comparing costs."
     }
    ],
    "case": {
     "title": "Two routes upward",
-    "text": "Return to the opening table. Record C begins much deeper than the others. What makes a direct cost comparison weak?"
+    "text": "Return to the opening table. Ascent C starts much deeper than the others. What makes a direct cost comparison weak?"
    },
-   "case_answer": "Starting pressure and gas volume may differ. You also lack activity records. Match starting and ending depths before comparing energy use.",
+   "case_answer": "Starting pressure and gas volume may differ. You also have no measure of activity. Match starting and ending depths before comparing energy use.",
    "recap": [
     "B4.1a",
     "B4.2a",
@@ -5174,7 +5174,7 @@
     "B4.5a",
     "B4.6a"
    ],
-   "boss": "Two fish return to the same depth at different rates. Weigh active swimming against changes in buoyancy. Which record would tell them apart?",
+   "boss": "Two fish return to the same depth at different rates. Weigh active swimming against changes in buoyancy. What measurement would tell them apart?",
    "boss_answer": "Compare tail and fin activity during returns from the same depth. Stronger strokes before acceleration support active propulsion. Check current and pitch too. Then estimate gas volume and body density independently at matched depths. A rise with little activity and changing buoyancy supports a passive contribution. Both processes may be at work.",
    "flags": {
     "invented": true,
@@ -5188,8 +5188,8 @@
    "kind": "bonus",
    "title": "Light in the Dark",
    "pdf_page": 267,
-   "prompt": "One camera sees a burst of light. The other sees very little. Which record should you trust?",
-   "notebook": "Start a page called “Two cameras in darkness”. Does the middle row require a complete shutdown?",
+   "prompt": "One camera sees a burst of light. The other sees very little. Which camera should you trust?",
+   "notebook": "Start a page called “Two cameras in darkness”. Does the middle row mean the light switched off completely?",
    "notebook_table": [
     [
      "Moment",
@@ -5212,7 +5212,7 @@
      "Bright"
     ]
    ],
-   "opening_answer": "No. The right view still records light. Verify timing and identity.",
+   "opening_answer": "No. The right camera still picks up light. Check the timing and that it is the same fish.",
    "lessons": [
     {
      "code": "B5.1",
@@ -5286,7 +5286,7 @@
      ],
      "task": "Draw two ten second strips with two bright periods each. Give one strip longer bright periods.",
      "check": "Which measure stayed equal?",
-     "answer": "Blink count per ten seconds stayed equal. The share of time illuminated differed."
+     "answer": "Blink count per ten seconds stayed equal. The share of time the light was on differed."
     },
     {
      "code": "B5.3",
@@ -5322,7 +5322,7 @@
       }
      ],
      "task": "Start at 90 blinks per minute and sketch the predicted count after the change.",
-     "check": "Does the lower rate imply less total light time?",
+     "check": "Does the lower rate mean less total time with the light on?",
      "answer": "No. About 18 longer exposures could cover more time. Measure their duration too."
     },
     {
@@ -5358,9 +5358,9 @@
        ]
       }
      ],
-     "task": "Make four boxes crossing working light with prey presence. Note timing changes in each.",
+     "task": "Make four boxes, one for each mix of working or failed light and prey present or absent. Note the timing changes in each.",
      "check": "Why keep a group without prey?",
-     "answer": "It shows how timing varies without that event. Otherwise an ordinary shift could look like a prey response.",
+     "answer": "It shows how blink timing varies when no prey arrive. Otherwise an ordinary shift could look like a prey response.",
      "flashback": "What Unit 10 alternative could mimic copying?",
      "flashback_answer": "A shared cue could change several headings at once."
     },
@@ -5399,7 +5399,7 @@
      ],
      "task": "Give two dots in a group of twenty a visible signal. Write down how unseen neighbors might respond before running a paper trial.",
      "check": "What would you need before calling that fraction a rule in nature?",
-     "answer": "Count visible emitters from several angles and measure cohesion in real groups of different sizes."
+     "answer": "Count visible emitters from several angles and measure how tightly real schools of different sizes hold together."
     },
     {
      "code": "B5.6",
@@ -5437,16 +5437,16 @@
        ]
       }
      ],
-     "task": "Imagine one camera loses a light during a turn while another keeps it in view. Align the recordings with prey and neighbor tracks.",
-     "check": "Which interpretation becomes weaker?",
-     "answer": "Complete loss of light becomes less likely if another view still sees the same organ. Compare behavior after correcting for angle."
+     "task": "One camera loses a light during a turn while another keeps it in view. Line up both recordings with the tracks of prey and neighbors.",
+     "check": "Which explanation gets weaker?",
+     "answer": "Complete loss of light becomes less likely if the other camera still sees the same organ. Compare behavior after correcting for angle."
     }
    ],
    "case": {
     "title": "Two cameras in darkness",
     "text": "Return to the opening table. A second fish crossed the right camera during the turn. What has become uncertain?"
    },
-   "case_answer": "The second light might belong to the passing animal. Match tracks before treating the two views as independent evidence of one emitter.",
+   "case_answer": "The second light might belong to the passing animal. Match tracks before you count the two cameras as separate sightings of one light.",
    "recap": [
     "B5.1a",
     "B5.2a",
@@ -5470,7 +5470,7 @@
    "title": "A Nursery in Motion",
    "pdf_page": 273,
    "prompt": "Two larvae start side by side and reach different bends. Which part of each track needs explanation?",
-   "notebook": "Start a page called “A split journey”. Assume equal times and distances in body lengths. Which differs most from water motion?",
+   "notebook": "Start a page called “A split journey”. Assume equal times and distances in body lengths. Which larva’s track differs most from the water’s?",
    "notebook_table": [
     [
      "Record",
@@ -5528,9 +5528,9 @@
        ]
       }
      ],
-     "task": "Mark a hatch date as day zero and a first bottom record at day 39. Leave the intervening track blank.",
-     "check": "Does the first bottom record locate the hatching site?",
-     "answer": "No. Many routes could end there. Ask for earlier positions and the current history."
+     "task": "Mark a hatch date as day zero and the first sighting on the bottom at day 39. Leave the intervening track blank.",
+     "check": "Does the first sighting on the bottom tell you where it hatched?",
+     "answer": "No. Many routes could end there. Ask for earlier positions and what the currents did."
     },
     {
      "code": "B6.2",
@@ -5567,7 +5567,7 @@
      ],
      "task": "Draw five arrows in nearly the same direction and slide the entire sheet sideways.",
      "check": "What can stay constant while the track shifts?",
-     "answer": "Heading can remain steady while the moving water changes displacement relative to land."
+     "answer": "Heading can stay steady while the moving water carries the larva sideways relative to land."
     },
     {
      "code": "B6.3",
@@ -5604,7 +5604,7 @@
      ],
      "task": "Rotate a sun symbol on two maps with the coast fixed. Predict headings under each explanation.",
      "check": "What would favor the solar explanation?",
-     "answer": "A recurring angle to the sun as its position changes would favor that account. Check whether the current changed too."
+     "answer": "A recurring angle to the sun as its position changes would favor a sun compass. Check whether the current changed too."
     },
     {
      "code": "B6.4",
@@ -5643,7 +5643,7 @@
      "check": "Can the straighter route lead away from suitable habitat?",
      "answer": "Yes. Straightness describes a path. You still need its bearing relative to a destination.",
      "flashback": "Which warning from Unit 5 applies to the endpoints?",
-     "flashback_answer": "Two locations leave many paths between them. Do not confuse the measured endpoints with the imagined route."
+     "flashback_answer": "Two locations leave many paths between them. Do not mistake the measured endpoints for the path itself."
     },
     {
      "code": "B6.5",
@@ -5680,7 +5680,7 @@
      ],
      "task": "Give both a fictional opposing current of 29 centimeters per second. Hold speed and direction constant for ten seconds.",
      "check": "Where do they finish relative to the start?",
-     "answer": "The group advances ten centimeters and the lone swimmer loses ten. The current is an invented test condition."
+     "answer": "The group advances ten centimeters and the lone swimmer loses ten. The current is made up for the test."
     },
     {
      "code": "B6.6",
@@ -5719,15 +5719,15 @@
       }
      ],
      "task": "Sketch two possible paths to different nurseries. Keep the current the same in one comparison and the swimmers’ headings the same in another.",
-     "check": "What record would help rule out a purely passive journey?",
-     "answer": "A sustained difference between a larval track and a nearby passive track at the same depth would help. Check for local flow differences."
+     "check": "What would help rule out a larva that simply drifted?",
+     "answer": "A sustained difference between a larval track and a drifter released nearby at the same depth would help. Check for local flow differences."
     }
    ],
    "case": {
     "title": "A split journey",
     "text": "Return to the opening table. The water tracks were measured at the surface while B traveled deeper. How should you revise the result?"
    },
-   "case_answer": "Keep the arithmetic but withdraw a confident swimming estimate. Obtain a passive comparison at B’s depth.",
+   "case_answer": "Keep the arithmetic but drop any confident estimate of swimming. Get a drift track at B’s depth.",
    "recap": [
     "B6.1a",
     "B6.2a",
@@ -5736,8 +5736,8 @@
     "B6.5a",
     "B6.6a"
    ],
-   "boss": "Two larval records end in different nurseries after starting close together. Weigh current history against swimming behavior. What evidence could change your ranking?",
-   "boss_answer": "Compare passive tracks through both routes at the relevant depths and times. If they diverge like the larvae, currents may suffice. Test the match across repeated starts. Then measure headings relative to a shared cue and motion relative to the water. Consistent departures from matched drift support swimming. Check group size before comparing orientation.",
+   "boss": "Two larvae start close together and end in different nurseries. Weigh current history against swimming behavior. What could change your ranking?",
+   "boss_answer": "Compare drift tracks along both routes at the relevant depths and times. If they diverge like the larvae, currents may suffice. Test the match across repeated starts. Then measure headings relative to a shared cue and motion relative to the water. Consistent departures from matched drift support swimming. Check group size before comparing orientation.",
    "flags": {
     "invented": true,
     "table_prediction": true,
@@ -5811,7 +5811,7 @@
      ],
      "task": "Draw a regular pattern and bend a few lines around a dot. Remove the dot and ask where the pattern changed.",
      "check": "Which feature provides the clue?",
-     "answer": "The departure from the original field provides a possible location. It does not name the object."
+     "answer": "The spot where the field bends away from the regular pattern gives a possible location. It does not name the object."
     },
     {
      "code": "B7.2",
@@ -5848,7 +5848,7 @@
      ],
      "task": "Use target diameters of two units. Compare separations of four and twelve on your drawing.",
      "check": "Which pair would you expect to resolve more easily?",
-     "answer": "The wider pair exceeds the approximate ten unit spacing in this model. Avoid treating it as a limit for every setting."
+     "answer": "The wider pair exceeds the approximate ten unit spacing in this model. Do not treat that spacing as a limit everywhere."
     },
     {
      "code": "B7.3",
@@ -5924,7 +5924,7 @@
      "check": "Which edit changed frequency?",
      "answer": "Closer cycles mean more cycles per interval. Taller waves changed amplitude.",
      "flashback": "What did Unit 8 show about a single visible response?",
-     "flashback_answer": "Several inputs could lead to the same outward action. Vary one input at a time."
+     "flashback_answer": "Different cues could lead to the same movement. Vary one input at a time."
     },
     {
      "code": "B7.5",
@@ -5961,7 +5961,7 @@
      ],
      "task": "Compare fictional pairs at equal distance with differences of 5 and 20 cycles per second. Reverse which fish is faster.",
      "check": "Which pair would you predict to chirp more for those types?",
-     "answer": "Predict the smaller difference. Reversing its sign alone should matter less under the reported pattern."
+     "answer": "Predict the smaller difference. Swapping which fish is faster should matter less, going by the reported pattern."
     },
     {
      "code": "B7.6",
@@ -6001,7 +6001,7 @@
      ],
      "task": "Design a paper test with a blank period, a passive shape and a neighboring signal. Match distance and movement.",
      "check": "Why include the passive shape?",
-     "answer": "It tests whether a change accompanies an object without a social signal. An extra response to a signal would support a social component."
+     "answer": "It shows whether the field changes near an object that sends no signal of its own. An extra response to a live neighbor would point to a social effect."
     }
    ],
    "case": {
@@ -6017,7 +6017,7 @@
     "B7.5a",
     "B7.6a"
    ],
-   "boss": "An electric signal changes as another fish approaches. Tell a communication hypothesis apart from a sensing one. Which missing control matters most?",
+   "boss": "An electric signal changes as another fish approaches. Tell communication apart from sensing. Which missing control matters most?",
    "boss_answer": "Compare matched recordings with and without a neighboring discharge. A response that tracks the difference between frequencies would support interaction with another signal. Then record a passive target and a blank scene during identical scans. A changing sensory pattern without extra chirps supports object sensing. Treat the received field and the emitted signal as different things.",
    "flags": {
     "invented": true,
@@ -6032,7 +6032,7 @@
    "title": "Families Across Oceans",
    "pdf_page": 285,
    "prompt": "Your editor wants a single species color across three records. What can you defend?",
-   "notebook": "Start a page called “The map editor”. Which record would you audit first for a species map?",
+   "notebook": "Start a page called “The map editor”. Which record would you check first for a species map?",
    "notebook_table": [
     [
      "Record",
@@ -6095,7 +6095,7 @@
      ],
      "task": "File two cards under the same family. Cover the species lines and leave one drawing visible.",
      "check": "Can you restore both species names from the shared heading?",
-     "answer": "No. Keep the family name and look for evidence that tells the two species apart."
+     "answer": "No. Keep the family name and look for a feature that tells the two species apart."
     },
     {
      "code": "B8.2",
@@ -6132,7 +6132,7 @@
      ],
      "task": "Give a sketch a head length of four units and a fin length of five. Then hide the fin base.",
      "check": "Which measurement becomes unreliable?",
-     "answer": "The full fin length needs both endpoints. Request a complete view before using the ratio."
+     "answer": "The full fin length needs both endpoints. Ask for a photo of the whole fin before using the ratio."
     },
     {
      "code": "B8.3",
@@ -6169,7 +6169,7 @@
      ],
      "task": "Shade three ocean outlines lightly and place a single confirmed dot inside each. Label dots and shaded areas differently.",
      "check": "Does a shaded area guarantee a sighting at its center?",
-     "answer": "No. A documented occurrence is not the same as a broad range summary."
+     "answer": "No. A confirmed sighting is not the same as a shaded range."
     },
     {
      "code": "B8.4",
@@ -6206,9 +6206,9 @@
      ],
      "task": "Compare a clear juvenile drawing with a distant image of a larger animal. Write down age and image quality separately.",
      "check": "Would weak bands alone exclude a tiger shark?",
-     "answer": "No. Consider age and visibility, then seek independent structural features.",
+     "answer": "No. Consider age and how clear the image is, then look for other features of the body.",
      "flashback": "How did Unit 2 separate family from species?",
-     "flashback_answer": "The white shark and shortfin mako shared a family while retaining separate species identities."
+     "flashback_answer": "The white shark and shortfin mako share a family but remain separate species."
     },
     {
      "code": "B8.5",
@@ -6246,8 +6246,8 @@
        ]
       }
      ],
-     "task": "Give each family a color and mark an imagined overlap in both colors. Avoid assigning the overlap to either species alone.",
-     "check": "What can a warm water record decide by itself?",
+     "task": "Give each family a color and mark an area of overlap in both colors. Avoid assigning the overlap to either species alone.",
+     "check": "What can one warm water sighting decide on its own?",
      "answer": "It may be consistent with both candidates. It cannot settle their identity or relationship."
     },
     {
@@ -6291,14 +6291,14 @@
      ],
      "task": "Return to your patch map. Give each record a date, a view, an identification level and a reason to reopen it. Keep sensitive locations private.",
      "check": "What wording survives two distant records labeled only Lamnidae?",
-     "answer": "Report two records assigned to the same family. Reserve a shared species name for independently verified identifications."
+     "answer": "Report two records assigned to the same family. Use a species name only once each identification has been confirmed separately."
     }
    ],
    "case": {
     "title": "The map editor",
     "text": "Return to the opening table. The original ledger assigns B to a different date and gives no coordinates. Can it extend the species range?"
    },
-   "case_answer": "No. Leave it under its family label and note the uncertainty. Recover a location and independent species evidence before mapping it at that level.",
+   "case_answer": "No. Leave it under its family label and note the uncertainty. Find a location and a separate species identification before you map it as that species.",
    "recap": [
     "B8.1a",
     "B8.2a",
@@ -6307,8 +6307,8 @@
     "B8.5a",
     "B8.6a"
    ],
-   "boss": "Two distant records share a family name. A guide calls them one worldwide species. Audit the identification and geographic evidence, then write a narrower claim you could defend.",
-   "boss_answer": "Keep both records at family level. Check diagnostic views, dates, independent identifications and coordinates. Two distant points would still leave the intervening range unresolved. Start with a documented museum range for a candidate. Treat it as a hypothesis for each image. If neither image resolves the species, report only the family and explain what is missing.",
+   "boss": "Two distant records share a family name. A guide calls them one worldwide species. Check the identifications and the locations, then write a narrower claim you could defend.",
+   "boss_answer": "Keep both records at family level. Check diagnostic views, dates, independent identifications and coordinates. Two distant points say nothing about the ocean between them. Start with a documented museum range for a candidate. Treat it as a hypothesis for each image. If neither image resolves the species, report only the family and explain what is missing.",
    "flags": {
     "invented": true,
     "table_prediction": true,
@@ -6330,17 +6330,17 @@
     {
      "t": "Map two possibilities",
      "sub": "15 to 30 minutes",
-     "x": "Give two equal sections letters. Sketch flow clues, cover and what you cannot see. Give each section equal viewing time. At home draw the two records on separate pages and compare the first set of observations. Choose a body form for each section. Sketch a fin, a mouth and a possible path. Predict a behavior. Keep a second explanation beside it."
+     "x": "Pick two equal sections and label them A and B. Sketch flow clues, cover and what you cannot see. Give each section equal viewing time. At home, draw the two sections from the seated records on separate pages and compare the first counts. Choose a body form for each section. Sketch a fin, a mouth and a possible path. Predict a behavior. Keep a second explanation beside it."
     },
     {
      "t": "Test your prediction",
      "sub": "15 to 30 minutes",
-     "x": "Explain how a change in salinity, oxygen or access might affect one stage of a journey. Name the information you would need before claiming a problem. Compare a second observation from your seat or use the return record. Critique its method. Reconsider your explanation in light of the new evidence."
+     "x": "Explain how a change in salinity, oxygen or access might affect one stage of a fish’s migration. Name the information you would need before claiming a problem. Take a second look from your seat, or read the return record if you are at home. Note what its method could miss. Revise your explanation if the new counts call for it."
     },
     {
      "t": "Choose a return",
      "sub": "10 to 20 minutes",
-     "x": "Write a note for another observer. Give a viewing position, duration, target behavior, visibility check and condition for changing your decision. Consider one cost of overlooking the other section. Keep the location private. You can choose to defer action."
+     "x": "Write a note for another observer. Say where to stand, how long to watch, what behavior to look for, how to check visibility and what would change your decision. Name one cost of ignoring the other section. Keep the location private. Waiting is a valid choice."
     }
    ]
   },
@@ -6361,12 +6361,12 @@
     {
      "t": "How to judge your page",
      "sub": "",
-     "x": "Award a point for each achievement. You mapped both views and stated effort. You linked form to a testable behavior. You separated passes from individuals. You proposed two explanations and changed or qualified one using the return record. You chose a repeatable comparison with a reason to reverse your priority. Revise any missing piece. Use the same criteria for either route."
+     "x": "Give yourself a point for each of these. You mapped both views and stated effort. You linked form to a testable behavior. You separated passes from individuals. You proposed two explanations and changed or qualified one using the return record. You chose a repeatable comparison with a reason to reverse your priority. Fill in anything missing. Use the same criteria for either route."
     },
     {
      "t": "One defensible decision",
      "sub": "",
-     "x": "You could revisit B because the first view missed activity revealed by the later camera. You could instead revisit A to distinguish passage from holding behind the obstruction. Try matching camera direction, time and visible width before comparing again. A blocked side route might matter to a traveling juvenile, but the map cannot establish a blockage. You can defend another priority if you name what would overturn it."
+     "x": "You could revisit B because the first look missed activity the later camera caught. You could instead revisit A to distinguish passage from holding behind the obstruction. Try matching camera direction, time and visible width before comparing again. A blocked side route might matter to a traveling juvenile, but an old map cannot show that it is blocked. You can defend another priority if you name what would overturn it."
     }
    ]
   }

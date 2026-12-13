@@ -16,7 +16,7 @@
    "kind": "core",
    "title": "Where Does a Patch End?",
    "pdf_page": 1151,
-   "prompt": "You choose a boundary, a scale and an observation you can repeat.",
+   "prompt": "Choose a boundary, a scale and a count you can repeat.",
    "notebook_table": [
     [
      "Window",
@@ -175,7 +175,7 @@
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record You find a sketch in which all three edge blooms went to the smaller window. Can you still compare the two sketches?"
+    "text": "In an invented record, you find a sketch in which all three edge blooms went to the smaller window. Can you still compare the two sketches?"
    },
    "case_answer": "Recount both using one boundary rule. If individual marks are lost, show the range of possible totals and avoid a precise ranking. On the recount, A rises from eight to eleven. Its area stays four squares only if the rule assigns edge points without changing the frame.",
    "recap": [
@@ -195,7 +195,7 @@
    "kind": "core",
    "title": "Counting What You Cannot See",
    "pdf_page": 1157,
-   "prompt": "You separate abundance from effort and the chance of detection.",
+   "prompt": "Separate abundance from effort and from the chance of detection.",
    "notebook_table": [
     [
      "Watch",
@@ -223,7 +223,7 @@
      "4"
     ]
    ],
-   "clue_task": "Compare observed landings. Check watch length before interpreting totals.",
+   "clue_task": "Compare the landings you saw. Check watch length before interpreting totals.",
    "notebook_invented": true,
    "clue": [],
    "lessons": [
@@ -243,7 +243,7 @@
      "hook": [],
      "hook_text": "Your first five minutes pass without a sighting. A visitor appears in the sixth.",
      "points": [],
-     "task": "Draw one line for what you observed and another for possible presence. Begin the second line at two different times.",
+     "task": "Draw one line for what you saw and another for possible presence. Begin the second line at two different times.",
      "check": "Does the first contact tell you when the visitor arrived?",
      "answer": "It tells you when you detected it. Arrival could have been earlier."
     },
@@ -311,9 +311,9 @@
       }
      ],
      "points": [],
-     "task": "Tell one reader where a tiny mark is before showing the drawing. Hand another reader the plain drawing. Predict how the two search records might differ.",
+     "task": "Tell one reader where a tiny mark is before showing the drawing. Hand another reader the plain drawing. Predict how the two search times might differ.",
      "check": "What should you record beside each search time?",
-     "answer": "Record whether the observer already knew the location."
+     "answer": "Record whether the reader already knew where to look."
     },
     {
      "code": "C02.5",
@@ -366,9 +366,9 @@
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record A note says that a passing cart hid A throughout the return watch. Should the zero stand?"
+    "text": "In an invented record, a note says that a passing cart hid A throughout the return watch. Should the zero stand?"
    },
-   "case_answer": "Mark the round unobserved. Keep six in five minutes for A. A lost view cannot count as five minutes of watching.",
+   "case_answer": "Mark the round as not watched. Keep six in five minutes for A. Five minutes behind a cart are not five minutes of watching.",
    "recap": [
     "C02.1a",
     "C02.2a",
@@ -389,7 +389,7 @@
    "kind": "core",
    "title": "How Many Can Live Here?",
    "pdf_page": 1163,
-   "prompt": "You model births, deaths and movement under a changing resource limit.",
+   "prompt": "Model births, deaths and movement under a changing resource limit.",
    "notebook_table": [
     [
      "Interval",
@@ -501,7 +501,7 @@
      "hook": [],
      "hook_text": "At ten residents each gets ten shares. At fifty each gets two.",
      "points": [],
-     "task": "Split 100 shares equally in each case. Now suppose reproduction needs three per resident. Treat this threshold as a practice assumption.",
+     "task": "Split 100 shares equally in each case. Then assume, for practice, that reproduction needs three shares per resident.",
      "check": "Which group can meet the threshold under equal division?",
      "answer": "Only the group of ten. A different allocation would change your answer."
     },
@@ -564,9 +564,9 @@
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record A neighbor doubles the amount of usable space on the final day. Which earlier entries would you change?"
+    "text": "In an invented record, a neighbor doubles the amount of usable space on the final day. Which earlier entries would you change?"
    },
-   "case_answer": "Keep all earlier observations. Change the assumptions for your next projection and record when the boundary changed.",
+   "case_answer": "Keep all earlier counts. Change the assumptions for your next projection and note when the boundary changed.",
    "recap": [
     "C03.1a",
     "C03.2a",
@@ -575,7 +575,7 @@
     "C03.5a",
     "C03.6a"
    ],
-   "boss": "A population begins at 20. Its count pauses in the middle interval. Is the patch full? Make the case for two accounts and name one observation that could tell them apart.",
+   "boss": "A population begins at 20. Its count pauses in the middle interval. Is the patch full? Make the case for two explanations and name one measurement that could tell them apart.",
    "boss_answer": "The counts reach 26, 26 and 24. Crowding might limit births, or movements might cancel growth. Compare birth rates across patches with different densities but similar resources and count exits on their own.",
    "unit_flashback": "How could Unit 2 explain a sudden apparent population drop?",
    "unit_flashback_answer": "A shorter watch or a blocked view can reduce the count without a loss of residents.",
@@ -586,7 +586,7 @@
    "kind": "core",
    "title": "Living Together",
    "pdf_page": 1169,
-   "prompt": "You test whether shared conditions, competition or cooperation explain a pattern.",
+   "prompt": "Test whether shared conditions, competition or cooperation explain a pattern.",
    "notebook_table": [
     [
      "Plot",
@@ -711,9 +711,9 @@
      "hook": [],
      "hook_text": "The target gains four seeds while its neighbor produces fewer.",
      "points": [],
-     "task": "Record a response for each participant. Test the claim again if you learn the neighbor survives longer. State the period and the measure you use.",
+     "task": "Record a response for each plant. Test the claim again if you learn the neighbor survives longer. State the period and the measure you use.",
      "check": "Is one positive outcome enough?",
-     "answer": "No. Mutualism needs a measured benefit for the other participant too, and here the neighbor produces fewer seeds."
+     "answer": "No. Mutualism needs a measured benefit for the other plant too, and here the neighbor produces fewer seeds."
     },
     {
      "code": "C04.5",
@@ -766,9 +766,9 @@
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record The neighbor always started taller in the moist plots. What would you request before blaming its identity?"
+    "text": "In an invented record, the neighbor always started taller in the moist plots. What would you request before blaming its identity?"
    },
-   "case_answer": "Ask for a comparison with equally tall neighbors of another kind. Size and identity vary together in this record.",
+   "case_answer": "Ask for a comparison with equally tall neighbors of another kind. Size and identity vary together in this trial.",
    "recap": [
     "C04.1a",
     "C04.2a",
@@ -789,7 +789,7 @@
    "kind": "core",
    "title": "Pull One Thread",
    "pdf_page": 1175,
-   "prompt": "You trace direct and indirect effects through a food web.",
+   "prompt": "Trace direct and indirect effects through a food web.",
    "notebook_table": [
     [
      "Web member",
@@ -934,9 +934,9 @@
      "hook": [],
      "hook_text": "The alternative prey count also falls, despite fewer predator sightings.",
      "points": [],
-     "task": "Follow the route through other prey. Invent one explanation involving a shared shortage and one involving a shift in prey choice. Write a different prediction for each.",
-     "check": "Which record would help test a shift in prey choice?",
-     "answer": "Diet records over time, showing whether the share of each prey type changed."
+     "task": "Follow the route through other prey. Write one explanation involving a shared shortage and one involving a shift in prey choice. Write a different prediction for each.",
+     "check": "What data would help test a shift in prey choice?",
+     "answer": "Diet samples over time, showing whether the share of each prey type changed."
     },
     {
      "code": "C05.6",
@@ -969,7 +969,7 @@
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record A second patch lost just as many leaves but kept its predators. Does that erase the first account?"
+    "text": "In an invented record, a second patch lost just as many leaves but kept its predators. Does that erase the first account?"
    },
    "case_answer": "It weakens a claim that predator loss is necessary. Compare the kind of damage and prey changes in each patch.",
    "recap": [
@@ -980,8 +980,8 @@
     "C05.5a",
     "C05.6a"
    ],
-   "boss": "The intact leaf count fell after a predator became scarce. Draw a route through prey and a route that bypasses the predator. What evidence could favor each?",
-   "boss_answer": "Reduced predation might allow more leaf eaters. Alternatively, something else could damage the leaves while poor visibility lowers predator counts. Compare damage types and standardized prey records in patches with stable predator detections.",
+   "boss": "The intact leaf count fell after a predator became scarce. Draw a route through prey and a route that bypasses the predator. What would favor each?",
+   "boss_answer": "Reduced predation might allow more leaf eaters. Alternatively, something else could damage the leaves while poor visibility lowers predator counts. Compare damage types and standardized prey counts in patches with stable predator detections.",
    "unit_flashback": "How did Unit 4 test a shared preference?",
    "unit_flashback_answer": "You compared both species under matched conditions before proposing a direct effect.",
    "flags": {},
@@ -992,7 +992,7 @@
    "kind": "core",
    "title": "What Returns and What Moves On?",
    "pdf_page": 1181,
-   "prompt": "You keep separate accounts of energy transfer and matter cycling.",
+   "prompt": "Keep separate accounts of energy transfer and matter cycling.",
    "notebook_table": [
     [
      "Season",
@@ -1084,7 +1084,7 @@
      "hook": [],
      "hook_text": "Two consumers each assimilate 100 units. One builds 12 units of tissue and the other 24.",
      "points": [],
-     "task": "Divide new tissue energy by assimilated energy. Show the denominator in each fraction. Then picture a third consumer that assimilates only half its intake.",
+     "task": "Divide new tissue energy by assimilated energy. Show the denominator in each fraction. Then add a third consumer that assimilates only half its intake.",
      "check": "What are the first two production efficiencies?",
      "answer": "They are 12 and 24 percent of assimilated energy."
     },
@@ -1151,7 +1151,7 @@
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record A bag labelled “50 units” is added to the ledger. Nobody knows if it means grams of carbon or units of energy. Where does it go?"
+    "text": "In an invented record, a bag labeled “50 units” is added to the ledger. Nobody knows if it means grams of carbon or units of energy. Where does it go?"
    },
    "case_answer": "Keep it outside both sums until you recover the unit, interval and boundary.",
    "recap": [
@@ -1162,7 +1162,7 @@
     "C06.5a",
     "C06.6a"
    ],
-   "boss": "A sign says the same energy comes back when leaves decay. Tell a more accurate story using one carbon atom and two entries from your budget.",
+   "boss": "A sign says the same energy comes back when leaves decay. Write a more accurate account using one carbon atom and two entries from your budget.",
    "boss_answer": "Follow one carbon atom into a leaf, out as carbon dioxide during respiration and into a later leaf. In the early period 75 energy units remain after plant respiration. That energy does not cycle back, so the next round of fixation needs new light.",
    "unit_flashback": "Which way did the arrows run in Unit 5?",
    "unit_flashback_answer": "You followed energy from the resource to the consumer.",
@@ -1174,7 +1174,7 @@
    "kind": "core",
    "title": "Many Ways to Be Diverse",
    "pdf_page": 1187,
-   "prompt": "You compare richness, evenness and functional differences in matched samples.",
+   "prompt": "Compare richness, evenness and functional differences in matched samples.",
    "notebook_table": [
     [
      "Sample",
@@ -1264,9 +1264,9 @@
       }
      ],
      "hook": [],
-     "hook_text": "One additional observation changes A from four recorded kinds to five.",
+     "hook_text": "One additional sighting changes A from four recorded kinds to five.",
      "points": [],
-     "task": "Calculate the increase in recorded richness. Then suppose the same additional observation belongs to the common kind instead.",
+     "task": "Calculate the increase in recorded richness. Then assign the same extra sighting to the common kind instead.",
      "check": "How much does richness change in the second version?",
      "answer": "It stays at four even though abundance in the sample increases."
     },
@@ -1349,7 +1349,7 @@
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record A second observer splits the common kind in A into two possible species. What do you publish?"
+    "text": "In an invented record, a second volunteer splits the common kind in A into two possible species. What do you publish?"
    },
    "case_answer": "Keep four confirmed kinds under the original rule and flag a possible fifth. Revisit the other samples with the same criteria.",
    "recap": [
@@ -1360,7 +1360,7 @@
     "C07.5a",
     "C07.6a"
    ],
-   "boss": "You can keep two sample plots for different educational purposes. Which would you choose for variety of names and which for contrasting roles? What could change the choice?",
+   "boss": "You can keep two sample plots for two different teaching purposes. Which would you choose for variety of names and which for contrasting roles? What could change the choice?",
    "boss_answer": "A has the most names, with four recorded species. B has three equal shares and spans three trait groups. Check which traits matter to your question and repeat sampling before generalizing.",
    "unit_flashback": "Which boundary decision from Unit 1 matters here?",
    "unit_flashback_answer": "Keep area and edge rules consistent across the three samples.",
@@ -1372,7 +1372,7 @@
    "kind": "core",
    "title": "After a Disturbance",
    "pdf_page": 1193,
-   "prompt": "You compare recovery paths and ask which earlier conditions still matter.",
+   "prompt": "Compare recovery paths and ask which earlier conditions still matter.",
    "notebook_table": [
     [
      "Patch",
@@ -1432,7 +1432,7 @@
       }
      ],
      "points": [],
-     "task": "Draw a surface view and an imagined section beneath it. Put a question mark beside every survivor you cannot verify in the surface picture.",
+     "task": "Draw the surface and a section beneath it. Put a question mark beside every survivor you cannot confirm from the surface.",
      "check": "Does five percent cover mean only five percent survived?",
      "answer": "No. Cover measures visible area. Survival asks about the fate of earlier residents."
     },
@@ -1454,7 +1454,7 @@
      "points": [],
      "task": "Give one a new rock surface and the other an old soil with surviving roots. Add the first visible shoot to both.",
      "check": "Which drawing already contains a route back through surviving roots?",
-     "answer": "The second drawing. Ask for earlier records before you judge by appearance alone."
+     "answer": "The second drawing. Ask for earlier surveys before you judge by appearance alone."
     },
     {
      "code": "C08.3",
@@ -1481,7 +1481,7 @@
      ],
      "points": [],
      "task": "Draw dots beginning at a patch edge on one copy and emerging from scattered refuges on another. Predict where each history puts the earliest new growth.",
-     "check": "What observation would favor scattered refuges?",
+     "check": "What would favor scattered refuges?",
      "answer": "Early growth at separated interior points with documented survivors would support that route."
     },
     {
@@ -1563,7 +1563,7 @@
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record At C the second event removed only the tallest plants. Would a single cover measurement describe what changed?"
+    "text": "In an invented record, at C the second event removed only the tallest plants. Would a single cover measurement describe what changed?"
    },
    "case_answer": "Add height classes or a layered sketch. The same cover could sit much nearer the ground.",
    "recap": [
@@ -1586,7 +1586,7 @@
    "kind": "core",
    "title": "A Connected World for Whom?",
    "pdf_page": 1199,
-   "prompt": "You test a proposed connection from the perspective of two organisms.",
+   "prompt": "Test a proposed connection from the side of each organism.",
    "notebook_table": [
     [
      "Route",
@@ -1712,7 +1712,7 @@
       }
      ],
      "hook": [],
-     "hook_text": "Every marked journey reaches the destination. The median time doubles.",
+     "hook_text": "Every marked animal reaches the destination. The median time doubles.",
      "points": [],
      "task": "Draw two arrival schedules and put a deadline between them. Count successes once with the deadline and again without it.",
      "check": "How could the success totals agree while timely access differs?",
@@ -1736,7 +1736,7 @@
      "points": [],
      "task": "Give the route three endpoints. Mark entry, completed passage and later presence beyond the route. Note the denominator for each.",
      "check": "Which endpoint does an entry record alone establish?",
-     "answer": "Only entry. The rest of the journey is unobserved."
+     "answer": "Only entry. The rest of the route went unwatched."
     },
     {
      "code": "C09.6",
@@ -1754,14 +1754,14 @@
      "hook": [],
      "hook_text": "Six crossings in the archive belong to one returning individual.",
      "points": [],
-     "task": "Draw six movement arrows and a separate family tree with no known offspring. Compare the two kinds of evidence.",
-     "check": "What extra record would support a lasting genetic contribution?",
+     "task": "Draw six movement arrows and a separate family tree with no known offspring. Compare what each one shows.",
+     "check": "What would support a lasting genetic contribution?",
      "answer": "Descendants carrying a variant inherited from the arrival would show a lasting contribution."
     }
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record A camera covers the whole strip but only half the stepping route. What would you change?"
+    "text": "In an invented record, a camera covers the whole strip but only half the stepping route. What would you change?"
    },
    "case_answer": "Treat these as recorded successes. Compare matched camera coverage or independent complete tracks before ranking actual passage.",
    "recap": [
@@ -1784,7 +1784,7 @@
    "kind": "core",
    "title": "Change Across Generations",
    "pdf_page": 1205,
-   "prompt": "You tell a short term response apart from inherited change using repeated records.",
+   "prompt": "Use repeated measurements to tell a short term response from inherited change.",
    "notebook_table": [
     [
      "Group",
@@ -1896,7 +1896,7 @@
      "hook": [],
      "hook_text": "A random storm leaves three of twenty original symbols. All three happen to be blue.",
      "points": [],
-     "task": "Picture a bag with ten blue and ten gold tokens. Keep three drawn at random. Then suppose you kept every blue token on purpose, and set the two outcomes side by side.",
+     "task": "Fill a bag with ten blue and ten gold tokens. Keep three drawn at random. Then keep every blue token on purpose, and set the two outcomes side by side.",
      "check": "Does a single blue majority reveal the sorting rule?",
      "answer": "No. Chance and a biased rule can both produce one blue majority."
     },
@@ -1943,7 +1943,7 @@
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record Half the warm origin offspring came from one parent. Would you treat all twenty as independent family histories?"
+    "text": "In an invented record, half the warm origin offspring came from one parent. Would you treat all twenty as independent family histories?"
    },
    "case_answer": "No. Keep family identifiers and compare several unrelated families from each origin.",
    "recap": [
@@ -1954,7 +1954,7 @@
     "C10.5a",
     "C10.6a"
    ],
-   "boss": "A resident says one cool season made the population evolve shorter stems. What evidence would support inheritance and what could change without it?",
+   "boss": "A resident says one cool season made the population evolve shorter stems. What would support inheritance and what could change without it?",
    "boss_answer": "Check several generations under comparable conditions, inherited variation and relative reproductive success. The parental contrast shrinks among offspring, so conditions during growth could explain much of it. Migration or chance could also shift frequencies.",
    "unit_flashback": "Which two entries in Unit 3 connect neighboring populations?",
    "unit_flashback_answer": "Arrivals and departures connect them. Check whether movers leave descendants.",
@@ -1966,7 +1966,7 @@
    "kind": "core",
    "title": "People Who Figured It Out",
    "pdf_page": 1211,
-   "prompt": "You compare community observations, field experiments and the people behind long records.",
+   "prompt": "Compare community science, field experiments and the people behind long records.",
    "notebook_table": [
     [
      "Notebook",
@@ -2037,7 +2037,7 @@
      ],
      "hook": [],
      "points": [],
-     "task": "Read these archive labels in order. A returns, B arrives, A returns again. Replace all three labels with sparrow. Work only from the records.",
+     "task": "Read these archive labels in order. A returns, B arrives, A returns again. Replace all three labels with sparrow. Work only from the labels.",
      "check": "What can you no longer establish from the revised list?",
      "answer": "You cannot tell which sightings belong to the same bird or confirm A returned.",
      "hook_text": "Margaret Morse Nice studied Song Sparrows. How would she know she was seeing the same bird twice?"
@@ -2066,7 +2066,7 @@
       }
      ],
      "points": [],
-     "task": "Make a credit line for designing a protocol, coordinating a route and recording observations. Ask what a route through one habitat might leave out.",
+     "task": "Make a credit line for designing a protocol, coordinating a route and recording sightings. Ask what a route through one habitat might leave out.",
      "check": "Would the volunteer count identify every individual from Nice’s notebook?",
      "answer": "No. Comparable counts and individual life histories answer different questions."
     },
@@ -2094,7 +2094,7 @@
       }
      ],
      "points": [],
-     "task": "Use the supplied records only. Compare an unaltered archive series with one showing a change in predator presence. Write what you would expect if both series changed equally.",
+     "task": "Use only the supplied series. Compare an unaltered archive series with one showing a change in predator presence. Write what you would expect if both series changed equally.",
      "check": "What would parallel change suggest?",
      "answer": "Something acting on both series. Look for that shared influence before blaming the predator for everything."
     },
@@ -2150,14 +2150,14 @@
       }
      ],
      "points": [],
-     "task": "Write a public caption crediting a team and a private ledger linking observations to stable codes. Keep personal details out of the public version.",
+     "task": "Write a public caption crediting a team and a private ledger linking sightings to stable codes. Keep personal details out of the public version.",
      "check": "Which record lets you examine changes of observer?",
      "answer": "The private coded ledger preserves that link. A collective caption alone loses it."
     }
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record An editor removes observer names but keeps every tally. What question gets harder to answer?"
+    "text": "In an invented record, an editor removes observer names but keeps every tally. What question gets harder to answer?"
    },
    "case_answer": "You lose the ability to trace a sudden change to an observer switch unless a stable identifier survives.",
    "recap": [
@@ -2180,7 +2180,7 @@
    "kind": "core",
    "title": "Modern Tools",
    "pdf_page": 1217,
-   "prompt": "You use field plots, remote imagery and models together while testing alternative causes.",
+   "prompt": "Use field plots, aerial images and models together while testing alternative causes.",
    "notebook_table": [
     [
      "Cell",
@@ -2280,7 +2280,7 @@
      "hook": [],
      "hook_text": "The same index belongs to a plot with two kinds and another with eight.",
      "points": [],
-     "task": "Draw two equal frames with the same green area. Divide the green shapes into different numbers of kinds using letters. Name a record the colors cannot supply.",
+     "task": "Draw two equal frames with the same green area. Divide the green shapes into different numbers of kinds using letters. Name what the colors cannot tell you.",
      "check": "Could a single matching index settle a richness comparison?",
      "answer": "No. The ground lists differ despite matching indices."
     },
@@ -2355,9 +2355,9 @@
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record A new map gives Q a lower value, but the image is from a later stage of growth. Can you diagnose damage?"
+    "text": "In an invented record, a new map gives Q a lower value, but the image is from a later stage of growth. Can you diagnose damage?"
    },
-   "case_answer": "Compare the same seasonal stage and inspect ground records. Treat a shift in timing and real damage as competing explanations.",
+   "case_answer": "Compare the same seasonal stage and check ground surveys. Treat a shift in timing and real damage as competing explanations.",
    "recap": [
     "C12.1a",
     "C12.2a",
@@ -2378,7 +2378,7 @@
    "kind": "core",
    "title": "Threats and Conservation",
    "pdf_page": 1223,
-   "prompt": "You set a goal for your patch, choose a comparison and specify when to change course.",
+   "prompt": "Set a goal for your patch, choose a comparison and decide when to change course.",
    "notebook_table": [
     [
      "View",
@@ -2498,9 +2498,9 @@
      "hook": [],
      "hook_text": "Two advisers disagree about the cause but both recommend retaining shelter.",
      "points": [],
-     "task": "List the actions each adviser would take under low and high shelter loss. Put a star beside an observation that changes at least one choice.",
-     "check": "Which question should get priority if money buys only one observation?",
-     "answer": "The observation most likely to change a decision that matters. Settling the cause adds little while both advisers recommend the same action."
+     "task": "List the actions each adviser would take under low and high shelter loss. Put a star beside a measurement that would change at least one choice.",
+     "check": "Which question should get priority if money buys only one measurement?",
+     "answer": "The measurement most likely to change a decision that matters. Settling the cause adds little while both advisers recommend the same action."
     },
     {
      "code": "C13.5",
@@ -2518,7 +2518,7 @@
      "hook": [],
      "hook_text": "A promising trial crosses a shelter limit after two rounds.",
      "points": [],
-     "task": "Write a rule to pause expansion if shelter falls below a chosen threshold. Decide what to do if the measurement is missing. Set the rule before reading another record.",
+     "task": "Write a rule to pause expansion if shelter falls below a chosen threshold. Decide what to do if the measurement is missing. Set the rule before reading the next count.",
      "check": "Does a missing shelter check show the threshold was met?",
      "answer": "No. Flag it and seek a valid check before expanding."
     },
@@ -2539,13 +2539,13 @@
      "hook_text": "A favorite view looks unfamiliar after the first flowers close.",
      "points": [],
      "task": "Choose a window you can recognize from your seat or adopt the supplied pair. Give each two fixed landmarks. Write one prediction, one alternative and a point in the flowering cycle for your return.",
-     "check": "What belongs on the first page of your own record?",
-     "answer": "Include boundaries, event rule, observation time, conditions, a prediction and a return plan. Take that page to the Walk."
+     "check": "What belongs on the first page of your own notebook?",
+     "answer": "Include boundaries, event rule, watch time, conditions, a prediction and a return plan. Take that page to the Walk."
     }
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record Your chosen patch has many visits but a smaller area of shelter. Who decides how to weigh those goals?"
+    "text": "In an invented record, your chosen patch has many visits but a smaller area of shelter. Who decides how to weigh those goals?"
    },
    "case_answer": "Name the affected people and the habitat objective. Report both measures and ask the responsible caretaker to agree on a threshold before the next review.",
    "recap": [
@@ -2568,7 +2568,7 @@
    "kind": "bonus",
    "title": "A Better Comparison",
    "pdf_page": 1229,
-   "prompt": "You design matched observations and identify what remains uncontrolled.",
+   "prompt": "Design matched comparisons and name what remains uncontrolled.",
    "notebook_table": [
     [
      "Pair",
@@ -2716,7 +2716,7 @@
      "hook": [],
      "hook_text": "Swapping references changes the sign of your result.",
      "points": [],
-     "task": "Calculate the changes of seven, four and eight. Subtract each reference gain from the trial gain. Decide what earlier record would help you choose a reference before you know the answer.",
+     "task": "Calculate the changes of seven, four and eight. Subtract each reference gain from the trial gain. Decide what earlier counts would help you choose a reference before you know the answer.",
      "check": "What is the range of the two contrasts?",
      "answer": "From negative one to positive three."
     },
@@ -2743,7 +2743,7 @@
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record Your ten trial counts came from ten windows in one treated plot. How many independently treated plots do you have?"
+    "text": "In an invented record, your ten trial counts came from ten windows in one treated plot. How many independently treated plots do you have?"
    },
    "case_answer": "One. Use all the windows to describe that plot, and look for more plots that were treated independently.",
    "recap": [
@@ -2766,7 +2766,7 @@
    "kind": "bonus",
    "title": "The Shape of a Population",
    "pdf_page": 1235,
-   "prompt": "You use an age distribution to test alternative futures.",
+   "prompt": "Use an age distribution to test alternative futures.",
    "notebook_table": [
     [
      "Group",
@@ -2925,7 +2925,7 @@
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record A third count lists 50 young and 50 adults but combines two years. Can it serve as a starting census?"
+    "text": "In an invented record, a third count lists 50 young and 50 adults but combines two years. Can it serve as a starting census?"
    },
    "case_answer": "Only if you reconstruct one common census date. The pooled list could count a survivor twice.",
    "recap": [
@@ -2937,7 +2937,7 @@
     "B02.6a"
    ],
    "boss": "Two groups of 100 have opposite age profiles. Which will have more adults next season? Give two sets of assumptions that reverse your answer.",
-   "boss_answer": "If half the young mature and all adults survive, B leads 90 to 60. If all young mature and only a quarter of adults survive, A leads 85 to 40. Ask for the real transition records.",
+   "boss_answer": "If half the young mature and all adults survive, B leads 90 to 60. If all young mature and only a quarter of adults survive, A leads 85 to 40. Ask for measured survival and maturation rates.",
    "unit_flashback": "What does the ledger in Unit 3 add to a survival curve?",
    "unit_flashback_answer": "It records births and movements as well as deaths. A cohort curve follows the original group.",
    "flags": {},
@@ -2948,7 +2948,7 @@
    "kind": "bonus",
    "title": "A Partnership Under Strain",
    "pdf_page": 1241,
-   "prompt": "You compare the costs and benefits of an exchange under changing conditions.",
+   "prompt": "Compare the costs and benefits of an exchange under changing conditions.",
    "notebook_table": [
     [
      "Partners",
@@ -3144,7 +3144,7 @@
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record The fungus occupies less root space when bacteria are present. Has it necessarily produced fewer descendants?"
+    "text": "In an invented record, the fungus occupies less root space when bacteria are present. Has it necessarily produced fewer descendants?"
    },
    "case_answer": "No. Occupied space and descendants are different outcomes. Ask for a direct reproductive measure.",
    "recap": [
@@ -3155,8 +3155,8 @@
     "B03.5a",
     "B03.6a"
    ],
-   "boss": "A grower calls the partnership equally valuable in all conditions. Test that claim from two partners’ perspectives and identify the missing measurement.",
-   "boss_answer": "The plant gains eight at low supply and three at high supply relative to neither. You have no direct measure of fungal return. The record to seek next is fungal growth or reproduction under the same conditions.",
+   "boss": "A grower calls the partnership equally valuable in all conditions. Test that claim from the side of each partner and identify the missing measurement.",
+   "boss_answer": "The plant gains eight at low supply and three at high supply relative to neither. You have no direct measure of fungal return. The measurement to seek next is fungal growth or reproduction under the same conditions.",
    "unit_flashback": "What did Unit 4 require before calling an exchange mutualism?",
    "unit_flashback_answer": "Look for evidence of benefit to each participant.",
    "flags": {},
@@ -3167,7 +3167,7 @@
    "kind": "bonus",
    "title": "A Network of Visits",
    "pdf_page": 1247,
-   "prompt": "You test how sampling time changes the links in a visitor network.",
+   "prompt": "Test how sampling time changes the links in a visitor network.",
    "notebook_table": [
     [
      "Window",
@@ -3343,14 +3343,14 @@
       }
      ],
      "points": [],
-     "task": "Compare one column of visit counts with a second column of existing pollen records. Leave the second blank if you only watched landings.",
+     "task": "Compare one column of visit counts with a second column of existing pollen counts. Leave the second blank if you only watched landings.",
      "check": "Which claim could you defend from the first column alone?",
      "answer": "You can report visits in the watched interval. Whether pollen was transferred stays unresolved."
     }
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record The late watch lasted three times longer than either other watch. What survives?"
+    "text": "In an invented record, the late watch lasted three times longer than either other watch. What survives?"
    },
    "case_answer": "The recorded links still occurred. Equalize effort before comparing how rapidly links accumulate.",
    "recap": [
@@ -3361,7 +3361,7 @@
     "B04.5a",
     "B04.6a"
    ],
-   "boss": "You can fund one extra watch. Where would it change your view of specialization most, and what other record would you need to claim pollination?",
+   "boss": "You can fund one extra watch. Where would it change your view of specialization most, and what else would you need to claim pollination?",
    "boss_answer": "Repeat the late watch because it adds A with Z and B with X. Alternatively, sample a period you have not watched. Before claiming pollination, ask for pollen deposited on receptive flower surfaces.",
    "unit_flashback": "Why did Unit 2 separate a contact from a visitor?",
    "unit_flashback_answer": "A repeated visit can add an event without adding another individual.",
@@ -3373,7 +3373,7 @@
    "kind": "bonus",
    "title": "Nutrients on the Move",
    "pdf_page": 1253,
-   "prompt": "You balance inputs, storage and losses across a patch boundary.",
+   "prompt": "Balance inputs, storage and losses across a patch boundary.",
    "notebook_table": [
     [
      "Budget",
@@ -3501,7 +3501,7 @@
      "hook": [],
      "hook_text": "The open plot exports 25 units while the sheltered plot exports ten.",
      "points": [],
-     "task": "Calculate outlet export as a fraction of inputs for both. Keep units and observation periods matched. Ask what the outlet cannot see.",
+     "task": "Calculate outlet export as a fraction of inputs for both. Keep units and measurement periods matched. Ask what leaves by routes the outlet does not measure.",
      "check": "Which plot exports the larger proportion at the outlet?",
      "answer": "Open exports half. Sheltered exports one quarter."
     },
@@ -3550,13 +3550,13 @@
      "hook_text": "Mixed gains twenty in measured stores despite a remainder of 45.",
      "points": [],
      "task": "Assume no other inputs and no errors for this calculation. Subtract twenty from the remainder. Propose a measurement that could challenge your answer.",
-     "check": "How much additional exit would balance the practice record?",
+     "check": "How much additional exit would balance the practice budget?",
      "answer": "Twenty five units. The calculation cannot identify the route on its own."
     }
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record A new ledger includes leaves moving from canopy to soil as an input. Should you add them?"
+    "text": "In an invented record, a new ledger includes leaves moving from canopy to soil as an input. Should you add them?"
    },
    "case_answer": "Only to a soil compartment account. For a whole patch containing both, that movement is internal.",
    "recap": [
@@ -3579,7 +3579,7 @@
    "kind": "bonus",
    "title": "When Timing Slips",
    "pdf_page": 1259,
-   "prompt": "You compare two seasonal records and test whether their overlap changes.",
+   "prompt": "Compare two seasonal records and test whether their overlap changes.",
    "notebook_table": [
     [
      "Record",
@@ -3746,7 +3746,7 @@
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record Nobody watched on days 6 and 7 of the later record. What is the honest overlap?"
+    "text": "In an invented record, nobody watched on days 6 and 7 of the later record. What is the honest overlap?"
    },
    "case_answer": "Three days are possible within the windows. Only day 5 is confirmed, and only if both were seen that day.",
    "recap": [
@@ -3769,7 +3769,7 @@
    "kind": "bonus",
    "title": "What Counts as Recovery?",
    "pdf_page": 1265,
-   "prompt": "You weigh three reference conditions and argue for a restoration goal.",
+   "prompt": "Weigh three reference conditions and argue for a restoration goal.",
    "notebook_table": [
     [
      "Reference",
@@ -3826,8 +3826,8 @@
      "hook": [],
      "hook_text": "One archive shows dense cover and another shows a much more open community.",
      "points": [],
-     "task": "Choose a reason to value each period. Check the area, season and method behind both. Describe an observation that would make you distrust one comparison.",
-     "check": "Does the oldest record automatically set your goal?",
+     "task": "Choose a reason to value each period. Check the area, season and method behind both. Describe a finding that would make you distrust one comparison.",
+     "check": "Does the oldest survey automatically set your goal?",
      "answer": "No. Age alone does not make it the right goal. Explain why its conditions and measures fit the decision."
     },
     {
@@ -3902,8 +3902,8 @@
       }
      ],
      "points": [],
-     "task": "Imagine dense new cover shading out earlier residents. Draw a loop in which the new cover keeps its advantage. Contrast it with a temporary flush that thins as earlier residents return.",
-     "check": "What record would favor a temporary phase?",
+     "task": "Sketch dense new cover shading out earlier residents. Draw a loop in which the new cover keeps its advantage. Contrast it with a temporary flush that thins as earlier residents return.",
+     "check": "What would favor a temporary phase?",
      "answer": "Repeated return of earlier residents as the new cover recedes would support it."
     },
     {
@@ -3949,7 +3949,7 @@
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record The historical list covers ten visits and the present list covers two. Do you declare loss?"
+    "text": "In an invented record, the historical list covers ten visits and the present list covers two. Do you declare loss?"
    },
    "case_answer": "Hold back the claim of loss. Compare the first two matched visits or extend present effort.",
    "recap": [
@@ -3971,7 +3971,7 @@
    "kind": "bonus",
    "title": "A Record Someone Else Can Use",
    "pdf_page": 1271,
-   "prompt": "You write a protocol and test whether a second observer could repeat it.",
+   "prompt": "Write a protocol and test whether someone else could repeat it.",
    "notebook_table": [
     [
      "Observer",
@@ -4025,7 +4025,7 @@
      "points": [],
      "task": "Name your patch privately. Describe two stable landmarks and draw the boundary relative to them. Replace precise public directions with a private reference code.",
      "check": "What must a second authorized observer be able to recover?",
-     "answer": "They need the boundary, viewing position and event rule from the protected record."
+     "answer": "They need the boundary, viewing position and event rule from the protected notes."
     },
     {
      "code": "B08.2",
@@ -4063,7 +4063,7 @@
      "hook": [],
      "hook_text": "The first two observers both classify ten events yet disagree about certainty.",
      "points": [],
-     "task": "Compare totals of certain and unclear records. Ask for event identifiers. Picture two readers who flag different contacts but reach the same totals.",
+     "task": "Compare totals of certain and unclear events. Ask for event identifiers. Then take two readers who flag different contacts but reach the same totals.",
      "check": "Can equal totals establish event by event agreement?",
      "answer": "No. Pair the same events and compare each decision."
     },
@@ -4123,16 +4123,16 @@
      "hook": [],
      "hook_text": "A published rate says “four” with no unit, interval or raw count.",
      "points": [],
-     "task": "Write a compact record with window, observer code, starting stage, rule, duration, count, uncertainty and version. Give a reader only that page and ask them to reproduce the rate.",
+     "task": "Write a compact entry with window, observer code, starting stage, rule, duration, count, uncertainty and version. Give a reader only that page and ask them to reproduce the rate.",
      "check": "What is the final check before you close the notebook?",
-     "answer": "Recompute the rate from the saved count and valid time. State its unit and make sure the decision still follows. Use that record for your own patch on the Walk."
+     "answer": "Recompute the rate from the saved count and valid time. State its unit and make sure the decision still follows. Use that format for your own patch on the Walk."
     }
    ],
    "case": {
     "title": "One more piece of evidence",
-    "text": "Invented record An editor fills a missing visit with zero so every cell has a number. How would you repair the file?"
+    "text": "In an invented record, an editor fills a missing visit with zero so every cell has a number. How would you repair the file?"
    },
-   "case_answer": "Restore a missing flag, document the correction and recompute rates using observed time only.",
+   "case_answer": "Restore a missing flag, document the correction and recompute rates using watched time only.",
    "recap": [
     "B08.1a",
     "B08.2a",
@@ -4141,7 +4141,7 @@
     "B08.5a",
     "B08.6a"
    ],
-   "boss": "Two careful observers disagree after reading your protocol. Would you revise the definition, keep both series or start again? Give a rule for joining the records.",
+   "boss": "Two careful observers disagree after reading your protocol. Would you revise the definition, keep both series or start again? Give a rule for joining the two series.",
    "boss_answer": "Keep the raw entries and have both observers classify the same archived events independently under the revised definition. Join only categories that can be rebuilt under both rules. Where that fails, mark the break in the series plainly.",
    "unit_flashback": "What must you preserve from Unit 1 when you pass on a patch?",
    "unit_flashback_answer": "Keep your window boundaries and edge rule so the next reader measures the same area.",
@@ -4152,7 +4152,7 @@
  "walk": {
   "field": {
    "title": "Which patch deserves a second look?",
-   "intro": "A caretaker wants to put a viewing seat beside one of two flower patches. Someone has written “twice as many pollinators” beside the brighter patch. Decide what your observations justify. You may recommend either view, both views or another round of observation.",
+   "intro": "A caretaker wants to put a viewing seat beside one of two flower patches. Someone has written “twice as many pollinators” beside the brighter patch. Decide what your counts justify. You may recommend either patch, both patches or another round of counting.",
    "parts": [
     {
      "t": "Choose your route",
@@ -4162,7 +4162,7 @@
     {
      "t": "Draw your boundaries",
      "sub": "5 to 10 minutes",
-     "x": "Give each view a private name. Mark two landmarks and two comparable windows. Choose a visible event such as a landing on an open flower. Decide whether a return counts, how you treat a hidden contact and which side owns a shared edge. Write your rule before counting. If you cannot see flowers, use both supplied views."
+     "x": "Give each view a private name. Mark two landmarks and two comparable windows. Choose a visible event such as a landing on an open flower. Decide whether a return counts, how you treat a hidden contact and which side owns a shared edge. Write your rule before counting. If you cannot see flowers, use both supplied windows."
     },
     {
      "t": "Watch for the same length of time",
@@ -4172,7 +4172,7 @@
     {
      "t": "Defend a decision",
      "sub": "15 to 30 minutes",
-     "x": "Show your two totals and their observation times. Give a rate for each patch and say exactly what the rate describes. Compare at least two explanations. For each, predict what you would see in the same future comparison. Open the folded note on the answer page only after writing your prediction. Keep your original answer alongside your revision. Name a date relative to flowering when you will revisit your own patch."
+     "x": "Show your two totals and their watch times. Give a rate for each patch and say exactly what the rate describes. Compare at least two explanations. For each, predict what you would see in the same future comparison. Open the folded note on the answer page only after writing your prediction. Keep your original answer alongside your revision. Name a date relative to flowering when you will revisit your own patch."
     }
    ]
   },

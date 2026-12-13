@@ -1,8 +1,8 @@
 {
  "id": "fungi",
  "title": "Fungi",
- "subtitle": "The hidden life of a patch",
- "intro": "Six caps appeared along an arc in the grass. A week later you can see only two. How many organisms have you lost? Keep that question open. Draw six dots today and give yourself enough space to change the lines between them. By the end of this course you will have several ways to explain the same six dots.",
+ "subtitle": "Caps, threads and what they feed on",
+ "intro": "Six caps appeared along an arc in the grass. A week later you can see only two. How many organisms have you lost? Keep that question open. Draw six dots today and give yourself enough space to change the lines between them. The course gives you several ways to explain the same six dots.",
  "imported_from": {
   "file": "Wildway-Complete.pdf",
   "pages": [
@@ -17,7 +17,7 @@
    "title": "Not a Plant",
    "pdf_page": 307,
    "prompt": "If you see six caps, what exactly have you counted?",
-   "notebook": "Draw a surface line across your page. Keep everything above it in solid ink. Use dots for each possible path out of sight, and let the table tell you where your pen should change.",
+   "notebook": "Draw a surface line across your page. Keep everything above it in solid ink. Use dots for each possible path out of sight, and let the table tell you where to switch from ink to dots.",
    "notebook_table": [
     [
      "Record",
@@ -147,7 +147,7 @@
        ]
       }
      ],
-     "task": "Draw a route from air to leaf to root to fungus. Now imagine the leaf has fallen. Leave space beside it for a second route through decay.",
+     "task": "Draw a route from air to leaf to root to fungus. Then draw the leaf on the ground. Leave space beside it for a second route through decay.",
      "check": "Where would you put sunlight on the first route?",
      "answer": "Show it entering the process at the green leaf. Put the carbon coming from carbon dioxide on a separate arrow."
     },
@@ -196,8 +196,8 @@
        ]
       }
      ],
-     "task": "Draw a long chain outside a line. Show an enzyme moving out and small pieces moving in. Imagine a chemical test that detects only the intact chain.",
-     "check": "If the chain disappears from view, have you shown that the fungus absorbed the pieces?",
+     "task": "Draw a long chain outside a line. Show an enzyme moving out and small pieces moving in. Assume a chemical test detects only the intact chain.",
+     "check": "If the test no longer finds the chain, have you shown that the fungus absorbed the pieces?",
      "answer": "No. The chain may have broken apart outside. Look for evidence that its components crossed the wall of the thread."
     },
     {
@@ -292,7 +292,7 @@
      ],
      "task": "Draw a cap and stalk above a line. Below it, add threads reaching past both edges of the cap. Cover the top half of the page with your hand.",
      "check": "Which biological boundary did the outline of the cap miss?",
-     "answer": "It left out the mycelium. Even a complete picture of the mushroom would not show the entire organism."
+     "answer": "It left out the mycelium. Even a complete photo of the mushroom would not show the entire organism."
     },
     {
      "code": "1.6",
@@ -340,13 +340,13 @@
       }
      ],
      "task": "Draw six dots. Place all six along one arc, then redraw the same dots above two overlapping arcs. Label the dots observed and the arcs proposed.",
-     "check": "What number remains the same across your two pictures?",
+     "check": "What number remains the same across your two drawings?",
      "answer": "The count of visible structures stays at six. The number of networks beneath them is unresolved, and genetic comparisons could challenge either map."
     }
    ],
    "case": {
     "title": "A gap in the circle",
-    "text": "A child draws a closed ring around the six caps in your first record. An older map shows four caps on the opposite side of the same arc. A maintenance note says the ground between the two arcs changed before the new watch. Which lines would you keep and which would you make tentative?"
+    "text": "A child draws a closed ring around the six caps in your first drawing. An older map shows four caps on the opposite side of the same arc. A maintenance note says the ground between the two arcs changed before the new count. Which lines would you keep and which would you make tentative?"
    },
    "case_answer": "Keep each dated set of dots and the boundary of the changed ground. Use a dotted ring as one possible history and two arcs as another. The place and date labels survive either account.",
    "recap": [
@@ -357,8 +357,8 @@
     "1.5a",
     "1.6a"
    ],
-   "boss": "An illustrator shows six caps as six small plants. Redraw the carbon route and propose two possible boundaries for the organisms. What evidence would make you choose between them?",
-   "boss_answer": "Draw carbon arriving through dead material, with digestion outside the threads and absorption into one possible network. A series of connected views and matching genetic records could support a common origin. In the second version, sketch two overlapping networks and let one receive carbon through a plant root. Look for a verified root association and genetic differences among the fruiting bodies. Treat the carbon source and the number of individuals as two different questions.",
+   "boss": "An illustrator shows six caps as six small plants. Redraw the carbon route and propose two possible boundaries for the organisms. What would make you choose between them?",
+   "boss_answer": "Draw carbon arriving through dead material, with digestion outside the threads and absorption into one possible network. A series of photos showing connected threads and matching genetic results could support a common origin. In the second version, sketch two overlapping networks and let one receive carbon through a plant root. Look for a verified root association and genetic differences among the fruiting bodies. Treat the carbon source and the number of individuals as two different questions.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -394,7 +394,7 @@
      "Branch crosses the area"
     ]
    ],
-   "opening_answer": "A shows continuity. B offers an association and C gives a possible earlier route. Check whether C depicts the same area before connecting the records.",
+   "opening_answer": "A shows continuity. B offers an association and C gives a possible earlier route. Check whether C depicts the same area before connecting them.",
    "clue_task": "Which record most directly supports a wood connection for its own cup?",
    "clue": [
     {
@@ -448,9 +448,9 @@
        ]
       }
      ],
-     "task": "Picture a dark cup above an unbroken line of leaves. In a second drawing add a branch buried just below the line. Leave the real surface undisturbed.",
+     "task": "Draw a dark cup above an unbroken line of leaves. In a second drawing add a branch buried just below the line. Leave the real surface undisturbed.",
      "check": "Which detail in a top view would settle whether wood is underneath?",
-     "answer": "A top view with the base hidden cannot settle it. Look for an existing side image that shows the cup joined to the wood."
+     "answer": "A top view with the base hidden cannot settle it. Look for an existing side photo that shows the cup joined to the wood."
     },
     {
      "code": "2.2",
@@ -493,7 +493,7 @@
        ]
       }
      ],
-     "task": "Imagine two paper fans, one fixed by the edge and one pinned through its broad face. Sketch the shadow each casts in a side view. Put a dot where support enters.",
+     "task": "Take two paper fans, one fixed by the edge and one pinned through its broad face. Sketch the shadow each casts in a side view. Put a dot where support enters.",
      "check": "What would you ask for if both look like circles from below?",
      "answer": "Ask for a side view showing the contact with the wood. A circular outline alone leaves the attachment open.",
      "flashback": "Which Unit 1 boundary does even a perfect side view leave open?",
@@ -542,7 +542,7 @@
      ],
      "task": "Draw a living crown above a trunk with a shaded central column. Place a possible decay route inside the column and a second route at a living root.",
      "check": "Does a shelf on a living trunk prove that the fungus attacks living cells?",
-     "answer": "No. The host is alive, but the material used could be dead. Look for records that locate the active tissue."
+     "answer": "No. The host is alive, but the material used could be dead. Look for studies that locate the active tissue."
     },
     {
      "code": "2.4",
@@ -686,13 +686,13 @@
       }
      ],
      "task": "Near a tree draw a buried branch and a living root crossing at a shallow angle. Place three dots where the routes almost overlap. Extend both routes beyond the dots.",
-     "check": "Where would an older exposed view be most informative?",
+     "check": "Where would an older photo of the exposed ground tell you most?",
      "answer": "Look where the proposed routes part. An attachment there could point to one route. Being near a trunk leaves both open."
     }
    ],
    "case": {
     "title": "The path of a buried branch",
-    "text": "In your older image a branch crosses the line where cups now stand. A later note shows the branch was moved before the first cups appeared. A short piece remained at one end. Where can the old image still help?"
+    "text": "In your older photo a branch crosses the line where cups now stand. A later note shows the branch was moved before the first cups appeared. A short piece remained at one end. Where can the old photo still help?"
    },
    "case_answer": "Mark the retained end as a place where a buried connection remains plausible. Withdraw the claim that the entire line still follows the old branch. Keep a second possible route on the map.",
    "recap": [
@@ -703,7 +703,7 @@
     "2.5a",
     "2.6a"
    ],
-   "boss": "Three caps line up beside a living trunk. A buried branch crosses the same line. Argue for two explanations of the pattern and name one view that could change your mind.",
+   "boss": "Three caps line up beside a living trunk. A buried branch crosses the same line. Argue for two explanations of the pattern and name one photo that could change your mind.",
    "boss_answer": "Lean toward the branch if a dated image shows a continuous attachment to it. Ask for an earlier side photograph taken where the proposed branch moves away from the living roots. Treat a root association as a competing explanation for unidentified caps. Look for existing root material that shows a fungal mantle and is reliably linked to the caps. A shared position is weak evidence by itself.",
    "flags": {
     "invented": true,
@@ -838,7 +838,7 @@
        ]
       }
      ],
-     "task": "Represent the three components with three colors. Erase equal amounts in two drawings but choose different colors. Imagine that you can weigh the sheets without seeing them.",
+     "task": "Represent the three components with three colors. Erase equal amounts in two drawings but choose different colors. Assume that you can weigh the sheets without seeing them.",
      "check": "What would equal losses fail to reveal?",
      "answer": "They would hide which components declined. Ask for measurements of the remaining components in both logs.",
      "flashback": "What did the enzyme arrows in Unit 1 show?",
@@ -885,7 +885,7 @@
        ]
       }
      ],
-     "task": "On a drawing of a log shade the outer rim and leave pale strands inside. Set that description beside a second record that gives only a pale color. Rank the two.",
+     "task": "On a drawing of a log shade the outer rim and leave pale strands inside. Set that description beside a second one that gives only a pale color. Rank the two.",
      "check": "Which description gives you more reason to propose white rot?",
      "answer": "The first combines texture with color. Treat the pattern as a working description and ask about changes in lignin."
     },
@@ -934,7 +934,7 @@
        ]
       }
      ],
-     "task": "Imagine ten units of lignin among fifty total units. Now hold the lignin at ten and cut the total to twenty. Compare the proportions without adding anything.",
+     "task": "Start with ten units of lignin among fifty total units. Then hold the lignin at ten and cut the total to twenty. Compare the proportions without adding anything.",
      "check": "Did a higher proportion require new lignin?",
      "answer": "No. The share rose from one fifth to one half while the amount stayed at ten. A percentage needs a denominator."
     },
@@ -979,7 +979,7 @@
        ]
       }
      ],
-     "task": "Put your two texture sketches at opposite ends of a page. Between them place a record with one expected enzyme group missing but several others present. Write the enzyme findings apart from the description of appearance.",
+     "task": "Put your two texture sketches at opposite ends of a page. Between them place a case with one expected enzyme group missing but several others present. Write the enzyme findings apart from the description of appearance.",
      "check": "Does an intermediate case make the endpoint sketches useless?",
      "answer": "No. They still describe outcomes. Avoid forcing every combination of enzymes into one of two exclusive groups."
     },
@@ -1028,9 +1028,9 @@
        ]
       }
      ],
-     "task": "Take two records at the same temperature. One describes dry new wood with little nitrogen. The other describes very old wood with low respiration. Choose a different missing measurement for each.",
-     "check": "Would a single moisture reading explain both records?",
-     "answer": "No. For the early record, check moisture and nitrogen. For the late one ask what material remains. Match temperature and decay stage whenever you set records side by side.",
+     "task": "Take two logs at the same temperature. One is dry new wood with little nitrogen. The other is very old wood with low respiration. Choose a different missing measurement for each.",
+     "check": "Would a single moisture reading explain both logs?",
+     "answer": "No. For the new log, check moisture and nitrogen. For the old one, ask what material remains. Match temperature and decay stage whenever you compare logs.",
      "flashback": "Why did Unit 2 separate a living tree from its heartwood?",
      "flashback_answer": "Dead wood can occur inside a living tree. Note the tissue used before assigning a role."
     }
@@ -1049,7 +1049,7 @@
     "3.6a"
    ],
    "boss": "Two logs lose the same dry mass. One keeps its outline and one breaks into blocks. Describe two possible changes inside and propose a test that accounts for missing carbon.",
-   "boss_answer": "A blocky remnant suggests preferential removal of carbohydrates. Compare the amount of lignin left with its starting amount. Track detached pieces before attributing lost dry mass to respiration. A log that keeps its shape might still have lost several components. Set cellulose and lignin analyses beside the gas measurements. Measure carbon content too, because the Boss gives only dry mass.",
+   "boss_answer": "A blocky remnant suggests preferential removal of carbohydrates. Compare the amount of lignin left with its starting amount. Track detached pieces before attributing lost dry mass to respiration. A log that keeps its shape might still have lost several components. Set cellulose and lignin analyses beside the gas measurements. Measure carbon content too, because the question gives only dry mass.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -1061,8 +1061,8 @@
    "kind": "core",
    "title": "Partners",
    "pdf_page": 325,
-   "prompt": "If a nutrient travels in one direction, what do you know about the trip back?",
-   "notebook": "Give every transfer an arrow and every outcome a separate box. Treat the two rows as imaginary partnerships under different conditions. Transfers use the same arbitrary units within each column.",
+   "prompt": "If a nutrient travels in one direction, what do you know about the return route?",
+   "notebook": "Give every transfer an arrow and every outcome a separate box. Treat the two rows as invented partnerships under different conditions. Transfers use the same arbitrary units within each column.",
    "notebook_table": [
     [
      "Pair",
@@ -1232,7 +1232,7 @@
      ],
      "task": "Scatter twelve dots across a page. Give four dots a second ring to mean hard to access. Draw a root and add a network reaching six dots, two of them ringed.",
      "check": "Does reaching six dots prove that six were absorbed?",
-     "answer": "No. Reaching a dot shows only contact. You need evidence that the material was accessible and entered the partners."
+     "answer": "No. Reaching a dot shows only contact. You need to show that the material was accessible and entered the partners."
     },
     {
      "code": "4.4",
@@ -1320,7 +1320,7 @@
        ]
       }
      ],
-     "task": "In fictional records paired plants reach 9 and 12 grams in one setting and 5 and 6 in another. Put the partnered plant first. Work out the difference in grams for each pair.",
+     "task": "In an invented trial, paired plants reach 9 and 12 grams in one setting and 5 and 6 in another. Put the partnered plant first. Work out the difference in grams for each pair.",
      "check": "Which setting shows the larger loss in grams?",
      "answer": "The first pair differs by three grams and the second by one. Plant mass alone says nothing about how the fungus fared.",
      "flashback": "How did the Unit 3 ledger distinguish a proportion from an amount?",
@@ -1371,14 +1371,14 @@
        ]
       }
      ],
-     "task": "Draw a line between two roots through a fungus. Add a second path through soil. Mark the seedling’s growth on a separate graph. Imagine a tracer reaching the seedling in both drawings.",
+     "task": "Draw a line between two roots through a fungus. Add a second path through soil. Mark the seedling’s growth on a separate graph. Draw a tracer reaching the seedling in both.",
      "check": "What must you add before calling the transfer a benefit?",
      "answer": "Measure growth or survival against a matched alternative. Establish the route as a question of its own. A claim of preference also needs a comparison with unrelated seedlings."
     }
    ],
    "case": {
     "title": "Two arrows and a blank box",
-    "text": "The two plants in your opening table finish at the same mass. Matched records without a fungus finish smaller for plant A and larger for plant B. Is your comparison of phosphorus enough to explain the growth result?"
+    "text": "The two plants in your opening table finish at the same mass. Matched plants grown without a fungus finish smaller for plant A and larger for plant B. Is your comparison of phosphorus enough to explain the growth result?"
    },
    "case_answer": "The higher recorded phosphorus delivery in B does not predict a larger growth advantage here. Check initial size, light, soil and carbon allocation. The table says little about fungal growth.",
    "recap": [
@@ -1389,8 +1389,8 @@
     "4.5a",
     "4.6a"
    ],
-   "boss": "A tracer appears in a neighboring seedling but the seedling grows no faster. What two interpretations deserve a hearing? Choose a comparison before calling the transfer a benefit.",
-   "boss_answer": "A fungal route could carry a tracer without improving measured growth over the observation period. Compare seedlings with and without the connection under matched light and nutrient conditions and follow survival as well. A soil route might account for the tracer. Ask for records in which material can move through soil but no continuous fungal route exists. Treat tracer arrival and later growth as separate results, and avoid assuming deliberate help.",
+   "boss": "A tracer appears in a neighboring seedling but the seedling grows no faster. What are two possible interpretations? Choose a comparison before calling the transfer a benefit.",
+   "boss_answer": "A fungal route could carry a tracer without improving measured growth over the observation period. Compare seedlings with and without the connection under matched light and nutrient conditions and follow survival as well. A soil route might account for the tracer. Ask for trials in which material can move through soil but no continuous fungal route exists. Treat tracer arrival and later growth as separate results, and avoid assuming deliberate help.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -1402,7 +1402,7 @@
    "kind": "core",
    "title": "Spores and Surfaces",
    "pdf_page": 331,
-   "prompt": "How much growing surface can fit under one small roof?",
+   "prompt": "How much spore bearing surface fits under one small cap?",
    "notebook": "On paper, set thin upright blades beside square tubes. Each model covers the same base. Count both sides of a blade and the four inside walls of a tube. Ignore the ends and edges.",
    "notebook_table": [
     [
@@ -1621,7 +1621,7 @@
       }
      ],
      "task": "Sketch three frames. First leave a gap between drop and film. Then make them touch. In the last frame draw the spore away from its support. Mark the moment you would want to slow down.",
-     "check": "Why would a still picture of a wet spore leave the mechanism uncertain?",
+     "check": "Why would a still photo of a wet spore leave the mechanism uncertain?",
      "answer": "It would miss the sequence linking contact, movement of water and departure. You need closely spaced frames."
     },
     {
@@ -1743,7 +1743,7 @@
    "title": "Why Identification Is Hard",
    "pdf_page": 337,
    "prompt": "Two confident names arrive for one photograph. Which detail would actually tell them apart?",
-   "notebook": "Treat A and B as fictional reference cards. Draw a line through an option only if a visible character contradicts it. Leave the original view unchanged.",
+   "notebook": "Treat A and B as fictional reference cards. Draw a line through an option only if a visible character contradicts it. Leave the original photo unchanged.",
    "notebook_table": [
     [
      "Record",
@@ -1766,7 +1766,7 @@
      "Hidden"
     ]
    ],
-   "opening_answer": "Neither. Brown occurs on both cards. Hidden means the image supplies no evidence about that feature.",
+   "opening_answer": "Neither. Brown occurs on both cards. Hidden means the photo says nothing about that feature.",
    "clue_task": "Which candidate does the photograph exclude?",
    "clue": [
     {
@@ -1824,9 +1824,9 @@
        ]
       }
      ],
-     "task": "Make two fictional cards for the same patch. Write purple on one and brown on the other. Add different dates but no information tying the two views to one cap.",
+     "task": "Make two fictional cards for the same patch. Write purple on one and brown on the other. Add different dates but no note tying the two photos to one cap.",
      "check": "Do the colors prove that the cards show two species?",
-     "answer": "No. Age could account for the change. The cards also do not show that both views are of one cap. Keep both possibilities open.",
+     "answer": "No. Age could account for the change. The cards also do not show that both photos are of one cap. Keep both possibilities open.",
      "flashback": "How could a change in the Unit 2 attachment view alter your shortlist?",
      "flashback_answer": "An edge attachment and a top attachment give different structural evidence despite a similar outline."
     },
@@ -1873,7 +1873,7 @@
      ],
      "task": "Draw a stalk with a ring and basal cup. Cover the lower half of your drawing. Make a table with columns for seen, absent and hidden, and place each feature once.",
      "check": "How would you record a base concealed by litter?",
-     "answer": "Mark it hidden and leave it that way. Use an existing wider image if one is available. A hidden base supplies no evidence of absence."
+     "answer": "Mark it hidden and leave it that way. Use an existing wider photo if there is one. A hidden base is not an absent one."
     },
     {
      "code": "6.3",
@@ -1924,9 +1924,9 @@
        ]
       }
      ],
-     "task": "Imagine reference A has blades and reference B has pores. Both show a smooth brown upper surface. You have only a top view. Choose one more archived image.",
-     "check": "Would a sharper picture of the same upper surface settle this comparison?",
-     "answer": "No. Ask for an existing view from below that shows pores or blades. If none exists, leave the record broad."
+     "task": "Reference A has blades and reference B has pores. Both show a smooth brown upper surface. You have only a top view. Choose one more archived photo.",
+     "check": "Would a sharper photo of the same upper surface settle this comparison?",
+     "answer": "No. Ask for an existing photo from below that shows pores or blades. If none exists, leave the identification broad."
     },
     {
      "code": "6.4",
@@ -1975,7 +1975,7 @@
      ],
      "task": "The archive has a detailed drawing of spores, a separate fruiting body photograph and no shared record number. Sketch the link you would need before combining them.",
      "check": "What is the weakness even if both images are excellent?",
-     "answer": "You cannot yet connect the microscope record to the photographed find. Ask for a shared specimen number or another documented link.",
+     "answer": "You cannot yet connect the spore drawing to the photographed find. Ask for a shared specimen number or another documented link.",
      "flashback": "Which Unit 5 comparison survives an identical count of eight?",
      "flashback_answer": "Spore position inside a sac or on projections can separate the two drawings."
     },
@@ -2077,9 +2077,9 @@
        ]
       }
      ],
-     "task": "Write a caption with what you saw, what was hidden and what you would need next. End the visit there. Leave every find untouched and in place. Never move a cap, clear its base or disturb its surroundings to complete an identification. The record is still worth keeping if the name stays open.",
+     "task": "Write a caption with what you saw, what was hidden and what you would need next. End the visit there. Leave every find untouched and in place. Never move a cap, clear its base or disturb its surroundings to complete an identification. The page is still worth keeping if the name stays open.",
      "check": "You cannot see the base without moving the object. What should you do?",
-     "answer": "Stop. Write down the description and the uncertainty. Use an existing record from home if it helps. Otherwise leave the name open and the find undisturbed."
+     "answer": "Stop. Write down the description and the uncertainty. Check existing photos at home if it helps. Otherwise leave the name open and the find undisturbed."
     }
    ],
    "case": {
@@ -2095,8 +2095,8 @@
     "6.5a",
     "6.6a"
    ],
-   "boss": "A single top view earns two confident species names. Write a public caption, choose two missing records and explain how you would end the visit if neither existed.",
-   "boss_answer": "Use a broad caption and ask for an existing underside view and an image of the base from the same record. If a verified image rules out one card, check for other candidates before narrowing the name. Then look for a linked microscope drawing and a comparison with vetted reference material. If neither exists, stay with the broad description, end the visit and leave the site intact. The label does not justify a closer look.",
+   "boss": "A single photo from above draws two confident species names. Write a public caption, choose two missing images and explain how you would end the visit if neither existed.",
+   "boss_answer": "Use a broad caption and ask for an existing underside photo and a photo of the base from the same find. If a verified image rules out one card, check for other candidates before narrowing the name. Then look for a linked microscope drawing and a comparison with vetted reference material. If neither exists, stay with the broad description, end the visit and leave the site intact. The label does not justify a closer look.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -2109,7 +2109,7 @@
    "title": "When to Appear",
    "pdf_page": 343,
    "prompt": "A clipboard lists three zeros. Were there three good looks?",
-   "notebook": "Draw three boxes for each visit. Record visible area, time spent and visible bodies separately. Put a question mark where you have no observation. Reserve zero for a completed count.",
+   "notebook": "Draw three boxes for each visit. Record visible area, time spent and visible bodies separately. Put a question mark where you did not look. Reserve zero for a completed count.",
    "notebook_table": [
     [
      "Visit",
@@ -2191,7 +2191,7 @@
       }
      ],
      "task": "Draw two timelines for six visits. On top mark a cap at visits two and three. Below, sketch one possible persistent network and another that ended later. Keep both lines dotted.",
-     "check": "Can the surface records choose between the two hidden histories?",
+     "check": "Can the surface counts choose between the two hidden histories?",
      "answer": "No. They show only when caps were visible. They leave the duration of the hidden network unresolved."
     },
     {
@@ -2235,7 +2235,7 @@
        ]
       }
      ],
-     "task": "Write eight weekly counts of 0, 3, 0, 0, 0, 4, 0 and 0. Now use only visits one and five. Then try two and six instead.",
+     "task": "Write eight weekly counts of 0, 3, 0, 0, 0, 4, 0 and 0. Keep only visits one and five. Then try two and six instead.",
      "check": "How many appearances would the two reduced schedules suggest?",
      "answer": "The first catches neither pulse and the second catches both. Both schedules use two visits. Timing changes the answer.",
      "flashback": "What did you record for a hidden stalk base in Unit 6?",
@@ -2429,7 +2429,7 @@
      ],
      "task": "Mark an old window at visits four to six. Put new pulses at two and eight. Plan a schedule that could reveal a shift and still repeat the old count. Use the practice series from home.",
      "check": "What would you preserve when adding visits?",
-     "answer": "Hold the old dates, area, duration and view fixed so the counts stay comparable. Add earlier and later checks as a separate series, and still write down every zero."
+     "answer": "Hold the old dates, area, duration and viewpoint fixed so the counts stay comparable. Add earlier and later checks as a separate series, and still write down every zero."
     }
    ],
    "case": {
@@ -2446,7 +2446,7 @@
     "7.6a"
    ],
    "boss": "A team reports a decline after three blank visits. Use timing and visibility to challenge the conclusion, then design a return schedule that could also detect a real decline.",
-   "boss_answer": "Repeat the original dates, duration and views and add balanced visits on either side. A shifted peak with a similar total across the wider window would favor a timing change. Pair the patch with another of similar substrate and cover. Track visible area, effort and weather over several seasons. A continuing reduction under matched observation would strengthen concern about fruiting. Treat survival of the hidden fungus as a separate question.",
+   "boss_answer": "Repeat the original dates, duration and viewpoints and add balanced visits on either side. A shifted peak with a similar total across the wider window would favor a timing change. Pair the patch with another of similar substrate and cover. Track visible area, effort and weather over several seasons. A continuing reduction under matched effort would strengthen concern about fruiting. Treat survival of the hidden fungus as a separate question.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -2487,7 +2487,7 @@
      "Unknown"
     ]
    ],
-   "opening_answer": "C has a different profile even though it sits between nearby records of X. Keep D in the comparison.",
+   "opening_answer": "C has a different profile even though it sits between nearby samples of X. Keep D in the comparison.",
    "lessons": [
     {
      "code": "8.1",
@@ -2563,8 +2563,8 @@
       }
      ],
      "task": "Draw a strip across your ring where a path was widened. Predict where a later arc might appear if expansion continues on just one side.",
-     "check": "What earlier record would help most?",
-     "answer": "Look for a dated view from before the path changed. Compare the same sections of the arc, including the part away from the path."
+     "check": "What earlier photo would help most?",
+     "answer": "Look for a dated photo from before the path changed. Compare the same sections of the arc, including the part away from the path."
     },
     {
      "code": "8.3",
@@ -2636,9 +2636,9 @@
        ]
       }
      ],
-     "task": "On squared paper put four matching records at the corners of a square. Draw one boundary around all four, then a narrow winding route between them.",
+     "task": "On squared paper put four matching samples at the corners of a square. Draw one boundary around all four, then a narrow winding route between them.",
      "check": "What do the two drawings disagree about?",
-     "answer": "They enclose different areas while fitting the same points. Records from the middle could decide between them.",
+     "answer": "They enclose different areas while fitting the same points. Samples from the middle could decide between them.",
      "flashback": "Why did six caps in Unit 1 leave the count open?",
      "flashback_answer": "One underlying network can produce several bodies. A photograph gives positions without proving connections."
     },
@@ -2841,8 +2841,8 @@
       }
      ],
      "task": "Use two outlines on paper. Show the early covering and then mark places where tissue remains in a later drawing. Do not fill in a hidden base.",
-     "check": "Would a late image without a visible ring rule out an earlier covering?",
-     "answer": "No. Check which part of the covering you mean and what the image actually shows. Look for earlier views of the same body."
+     "check": "Would a late photo without a visible ring rule out an earlier covering?",
+     "answer": "No. Check which part of the covering you mean and what the photo actually shows. Look for earlier photos of the same body."
     },
     {
      "code": "9.3",
@@ -2914,9 +2914,9 @@
        ]
       }
      ],
-     "task": "Draw the same branch before and after rain. Keep the gall in both images. Add a second arrow from the horns to the next spore stage.",
-     "check": "What would a dry view without horns establish?",
-     "answer": "It records no visible horns then. It cannot exclude an earlier or later display on the same gall.",
+     "task": "Draw the same branch before and after rain. Keep the gall in both drawings. Add a second arrow from the horns to the next spore stage.",
+     "check": "What would a photo taken in dry weather, without horns, establish?",
+     "answer": "It shows no visible horns on that day. It cannot exclude an earlier or later display on the same gall.",
      "flashback": "How did Unit 5 distinguish production from later travel?",
      "flashback_answer": "It separated the structure making spores, the launch and subsequent transport. Evidence for one leaves the other steps open."
     },
@@ -2953,7 +2953,7 @@
        ]
       }
      ],
-     "task": "Draw two apple leaves and one juniper. Draw an arrow from a cup toward each proposed destination. Cross out one arrow using the host evidence.",
+     "task": "Draw two apple leaves and one juniper. Draw an arrow from a cup toward each proposed destination. Cross out one arrow using what you know about the hosts.",
      "check": "Which arrow survives?",
      "answer": "Keep the arrow to juniper. That describes a possible destination without claiming that a particular spore arrived."
     },
@@ -3084,7 +3084,7 @@
        ]
       }
      ],
-     "task": "Label the crown, central wood and root on a supplied outline. Put a question mark beside each region that the outside view hides.",
+     "task": "Label the crown, central wood and root on a supplied outline. Put a question mark beside each region you cannot see from outside.",
      "check": "Does the location of a shelf identify the first tissue affected?",
      "answer": "No. The attachment gives a location. A history of internal changes would help locate the first affected tissue."
     },
@@ -3121,7 +3121,7 @@
        ]
       }
      ],
-     "task": "Lay two dated crown outlines over a fixed grid. Count how many squares lost cover. Leave a separate column for direct evidence of a fungus.",
+     "task": "Lay two dated crown outlines over a fixed grid. Count how many squares lost cover. Leave a separate column for direct signs of a fungus.",
      "check": "Which column can you fill from these outlines?",
      "answer": "Only the change in crown cover. A change overhead does not identify the process at the roots."
     },
@@ -3159,7 +3159,7 @@
       }
      ],
      "task": "Read an archived drawing labeled pale fan inside the trunk. Pair it with a photograph of sparse foliage. Leave every surface intact outdoors.",
-     "check": "Which record shows the organism more directly?",
+     "check": "Which item shows the fungus more directly?",
      "answer": "The documented fan shows fungal tissue. The foliage shows the host response. Neither alone dates the start of damage."
     },
     {
@@ -3200,7 +3200,7 @@
      ],
      "task": "Join two root outlines with a dotted line. Add dates for the first recorded damage at each end. Reverse the line and see whether the dates rule that route out.",
      "check": "Why might damage be seen first at the root that was infected later?",
-     "answer": "The two hosts could show symptoms after different delays or have been watched at different times. Look for earlier records of both roots.",
+     "answer": "The two hosts could show symptoms after different delays or have been watched at different times. Look for earlier photos or samples of both roots.",
      "flashback": "Why did Unit 2 distinguish attachment from nutrition?",
      "flashback_answer": "A structure on a living tree may use dead material inside it. The outside position cannot identify the cells used."
     },
@@ -3296,7 +3296,7 @@
     "10.6a"
    ],
    "boss": "A tree declines after a dry spell and fruiting bodies appear. Lay out two sequences of events and choose a record that could reverse the order in your explanation.",
-   "boss_answer": "A root problem could have slowed growth before drought made the decline worse. Look for a verified early record of the same roots and check neighboring trees with similar moisture histories. An earlier stress could have reduced vigor before colonization of dead tissue. Set dated tissue records beside measured growth. Leave causal order unresolved if every fungal record comes late.",
+   "boss_answer": "A root problem could have slowed growth before drought made the decline worse. Look for a verified early record of the same roots and check neighboring trees with similar moisture histories. An earlier stress could have reduced vigor before colonization of dead tissue. Set dated tissue samples beside measured growth. Leave causal order unresolved if every fungal find comes late.",
    "flags": {
     "invented": true,
     "table_prediction": true,
@@ -3596,7 +3596,7 @@
    "kind": "core",
    "title": "Modern Tools",
    "pdf_page": 373,
-   "prompt": "Which record is tied to the original object?",
+   "prompt": "Which file is tied to the original specimen?",
    "notebook": "Title a page “A broken accession”. Can you attach the match to the photographed cap?",
    "notebook_table": [
     [
@@ -3620,7 +3620,7 @@
      "Matches A and B"
     ]
    ],
-   "opening_answer": "No. The sequence carries another number. Check the original ledger before joining the records.",
+   "opening_answer": "No. The sequence carries another number. Check the original ledger before joining the photo and the sequence.",
    "lessons": [
     {
      "code": "12.1",
@@ -3658,7 +3658,7 @@
        ]
       }
      ],
-     "task": "Imagine a drawing with a scale bar of ten units. A cell spans three bars and a spore half a bar. Write down the two lengths and what the drawing does not show.",
+     "task": "A drawing has a scale bar of ten units. A cell spans three bars and a spore half a bar. Write down the two lengths and what the drawing does not show.",
      "check": "Which missing feature could matter more than either length?",
      "answer": "Ask whether spores are enclosed or borne on projections. The calculated lengths of thirty and five units do not answer that."
     },
@@ -3695,7 +3695,7 @@
        ]
       }
      ],
-     "task": "Use 100 paper cards to represent the reported fraction. Place unresolved cards together. Set aside a separate box for records with no sequence.",
+     "task": "Use 100 paper cards to represent the reported fraction. Place unresolved cards together. Set aside a separate box for specimens with no sequence.",
      "check": "Why keep those boxes separate?",
      "answer": "A shared or uninformative sequence is evidence of limited resolution. A missing sequence means the comparison has not been made."
     },
@@ -3732,7 +3732,7 @@
        ]
       }
      ],
-     "task": "Suppose one test leaves cards A and B tied and another leaves A and C tied. Draw the intersection. Repeat with both tests tying A and B.",
+     "task": "One test leaves cards A and B tied and another leaves A and C tied. Draw the intersection. Repeat with both tests tying A and B.",
      "check": "When does the second comparison add resolution?",
      "answer": "The first pair of tests leaves only A in common if the candidate list is complete. The repeated tie leaves both candidates."
     },
@@ -3769,7 +3769,7 @@
        ]
       }
      ],
-     "task": "Give three records the same group code. Leave two names blank. Copy the code beside your tentative label so another reader can retrace it.",
+     "task": "Give three samples the same group code. Leave two names blank. Copy the code beside your tentative label so someone else can retrace it.",
      "check": "Does a unique group code guarantee one biological species?",
      "answer": "No. It identifies the grouping reliably. What that grouping means biologically is still open.",
      "flashback": "What did Unit 6 teach about a high match score?",
@@ -3809,8 +3809,8 @@
       }
      ],
      "task": "Take a reference tied to a numbered specimen and one from a soil sample. Choose which could support a fresh comparison with a photographed cap.",
-     "check": "Which record would you investigate first for physical characters?",
-     "answer": "Start with the numbered specimen and check the image link. The soil record can show where the fungus occurs, but it preserves no visible cap."
+     "check": "Which reference would you check first for physical characters?",
+     "answer": "Start with the numbered specimen and check the photo link. The soil sample can show where the fungus occurs, but it preserves no visible cap."
     },
     {
      "code": "12.6",
@@ -3851,9 +3851,9 @@
        ]
       }
      ],
-     "task": "Draw three linked boxes labeled image, specimen and sequence. Break the second link. Then imagine the sequence matches a named reference perfectly.",
+     "task": "Draw three linked boxes labeled image, specimen and sequence. Break the second link. Then assume the sequence matches a named reference perfectly.",
      "check": "What can you still report?",
-     "answer": "Report the image description and the sequence match separately. Restore the link before attributing that match to the pictured structure."
+     "answer": "Report what the photo shows and the sequence match separately. Restore the link before attributing that match to the pictured structure."
     }
    ],
    "case": {
@@ -3870,7 +3870,7 @@
     "12.6a"
    ],
    "boss": "A barcode matches two names while the microscope record favors one. Audit the links to the original material and state where you would stop.",
-   "boss_answer": "Follow the image through its specimen number to the microscope record and the sequence. If the chain holds and a verified character excludes one candidate, report the better supported name and say what limitation remains. If the reference sequences cannot be verified, keep both names as candidates. Ask for an independent character or another marker that separates them. If doubt remains, stay with the broader description.",
+   "boss_answer": "Follow the photo through its specimen number to the microscope record and the sequence. If the chain holds and a verified character excludes one candidate, report the better supported name and say what limitation remains. If the reference sequences cannot be verified, keep both names as candidates. Ask for an independent character or another marker that separates them. If doubt remains, stay with the broader description.",
    "flags": {
     "invented": true,
     "table_prediction": true,
@@ -3884,7 +3884,7 @@
    "title": "Threats and Conservation",
    "pdf_page": 379,
    "prompt": "Which loss would be hardest to reverse?",
-   "notebook": "Start a page called “One place to keep”. Which record identifies a unique feature at immediate risk?",
+   "notebook": "Start a page called “One place to keep”. Which entry identifies a unique feature at immediate risk?",
    "notebook_table": [
     [
      "Patch",
@@ -3945,7 +3945,7 @@
        ]
       }
      ],
-     "task": "Draw two rows of logs. Give the first row one stage of decay and the second three stages. Imagine saving the same number from each.",
+     "task": "Draw two rows of logs. Give the first row one stage of decay and the second three stages. Save the same number from each.",
      "check": "Which choice keeps a wider range of stages?",
      "answer": "Choosing from the second row keeps several stages. Note which stage would disappear under the other choice."
     },
@@ -3984,7 +3984,7 @@
      ],
      "task": "Give two logs the same length but different tree identities. Conceal one identity and ask which comparison becomes weaker.",
      "check": "Does equal length establish equal fungal diversity?",
-     "answer": "No. Check wood identity, decay stage and observation method. The study gives a reason to ask, not a count for your logs."
+     "answer": "No. Check wood identity, decay stage and survey method. The study gives a reason to ask, not a count for your logs."
     },
     {
      "code": "13.3",
@@ -4022,7 +4022,7 @@
        ]
       }
      ],
-     "task": "Compare a shaded patch with a bright one using existing records of moisture and cover. Keep fruiting counts in a separate column.",
+     "task": "Compare a shaded patch with a bright one using existing moisture and cover readings. Keep fruiting counts in a separate column.",
      "check": "Why would you avoid treating shade as a moisture reading?",
      "answer": "Shade describes light. Check actual moisture readings at the right surface and time before claiming a difference."
     },
@@ -4062,11 +4062,11 @@
        ]
       }
      ],
-     "task": "Imagine the proposed decision always falls on visit three. Plot counts of 0, 0, 9, 0 for A and 4, 4, 0, 4 for B.",
+     "task": "Assume the decision always rests on visit three. Plot counts of 0, 0, 9, 0 for A and 4, 4, 0, 4 for B.",
      "check": "What changes when you include every visit?",
      "answer": "A wins on visit three. Across all visits B counts twelve bodies against nine. Neither total alone measures conservation value.",
      "flashback": "Why keep missed visits separate in Unit 7?",
-     "flashback_answer": "A missed visit contributes no observation. Counting it as a blank can make a patch look less active."
+     "flashback_answer": "A missed visit contributes no count. Counting it as a blank can make a patch look less active."
     },
     {
      "code": "13.5",
@@ -4106,7 +4106,7 @@
      ],
      "task": "From a seat at home draft a note describing a shelf and a sparse crown. Give dates, avoid a diagnosis and request a qualified assessment if management depends on tree condition.",
      "check": "What should stay out of your note?",
-     "answer": "Leave out claims that the visible fungus caused the decline or that you know the tree’s structural condition. State exactly what you observed."
+     "answer": "Leave out claims that the visible fungus caused the decline or that you know the tree’s structural condition. State exactly what you saw."
     },
     {
      "code": "13.6",
@@ -4144,8 +4144,8 @@
        ]
       }
      ],
-     "task": "Name your patch privately or adopt the two views in the Walk. Draw a fixed frame, choose a duration and list one thing that could change your recommendation. Keep your first sketch for the next visit.",
-     "check": "What will you record if the view is empty?",
+     "task": "Name your patch privately or use the two invented surfaces in the Walk. Draw a fixed frame, choose a duration and list one thing that could change your recommendation. Keep your first sketch for the next visit.",
+     "check": "What will you record if nothing is visible?",
      "answer": "Write the visible area, effort and zero visible bodies. Mark hidden ground separately. Keep the return appointment and the question open."
     }
    ],
@@ -4163,7 +4163,7 @@
     "13.6a"
    ],
    "boss": "A team can retain a log or protect a shaded litter patch. Choose a priority under uncertainty, argue for it and name a result that would reverse it.",
-   "boss_answer": "Keep the log if no comparable wood remains nearby. Note its stage, nearby alternatives and repeated views. Reconsider if the log can stay under a revised plan or B faces complete loss. Protect the litter if the change would remove the last comparable shaded surface. Ask for seasonal records and a map of the cover that will remain. Switch if equivalent cover remains and wood loss is irreversible.",
+   "boss_answer": "Keep the log if no comparable wood remains nearby. Note its stage, nearby alternatives and repeated photos. Reconsider if the log can stay under a revised plan or B faces complete loss. Protect the litter if the change would remove the last comparable shaded surface. Ask for seasonal counts and a map of the cover that will remain. Switch if equivalent cover remains and wood loss is irreversible.",
    "flags": {
     "invented": true,
     "table_prediction": true,
@@ -4342,7 +4342,7 @@
       }
      ],
      "task": "Read A and B from the top down. Stop at the first layer where the patterns diverge. Use the diagram rather than lifting a real edge.",
-     "check": "Where is the most useful missing view?",
+     "check": "Which missing section would help most?",
      "answer": "Ask for an existing lower section that shows either a compact underside or attachment into the support.",
      "flashback": "Where else did you use a hidden lower face in Unit 5?",
      "flashback_answer": "A pore viewed from below concealed a tube and its inner walls."
@@ -4435,7 +4435,7 @@
     "B1.5a",
     "B1.6a"
    ],
-   "boss": "Two lichen sections have similar surfaces but different internal layers. Explain how the partners in each might reach light and water. What view would you request?",
+   "boss": "Two lichen sections have similar surfaces but different internal layers. Explain how the partners in each might reach light and water. What section would you request?",
    "boss_answer": "Measure the distance from the exposed surface to the partner cells in sections at the same scale. A light measurement at each band could test whether thickness matters. Records of wetting and drying over time would address water. Ask for a labeled section showing both faces and the support. Layer position alone cannot measure access to water.",
    "flags": {
     "invented": true,
@@ -4450,7 +4450,7 @@
    "kind": "bonus",
    "title": "A Forest Below Ground",
    "pdf_page": 391,
-   "prompt": "What would count as evidence of a benefit?",
+   "prompt": "What would show that a seedling benefited?",
    "notebook": "Title a page “Eight in, five out”. Which measurement differs between the two seedlings?",
    "notebook_table": [
     [
@@ -4586,7 +4586,7 @@
        ]
       }
      ],
-     "task": "Imagine eight labeled units arriving and five leaving. Work out total traffic and net change over the same period.",
+     "task": "Eight labeled units arrive and five leave. Work out total traffic and net change over the same period.",
      "check": "Which number belongs in a balance sheet for the receiver?",
      "answer": "A gain of three units. Thirteen describes total movement. Neither is a growth measurement."
     },
@@ -4705,7 +4705,7 @@
        ]
       }
      ],
-     "task": "Write a proposed benefit before reading the growth record. Put survival, growth and tracer arrival in separate columns.",
+     "task": "Write a proposed benefit before reading the growth data. Put survival, growth and tracer arrival in separate columns.",
      "check": "If both groups grow equally, what can you say?",
      "answer": "Report no observed growth advantage over that interval. Other outcomes remain open and the route still needs testing."
     }
@@ -4738,7 +4738,7 @@
    "title": "Life as a Single Cell",
    "pdf_page": 397,
    "prompt": "Do the cells form one sequence?",
-   "notebook": "Start a page called “Three cropped frames”. Which record is hardest to align? A has a bud near a dark birth scar. B has a bud opposite the scar. C shows a branching cell chain. Use the table for measurements.",
+   "notebook": "Start a page called “Three cropped frames”. Which frame is hardest to align? A has a bud near a dark birth scar. B has a bud opposite the scar. C shows a branching cell chain. Use the table for measurements.",
    "notebook_table": [
     [
      "Frame",
@@ -4907,8 +4907,8 @@
        ]
       }
      ],
-     "task": "Cover the earliest two frames of your sequence. Imagine finding a bud beside a scar without knowing the order.",
-     "check": "Would this single picture establish the axial pattern?",
+     "task": "Cover the earliest two frames of your sequence. You now see a bud beside a scar without knowing the order.",
+     "check": "Would this single frame establish the axial pattern?",
      "answer": "No. It might show a later bipolar event. Recover the first division and track the cell across frames.",
      "flashback": "How did Unit 8 complicate a claim based on shape alone?",
      "flashback_answer": "The shape of a visible patch left open the number and boundaries of individuals."
@@ -4983,7 +4983,7 @@
        ]
       }
      ],
-     "task": "Weigh a caption claiming the entire species always lives as separate cells against one describing a single image. Base your reasoning on the supplied drawings.",
+     "task": "Weigh a caption claiming the entire species always lives as separate cells against one describing a single frame. Base your reasoning on the supplied drawings.",
      "check": "Which caption can survive a later image of connected cells?",
      "answer": "The caption limited to the original frame can remain accurate. Check the identity and continuity of the lineage before extending the result."
     }
@@ -4992,7 +4992,7 @@
     "title": "Three cropped frames",
     "text": "A timestamp now shows that C in the opening table came before A. Does that rule out every connection?"
    },
-   "case_answer": "It rules out a simple forward sequence from A to C in this record. The forms could still come from related cells.",
+   "case_answer": "It rules out a simple forward sequence from A to C in this series. The forms could still come from related cells.",
    "recap": [
     "B3.1a",
     "B3.2a",
@@ -5002,7 +5002,7 @@
     "B3.6a"
    ],
    "boss": "A series shows buds and a branching form. Propose two ways to link the frames and a reason to reject your preferred sequence.",
-   "boss_answer": "Propose a single lineage if intermediate records show repeated buds remaining attached. Ask for a continuous sequence with stable cell landmarks and scale. Treat the chain as a separate observation if a frame switch or different lineage label breaks continuity. Check the junctions against a branching thread and keep both interpretations.",
+   "boss_answer": "Propose a single lineage if intermediate frames show repeated buds remaining attached. Ask for a continuous sequence with stable cell landmarks and scale. Treat the chain as a separate finding if a frame switch or different lineage label breaks continuity. Check the junctions against a branching thread and keep both interpretations.",
    "flags": {
     "invented": true,
     "schematic": true,
@@ -5070,9 +5070,9 @@
        ]
       }
      ],
-     "task": "Draw two square beams with identical outlines. Give one a solid interior and the other a central gap. Shade the region hidden in a surface picture.",
+     "task": "Draw two square beams with identical outlines. Give one a solid interior and the other a central gap. Shade the region hidden in a surface photo.",
      "check": "Can an outside width tell you how much continuous material crosses the middle?",
-     "answer": "No. Ask for a section or another record of internal continuity."
+     "answer": "No. Ask for a cross section or another way to see inside."
     },
     {
      "code": "B4.2",
@@ -5149,7 +5149,7 @@
      ],
      "task": "On one square draw cracks only along its length. On another add breaks across it. Trace continuous lines from end to end.",
      "check": "Which added feature interrupts more of your drawn paths?",
-     "answer": "The crossing breaks interrupt paths that previously ran the length of the drawing. A mechanical record would be needed to measure the consequence."
+     "answer": "The crossing breaks interrupt paths that previously ran the length of the drawing. A bending test would be needed to measure the consequence."
     },
     {
      "code": "B4.4",
@@ -5184,7 +5184,7 @@
        ]
       }
      ],
-     "task": "Give one card the texture label and another the enzyme evidence. Write a third card describing what was actually lost from the beam.",
+     "task": "Give one card the texture label and another the enzyme results. Write a third card describing what was actually lost from the beam.",
      "check": "Which card tests the outcome most directly?",
      "answer": "Measured component loss tests what happened. Genes indicate possibilities and texture describes a visible result.",
      "flashback": "Why did Unit 3 keep percentages beside amounts?",
@@ -5265,7 +5265,7 @@
      ],
      "task": "One fictional beam loses ten carbon units in gas and two in pieces. Reverse those numbers for the other. Add a new column for measured bending under a fixed load.",
      "check": "Which column would directly help compare mechanical change?",
-     "answer": "The bending column does, as long as the readings are taken under the same conditions over time. Equal carbon losses do not supply those measurements. Use only existing records."
+     "answer": "The bending column does, as long as the readings are taken under the same conditions over time. Equal carbon losses do not supply those measurements. Use only existing measurements."
     }
    ],
    "case": {
@@ -5282,7 +5282,7 @@
     "B4.6a"
    ],
    "boss": "Two beams lose strength at different rates. Describe how their internal structure might differ and explain why a surface photograph may mislead you.",
-   "boss_answer": "Ask for matching sections across the beam. Blocks and crossing cracks suggest interrupted paths through the material. Set the sections beside a time series of deflection on matched supports. Investigate a different distribution of material loss inside an apparently intact rim. Check component records and internal gaps. A surface color and one load test cannot identify a fungus or a failure threshold.",
+   "boss_answer": "Ask for matching sections across the beam. Blocks and crossing cracks suggest interrupted paths through the material. Set the sections beside a time series of deflection on matched supports. Investigate a different distribution of material loss inside an apparently intact rim. Check component measurements and internal gaps. A surface color and one load test cannot identify a fungus or a failure threshold.",
    "flags": {
     "invented": true,
     "table_prediction": true,
@@ -5351,7 +5351,7 @@
      ],
      "task": "Draw the support and mark the last frame with contact. Give that frame time zero and the next frame a positive time.",
      "check": "What if the first frame already shows a gap?",
-     "answer": "The launch happened before the visible sequence. Note the first observed position apart from the unknown starting point."
+     "answer": "The launch happened before the visible sequence. Note the first visible position apart from the unknown starting point."
     },
     {
      "code": "B5.2",
@@ -5388,7 +5388,7 @@
      ],
      "task": "Draw an oval with a small drop at one end and a thin film on its side. Enlarge the drop in three successive frames.",
      "check": "Which change brings the two regions into contact?",
-     "answer": "The growing drop reaches the film. A picture after they merge cannot show how long the earlier gap lasted."
+     "answer": "The growing drop reaches the film. A frame taken after they merge cannot show how long the earlier gap lasted."
     },
     {
      "code": "B5.3",
@@ -5428,7 +5428,7 @@
      ],
      "task": "Make three event cards for contact, departure and drift. Give contact and departure the same recorded time in a slow camera sequence.",
      "check": "Does a shared timestamp prove both events started together?",
-     "answer": "No. The interval between frames may hide their order. Ask for a faster existing record of the first motion."
+     "answer": "No. The interval between frames may hide their order. Ask for existing footage of the first motion at a higher frame rate."
     },
     {
      "code": "B5.4",
@@ -5546,7 +5546,7 @@
       }
      ],
      "task": "Plot identical first movements for two dots. Bend one track sharply after it passes the lower edge. Add the time of a gust.",
-     "check": "What observation would favor a difference in transport?",
+     "check": "What would favor a difference in transport?",
      "answer": "Similar early tracks followed by divergence at the gust would favor later transport. Compare several releases with and without a gust."
     }
    ],
@@ -5631,9 +5631,9 @@
        ]
       }
      ],
-     "task": "Use the illustrated records from home. Trace the original outline on paper and mark the new gaps separately from changes on the remaining surface.",
+     "task": "Use the illustrated leaves at home. Trace the original outline on paper and mark the new gaps separately from changes on the remaining surface.",
      "check": "Which change tells you directly that pieces are missing from the outline?",
-     "answer": "A break in the outline shows missing area in that view. Check whether a fold or overlap could hide it."
+     "answer": "A break in the outline shows missing area in that photo. Check whether a fold or overlap could hide it."
     },
     {
      "code": "B6.2",
@@ -5708,9 +5708,9 @@
        ]
       }
      ],
-     "task": "Label three possible contributors beside the two leaf outlines. Put a question mark beside each cause that the image alone cannot distinguish.",
+     "task": "Label three possible contributors beside the two leaf outlines. Put a question mark beside each cause that the photo alone cannot distinguish.",
      "check": "Can you assign all missing material to fungi?",
-     "answer": "No. Look for independent activity records, evidence of animal damage and fragments carried away."
+     "answer": "No. Look for independent activity measurements, signs of animal damage and fragments carried away."
     },
     {
      "code": "B6.4",
@@ -5748,7 +5748,7 @@
        ]
       }
      ],
-     "task": "Imagine the film covers half the leaf on both dates. Replace two of four sequence labels in the second record.",
+     "task": "The film covers half the leaf on both dates. Replace two of four sequence labels in the second sample.",
      "check": "Which measure changed while cover stayed the same?",
      "answer": "The set of organisms present changed. The area alone would miss that difference.",
      "flashback": "What was outside the original log in Unit 3 but still in the ledger?",
@@ -5834,7 +5834,7 @@
    ],
    "case": {
     "title": "Two leaves under glass",
-    "text": "Go back to the opening table. A later image shows that one of A’s detached pieces came from a third leaf. It covers three units. What changes?"
+    "text": "Go back to the opening table. A later photo shows that one of A’s detached pieces came from a third leaf. It covers three units. What changes?"
    },
    "case_answer": "A now has 14 traceable units compared with B’s 15. Mark the other piece as foreign and revise the ranking.",
    "recap": [
@@ -5845,8 +5845,8 @@
     "B6.5a",
     "B6.6a"
    ],
-   "boss": "Two submerged leaf records show different rates of change. Use the supplied images to tell fragmentation apart from biological activity and identify one missing measure.",
-   "boss_answer": "Compare missing edges with detached pieces using stable vein landmarks. Ask for a wider frame or a flow record to check export. A fragmented outline can retain much of its area nearby. Check independent records of microbial activity over the same period. A film alone does not distinguish fungi from bacteria. Measure both activity and remaining material before assigning the loss.",
+   "boss": "Two submerged leaves show different rates of change. Use the supplied photos to tell fragmentation apart from biological activity and identify one missing measure.",
+   "boss_answer": "Compare missing edges with detached pieces using stable vein landmarks. Ask for a wider frame or a flow measurement to check export. A fragmented outline can retain much of its area nearby. Check independent measurements of microbial activity over the same period. A film alone does not distinguish fungi from bacteria. Measure both activity and remaining material before assigning the loss.",
    "flags": {
     "invented": true,
     "schematic": true,
@@ -6076,7 +6076,7 @@
       }
      ],
      "task": "Give a fictional soil sequence a group code. Put an illustrated specimen in the next row without a code. Add a blank for the missing link.",
-     "check": "Would matching words in the two captions join the records?",
+     "check": "Would matching words in the two captions join the sequence and the specimen?",
      "answer": "No. Look for a documented connection between the illustrated specimen and a sequence. Do not turn a group reference into a nomenclatural type by assumption."
     },
     {
@@ -6125,7 +6125,7 @@
    ],
    "case": {
     "title": "One picture, two files",
-    "text": "Return to the opening table. A later copy includes a cup. Its artist never saw the original object. Does that resolve the old record?"
+    "text": "Return to the opening table. A later copy includes a cup. Its artist never saw the original object. Does that settle the old plate?"
    },
    "case_answer": "Treat the cup as a later interpretation until independent documentation establishes its source. Keep both images and their dates.",
    "recap": [
@@ -6151,7 +6151,7 @@
    "title": "A Year of Vanishing Acts",
    "pdf_page": 427,
    "prompt": "Which blank deserves another visit?",
-   "notebook": "Title a page “A season without a middle”. Where is the strongest evidence of a visible blank?",
+   "notebook": "Title a page “A season without a middle”. Which period makes the strongest case for a true blank?",
    "notebook_table": [
     [
      "Period",
@@ -6209,7 +6209,7 @@
        ]
       }
      ],
-     "task": "Divide a page into twelve equal periods. Choose one watch in each and mark two spare dates for missed visits. Use the fictional records if you prefer.",
+     "task": "Divide a page into twelve equal periods. Choose one watch in each and mark two spare dates for missed visits. Use the invented counts if you prefer.",
      "check": "Why mark the replacement dates now?",
      "answer": "A plan made in advance limits the temptation to replace only quiet visits with busy ones. Flag every change of date."
     },
@@ -6362,7 +6362,7 @@
        ]
       }
      ],
-     "task": "Keep one scheduled visit per period. Add three short watches around the suspected gap and give those records a separate color.",
+     "task": "Keep one scheduled visit per period. Add three short watches around the suspected gap and give those counts a separate color.",
      "check": "Which counts should you use first for a comparison with last year?",
      "answer": "Start with the unchanged schedule and effort. Use the extra watches to study what the original schedule might miss."
     },
@@ -6402,7 +6402,7 @@
        ]
       }
      ],
-     "task": "Name your private patch or return to the indoor record. Save a frame, duration, group description and review date. Write a result that would count against your favorite explanation.",
+     "task": "Name your private patch or return to the indoor version. Save a frame, duration, group description and review date. Write a result that would count against your favorite explanation.",
      "check": "When would you revise the plan?",
      "answer": "Revise it when coverage changes or repeated extra watches reveal missed pulses. Leave the old series intact and note when the change began."
     }
@@ -6411,7 +6411,7 @@
     "title": "A season without a middle",
     "text": "In the opening table, the late visits all followed a change in camera angle. Can you still compare periods directly?"
    },
-   "case_answer": "Keep the recorded zeros but flag the change in view. Match the old frame or overlap the two frames before comparing.",
+   "case_answer": "Keep the recorded zeros but flag the change in camera angle. Match the old frame or overlap the two frames before comparing.",
    "recap": [
     "B8.1a",
     "B8.2a",
@@ -6420,8 +6420,8 @@
     "B8.5a",
     "B8.6a"
    ],
-   "boss": "A year of records contains a long blank interval. Design a second year that tests two explanations without changing every feature of the survey.",
-   "boss_answer": "Hold the original timing and frame, and make sure the middle visits are completed. Add short watches between fixed visits to catch brief pulses, and analyze them on their own. Test loss of visibility with a second matched view at the same times. If both stay clear and counts remain lower across repeated seasons, investigate a fruiting change without assuming the network died.",
+   "boss": "A year of counts contains a long blank interval. Design a second year that tests two explanations without changing every feature of the survey.",
+   "boss_answer": "Hold the original timing and frame, and make sure the middle visits are completed. Add short watches between fixed visits to catch brief pulses, and analyze them on their own. Test loss of visibility with a second matched camera at the same times. If both stay clear and counts remain lower across repeated seasons, investigate a fruiting change without assuming the network died.",
    "flags": {
     "invented": true,
     "table_prediction": true,
@@ -6433,27 +6433,27 @@
  "walk": {
   "field": {
    "title": "What would you leave in place?",
-   "intro": "Allow 45 to 90 minutes after Unit 13. A grounds team can keep one patch undisturbed while it reviews a proposed change. Recommend a patch or explain why you need more evidence. You can earn full credit without seeing a fungus.",
+   "intro": "Allow 45 to 90 minutes after Unit 13. A grounds team can keep one patch undisturbed while it reviews a proposed change. Recommend a patch or explain why you need another visit. You can earn full credit without seeing a fungus.",
    "parts": [
     {
      "t": "Choose two surfaces",
      "sub": "5 to 10 minutes",
-     "x": "Use the paired records on the next page from a seat at home or choose two visible surfaces from a dry public path. Stay well back from water. Avoid dams, weirs, mudflats and storm beaches. Leave everything in place. Never lift, turn or touch a find or its cover. Use a distant view or switch to the indoor record if your view is blocked."
+     "x": "Use the invented pair on the next page from a seat at home or choose two visible surfaces from a dry public path. Stay well back from water. Avoid dams, weirs, mudflats and storm beaches. Leave everything in place. Never lift, turn or touch a find or its cover. Look from a distance, or switch to the indoor version if something blocks your line of sight."
     },
     {
      "t": "Make two maps",
      "sub": "15 to 30 minutes",
-     "x": "Spend equal time on each view. Mark the area you can see, a fixed landmark and a hidden part. Draw the visible boundary of one feature on each surface. Use dots for what you think lies beyond the view. If nothing shows, mark two possible locations for a future appearance. Sketch a route by which carbon could reach one of them."
+     "x": "Spend equal time on each surface. Mark the area you can see, a fixed landmark and a hidden part. Draw the visible boundary of one feature on each surface. Use dots for what you think lies beyond what you can see. If nothing shows, mark two possible locations for a future appearance. Sketch a route by which carbon could reach one of them."
     },
     {
      "t": "Try to disprove your story",
      "sub": "15 to 30 minutes",
-     "x": "Give two explanations for a visible pattern or a blank. Compare decomposition with a possible partnership. Name a clue each would predict. Sketch a possible spore surface and mark whether you saw it. Write the most precise description you can defend. Name one record that could narrow it and one reason a reference match could mislead you. Read the return record at home or repeat your views from the same safe point."
+     "x": "Give two explanations for a visible pattern or a blank. Compare decomposition with a possible partnership. Name a clue each would predict. Sketch a possible spore surface and mark whether you saw it. Write the most precise description you can defend. Name one photo that could narrow it and one reason a reference match could mislead you. Read the return record at home or repeat your sketches from the same safe point."
     },
     {
      "t": "Write to the grounds team",
      "sub": "10 to 20 minutes",
-     "x": "Recommend a decision in four sentences. Mention one cost of your choice, the evidence that changed your mind and a result that would make you reconsider. Choose a return interval, a fixed view and a way to log blank visits. Keep the location private. Finish by naming one question you want to follow on your own patch."
+     "x": "Recommend a decision in four sentences. Mention one cost of your choice, the detail that changed your mind and a result that would make you reconsider. Choose a return interval, a fixed viewpoint and a way to log blank visits. Keep the location private. Finish by naming one question you want to follow on your own patch."
     }
    ]
   },
@@ -6474,12 +6474,12 @@
     {
      "t": "Judge your page",
      "sub": "",
-     "x": "Give yourself one point for each result. You recorded effort and visibility for both views. You separated visible edges from a possible connection. You traced carbon and compared two roles. You marked the identification limit and explained why you stopped. You made a reversible decision with a return plan. Revisit any missing item before you finish. Use the same test on either route."
+     "x": "Give yourself one point for each result. You recorded effort and visibility for both rectangles. You separated visible edges from a possible connection. You traced carbon and compared two roles. You marked the identification limit and explained why you stopped. You made a reversible decision with a return plan. Revisit any missing item before you finish. Use the same test on either route."
     },
     {
      "t": "Two defensible letters",
      "sub": "",
-     "x": "You might retain A because removing the trunk would remove both observed attachment sites. You might instead protect the litter in B because the earlier image raises a question about concealed wood. A blank return leaves that question open. In either letter ask for matched views through several intervals and explain how a newly visible attachment could change your priority. You need no species name for either argument."
+     "x": "You might retain A because removing the trunk would remove both observed attachment sites. You might instead protect the litter in B because the earlier photo raises a question about buried wood. A blank return leaves that question open. In either letter ask for matched photos over several intervals and explain how a newly visible attachment could change your priority. You need no species name for either argument."
     }
    ]
   }

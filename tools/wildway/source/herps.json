@@ -40,7 +40,7 @@
      "Four visible"
     ]
    ],
-   "opening_answer": "B has five clawed digits. A fits the illustrated salamander front foot. C has a cropped margin and cannot supply a complete count.",
+   "opening_answer": "B has five clawed digits. A fits the illustrated salamander front foot. C has a cropped margin and cannot give a complete count.",
    "clue_task": "Which drawing would you set beside a lizard first, and which one stays unresolved? A has four rounded tips. B has five clawed tips. C ends at a crop.",
    "clue": [
     {
@@ -148,7 +148,7 @@
       }
      ],
      "task": "Set a patch of repeated edges beside a single white reflection. Draw only the edges you can actually follow and leave any washed out area blank.",
-     "check": "Does a shiny patch establish smooth skin?",
+     "check": "Does a shiny patch mean the skin is smooth?",
      "answer": "No. Glare may hide a boundary. Ask for a different angle or an evenly lit portion of the same flank."
     },
     {
@@ -192,9 +192,9 @@
        ]
       }
      ],
-     "task": "Use the opening drawings. Cover the last digit of B with a slip of paper. Name one way your artificial crop changes the comparison.",
+     "task": "Use the opening drawings. Cover the last digit of B with a slip of paper. Name one way the crop changes the comparison.",
      "check": "Can a count of five separate these examples?",
-     "answer": "No. Five fits either hind foot. Verify that the foot is complete and examine the tips for claws."
+     "answer": "No. Five fits either hind foot. Check that the foot is complete and look at the tips for claws."
     },
     {
      "code": "1.4",
@@ -291,7 +291,7 @@
       }
      ],
      "task": "On paper draw a small pad at the end of a long line. Move the line across a gap, then widen only the pad. Describe what changed each time.",
-     "check": "Which alteration directly increased reach?",
+     "check": "Which change increased reach?",
      "answer": "Lengthening or extending the limb changes reach. Widening the tip changes the surface available for contact."
     },
     {
@@ -368,7 +368,7 @@
    "title": "The Boundary of the Body",
    "pdf_page": 736,
    "prompt": "A salamander appears among leaves. No pond appears anywhere in the picture.",
-   "notebook": "Use invented water units for equal intervals. Subtract loss from uptake in each row before interpreting it.",
+   "notebook": "Use invented water units for equal intervals. Subtract loss from uptake in each row before reading anything into it.",
    "notebook_table": [
     [
      "Interval",
@@ -392,7 +392,7 @@
     ]
    ],
    "opening_answer": "B gains and loses two. A gains three overall and C loses three. No row measures oxygen.",
-   "clue_task": "Which record shows no net change despite continuing exchange?",
+   "clue_task": "Which row shows no net change even though water still moves in and out?",
    "clue": [
     {
      "id": "2.0",
@@ -442,7 +442,7 @@
      ],
      "task": "Give two fictional bodies ten water units each. Let one lose one unit and the other lose three. Draw outward arrows of different widths.",
      "check": "Does the smaller arrow mean the first body loses nothing?",
-     "answer": "It still loses one unit. A lower rate of loss is compatible with a continuing need for water."
+     "answer": "It still loses one unit. Losing less does not end its need for water."
     },
     {
      "code": "2.2",
@@ -491,7 +491,7 @@
      ],
      "task": "Draw an oxygen arrow from the surroundings through the skin. Add a water arrow pointing out. Use different symbols so you can follow both at once.",
      "check": "Does oxygen entering prove that water is entering too?",
-     "answer": "No. The arrows refer to different substances. You need a separate record of the water balance.",
+     "answer": "No. The arrows refer to different substances. You need a separate measure of water balance.",
      "flashback": "What did a reflection hide in Unit 1?",
      "flashback_answer": "Glare could hide scale boundaries. An image does not measure gas flow either."
     },
@@ -542,7 +542,7 @@
      ],
      "task": "Make a three column chart for skin, mouth lining and lungs. Mark supported pathways for this animal. Add a second row for an amphibian you have never studied.",
      "check": "Which entries should you leave blank in the second row?",
-     "answer": "Leave all three unknown until you have evidence. This example cannot settle the breathing routes of every amphibian."
+     "answer": "Leave all three unknown until someone has measured them. This example cannot settle the breathing routes of every amphibian."
     },
     {
      "code": "2.4",
@@ -640,7 +640,7 @@
      ],
      "task": "Draw the two frames in order. Underline the visible change and put a question mark beside your explanation for it.",
      "check": "Which part is an interpretation?",
-     "answer": "The interpretation is the idea that the toad was evaluating the surface. Leg position and contact are what was actually recorded."
+     "answer": "The interpretation is the idea that the toad was evaluating the surface. Leg position and contact are what the frames show."
     },
     {
      "code": "2.6",
@@ -695,14 +695,14 @@
      "check": "What would you compare before blaming distance from water?",
      "answer": "Compare surface moisture, exposure and time spent on each route. Distance to open water may miss a damp path entirely.",
      "flashback": "Which reminder from Unit 1 matters when you cannot see water?",
-     "flashback_answer": "A feature outside the frame remains unknown. Open water and a damp surface are also different observations."
+     "flashback_answer": "A feature outside the frame remains unknown. Open water and a damp surface are also different things."
     }
    ],
    "case": {
     "title": "The dry afternoon",
-    "text": "Two records show equal water uptake of four units. Loss is one under damp leaves and five on exposed ground. An editor writes that the exposed animal could not absorb water. Rewrite the caption."
+    "text": "Two animals show equal water uptake of four units. Loss is one under damp leaves and five on exposed ground. An editor writes that the exposed animal could not absorb water. Rewrite the caption."
    },
-   "case_answer": "Both absorbed four units. One gained three overall and the other lost one. The two records differ only in loss. No oxygen measurement appears.",
+   "case_answer": "Both absorbed four units. One gained three overall and the other lost one. They differ only in loss. No oxygen measurement appears.",
    "recap": [
     "2.1a",
     "2.2a",
@@ -711,7 +711,7 @@
     "2.5a",
     "2.6a"
    ],
-   "boss": "A smooth animal appears far from open water. Give two ways its skin could still be useful there. Which observation would tell a moisture explanation apart from a breathing one?",
+   "boss": "A smooth animal appears far from open water. Give two ways its skin could still be useful there. What would tell a moisture explanation apart from a breathing one?",
    "boss_answer": "Moist shelter could limit evaporation or permit uptake. Check an existing study for changes in body water over equal intervals from similar starting conditions. Moist skin could also sustain gas exchange. Look for measurements of oxygen transfer paired with surface moisture. Both processes can occur together.",
    "flags": {
     "invented": true,
@@ -749,7 +749,7 @@
     ]
    ],
    "opening_answer": "Ground rises eleven degrees, body five and air one. During the next interval the body rises even as the ground reading falls.",
-   "clue_task": "Which record rises fastest during the first interval? Minutes run across the bottom. Celsius run up the side. The key identifies each series.",
+   "clue_task": "Which series rises fastest during the first interval? Minutes run across the bottom. Degrees Celsius run up the side. The key identifies each series.",
    "clue": [
     {
      "id": "3.0",
@@ -853,7 +853,7 @@
      ],
      "task": "A camera runs two minutes ahead of a checked temperature logger. Mark the logger time for a camera frame at minute eleven.",
      "check": "Which reading belongs with that frame?",
-     "answer": "Use minute nine under a constant offset. Check the clocks again later before interpreting a long sequence."
+     "answer": "Use minute nine under a constant offset. Check the clocks again later before reading a long sequence."
     },
     {
      "code": "3.3",
@@ -941,7 +941,7 @@
      ],
      "task": "Make one entry for a sustained raised posture and another for repeated rises and falls. Add columns for sunlight, body temperature and the presence of another animal.",
      "check": "What would make a social explanation worth testing?",
-     "answer": "Repeated movements linked to another animal’s arrival under otherwise similar conditions would help. A single raised chest remains ambiguous."
+     "answer": "Repeated rises that follow another animal’s arrival, in otherwise similar conditions, would make it worth testing. A single raised chest could mean several things."
     },
     {
      "code": "3.5",
@@ -1040,7 +1040,7 @@
      "task": "Sketch an opening and a refuge. Slide the shadow boundary halfway across the route. Predict a departure time using the first map, then revise it using the second.",
      "check": "What would make an old shade map misleading?",
      "answer": "The boundary may have moved before the watch. Note the actual sun and shade each time you look.",
-     "flashback": "Which Unit 2 record could change a route choice even at equal temperatures?",
+     "flashback": "Which Unit 2 measurement could change a route choice even at equal temperatures?",
      "flashback_answer": "Surface moisture and the likely water loss along each route could tip the choice."
     }
    ],
@@ -1057,8 +1057,8 @@
     "3.5a",
     "3.6a"
    ],
-   "boss": "A lizard leaves a sunny stone while the air stays cool. Give two possible reasons and use a second temperature record to choose a time to look again.",
-   "boss_answer": "The body may have approached a preferred temperature despite cool air. Set body records beside a shaded option and look again as the opening warms. The stone may have lost its value as a heat source when shade arrived. Check a nearby surface that is still in sun and see whether departures follow the shadow.",
+   "boss": "A lizard leaves a sunny stone while the air stays cool. Give two possible reasons and use a second temperature series to choose a time to look again.",
+   "boss_answer": "The body may have approached a preferred temperature despite cool air. Compare body temperatures with a shaded option and look again as the opening warms. The stone may have lost its value as a heat source when shade arrived. Check a nearby surface that is still in sun and see whether departures follow the shadow.",
    "flags": {
     "invented": true,
     "schematic": true,
@@ -1072,7 +1072,7 @@
    "title": "Moving Without the Usual Legs",
    "pdf_page": 748,
    "prompt": "An animal slips through a gap. You cannot see any legs.",
-   "notebook": "Compare the head details in these two invented records. Check that a region was visible before scoring a feature as absent.",
+   "notebook": "Compare the head details in these two invented frames. Check that a region was visible before scoring a feature as absent.",
    "notebook_table": [
     [
      "Feature",
@@ -1096,7 +1096,7 @@
     ]
    ],
    "opening_answer": "A combines a moving lid with an ear opening. In B the ear region is hidden and an open eye alone tells you little.",
-   "clue_task": "Which record better fits the glass lizard? A shows a lid edge and an opening behind the eye. Part of B is hidden.",
+   "clue_task": "Which frame better fits the glass lizard? A shows a lid edge and an opening behind the eye. Part of B is hidden.",
    "clue": [
     {
      "id": "4.0",
@@ -1151,7 +1151,7 @@
      ],
      "task": "On the two head diagrams mark where a lid could move. Ask for a second frame before calling a dark line a blink.",
      "check": "Does an eye that stays open in one frame settle the identity?",
-     "answer": "No. Look for actual movement across frames and check the ear region independently."
+     "answer": "No. Look for actual movement across frames and check the ear region separately."
     },
     {
      "code": "4.2",
@@ -1332,7 +1332,7 @@
       }
      ],
      "task": "Draw a curved body and shade only the sections in contact. In the next frame swap some supported and lifted regions. Add a travel arrow.",
-     "check": "Would an overhead picture of an S shape establish sidewinding?",
+     "check": "Would an overhead picture of an S shape show sidewinding?",
      "answer": "No. A side view showing lifted sections and the direction of travel would help tell it apart from ordinary undulation."
     },
     {
@@ -1377,7 +1377,7 @@
       }
      ],
      "task": "Draw a scale and a point on the backbone against a grid. Hold the scale still for one frame while moving the skeletal point.",
-     "check": "What observation would contradict a rigid connection?",
+     "check": "What would contradict a rigid connection?",
      "answer": "A change in the distance between the two marks would contradict it. Repeat the check at several positions to test for a traveling sequence.",
      "flashback": "How did the climbing study in Unit 1 test contact?",
      "flashback_answer": "It measured forces at the surface as well as posture. Here relative motion reveals a possible anchor."
@@ -1396,7 +1396,7 @@
     "4.5a",
     "4.6a"
    ],
-   "boss": "An animal without visible legs crosses loose ground. Compare two movement mechanisms and choose a second feature that tests its identity independently.",
+   "boss": "An animal without visible legs crosses loose ground. Compare two movement mechanisms and choose a second feature that tests its identity separately.",
    "boss_answer": "Lifted sections and sideways travel would support sidewinding. I would ask for a low camera angle that shows the contact points rather than infer them from curves. If the back stays straight while the belly grips in sequence, I favor straight travel. For identity I would use a linked image of the head showing any movable eyelid or external ear.",
    "flags": {
     "invented": true,
@@ -1434,8 +1434,8 @@
      "Larger land animal"
     ]
    ],
-   "opening_answer": "A and B show hatching. Only A documents a separate swimmer. C shows neither beginning.",
-   "clue_task": "Which two records show hatching, and which one shows a swimming stage?",
+   "opening_answer": "A and B show hatching. Only A shows a separate swimmer. C shows neither beginning.",
+   "clue_task": "Which two sequences show hatching, and which one shows a swimming stage?",
    "clue": [
     {
      "id": "5.0",
@@ -1494,7 +1494,7 @@
      ],
      "task": "Draw one boundary for a shell and a shaded band for gel. Add a row for the place each egg was found.",
      "check": "Would a damp location alone identify the egg?",
-     "answer": "No. Location describes the surroundings. Look for the covering and a linked record of the parent or hatchling."
+     "answer": "No. Location describes the surroundings. Check the covering and look for footage that ties the egg to a parent or hatchling."
     },
     {
      "code": "5.2",
@@ -1543,7 +1543,7 @@
      ],
      "task": "Put the films in order using a tailed swimmer without legs, a tailed swimmer with legs and a short adult without a tail. Leave dates blank.",
      "check": "Which frame best connects the other two?",
-     "answer": "The one combining legs and a tail. It shares a feature with each neighbor, though you still need evidence that the frames show the same individual."
+     "answer": "The one combining legs and a tail. It shares a feature with each neighbor, though you still need to show that the frames are of the same individual."
     },
     {
      "code": "5.3",
@@ -1637,7 +1637,7 @@
      ],
      "task": "Draw a box around the egg interval. Place the first independently moving hatchling outside it. Set that position beside the first swimmer on the frog timeline.",
      "check": "Does a miniature hatchling mean development was skipped?",
-     "answer": "No. Changes occurred before hatching. You need observations inside the egg to describe their order.",
+     "answer": "No. Changes occurred before hatching. You need views inside the egg to describe their order.",
      "flashback": "Which Unit 2 example could breathe without lungs?",
      "flashback_answer": "The eastern red backed salamander exchanges gases through its skin and mouth lining."
     },
@@ -1744,9 +1744,9 @@
    ],
    "case": {
     "title": "One nursery, two histories",
-    "text": "An editor joins a tailed swimmer to a miniature land animal because both images share a date. A third record shows a tiny snake emerging from its mother. Which links would you keep?"
+    "text": "An editor joins a tailed swimmer to a miniature land animal because both images share a date. A third film shows a tiny snake emerging from its mother. Which links would you keep?"
    },
-   "case_answer": "Keep the continuous birth sequence. Shared dates do not connect the swimmer and the land animal. A separate hatching record could change the interpretation.",
+   "case_answer": "Keep the continuous birth sequence. Shared dates do not connect the swimmer and the land animal. A separate film of hatching could change that.",
    "recap": [
     "5.1a",
     "5.2a",
@@ -1755,8 +1755,8 @@
     "5.5a",
     "5.6a"
    ],
-   "boss": "Three records show an egg, a miniature adult and a live birth. Build two possible family histories and explain what would tie each one to its proper stage.",
-   "boss_answer": "An egg could open into a swimming larva that changes later. I would ask for the sequence of limb growth and tail changes on that same individual. An egg could instead release a miniature land animal. The filmed live birth supplies another route to a similar outline. Start each timeline before emergence.",
+   "boss": "Three images show an egg, a miniature adult and a live birth. Build two possible family histories and explain what would tie each one to its proper stage.",
+   "boss_answer": "An egg could open into a swimming larva that changes later. I would ask for the sequence of limb growth and tail changes on that same individual. An egg could instead release a miniature land animal. The filmed live birth gives another route to a similar outline. Start each timeline before emergence.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -1792,7 +1792,7 @@
      "Advertisement"
     ]
    ],
-   "opening_answer": "The resident resumes advertising at interval four. The neighbor remains strong. That is consistent with a changing response.",
+   "opening_answer": "The resident resumes advertising at interval four. The neighbor remains strong. That fits a change in the resident’s response.",
    "clue_task": "When does the resident change back despite a continuing strong signal? The upper row tracks signal strength. The lower row tracks the resident’s call type.",
    "clue": [
     {
@@ -1896,8 +1896,8 @@
       }
      ],
      "task": "Draw two arrows from one caller. At one end put an approaching listener and at the other a calling neighbor.",
-     "check": "Does an answering call establish courtship?",
-     "answer": "No. A neighbor may be responding to a spacing conflict. Look for the identities and movements of both receivers.",
+     "check": "Does an answering call mean courtship?",
+     "answer": "No. A neighbor may be responding to a spacing conflict. Find out who both receivers are and how they move.",
      "flashback": "What made a raised chest ambiguous in Unit 3?",
      "flashback_answer": "A posture can serve more than one function. Context and the behavior of neighbors help tell them apart."
     },
@@ -1948,7 +1948,7 @@
      ],
      "task": "On a paper timeline put the neighbor’s call above the resident’s answer. Mark the first switch. Leave distance unknown.",
      "check": "Why avoid translating the switch into an exact distance?",
-     "answer": "The study compared received sound levels. You lack a unique conversion from those levels to a position in this record."
+     "answer": "The study compared received sound levels. Those levels do not convert to a single position."
     },
     {
      "code": "6.4",
@@ -2036,9 +2036,9 @@
        ]
       }
      ],
-     "task": "Draw twelve arrows for the qualifying responses. Put animals without a qualifying response in a blank column of their own. Use this published record only.",
+     "task": "Draw twelve arrows for the qualifying responses. Put animals without a qualifying response in a blank column of their own. Use only this published study.",
      "check": "Can you conclude that every female tested made that choice?",
-     "answer": "The result covers the twelve responders. It does not establish a choice for any animal outside that group or for every population.",
+     "answer": "The result covers the twelve responders. It says nothing about animals outside that group or about every population.",
      "flashback": "Why align clocks as you did in Unit 3?",
      "flashback_answer": "Aligned clocks tie a response to the signal that actually came before it."
     },
@@ -2084,7 +2084,7 @@
       }
      ],
      "task": "Read a fictional archive entry reporting contact, call and separation. Write two possible audiences. Leave open why the two animals parted.",
-     "check": "What would most directly tell the two interpretations apart?",
+     "check": "What would most directly tell the two audiences apart?",
      "answer": "Identify the other participant and the kind of contact in an existing recording. Never provoke a response."
     }
    ],
@@ -2101,7 +2101,7 @@
     "6.5a",
     "6.6a"
    ],
-   "boss": "A second frog calls and then moves away. Compare courtship, competition and an unrelated disturbance. What timing and receiver evidence would help you decide?",
+   "boss": "A second frog calls and then moves away. Compare courtship, competition and an unrelated disturbance. What would you need to know about timing and receivers to decide?",
    "boss_answer": "I would compare repeated approaches by identified receivers during advertisement calls with the timing of replies and spacing changes among males. Archived intervals would let me check branch movement alone, calls alone and both together. Score the first change and any delay. A shared disturbance could affect both frogs.",
    "flags": {
     "invented": true,
@@ -2429,7 +2429,7 @@
      ],
      "task": "On paper, place a fixed printed target on two backgrounds. Next try different target colors on the same background. Give every search the same amount of time.",
      "check": "What would you need before claiming a live animal left?",
-     "answer": "A continuous view of departure or another record of its location would help. A failed search alone supports only a report of no detection.",
+     "answer": "A continuous view of it leaving, or another fix on its location, would help. A failed search only lets you report that you did not find it.",
      "flashback": "Why did the denominator matter in the speaker experiment in Unit 6?",
      "flashback_answer": "The result referred to qualifying responders. Here the detection rate should count only valid target trials."
     }
@@ -2448,7 +2448,7 @@
     "7.6a"
    ],
    "boss": "A bright animal vanishes against a new background. Consider movement, concealment and observer error in turn. Design a fair comparison and state what would change your mind.",
-   "boss_answer": "I would compare a fixed target on two backgrounds at both resolutions with equal search time. A decline limited to one background supports a visibility effect. I would check a second continuous view for departure and have independent readers score the same images. A synchronized exit would change my account even if the target was also hard to see.",
+   "boss_answer": "I would compare a fixed target on two backgrounds at both resolutions with equal search time. A decline limited to one background supports a visibility effect. I would check a second continuous view for departure and have independent readers score the same images. A filmed exit at the same moment would change my explanation even if the target was also hard to see.",
    "flags": {
     "invented": true,
     "schematic": true,
@@ -2485,7 +2485,7 @@
      "3"
     ]
    ],
-   "opening_answer": "A and B share shelter. The difference is three survivors, but assignment and replication still matter.",
+   "opening_answer": "A and B share shelter. The difference is three survivors, but how the clutches were assigned and how often the test was repeated still matter.",
    "clue_task": "Which comparison best isolates attendance? Filled eggs count survivors in each group of ten.",
    "clue": [
     {
@@ -2681,7 +2681,7 @@
        ]
       }
      ],
-     "task": "Set day zero at egg laying for both records. Mark the last visit on each. Compare hatching dates first and developmental stage second.",
+     "task": "Set day zero at egg laying for both clutches. Mark the last visit on each. Compare hatching dates first and developmental stage second.",
      "check": "Why avoid setting both clocks to the final visit?",
      "answer": "One father could leave much later. Resetting the clock hides the different ages of the eggs."
     },
@@ -2729,7 +2729,7 @@
     "title": "The missing first hour",
     "text": "The first hour is lost on six films. All six later show an adult nearby. A seventh film shows an adult contacting eggs for four minutes after laying and then leaving. Should the archive give all seven the same label?"
    },
-   "case_answer": "Give the seventh a timed contact record. Mark early attendance as unknown on the six. Label proximity, contact and evidence of benefit separately.",
+   "case_answer": "Label the seventh with the timed contact. Mark early attendance on the other six as unknown. Keep proximity, contact and any sign of benefit as separate labels.",
    "recap": [
     "8.1a",
     "8.2a",
@@ -2738,8 +2738,8 @@
     "8.5a",
     "8.6a"
    ],
-   "boss": "An adult remains near eggs through three visits. Weigh protection against shared shelter and propose a record that could tell them apart.",
-   "boss_answer": "I would compare equally sheltered clutches in existing films with and without directed responses to approaching predators. Egg losses matter as much as visits. I would test shared shelter by looking for adults using equivalent leaves without eggs. If adults follow the eggs rather than the shelter across records, I would reconsider.",
+   "boss": "An adult remains near eggs through three visits. Weigh protection against shared shelter and propose footage that could tell them apart.",
+   "boss_answer": "I would compare equally sheltered clutches in existing films with and without directed responses to approaching predators. Egg losses matter as much as visits. I would test shared shelter by looking for adults using equivalent leaves without eggs. If adults follow the eggs rather than the shelter across films, I would reconsider.",
    "flags": {
     "invented": true,
     "schematic": true,
@@ -2861,7 +2861,7 @@
      ],
      "task": "Sketch a hill and put a point on each side at the same height. Label the vertical axis chance of detection. Keep the horizontal axis for temperature.",
      "check": "Can a low value tell you which side you are on?",
-     "answer": "No. You need a temperature reading. This curve describes the sampled population."
+     "answer": "No. You need a temperature reading. This curve holds only for the population sampled."
     },
     {
      "code": "9.3",
@@ -2976,7 +2976,7 @@
      "check": "How often do two visits both miss in this model?",
      "answer": "Once in four pairs. This is the chance of two misses given presence. It does not give the chance of absence after two misses.",
      "flashback": "How did the patterned target in Unit 7 disappear without moving?",
-     "flashback_answer": "The pattern blended at lower resolution. A missed signal can also reflect the conditions of the search."
+     "flashback_answer": "The pattern blended at lower resolution. A missed call can also come from the conditions of the search."
     },
     {
      "code": "9.6",
@@ -3012,7 +3012,7 @@
       }
      ],
      "task": "A listener is present from minute 10 through 15. A recorder catches calls at minutes 4 and 18. Mark the time both methods could have heard the same event.",
-     "check": "Do the two records disagree during shared time?",
+     "check": "Do the listener and the recorder disagree during the shared time?",
      "answer": "No. Both have a blank in the shared interval. Report the longer window separately."
     }
    ],
@@ -3030,7 +3030,7 @@
     "9.6a"
    ],
    "boss": "A familiar chorus goes silent. Weigh timing, conditions and local loss. Which repeat survey would you run first?",
-   "boss_answer": "I would repeat the survey at the hour that worked before, under similar conditions and with a working recorder. A return of calls would weaken the local loss account. I would also pair the old hour with an additional window and survey a nearby occupied site with identical effort. Repeated blanks at just one site would increase my concern.",
+   "boss_answer": "I would repeat the survey at the hour that worked before, under similar conditions and with a working recorder. If calls return, local loss looks less likely. I would also pair the old hour with an additional window and survey a nearby occupied site with identical effort. Repeated blanks at just one site would increase my concern.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -3226,7 +3226,7 @@
       }
      ],
      "task": "Draw a T as if looking along a rib. Repeat it five times with gaps between. On another line draw a single plate. Keep the two features in separate columns.",
-     "check": "Does broadening alone establish a continuous plate?",
+     "check": "Does broadening alone show a continuous plate?",
      "answer": "No. You have to show what happened at the spaces between adjacent bones.",
      "flashback": "Why did a long body fail as a label in Unit 4?",
      "flashback_answer": "Several groups can fit the outline. Look for other characters before assigning a branch."
@@ -3264,8 +3264,8 @@
        ]
       }
      ],
-     "task": "Draw paired strips and then join them in a second sketch. Label the joining as an explanation the authors proposed. Circle the parts visible in each fossil account.",
-     "check": "Is your joining arrow itself a fossil observation?",
+     "task": "Draw paired strips and then join them in a second sketch. Label the joining as an explanation the authors proposed. Circle the parts visible in each fossil description.",
+     "check": "Is your joining arrow something seen in a fossil?",
      "answer": "No. It proposes how repeated elements might have contributed to a plate. An intermediate arrangement would help test it."
     },
     {
@@ -3304,7 +3304,7 @@
       }
      ],
      "task": "Place the fossil on a short side branch and then on the main line leading toward the later form. Mark the shared ribs on both drawings. Add a question mark for any missing part.",
-     "check": "What separates missing evidence from evidence of absence?",
+     "check": "How does a missing part differ from a part that is absent?",
      "answer": "A preserved region with the feature visibly absent supports a zero. A lost region stays unknown."
     }
    ],
@@ -3336,7 +3336,7 @@
    "title": "People Who Figured It Out",
    "pdf_page": 790,
    "prompt": "Three people leave one discovery in different forms. Which names belong on the label?",
-   "notebook": "Write the contribution next to the person. These records are invented.",
+   "notebook": "Write the contribution next to the person. These people and notes are invented.",
    "notebook_table": [
     [
      "Name",
@@ -3359,7 +3359,7 @@
      "Grip on slopes"
     ]
    ],
-   "opening_answer": "Ren documented the shape. Sol tested the function. Lin supplied a separate observation that helped frame the question.",
+   "opening_answer": "Ren documented the shape. Sol tested the function. Lin’s separate note helped frame the question.",
    "clue_task": "Who documented the shape and who tested a function?",
    "clue": [
     {
@@ -3406,7 +3406,7 @@
       }
      ],
      "task": "Sketch a patch of skin as a box. Draw one arrow stopping inside and another reaching a blood vessel below. If the water stays in the box, predict how the mass per unit area should change.",
-     "check": "What result weakened the storage account?",
+     "check": "What result weakened the storage idea?",
      "answer": "The two patches had similar mass per unit area. The extra mass predicted by the storage model was missing."
     },
     {
@@ -3471,7 +3471,7 @@
       }
      ],
      "task": "Put 1935, the year of her first field trip to Brazil, on a line. Add a fictional unsigned drawing from a year earlier. Contrast the claim that she could have drawn it with the claim that she did.",
-     "check": "What would move you from possibility to attribution?",
+     "check": "What would let you say she drew it, not only that she could have?",
      "answer": "Look for a signed original, a dated catalogue entry or correspondence linking that drawing to her.",
      "flashback": "What was missing from the cropped foot in Unit 1?",
      "flashback_answer": "It lacked a complete margin and the position of the limb. A drawing also needs enough context for someone else to check the comparison.",
@@ -3510,8 +3510,8 @@
        ]
       }
      ],
-     "task": "Draw two columns headed movement and muscle activity. Put an old sketch of traveling skin folds in one and a timed muscle trace in the other. Label both as sample evidence.",
-     "check": "Which record could test the timing of contraction?",
+     "task": "Draw two columns headed movement and muscle activity. Put an old sketch of traveling skin folds in one and a timed muscle trace in the other. Label both as samples.",
+     "check": "Which of the two could test the timing of contraction?",
      "answer": "Use a muscle trace synchronized with the movement. Credit for the original description of the motion still stands."
     },
     {
@@ -3549,7 +3549,7 @@
      ],
      "task": "Draw a family tree with two tips labeled no care. Change one to brief maternal care. Recount the tips that need an explanation for lost care.",
      "check": "Can you still assume two losses?",
-     "answer": "No. One tip has been recoded and the ancestral state needs its own evidence."
+     "answer": "No. One tip has been recoded and the ancestral state needs its own test."
     },
     {
      "code": "11.6",
@@ -3586,7 +3586,7 @@
        ]
       }
      ],
-     "task": "Make a museum label for each project. Give a contributor, the question, the measurement and a limit. Leave the operator field blank unless you have a signed record.",
+     "task": "Make a museum label for each project. Give a contributor, the question, the measurement and a limit. Leave the operator field blank unless you have a signed log.",
      "check": "Can an author list identify the person who recorded a particular frame?",
      "answer": "No. Ask for the recording log. Credit each research team for the published comparison."
     }
@@ -3604,8 +3604,8 @@
     "11.5a",
     "11.6a"
    ],
-   "boss": "Local accounts, a notebook and a later experiment describe a discovery. Assign credit for each contribution and name the missing evidence.",
-   "boss_answer": "I would build a timeline from dated records and ask permission before attributing local knowledge. A later copy would give little evidence about who first saw the behavior. Even without a timeline I would credit observation, documentation and testing separately. A signed notebook or a linked field log could clarify authorship.",
+   "boss": "Local accounts, a notebook and a later experiment describe a discovery. Assign credit for each contribution and name what is missing.",
+   "boss_answer": "I would build a timeline from dated records and ask permission before attributing local knowledge. A later copy says little about who first saw the behavior. Even without a timeline I would credit observation, documentation and testing separately. A signed notebook or a linked field log could clarify authorship.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -3617,8 +3617,8 @@
    "kind": "core",
    "title": "Modern Tools",
    "pdf_page": 796,
-   "prompt": "Three records share a file name. Do they describe one event?",
-   "notebook": "Check the clock, the area and the observation method separately.",
+   "prompt": "Three files share a name. Do they describe one event?",
+   "notebook": "Check the clock, the area and the collection method separately.",
    "notebook_table": [
     [
      "Record",
@@ -3642,7 +3642,7 @@
     ]
    ],
    "opening_answer": "The corrected frame is at 18.10 and matches the sound time. Verify the area before connecting them.",
-   "clue_task": "Which records might overlap in time if the camera runs two minutes fast? The first and third rows align after subtracting two minutes from the middle row.",
+   "clue_task": "Which files might overlap in time if the camera runs two minutes fast? The first and third rows align after subtracting two minutes from the middle row.",
    "clue": [
     {
      "id": "12.0",
@@ -3876,18 +3876,18 @@
        ]
       }
      ],
-     "task": "Put a sound clip at dusk, a camera view at noon and a DNA sample from the preceding week in three rows. Add a column for the smallest area each record covers.",
+     "task": "Put a sound clip at dusk, a camera view at noon and a DNA sample from the preceding week in three rows. Add a column for the smallest area each file covers.",
      "check": "Which row ties a visible foot to the sound?",
-     "answer": "None. You need a synchronized view of the caller. Keep the records apart even if the tentative names agree.",
+     "answer": "None. You need a synchronized view of the caller. Keep the three apart even if the tentative names agree.",
      "flashback": "Why did you compare both wind and hour in Unit 9?",
-     "flashback_answer": "Either could change detection. Note both before interpreting a disagreement between methods."
+     "flashback_answer": "Either could change detection. Note both before explaining a disagreement between methods."
     }
    ],
    "case": {
     "title": "Two almost identical folders",
     "text": "A photograph labeled East shows the west sign. The original audio has a clock correction written on its sleeve. The DNA report gives a pool code but no bank. You have room for one sentence on the map."
    },
-   "case_answer": "Report the records separately for the general area and note that the image location is disputed. Preserve the sleeve correction and avoid assigning the DNA to either bank.",
+   "case_answer": "Report each file separately for the general area and note that the image location is disputed. Preserve the sleeve correction and avoid assigning the DNA to either bank.",
    "recap": [
     "12.1a",
     "12.2a",
@@ -3896,8 +3896,8 @@
     "12.5a",
     "12.6a"
    ],
-   "boss": "A call, a camera frame and a DNA record disagree. Audit location and timing before deciding how precise a label to keep.",
-   "boss_answer": "I would hold on to a broad label and the three dates until I could check original metadata. A matching voice and visible calling movement in the same recording could support a closer link. Each record would carry its own best supported identity. Even a corrected clock cannot turn a pooled sample into evidence about a particular caller.",
+   "boss": "A call, a camera frame and a DNA sample disagree. Audit location and timing before deciding how precise a label to keep.",
+   "boss_answer": "I would hold on to a broad label and the three dates until I could check original metadata. A matching voice and visible calling movement in the same recording could support a closer link. Each file would carry its own best supported identity. Even a corrected clock cannot tie a pooled sample to a particular caller.",
    "flags": {
     "invented": true,
     "schematic": true,
@@ -3935,7 +3935,7 @@
     ]
    ],
    "opening_answer": "No. The view was obstructed during six watches. Analyze the four clear watches on their own and repeat.",
-   "clue_task": "Does the third row establish that fewer animals finished?",
+   "clue_task": "Does the third row show that fewer animals finished?",
    "clue": [
     {
      "id": "13.0",
@@ -3964,7 +3964,7 @@
       {
        "id": "13.1b",
        "mark": "supported",
-       "text": "One global comparison divided the map into squares 50 kilometres on each side.",
+       "text": "One global comparison divided the map into squares 50 kilometers on each side.",
        "src": [
         "S34"
        ]
@@ -4056,7 +4056,7 @@
      ],
      "task": "Read an invented sequence of first detections at adjoining sites in years one, two and three. Now add the date each team began looking. Suppose those dates follow the same sequence.",
      "check": "What competing account survives?",
-     "answer": "Staggered observation could imitate a wave. Ask for earlier comparable negative records and dates of decline."
+     "answer": "Staggered start dates could imitate a wave. Ask for earlier surveys by the same method that found nothing, and for dates of decline."
     },
     {
      "code": "13.4",
@@ -4130,7 +4130,7 @@
      ],
      "task": "Use only the notebook. Move eight marks from a central strip to its ends. Count the center alone and then the whole drawing. Add a second strip with no change.",
      "check": "Which claim could the center alone support?",
-     "answer": "The center has fewer marks. It cannot establish a net reduction across the whole strip."
+     "answer": "The center has fewer marks. It cannot show a net reduction across the whole strip."
     },
     {
      "code": "13.6",
@@ -4169,8 +4169,8 @@
      ],
      "task": "Return to your first sketch. Give the animal two possible routes to shade. Name one reversible choice about clearing. Mark a nearby stretch that could serve as a comparison and one place where your view fails.",
      "check": "What will you write before the Walk starts?",
-     "answer": "Name the feature, a predicted change in completed journeys and a result that would reverse your advice. Keep the sketch as your own patch record.",
-     "flashback": "What did Unit 3 teach you to put beside air temperature?",
+     "answer": "Name the feature, a predicted change in completed crossings and a result that would reverse your advice. Keep the sketch as your own patch record.",
+     "flashback": "What did Unit 3 have you put beside air temperature?",
      "flashback_answer": "Surface and body readings belong in separate columns. Label a surface reading as such on your Walk."
     }
    ],
@@ -4178,7 +4178,7 @@
     "title": "The cut edge",
     "text": "A manager offers to leave a strip of vegetation for one season if you can explain how to evaluate it. The strip also hides a middle section from the only accessible seat. Design a fair trial without improving your view by disturbing the patch."
    },
-   "case_answer": "Use simultaneous views of both exits from the seat or use the supplied drawing. Count verified journeys apart from unmatched appearances. Keep a comparison strip and note visibility.",
+   "case_answer": "Use simultaneous views of both exits from the seat or use the supplied drawing. Count verified crossings apart from unmatched appearances. Keep a comparison strip and note visibility.",
    "recap": [
     "13.1a",
     "13.2a",
@@ -4188,7 +4188,7 @@
     "13.6a"
    ],
    "boss": "A path interrupts the route between sun and shelter. Recommend one reversible change and a comparison that tests its effect.",
-   "boss_answer": "I would defer clearing one strip. Completed journeys at matched times before and after the decision, and at a similar unchanged edge, would show the effect. I would rethink it if use fell only at the retained strip. Another option is to shift the planned path on a temporary map. Archived scenes could show passage and visibility under both layouts before anyone recommends permanent work.",
+   "boss_answer": "I would defer clearing one strip. Completed crossings at matched times before and after the decision, and at a similar unchanged edge, would show the effect. I would rethink it if use fell only at the retained strip. Another option is to shift the planned path on a temporary map. Archived scenes could show passage and visibility under both layouts before anyone recommends permanent work.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -4346,7 +4346,7 @@
      ],
      "task": "Sketch two frames of the body wall. Label the direction of airflow in each. Now hide the muscle names and use the direction to restore them.",
      "check": "Which frame goes with air leaving the animal?",
-     "answer": "The exhalation frame goes with transverse abdominal activity in this account.",
+     "answer": "The exhalation frame goes with transverse abdominal activity in this study.",
      "flashback": "Which bones broadened in Unit 10?",
      "flashback_answer": "The trunk ribs broadened. Their form raises a separate question about how air moves."
     },
@@ -4463,12 +4463,12 @@
      ],
      "task": "Write two possible soundless films as sequences of steps and pauses. Put a breathing trace underneath each. Mark a stretch where the two predict different things.",
      "check": "What would convince you to narrow the claim?",
-     "answer": "A paired record in which airflow repeatedly stops with movement would support that pattern for the tested animals. State the species and the sample size with it."
+     "answer": "Paired traces in which airflow repeatedly stops when the animal moves would support that pattern for the tested animals. State the species and the sample size with it."
     }
    ],
    "case": {
     "title": "The missing pause",
-    "text": "A film editor removed every rest to show steady walking. The edited film still shows repeated breaths. A narrator claims that movement has no effect on breathing. Which evidence survived the edit?"
+    "text": "A film editor removed every rest to show steady walking. The edited film still shows repeated breaths. A narrator claims that movement has no effect on breathing. What survived the edit?"
    },
    "case_answer": "The film supports breathing during some strides. You need the pauses to compare breath size or rate at rest with the moving periods.",
    "recap": [
@@ -4479,7 +4479,7 @@
     "14.5a",
     "14.6a"
    ],
-   "boss": "A turtle moves while its shell barely changes shape. Draw two possible accounts of support and breathing and choose a revealing view.",
+   "boss": "A turtle moves while its shell barely changes shape. Draw two ways the body could manage support and breathing, and choose the view that would tell them apart.",
    "boss_answer": "In the first account a rigid shell supports the body and limb movements shift air. The test is whether the airflow peaks repeat at a fixed part of the stride. The second account adds a moving abdominal wall inside the shell. A paired internal film and airflow trace could show wall movement while the feet remain still.",
    "flags": {
     "invented": true,
@@ -4494,7 +4494,7 @@
    "title": "The Mechanics of a Strike",
    "pdf_page": 814,
    "prompt": "Two films end at contact. One looks twice as fast.",
-   "notebook": "Measure elapsed time from gaps between frames. Use only these records.",
+   "notebook": "Measure elapsed time from gaps between frames. Use only these three films.",
    "notebook_table": [
     [
      "Clip",
@@ -4518,7 +4518,7 @@
     ]
    ],
    "opening_answer": "A and B both last 0.04 seconds. C lasts 0.02 seconds. You still need a distance for speed.",
-   "clue_task": "Which two records have equal elapsed times? Dots are frames. A and B cover 40 milliseconds each. C covers 20.",
+   "clue_task": "Which two films have equal elapsed times? Dots are frames. A and B cover 40 milliseconds each. C covers 20.",
    "clue": [
     {
      "id": "15.0",
@@ -4637,9 +4637,9 @@
        ]
       }
      ],
-     "task": "On paper put the jaw at zero and eight centimetres in frames one and five. Assume 200 frames each second. Count gaps between images on your fingers.",
+     "task": "On paper put the jaw at zero and eight centimeters in frames one and five. Assume 200 frames each second. Count gaps between images on your fingers.",
      "check": "How long did the motion take and what was its average speed?",
-     "answer": "Four gaps take 0.02 seconds. Eight centimetres in that time gives four metres per second along the measured line."
+     "answer": "Four gaps take 0.02 seconds. Eight centimeters in that time gives four meters per second along the measured line."
     },
     {
      "code": "15.4",
@@ -4665,9 +4665,9 @@
       }
      ],
      "points": [],
-     "task": "Mark equal time positions at zero, two and six centimetres. Compare with positions at zero, three and six. Keep direction fixed and draw an arrow for each interval.",
+     "task": "Mark equal time positions at zero, two and six centimeters. Compare with positions at zero, three and six. Keep direction fixed and draw an arrow for each interval.",
      "check": "Which sequence shows an increase in interval speed?",
-     "answer": "The first advances two and then four. Both cover six overall, so their average speeds over the whole record agree."
+     "answer": "The first advances two and then four. Both cover six overall, so their average speeds over the whole sequence agree."
     },
     {
      "code": "15.5",
@@ -4742,7 +4742,7 @@
       }
      ],
      "task": "Sketch three panels. Show the mouth advancing, the folds near the throat and the later traveling bend. Mark the first frame where the outline of the meal vanishes.",
-     "check": "Where would you look for evidence of the later push?",
+     "check": "Where would you look for the later push?",
      "answer": "Follow the bend along the body after enclosure. Jaw speed alone cannot describe that phase."
     }
    ],
@@ -4760,7 +4760,7 @@
     "15.6a"
    ],
    "boss": "Two films of a feeding movement appear to show different jaw speeds. Compare timing, perspective and the order of contacts.",
-   "boss_answer": "I would align the clips at the first visible contact on the same side. Then measure displacement in matching time windows after calibrating each camera. I would seek a second angle and mark left and right contact separately. An apparently slow side might be stationary while the hidden side advances.",
+   "boss_answer": "I would align the clips at the first visible contact on the same side. Then measure displacement in matching time windows after calibrating each camera. I would ask for a second angle and mark left and right contact separately. An apparently slow side might be stationary while the hidden side advances.",
    "flags": {
     "invented": true,
     "schematic": true,
@@ -4846,7 +4846,7 @@
      "task": "Balance a drawing on an imaginary pivot. Erase a broad tail. Mark which direction you expect the balance point to shift and check your guess against the finding.",
      "check": "Is 13 percent the fraction of mass lost?",
      "answer": "No. The number describes a shift in the center of mass. You need separate masses to calculate the fraction lost.",
-     "flashback": "What did the slider comparison teach about equal totals?",
+     "flashback": "What did the slider comparison show about equal totals?",
      "flashback_answer": "Different combinations of breath size and rate can agree over a minute. Equal times may also hide different movements."
     },
     {
@@ -4958,7 +4958,7 @@
      ],
      "task": "Sketch a circle inside a larger circle to show the support around a central cord. Mark which view would show the length of the fibers as well as their position.",
      "check": "Would a single cross section show the full length?",
-     "answer": "No. You need sections taken along the axis or a lengthwise view. Keep the species attached to the drawing."
+     "answer": "No. You need sections taken along the axis or a lengthwise view. Write the species on the drawing."
     },
     {
      "code": "16.5",
@@ -4997,7 +4997,7 @@
      ],
      "task": "Draw two curves on different axes. Give one a final value equal to its starting value and the other a small remaining gap. Label the organism for the movement data.",
      "check": "Can you explain the remaining gap from the other gecko’s cartilage alone?",
-     "answer": "No. The tissue and movement examples concern different animals. You need both records in the same comparison."
+     "answer": "No. The tissue and movement examples concern different animals. You need tissue and movement data from the same species."
     },
     {
      "code": "16.6",
@@ -5032,16 +5032,16 @@
        ]
       }
      ],
-     "task": "Mark the last record before loss, the first one after it and the last one during regrowth. Add an intact animal measured at the same times. Keep the paper exercise separate from any live animal.",
+     "task": "Mark the last measurement before loss, the first one after it and the last one during regrowth. Add an intact animal measured at the same times. Keep the paper exercise separate from any live animal.",
      "check": "Which comparison best isolates the abrupt shift?",
-     "answer": "Set the two records closest to loss against the same interval in the intact series. A long gap allows more changes."
+     "answer": "Set the two measurements closest to loss against the same interval in the intact series. A long gap allows more changes."
     }
    ],
    "case": {
     "title": "The straight sprint",
-    "text": "A recovered gecko crosses a straight track as quickly as before. A second film shows a wider turn at the same approach speed. The earlier turn was on a different surface. What does the comparison allow?"
+    "text": "A recovered gecko crosses a straight track as quickly as before. A second film shows a wider turn at the same approach speed. The earlier turn was on a different surface. What can you conclude?"
    },
-   "case_answer": "The straight times agree. Surface and recovery stage vary together in the turn. Seek matched turns before attributing a change to the tail.",
+   "case_answer": "The straight times agree. Surface and recovery stage vary together in the turn. Look for matched turns before blaming the tail.",
    "recap": [
     "16.1a",
     "16.2a",
@@ -5064,7 +5064,7 @@
    "title": "The Many Ways to Be a Salamander",
    "pdf_page": 826,
    "prompt": "Two gilled animals appear in an archive. Which one is mature?",
-   "notebook": "Stage comes from an independent record. Do not infer it from the silhouettes.",
+   "notebook": "Stage comes from a separate source. Do not infer it from the silhouettes.",
    "notebook_table": [
     [
      "Record",
@@ -5087,8 +5087,8 @@
      "Unknown"
     ]
    ],
-   "opening_answer": "A is longer than B but immature. C cannot be staged by interpolation.",
-   "clue_task": "Which record directly challenges a rule based on size?",
+   "opening_answer": "A is longer than B but immature. C cannot be staged by estimating between the others.",
+   "clue_task": "Which animal directly challenges a rule based on size?",
    "clue": [
     {
      "id": "17.0",
@@ -5173,7 +5173,7 @@
       }
      ],
      "task": "Draw three empty frames marked embryo, hatchling and adult. Put the structure in the first frame only. Now cover that frame and invent two histories for the others.",
-     "check": "What observation would rule out the idea that development never began?",
+     "check": "What would rule out the idea that development never began?",
      "answer": "An embryonic series showing the early lung structure before it disappears.",
      "flashback": "What early stage did the miniature hatchling in Unit 5 hide?",
      "flashback_answer": "Development inside a land egg occurred before emergence. The first visible animal need not reveal every earlier structure."
@@ -5213,7 +5213,7 @@
      ],
      "task": "Take two patches that look alike under low magnification. Mark a signal in one. Compare it with a known early lung region and then check what happens later.",
      "check": "Does the early signal predict a working adult lung here?",
-     "answer": "No. It helps identify an early developmental process. You need the later stages to establish its outcome."
+     "answer": "No. It helps identify an early developmental process. You need the later stages to see what it becomes."
     },
     {
      "code": "17.4",
@@ -5248,9 +5248,9 @@
        ]
       }
      ],
-     "task": "Place two identical gill sketches above records marked mature and immature. Cover the labels and ask a partner to choose, or try to decide from the drawings alone.",
-     "check": "Which missing observation matters most?",
-     "answer": "Independent evidence of reproductive maturity. Elapsed time with gills does not settle it."
+     "task": "Place two identical gill sketches above labels marked mature and immature. Cover the labels and ask a partner to choose, or try to decide from the drawings alone.",
+     "check": "What missing fact matters most?",
+     "answer": "A separate check of reproductive maturity. Elapsed time with gills does not settle it."
     },
     {
      "code": "17.5",
@@ -5333,7 +5333,7 @@
     "title": "The surprise in the slide tray",
     "text": "An adult lacks lungs. An early slide labeled with the same family shows a tiny paired structure. A curator wants to discard the label as a mistake. What would you compare first?"
    },
-   "case_answer": "Check the series identity, date, tissue position and developmental markers. A temporary lung beginning is compatible with the adult condition.",
+   "case_answer": "Check the series identity, date, tissue position and developmental markers. An early lung that disappears is consistent with an adult that has none.",
    "recap": [
     "17.1a",
     "17.2a",
@@ -5343,7 +5343,7 @@
     "17.6a"
    ],
    "boss": "Two adult salamanders breathe differently. Compare their possible early stages and decide what you need to know about their surroundings.",
-   "boss_answer": "I would compare embryonic and later sections. A transient early lung could disappear before hatching. I would also check what surfaces are available for gas exchange. Maturity records and retained gills belong alongside oxygen readings for air and water. An aquatic adult might use more than one route, so I would seek separate ventilation traces.",
+   "boss_answer": "I would compare embryonic and later sections. A transient early lung could disappear before hatching. I would also check what surfaces are available for gas exchange. Maturity records and retained gills belong alongside oxygen readings for air and water. An aquatic adult might use more than one route, so I would ask for separate ventilation traces.",
    "flags": {
     "invented": true,
     "boss_two_answers": true,
@@ -5356,7 +5356,7 @@
    "title": "Hidden Limbs and Burrowing",
    "pdf_page": 832,
    "prompt": "A moving line passes beneath a still outline. Which layer traveled farther?",
-   "notebook": "Measure positions from the same starting mark. Positions are in millimetres.",
+   "notebook": "Measure positions from the same starting mark. Positions are in millimeters.",
    "notebook_table": [
     [
      "Frame",
@@ -5464,7 +5464,7 @@
      ],
      "task": "Trace the outline of a folded piece of paper. Unfold it and look for edges that overlapped in the first view. On your fossil sketch mark a hidden boundary differently from an absent one.",
      "check": "Would a clearer skull tell you how hard a limb pushed?",
-     "answer": "No. A scan constrains structure. A force claim needs a mechanical test or a justified model."
+     "answer": "No. A scan shows structure. A claim about force needs a mechanical test or a model you can defend."
     },
     {
      "code": "18.3",
@@ -5615,15 +5615,15 @@
       }
      ],
      "task": "Annotate a fictional section with small bones near the rear. Add one prediction for a push by an attached limb and another for an internal fold. Keep fossil and living examples on separate sheets.",
-     "check": "Which evidence would make a limb explanation stronger?",
-     "answer": "Repeated loading tied to the proposed limb and forward movement would help. Nearby bones alone cannot establish a push."
+     "check": "What would make a limb explanation stronger?",
+     "answer": "Repeated loading tied to the proposed limb and forward movement would help. Nearby bones alone cannot show a push."
     }
    ],
    "case": {
     "title": "A misleading section",
     "text": "A museum panel places an early snake fossil beside an X ray of a burrowing amphibian. The caption says the amphibian shows exactly how the fossil moved. Replace it."
    },
-   "case_answer": "The living example supplies a possible mechanism. The fossil supplies evidence about bone arrangement. Label each species and each kind of record separately.",
+   "case_answer": "The living example suggests a possible mechanism. The fossil shows how the bones were arranged. Label each species and each kind of image separately.",
    "recap": [
     "18.1a",
     "18.2a",
@@ -5633,7 +5633,7 @@
     "18.6a"
    ],
    "boss": "A section shows tiny internal limb bones. Decide whether they explain progress through soil and propose an alternative mechanism.",
-   "boss_answer": "I would sketch a limb pushing against the surroundings and ask whether its joints and attachments permit the proposed direction of force. I would sketch a fold traveling inside a braced outer surface. Relative motion of skin and backbone in a living comparison would support feasibility without proving fossil behavior.",
+   "boss_answer": "I would sketch a limb pushing against the surroundings and ask whether its joints and attachments permit the proposed direction of force. I would sketch a fold traveling inside a braced outer surface. Relative motion of skin and backbone in a living comparison would show the mechanism can work without proving how the fossil moved.",
    "flags": {
     "invented": true,
     "schematic": true,
@@ -5905,16 +5905,16 @@
        ]
       }
      ],
-     "task": "Draw four cells for same or different pitch crossed with same or different direction. Put two pulses in each cell at the same time. Use these paper records in place of sound.",
+     "task": "Draw four cells for same or different pitch crossed with same or different direction. Put two pulses in each cell at the same time. Use these paper scores in place of sound.",
      "check": "Does resolving two streams give you a count of individual animals?",
-     "answer": "No. To count animals you would need evidence tying each stream to a distinct individual and a check for silent ones.",
+     "answer": "No. To count animals you would need to tie each stream to a distinct individual and check for silent ones.",
      "flashback": "What did Unit 6 ask you to check after a call?",
      "flashback_answer": "Look for a receiver and its response. A visible stripe does not tell you which animal heard it."
     }
    ],
    "case": {
     "title": "The merged stripe",
-    "text": "A display combines both pitch rows into a single stripe for each beat. A reader counts four frogs because all four beats are filled. Give a smaller account and say what the display has lost."
+    "text": "A display combines both pitch rows into a single stripe for each beat. A reader counts four frogs because all four beats are filled. Give a more cautious count and say what the display has lost."
    },
    "case_answer": "One caller alternating beats could fill the stripe, as could several callers. Merging removes pitch information. Even the original score labels streams rather than animals.",
    "recap": [
@@ -5941,7 +5941,7 @@
    "title": "Parents on the Move",
    "pdf_page": 844,
    "prompt": "A carrier leaves home with six passengers. Three pools later it returns alone.",
-   "notebook": "Read each number as the count still aboard after departure from that stop. Assume a continuous record and no new passengers.",
+   "notebook": "Read each number as the count still aboard after departure from that stop. Assume an unbroken sequence and no new passengers.",
    "notebook_table": [
     [
      "Stop",
@@ -6010,7 +6010,7 @@
        ]
       }
      ],
-     "task": "Sketch an empty back, a loaded back and a pool. Place the start of the reported journey at the middle picture. Mark the decision that happened before that picture.",
+     "task": "Sketch an empty back, a loaded back and a pool. Place the start of the reported trip at the middle picture. Mark the decision that happened before that picture.",
      "check": "Which question did the trip leave open?",
      "answer": "Whether the adult would have picked those tadpoles up on its own."
     },
@@ -6086,7 +6086,7 @@
      ],
      "task": "Mark three pools on a paper map. Cross one out. Draw a direct route to a second and a wandering route through unfamiliar space. Mark the point where their predictions part.",
      "check": "What earlier information do you need before calling a pool familiar?",
-     "answer": "You need a prior record of that individual visiting or otherwise encountering the site.",
+     "answer": "You need an earlier sighting of this individual at the site, or another sign that it knew the place.",
      "flashback": "What was uncertain between two telemetry fixes in Unit 12?",
      "flashback_answer": "The actual path and any stops remained unresolved. A straight segment gave only a minimum distance."
     },
@@ -6160,9 +6160,9 @@
        ]
       }
      ],
-     "task": "Draw a timeline spanning a week before the first tracked journey and the day after it. Shade only the two recorded legs. Leave the rest unmarked.",
-     "check": "Where would you seek evidence of discovery?",
-     "answer": "Look for earlier tracks into previously unvisited areas. The empty intervals are gaps in observation."
+     "task": "Draw a timeline spanning a week before the first tracked trip and the day after it. Shade only the two recorded legs. Leave the rest unmarked.",
+     "check": "Where would you look for signs that it found the pools?",
+     "answer": "Look for earlier tracks into previously unvisited areas. The empty intervals are times when nobody tracked it."
     },
     {
      "code": "20.6",
@@ -6201,7 +6201,7 @@
      ],
      "task": "Invent a map with three pools, two adults and one unobserved route. Mark passenger counts at departure and arrival. Draw an alternative path for young traveling alone.",
      "check": "What would connect a particular arrival to a carrier?",
-     "answer": "A continuous identity record showing the same passengers leaving the adult at the destination. A nearby adult alone leaves other histories open."
+     "answer": "Continuous footage of the same passengers leaving the adult at the destination. A nearby adult alone leaves other histories open."
     }
    ],
    "case": {
@@ -6301,7 +6301,7 @@
        ]
       }
      ],
-     "task": "Put 40 marks by a fence, 16 at the entrance and 12 at the far end. Treat them as successive records of the same group. Calculate both transition fractions.",
+     "task": "Put 40 marks by a fence, 16 at the entrance and 12 at the far end. Treat them as successive counts of the same group. Calculate both transition fractions.",
      "check": "Where was the larger proportional loss?",
      "answer": "Only 40 percent reached the entrance. Of those entering, 75 percent emerged. The larger loss came first."
     },
@@ -6338,9 +6338,9 @@
        ]
       }
      ],
-     "task": "Use three equal effort years with four, twenty and six passages. Start your account in the first year and then in the second. Compare the directions of change.",
+     "task": "Use three equal effort years with four, twenty and six passages. Start your trend in the first year and then in the second. Compare the directions of change.",
      "check": "Which trend survives both choices?",
-     "answer": "Neither steady increase nor steady decrease. Keep all three values and seek a longer series."
+     "answer": "Neither steady increase nor steady decrease. Keep all three values and look for a longer series."
     },
     {
      "code": "21.3",
@@ -6451,7 +6451,7 @@
      ],
      "task": "Use a paper map only. Give the middle ten losses before and two after. Give the ends one before and seven after. Compare the change within the middle with the whole.",
      "check": "What would be overstated by quoting the middle alone?",
-     "answer": "The middle improved by eight. Across the whole drawing the reduction was only two. The figures do not establish which individuals changed route."
+     "answer": "The middle improved by eight. Across the whole drawing the reduction was only two. The figures do not show which individuals changed route."
     },
     {
      "code": "21.6",
@@ -6490,7 +6490,7 @@
      ],
      "task": "Return to your own patch sketch or the seated Walk drawing. Mark the blind interval, choose an unchanged comparison view and write one question for the same stage of the next local season. Keep your exact location private.",
      "check": "Which promise belongs at the bottom of your notebook?",
-     "answer": "I will keep the same view and effort, record gaps honestly and change my advice if matched observations contradict it.",
+     "answer": "I will keep the same view and effort, record gaps honestly and change my advice if matched watches contradict it.",
      "flashback": "Which larger comparison did the fence ends demand in Unit 13?",
      "flashback_answer": "Include adjoining stretches when asking whether overall danger fell. Keep this boundary on your return map."
     }
@@ -6522,27 +6522,27 @@
  "walk": {
   "field": {
    "title": "When would you cross?",
-   "intro": "Allow 45 to 90 minutes after Unit 13. A grounds team wants to clear a narrow strip between a sunny patch and deep shade. Decide which part to keep through one more survey. You can complete the Walk without seeing an animal.",
+   "intro": "Allow 45 to 90 minutes after Unit 13. A grounds team wants to clear a narrow strip between a sunny patch and deep shade. Decide which part to keep through one more survey. You do not need to see an animal.",
    "parts": [
     {
      "t": "Choose a view",
      "sub": "5 to 10 minutes",
-     "x": "Use the drawing on the next page at home or choose a seat on a dry public path with sun and shade in view. Stay well away from traffic, water, dams, weirs, mudflats and storm beaches. Never approach, follow or handle an animal. Leave cover and eggs untouched. Use the supplied view whenever visibility or access is poor."
+     "x": "Use the drawing on the next page at home or choose a seat on a dry public path with sun and shade in view. Stay well away from traffic, water, dams, weirs, mudflats and storm beaches. Never approach, follow or handle an animal. Leave cover and eggs untouched. Use the supplied drawing whenever you cannot see well or reach the seat."
     },
     {
      "t": "Map a route",
      "sub": "15 to 30 minutes",
-     "x": "Draw a sunny opening, a shaded refuge and a possible route. Add a second path with a different surface. Mark a stretch you cannot see. Name two features you would need in an existing image before assigning a possible traveler to a group. Predict how posture, moisture or footing could change which route it takes."
+     "x": "Draw a sunny opening, a shaded refuge and a possible route. Add a second path with a different surface. Mark a stretch you cannot see. Name two features an existing photo would need to show before you assign a possible traveler to a group. Predict how posture, moisture or footing could change which route it takes."
     },
     {
      "t": "Use the trace",
      "sub": "15 to 30 minutes",
-     "x": "Everyone now uses the next page. Compare both routes at all three times. Choose a time to watch and draw your predicted direction of travel. Give one reason to choose another time under a different assumption. Read the return record only after writing your prediction. Revise one part of your account."
+     "x": "Everyone now uses the next page. Compare both routes at all three times. Choose a time to watch and draw your predicted direction of travel. Give one reason to choose another time under a different assumption. Read the return sequence only after writing your prediction. Then revise one part of your explanation."
     },
     {
      "t": "Make a recommendation",
      "sub": "10 to 20 minutes",
-     "x": "Write four sentences. Choose a feature to keep, explain one cost and name a result that would change your advice. Plan equal watches of both routes. Specify when in the local season, how long, which parts are visible and how to record a clear blank versus a blocked view. Keep precise locations private."
+     "x": "Write four sentences. Choose a feature to keep, explain one cost and name a result that would change your advice. Plan equal watches of both routes. Specify when in the local season, how long, which parts are visible and how you will tell a clear blank from a blocked view. Keep precise locations private."
     }
    ]
   },
@@ -6563,12 +6563,12 @@
     {
      "t": "Return record and score",
      "sub": "",
-     "x": "At minute thirty a shape enters the tufts from the sun. The middle is hidden. At minute sixty another shape appears in shade. Give yourself one point each for a mapped alternative, a correct time comparison, a separate explanation involving the body, an honest account of the hidden interval and a reversible recommendation with matched effort. Revise any missing part."
+     "x": "At minute thirty a shape enters the tufts from the sun. The middle is hidden. At minute sixty another shape appears in shade. Give yourself one point each for a mapped alternative, a correct time comparison, a separate explanation involving the body, an honest note on the hidden interval and a reversible recommendation with matched effort. Revise any missing part."
     },
     {
      "t": "One possible note",
      "sub": "",
-     "x": "Please retain the tufts despite the extra work of clearing around them. They fit the first model at thirty and sixty minutes, while the bare route fits only the warmer model at thirty. I would compare both exits from one seat for ten minutes at each time early next growing season and record blocked views separately. I would reconsider if repeated continuous passages used bare ground while equally visible tufts stayed quiet."
+     "x": "Please keep the tufts despite the extra work of clearing around them. They fit the first model at thirty and sixty minutes, while the bare route fits only the warmer model at thirty. I would compare both exits from one seat for ten minutes at each time early next growing season and record blocked views separately. I would reconsider if repeated continuous passages used bare ground while equally visible tufts stayed quiet."
     }
    ]
   }

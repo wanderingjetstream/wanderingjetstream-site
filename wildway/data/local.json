@@ -1,0 +1,352 @@
+{
+ "schema": 1,
+ "items": [
+  {
+   "id": "local:mid-atlantic/oak-in-winter",
+   "kind": "lesson",
+   "title": "Telling oaks apart in winter",
+   "summary": "With the leaves down, buds, bark and the acorns on the ground still separate white oaks from red oaks. Twenty minutes, on a street with old trees.",
+   "where": [
+    "eco:us-l3-64",
+    "eco:us-l3-45"
+   ],
+   "extends": [
+    "unit:plants/C02",
+    "unit:plants/C13",
+    "theme:identify",
+    "theme:seasons"
+   ],
+   "taxa": [
+    "taxon:quercus-alba",
+    "taxon:quercus-rubra"
+   ],
+   "author": {
+    "kind": "naturalist",
+    "name": "A field botanist"
+   },
+   "example": true
+  },
+  {
+   "id": "local:mid-atlantic/log-in-the-woods",
+   "kind": "lesson",
+   "title": "What is eating this log",
+   "summary": "Most rot in a fallen oak is done by fungi you can only see as stains and threads. How to read the stages from the path, without touching.",
+   "where": [
+    "region:mid-atlantic"
+   ],
+   "extends": [
+    "course:fungi",
+    "unit:fungi/C03",
+    "theme:decay"
+   ],
+   "author": {
+    "kind": "naturalist",
+    "name": "A field mycologist"
+   },
+   "example": true
+  },
+  {
+   "id": "local:mid-atlantic/march-frogs",
+   "kind": "lesson",
+   "title": "Which frogs call first",
+   "summary": "Spring peepers and wood frogs are among the first frogs to call at the end of winter. How to tell the two by ear, from the edge of a pond.",
+   "where": [
+    "sub:US-MD",
+    "sub:US-VA",
+    "sub:US-DC"
+   ],
+   "extends": [
+    "course:herps",
+    "theme:breeding",
+    "theme:seasons"
+   ],
+   "author": {
+    "kind": "naturalist",
+    "name": "A herpetologist"
+   },
+   "example": true
+  },
+  {
+   "id": "local:mid-atlantic/bees-in-the-path",
+   "kind": "lesson",
+   "title": "The bees nesting in your path",
+   "summary": "Small holes with a ring of soil around them in a sunny path are often ground-nesting bees. What to look for in April, and why to leave the spot alone.",
+   "where": [
+    "region:mid-atlantic"
+   ],
+   "extends": [
+    "course:invertebrates",
+    "unit:invertebrates/C13",
+    "theme:gardens",
+    "theme:pollination"
+   ],
+   "author": {
+    "kind": "naturalist",
+    "name": "A bee researcher"
+   },
+   "example": true
+  },
+  {
+   "id": "local:mid-atlantic/fall-line",
+   "kind": "lesson",
+   "title": "Where the rocks change at the fall line",
+   "summary": "East of the fall line the ground is sand and gravel. West of it is hard rock. You can see the change in creek beds and old stone walls.",
+   "where": [
+    "eco:us-l3-64",
+    "eco:us-l3-63",
+    "eco:us-l3-45",
+    "eco:us-l3-65"
+   ],
+   "extends": [
+    "course:geology",
+    "theme:deep-time",
+    "theme:water"
+   ],
+   "author": {
+    "kind": "naturalist",
+    "name": "A geologist"
+   },
+   "example": true
+  },
+  {
+   "id": "local:mid-atlantic/creek-morning-walk",
+   "kind": "walk",
+   "title": "Creek valley morning walk",
+   "summary": "A slow walk along a stream valley, looking at birds, trees and whatever turns up.",
+   "where": [
+    "eco:us-l3-64",
+    "sub:US-DC"
+   ],
+   "extends": [
+    "course:birds",
+    "course:plants",
+    "theme:habitat",
+    "theme:water"
+   ],
+   "author": {
+    "kind": "organization",
+    "name": "A park friends group"
+   },
+   "when": {
+    "nth": 2,
+    "weekday": 6,
+    "time": "08:30",
+    "repeat": "Second Saturday of each month"
+   },
+   "walk": {
+    "distance_km": 3,
+    "terrain": "Packed dirt with two short climbs",
+    "seating": "Benches at the start and halfway",
+    "restrooms": "At the start only",
+    "pace": "Slow, with long stops",
+    "cost_note": "No fee listed"
+   },
+   "example": true
+  },
+  {
+   "id": "local:mid-atlantic/step-free-river",
+   "kind": "walk",
+   "title": "Step-free river path",
+   "summary": "A paved, level route beside the river, with stops for ducks, gulls and herons.",
+   "where": [
+    "region:mid-atlantic"
+   ],
+   "extends": [
+    "course:birds",
+    "theme:water",
+    "theme:movement"
+   ],
+   "author": {
+    "kind": "organization",
+    "name": "A bird club"
+   },
+   "when": {
+    "nth": 1,
+    "weekday": 0,
+    "time": "10:00",
+    "repeat": "First Sunday of each month"
+   },
+   "walk": {
+    "distance_km": 2,
+    "terrain": "Paved and level, step-free",
+    "seating": "Benches every few hundred meters",
+    "restrooms": "At the start and the turnaround",
+    "pace": "Slow",
+    "cost_note": "No fee listed"
+   },
+   "example": true
+  },
+  {
+   "id": "local:mid-atlantic/moth-night",
+   "kind": "event",
+   "title": "Moth night at the nature center",
+   "summary": "A white sheet and a light after dark. Moths land on it and you can look as long as you like. Children welcome.",
+   "where": [
+    "region:mid-atlantic"
+   ],
+   "extends": [
+    "course:invertebrates",
+    "unit:invertebrates/C04",
+    "theme:life-cycle"
+   ],
+   "author": {
+    "kind": "organization",
+    "name": "A nature center"
+   },
+   "when": {
+    "nth": 4,
+    "weekday": 5,
+    "time": "19:30",
+    "repeat": "Fourth Friday of each month"
+   },
+   "walk": {
+    "distance_km": 0,
+    "terrain": "Lawn beside the parking lot",
+    "seating": "Chairs provided",
+    "restrooms": "In the building",
+    "pace": "You stay in one place",
+    "cost_note": "No fee listed"
+   },
+   "example": true
+  },
+  {
+   "id": "local:mid-atlantic/leaf-litter-count",
+   "kind": "event",
+   "title": "Leaf litter count",
+   "summary": "Volunteers sift a square of leaf litter and count what lives in it. The counts go to the park.",
+   "where": [
+    "sub:US-MD",
+    "sub:US-DC",
+    "sub:US-VA"
+   ],
+   "extends": [
+    "course:ecology",
+    "course:fungi",
+    "theme:decay",
+    "theme:methods"
+   ],
+   "author": {
+    "kind": "organization",
+    "name": "A county park"
+   },
+   "when": {
+    "nth": 3,
+    "weekday": 6,
+    "time": "09:00",
+    "repeat": "Third Saturday of each month"
+   },
+   "walk": {
+    "distance_km": 0.5,
+    "terrain": "Woodland floor, uneven",
+    "seating": "Tables at the work site",
+    "restrooms": "Portable toilet at the parking lot",
+    "pace": "You stay in one place",
+    "cost_note": "No fee listed"
+   },
+   "example": true
+  },
+  {
+   "id": "local:mid-atlantic/native-plant-group",
+   "kind": "group",
+   "title": "Native plant society chapter",
+   "summary": "Monthly talks, plant swaps in spring and fall, and a list of nurseries that sell straight species.",
+   "where": [
+    "region:mid-atlantic"
+   ],
+   "extends": [
+    "course:plants",
+    "theme:gardens",
+    "theme:conservation"
+   ],
+   "author": {
+    "kind": "organization",
+    "name": "A native plant society"
+   },
+   "example": true
+  },
+  {
+   "id": "local:mid-atlantic/garden-design",
+   "kind": "listing",
+   "title": "Native plant garden design",
+   "summary": "Plans and plants beds of local species for birds and pollinators.",
+   "where": [
+    "region:mid-atlantic"
+   ],
+   "extends": [
+    "theme:gardens"
+   ],
+   "author": {
+    "kind": "business",
+    "name": "A landscape designer"
+   },
+   "listing": {
+    "category": "landscaping",
+    "offer": "10% off a first design visit"
+   },
+   "example": true
+  },
+  {
+   "id": "local:mid-atlantic/lawn-to-meadow",
+   "kind": "listing",
+   "title": "Lawn to meadow",
+   "summary": "Turns part of a lawn into native grasses and wildflowers.",
+   "where": [
+    "region:mid-atlantic"
+   ],
+   "extends": [
+    "theme:gardens"
+   ],
+   "author": {
+    "kind": "business",
+    "name": "A landscaping crew"
+   },
+   "listing": {
+    "category": "landscaping",
+    "offer": "Free site visit"
+   },
+   "example": true
+  },
+  {
+   "id": "local:mid-atlantic/tree-planting",
+   "kind": "listing",
+   "title": "Tree planting and care",
+   "summary": "Plants native trees and checks on them for the first two years.",
+   "where": [
+    "region:mid-atlantic"
+   ],
+   "extends": [
+    "theme:gardens"
+   ],
+   "author": {
+    "kind": "business",
+    "name": "An arborist"
+   },
+   "listing": {
+    "category": "landscaping",
+    "offer": "15% off a first tree"
+   },
+   "example": true
+  },
+  {
+   "id": "local:mid-atlantic/native-nursery",
+   "kind": "listing",
+   "title": "Native plant nursery",
+   "summary": "Sells straight species grown from local seed, and can say how each plant was treated.",
+   "where": [
+    "region:mid-atlantic"
+   ],
+   "extends": [
+    "theme:gardens"
+   ],
+   "author": {
+    "kind": "business",
+    "name": "A nursery"
+   },
+   "listing": {
+    "category": "nursery",
+    "offer": "10% off a first order of plugs"
+   },
+   "example": true
+  }
+ ]
+}

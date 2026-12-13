@@ -1,0 +1,5414 @@
+{
+ "schema": 1,
+ "id": "geology",
+ "edition": "2026.12",
+ "units": [
+  {
+   "code": "C01",
+   "kind": "core",
+   "title": "Seeing the Pieces",
+   "prompt": "A pale shape fills the picture. The next image shows it as a speck.",
+   "notebook": "All three windows are printed at the same width, but their labels give different real distances.",
+   "notebook_table": [
+    [
+     "View",
+     "Width in millimeters",
+     "Feature"
+    ],
+    [
+     "A",
+     "12",
+     "Pale grain"
+    ],
+    [
+     "B",
+     "120",
+     "Speckled block"
+    ],
+    [
+     "C",
+     "12000",
+     "Band across face"
+    ]
+   ],
+   "opening_answer": "C shows the broadest area. A gives the greatest enlargement. Neither can replace the middle window, B.",
+   "clue_task": "Which view gives the best context for a long boundary? The three windows show a crystal, a block and an exposure. Each label gives the real width of its window.",
+   "clue": [
+    {
+     "id": "1.0",
+     "mark": "supported",
+     "text": "A rock can be made of one mineral or several.",
+     "src": [
+      "S01"
+     ]
+    }
+   ],
+   "case": {
+    "title": "The missing edge",
+    "text": "A photo editor crops away the entire base of a speckled object. A second image shows a shadow beneath it and a thin band continuing behind it. Should you map the object as part of that band?"
+   },
+   "case_answer": "Map it separately for now. The band running on behind it suggests the object sits in front. A shadow can also form under a projecting ledge, though. Ask for a photo from the side that shows the base.",
+   "recap": [
+    "1.1a",
+    "1.2a",
+    "1.3a",
+    "1.4a",
+    "1.5a",
+    "1.6a"
+   ],
+   "boss": "A pale patch appears in a close view and a wide view. Is it one grain, a piece of another rock or part of a continuous band? Rank two explanations and ask for an image that might reverse your choice.",
+   "boss_answer": "One grain is my first choice if a close view shows a single unbroken interior bounded by neighbors. Several interlocking grains inside the patch would make me consider a rock fragment. A band becomes more likely if the patch runs on through adjacent windows with the same edges. A visible gap beneath it could change the label to a loose block.",
+   "flags": {
+    "invented": true,
+    "schematic": true,
+    "boss_two_answers": true,
+    "return_to_guess": true
+   },
+   "id": "geology/C01",
+   "lessons": [
+    {
+     "id": "geology/C01/1",
+     "code": "1.1",
+     "title": "One thing or a crowd?",
+     "big": [
+      {
+       "id": "1.1a",
+       "mark": "supported",
+       "text": "A single rock can hold several minerals.",
+       "src": [
+        "S01",
+        "S03"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "1.1b",
+       "mark": "supported",
+       "text": "A pale patch in granite might be quartz or feldspar.",
+       "src": [
+        "S01",
+        "S03"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "1.1c",
+       "mark": "supported",
+       "text": "Minerals have an ordered internal structure and characteristic chemistry.",
+       "src": [
+        "S01",
+        "S03"
+       ]
+      }
+     ],
+     "task": "Draw a box around a whole speckled block. Inside it circle one pale patch. Write a different question beside each outline. Ask about the mix of minerals at one scale and the shape of a single grain at the other.",
+     "check": "Which outline would you use to describe the mix?",
+     "answer": "Use the outer box. One grain cannot show the full mix of minerals."
+    },
+    {
+     "id": "geology/C01/2",
+     "code": "1.2",
+     "title": "Where does one piece end?",
+     "big": [
+      {
+       "id": "1.2a",
+       "mark": "supported",
+       "text": "Crystal boundaries give you a way to divide a rock into smaller parts.",
+       "src": [
+        "S03"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "1.2b",
+       "mark": "supported",
+       "text": "Granite can contain large crystals that fit together like pieces of a puzzle.",
+       "src": [
+        "S03"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "1.2c",
+       "mark": "supported",
+       "text": "Slow cooling underground allowed the crystals in the documented granite to grow.",
+       "src": [
+        "S03"
+       ]
+      }
+     ],
+     "task": "Sketch three touching shapes. Shade two alike. Erase the line between the matching shapes and count again. Label what you know about the drawing and what you can only suspect about the rock.",
+     "check": "Does one continuous pale area prove one crystal?",
+     "answer": "No. A boundary between two crystals might simply be hard to see. Ask for a closer image with a scale."
+    },
+    {
+     "id": "geology/C01/3",
+     "code": "1.3",
+     "title": "What counts as a grain?",
+     "big": [
+      {
+       "id": "1.3a",
+       "mark": "supported",
+       "text": "A sediment grain can be a fragment of earlier material.",
+       "src": [
+        "S08",
+        "S09"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "1.3b",
+       "mark": "supported",
+       "text": "A rock can contain pieces of older rocks.",
+       "src": [
+        "S08",
+        "S09"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "1.3c",
+       "mark": "supported",
+       "text": "Clastic sedimentary rocks form from accumulated fragments that become solid rock.",
+       "src": [
+        "S08",
+        "S09"
+       ]
+      }
+     ],
+     "task": "Draw a large rounded outline inside a bed. Fill that outline with tiny interlocking shapes. Trace the outside first and the small shapes second. Then decide which outline traveled as one piece.",
+     "check": "Can one grain in your sketch contain many crystals?",
+     "answer": "Yes. The transported fragment can be a piece of a rock that already contained several crystals."
+    },
+    {
+     "id": "geology/C01/4",
+     "code": "1.4",
+     "title": "Is it still in place?",
+     "big": [
+      {
+       "id": "1.4a",
+       "mark": "supported",
+       "text": "An outcrop is a place where a geological formation is visible at the surface.",
+       "src": [
+        "S02",
+        "S04"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "1.4b",
+       "mark": "supported",
+       "text": "A block transported by ice can come to rest on very different ground.",
+       "src": [
+        "S02",
+        "S04"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "1.4c",
+       "mark": "supported",
+       "text": "Moving ice can leave flattened surfaces and grooves on transported blocks.",
+       "src": [
+        "S02",
+        "S04"
+       ]
+      }
+     ],
+     "task": "In the drawing, set the marked block in front beside the band behind it. Follow the band until it disappears. Put a question mark under the block where you cannot see its base.",
+     "check": "Would matching colors prove that the block came from this band?",
+     "answer": "No. A block carried in from elsewhere could resemble the local rock, so check its internal texture and the hidden contact."
+    },
+    {
+     "id": "geology/C01/5",
+     "code": "1.5",
+     "title": "A crack or a boundary?",
+     "big": [
+      {
+       "id": "1.5a",
+       "mark": "supported",
+       "text": "A line across a face can record later damage.",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "1.5b",
+       "mark": "supported",
+       "text": "Growing roots can widen an existing crack in rock.",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "1.5c",
+       "mark": "supported",
+       "text": "Physical weathering can break a rock while leaving its mineral chemistry unchanged.",
+       "src": [
+        "S11"
+       ]
+      }
+     ],
+     "task": "Draw a line across three grain outlines. On a second copy let the line follow their edges. Compare both with a line where the whole mix of grains changes, such as the contact between two beds.",
+     "check": "Which pattern would make you investigate a later fracture first?",
+     "answer": "An unbroken line that cuts through several grain interiors. It points you toward a fracture, but it does not tell you what opened the crack."
+    },
+    {
+     "id": "geology/C01/6",
+     "code": "1.6",
+     "title": "How wide is your window?",
+     "big": [
+      {
+       "id": "1.6a",
+       "mark": "supported",
+       "text": "You can use the distribution of grains across an exposure to test a proposed rock label.",
+       "src": [
+        "S02",
+        "S03",
+        "S08"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "1.6b",
+       "mark": "supported",
+       "text": "Both a granite and a sandstone can contain quartz.",
+       "src": [
+        "S02",
+        "S03",
+        "S08"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "1.6c",
+       "mark": "supported",
+       "text": "A granite example shows interlocking crystals while a sandstone can preserve separate transported grains.",
+       "src": [
+        "S02",
+        "S03",
+        "S08"
+       ]
+      }
+     ],
+     "task": "Go back to the opening windows, all printed at the same width. Convert a feature that spans one quarter of each window into millimeters, and write the unit beside the number.",
+     "check": "How wide is the feature in view B?",
+     "answer": "Thirty millimeters. The same fraction in A is three millimeters. Printed size alone tells you nothing about real size."
+    }
+   ]
+  },
+  {
+   "code": "C02",
+   "kind": "core",
+   "title": "Beyond Color",
+   "prompt": "Notes on three golden specimens have arrived without names.",
+   "notebook": "Work only from the written notes. You never need to scratch, break or collect anything.",
+   "notebook_table": [
+    [
+     "Card",
+     "Streak",
+     "External form"
+    ],
+    [
+     "A",
+     "Black",
+     "Cube"
+    ],
+    [
+     "B",
+     "Red",
+     "Irregular"
+    ],
+    [
+     "C",
+     "Unknown",
+     "Cube"
+    ]
+   ],
+   "opening_answer": "Ask for the streak of C so you can set it beside the two known results. Shape alone cannot decide the label.",
+   "clue_task": "Which missing entry would you ask for first? The strokes below A and B represent a black and a red streak. C has no streak on file.",
+   "clue": [
+    {
+     "id": "2.0",
+     "mark": "supported",
+     "text": "Pyrite can have a brassy shine and a dark streak.",
+     "src": [
+      "S06"
+     ]
+    }
+   ],
+   "case": {
+    "title": "The second drawer",
+    "text": "Two cubes have similar golden surfaces. The first record shows a dark streak and no cleavage. The second has repeated flat breaks along preferred planes. The catalog calls both pyrite. What should change?"
+   },
+   "case_answer": "Pyrite remains a fair candidate for the first. The second needs checking because its cleavage does not fit pyrite. Confirm that the recorder examined breaks rather than original faces.",
+   "recap": [
+    "2.1a",
+    "2.2a",
+    "2.3a",
+    "2.4a",
+    "2.5a",
+    "2.6a"
+   ],
+   "boss": "A curator groups three golden samples together. Use two independent properties from the notes to propose a better grouping. What uncertainty would you leave on the labels?",
+   "boss_answer": "First I would group by streak and then check hardness. A dark streak and resistance greater than glass support pyrite. Missing entries stay open. A second grouping would use cleavage and then external form. A cube with clear cleavage needs another explanation. A poor photograph of a break might reverse the grouping.",
+   "flags": {
+    "invented": true,
+    "schematic": true,
+    "boss_two_answers": true,
+    "return_to_guess": true
+   },
+   "id": "geology/C02",
+   "lessons": [
+    {
+     "id": "geology/C02/1",
+     "code": "2.1",
+     "title": "How many colors can one mineral wear?",
+     "big": [
+      {
+       "id": "2.1a",
+       "mark": "supported",
+       "text": "A surface color can suggest several possible identities.",
+       "src": [
+        "S05"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "2.1b",
+       "mark": "supported",
+       "text": "Hematite can look black or red yet leave a red powder mark.",
+       "src": [
+        "S05"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "2.1c",
+       "mark": "supported",
+       "text": "The color of a mineral in powdered form is called its streak.",
+       "src": [
+        "S05"
+       ]
+      }
+     ],
+     "task": "Use only the written notes. Give one dark specimen a red streak and a second a black streak. Write the surface color in one place and the powder color in another.",
+     "check": "Which specimen better fits hematite?",
+     "answer": "The one with the red streak, since hematite leaves a red powder. Look for another property before giving a final name."
+    },
+    {
+     "id": "geology/C02/2",
+     "code": "2.2",
+     "title": "Is that gold?",
+     "big": [
+      {
+       "id": "2.2a",
+       "mark": "supported",
+       "text": "You can challenge a familiar story with a second property.",
+       "src": [
+        "S06",
+        "S05"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "2.2b",
+       "mark": "popular",
+       "text": "“It glitters like gold, so it must be gold.” Pyrite can produce just that impression.",
+       "src": [
+        "S06",
+        "S05"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "2.2c",
+       "mark": "supported",
+       "text": "Pyrite has a metallic shine and can leave a dark streak.",
+       "src": [
+        "S06",
+        "S05"
+       ]
+      }
+     ],
+     "task": "Check the three specimens against the label pyrite. Mark a plus for a match, a question mark for a missing entry and a cross for a conflict. Give the shine only one vote.",
+     "check": "Which specimen clashes most clearly with pyrite?",
+     "answer": "B. Its red streak does not match the dark streak in the reference. A fits better, and C still needs a streak entry.",
+     "flashback": "How did two pale patches mislead you in Unit 1?",
+     "flashback_answer": "Several minerals can look pale. A second property can tell apart candidates that look alike."
+    },
+    {
+     "id": "geology/C02/3",
+     "code": "2.3",
+     "title": "What does harder mean?",
+     "big": [
+      {
+       "id": "2.3a",
+       "mark": "supported",
+       "text": "Hardness describes resistance to scratching or abrasion.",
+       "src": [
+        "S05",
+        "S06"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "2.3b",
+       "mark": "supported",
+       "text": "A brittle mineral such as pyrite can still be harder than glass.",
+       "src": [
+        "S05",
+        "S06"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "2.3c",
+       "mark": "supported",
+       "text": "Friedrich Mohs arranged ten reference minerals in order of hardness.",
+       "src": [
+        "S05",
+        "S06"
+       ]
+      }
+     ],
+     "task": "In this made-up test, X scratches Y and Y scratches Z. Put the letters in order from softest to hardest. Note the breaking behavior in its own column.",
+     "check": "Does breaking easily place X below Y?",
+     "answer": "No. The recorded order is Z, Y, X. Breaking behavior answers a different question."
+    },
+    {
+     "id": "geology/C02/4",
+     "code": "2.4",
+     "title": "Does a cube break into cubes?",
+     "big": [
+      {
+       "id": "2.4a",
+       "mark": "supported",
+       "text": "Crystal form describes growth while cleavage describes preferred breakage.",
+       "src": [
+        "S05",
+        "S06"
+       ]
+      }
+     ],
+     "hook": [],
+     "points": [
+      {
+       "id": "2.4c",
+       "mark": "supported",
+       "text": "Cleavage produces repeated flat breaks in particular directions.",
+       "src": [
+        "S05",
+        "S06"
+       ]
+      }
+     ],
+     "task": "Draw a cube broken in two, with an uneven break surface. Color the original outside faces one way and the new break another. Use only the drawing.",
+     "check": "Which faces should inform a claim about cleavage?",
+     "answer": "The repeated break surfaces. The original cube faces describe only how the crystal grew.",
+     "hook_text": "A mineral grew as a neat cube. Will it break into cubes too?"
+    },
+    {
+     "id": "geology/C02/5",
+     "code": "2.5",
+     "title": "How much space did it take?",
+     "big": [
+      {
+       "id": "2.5a",
+       "mark": "supported",
+       "text": "Specific gravity compares equal volumes of a mineral and water by weight.",
+       "src": [
+        "S05"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "2.5b",
+       "mark": "supported",
+       "text": "A small sample of gold can weigh more than fifteen equal volumes of water.",
+       "src": [
+        "S05"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "2.5c",
+       "mark": "supported",
+       "text": "The comparison depends on holding volume constant.",
+       "src": [
+        "S05"
+       ]
+      }
+     ],
+     "task": "In these made-up results, equal volumes of A and water weigh twelve and four units. B weighs eighteen units but fills twice the volume of A. Convert both records to the same volume.",
+     "check": "Which mineral has the larger ratio?",
+     "answer": "A has a ratio of three. B has a ratio of eighteen to eight, or 2.25. B weighed more only in the larger sample."
+    },
+    {
+     "id": "geology/C02/6",
+     "code": "2.6",
+     "title": "The building label says marble",
+     "big": [
+      {
+       "id": "2.6a",
+       "mark": "supported",
+       "text": "A name used for a finish can mislead you about geological history.",
+       "src": [
+        "S07",
+        "S15"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "2.6b",
+       "mark": "popular",
+       "text": "“The builders called it marble, so it must be marble.” One such building record describes polished limestone.",
+       "src": [
+        "S07",
+        "S15"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "2.6c",
+       "mark": "supported",
+       "text": "Geologists classify marble as a metamorphic rock.",
+       "src": [
+        "S07",
+        "S15"
+       ]
+      }
+     ],
+     "task": "A catalog entry has a trade name, a supplier’s note and a description under the microscope. Place the polished finish in its own column. Then ask which entry actually describes a change in minerals or texture.",
+     "check": "What should you keep if only the original building label survives?",
+     "answer": "Keep the historical wording as a label. Leave the rock type open until someone examines the stone itself.",
+     "flashback": "What did a wide view add in Unit 1?",
+     "flashback_answer": "It linked a small patch to a larger structure. Here a building record adds context to the finish."
+    }
+   ]
+  },
+  {
+   "code": "C03",
+   "kind": "core",
+   "title": "From Grains to Layers",
+   "prompt": "The coarsest grains lie at the bottom.",
+   "notebook": "These are typical diameters in millimeters. The intervals are equal in thickness. Read upward from the base.",
+   "notebook_table": [
+    [
+     "Level",
+     "Diameter",
+     "Edge"
+    ],
+    [
+     "Top",
+     "0.2",
+     "Rounded"
+    ],
+    [
+     "Middle",
+     "1",
+     "Rounded"
+    ],
+    [
+     "Base",
+     "4",
+     "Rounded"
+    ]
+   ],
+   "opening_answer": "No. One typical diameter per row hides the spread. Ask for several sizes at each level.",
+   "clue_task": "Does the table show the sorting within each interval? The drawings emphasize relative sizes. Each row repeats its typical grain. The true spread is unknown.",
+   "clue": [
+    {
+     "id": "3.0",
+     "mark": "supported",
+     "text": "The spread of grain sizes can differ from the degree of rounding.",
+     "src": [
+      "S08"
+     ]
+    }
+   ],
+   "case": {
+    "title": "A seam in the middle",
+    "text": "A second image shows a sharp irregular line across the middle interval. Several coarse grains sit just above it, although the typical size still decreases upward. Does the idea of a single flow survive?"
+   },
+   "case_answer": "It survives as an option, but you now need a second pulse or a break. The typical sizes conceal a local return to coarse material. Follow the seam sideways and ask for photos taken at closer spacing.",
+   "recap": [
+    "3.1a",
+    "3.2a",
+    "3.3a",
+    "3.4a",
+    "3.5a",
+    "3.6a"
+   ],
+   "boss": "A coarse layer grades into finer grains. Weigh one weakening flow against two separate deposits. What would you look for at the boundary?",
+   "boss_answer": "One weakening flow predicts a gradual upward change that repeats across the bed. A break you can follow sideways along the bed would count against it. For two deposits I would draw a fresh coarse base in the second. If the apparent seam follows a later crack through several beds, I would reconsider.",
+   "flags": {
+    "invented": true,
+    "schematic": true,
+    "boss_two_answers": true,
+    "return_to_guess": true
+   },
+   "id": "geology/C03",
+   "lessons": [
+    {
+     "id": "geology/C03/1",
+     "code": "3.1",
+     "title": "Did it move yet?",
+     "big": [
+      {
+       "id": "3.1a",
+       "mark": "supported",
+       "text": "Weathering describes a change at the site of the original material.",
+       "src": [
+        "S11",
+        "S08"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "3.1b",
+       "mark": "supported",
+       "text": "A fragment can become loose before any journey begins.",
+       "src": [
+        "S11",
+        "S08"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "3.1c",
+       "mark": "supported",
+       "text": "Water, wind and ice can transport weathered particles.",
+       "src": [
+        "S11",
+        "S08"
+       ]
+      }
+     ],
+     "task": "Draw three frames showing an intact face, a fractured face and a separate fragment farther away. Mark the first frame that shows movement. Add a question mark for whatever carried it.",
+     "check": "Does a crack prove transport?",
+     "answer": "No. A change in position first appears in your third frame, and only if you can match the fragment to the face."
+    },
+    {
+     "id": "geology/C03/2",
+     "code": "3.2",
+     "title": "Which load takes more energy?",
+     "big": [
+      {
+       "id": "3.2a",
+       "mark": "supported",
+       "text": "The sizes of grains can help you compare transport conditions.",
+       "src": [
+        "S08"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "3.2b",
+       "mark": "supported",
+       "text": "Moving gravel generally demands more energy than moving sand.",
+       "src": [
+        "S08"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "3.2c",
+       "mark": "supported",
+       "text": "A deposit can preserve a mixture of sizes from earlier transport.",
+       "src": [
+        "S08"
+       ]
+      }
+     ],
+     "task": "Give two streams equal water depth and similar grain material. Let one carry sand alone and the other also move gravel. Draw an alternative in which the first route has no gravel available.",
+     "check": "Why does a lack of gravel leave the current uncertain?",
+     "answer": "It may have lacked the capacity or simply lacked gravel to move. Check what was available upstream."
+    },
+    {
+     "id": "geology/C03/3",
+     "code": "3.3",
+     "title": "Are the grains well sorted?",
+     "big": [
+      {
+       "id": "3.3a",
+       "mark": "supported",
+       "text": "Sorting describes the range of sizes in a sample.",
+       "src": [
+        "S08"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "3.3b",
+       "mark": "supported",
+       "text": "A bed of large grains can be better sorted than one of fine grains.",
+       "src": [
+        "S08"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "3.3c",
+       "mark": "supported",
+       "text": "Selective transport can concentrate grains of similar size.",
+       "src": [
+        "S08"
+       ]
+      }
+     ],
+     "task": "Make one row with diameters of 8, 8 and 9 millimeters and another with 1, 3 and 6. Mark the smallest and largest in each. Use these as simple examples rather than a formal sorting index.",
+     "check": "Which row has the narrower range?",
+     "answer": "The first spans one millimeter and the second five. Typical size and spread describe different properties.",
+     "flashback": "How did scale affect the grain in Unit 1?",
+     "flashback_answer": "Equal printed sizes can represent different real widths. Measure grains against the same scale."
+    },
+    {
+     "id": "geology/C03/4",
+     "code": "3.4",
+     "title": "How far did the corners go?",
+     "big": [
+      {
+       "id": "3.4a",
+       "mark": "supported",
+       "text": "Roundness gives you a clue to abrasion during a grain’s history.",
+       "src": [
+        "S08"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "3.4b",
+       "mark": "supported",
+       "text": "Smooth edges and a narrow size range describe different features.",
+       "src": [
+        "S08"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "3.4c",
+       "mark": "supported",
+       "text": "Repeated transport can wear down sharp corners.",
+       "src": [
+        "S08"
+       ]
+      }
+     ],
+     "task": "Draw four equal triangles. Round the corners of two without changing their overall width. Next draw four circles of different sizes. Then judge the two groups on both size and shape.",
+     "check": "Which group is rounder yet less uniform in size?",
+     "answer": "The circles. Their shapes do not tell you how far they traveled."
+    },
+    {
+     "id": "geology/C03/5",
+     "code": "3.5",
+     "title": "Why is the top finer?",
+     "big": [
+      {
+       "id": "3.5a",
+       "mark": "supported",
+       "text": "Water can sort particles into a vertical sequence.",
+       "src": [
+        "S10",
+        "S08"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "3.5b",
+       "mark": "supported",
+       "text": "A single bed can record changes in grain size from bottom to top.",
+       "src": [
+        "S10",
+        "S08"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "3.5c",
+       "mark": "supported",
+       "text": "Coarse particles generally require stronger transport than fine ones.",
+       "src": [
+        "S10",
+        "S08"
+       ]
+      }
+     ],
+     "task": "Read the opening table from bottom to top. Sketch a weakening flow that drops its coarse load first. Then sketch two separate deliveries with a sharp seam between them. Mark the seam as a prediction.",
+     "check": "What would help you choose between them?",
+     "answer": "A close photo across the change. It could show a gradual transition or a distinct break, so look at more than one position."
+    },
+    {
+     "id": "geology/C03/6",
+     "code": "3.6",
+     "title": "What holds the bed together?",
+     "big": [
+      {
+       "id": "3.6a",
+       "mark": "supported",
+       "text": "Lithification turns loose sediment into solid rock.",
+       "src": [
+        "S09"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "3.6b",
+       "mark": "supported",
+       "text": "New minerals can grow in the spaces between older grains.",
+       "src": [
+        "S09"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "3.6c",
+       "mark": "supported",
+       "text": "Compaction and cementation can both contribute to solidification.",
+       "src": [
+        "S09"
+       ]
+      }
+     ],
+     "task": "Sketch six loose circles. Push them closer together on a second drawing. On a third, fill the remaining gaps without moving the circles. Label the change between each pair.",
+     "check": "Which drawing shows added cement?",
+     "answer": "The third. The second reduces space by rearranging grains. Both processes can leave a compact rock.",
+     "flashback": "Why would a color change alone leave a cement label open?",
+     "flashback_answer": "Unit 2 showed that different materials can share a color. Look for new mineral filling the spaces between grains."
+    }
+   ]
+  },
+  {
+   "code": "C04",
+   "kind": "core",
+   "title": "Cooling into Rock",
+   "prompt": "A large crystal interrupts a field of tiny ones.",
+   "notebook": "All three sketches cover the same width. The numbers are approximate widths in millimeters. Unknown means the detail cannot be resolved.",
+   "notebook_table": [
+    [
+     "Panel",
+     "Large crystals",
+     "Background"
+    ],
+    [
+     "A",
+     "3",
+     "3"
+    ],
+    [
+     "B",
+     "3",
+     "0.1"
+    ],
+    [
+     "C",
+     "None seen",
+     "Unknown"
+    ]
+   ],
+   "opening_answer": "B shows two distinct sizes. A is fairly uniform. C might contain crystals too small for the image.",
+   "clue_task": "Which image most strongly suggests two stages of growth? A shows similar sizes. B has larger crystals among dots. C has unresolved detail.",
+   "clue": [
+    {
+     "id": "4.0",
+     "mark": "supported",
+     "text": "A volcanic rock can contain crystals that began growing before eruption.",
+     "src": [
+      "S12"
+     ]
+    }
+   ],
+   "case": {
+    "title": "A coarse surprise",
+    "text": "A pale crystal in a fine field turns out to contain several smaller interlocking minerals separated from the field by one rounded edge. Which term would you reconsider?"
+   },
+   "case_answer": "I would drop the single crystal label and test whether the pale object is a fragment. The case for two stages of crystal growth is now weaker.",
+   "recap": [
+    "4.1a",
+    "4.2a",
+    "4.3a",
+    "4.4a",
+    "4.5a",
+    "4.6a"
+   ],
+   "boss": "A dark body has large crystals in a fine background. Compare its cooling history with that of a uniformly coarse neighbor. What would tell you where the last cooling took place?",
+   "boss_answer": "I would test early growth followed by rapid cooling against steady slow cooling in the coarse neighbor. A fine edge with many bubble holes near the top would point to a lava flow. The fine background could come from a shallow intrusion or an erupted body. A strip crossing older layers could record cooling underground. Check the setting before treating a fine texture as proof of eruption.",
+   "flags": {
+    "invented": true,
+    "schematic": true,
+    "boss_two_answers": true,
+    "return_to_guess": true
+   },
+   "id": "geology/C04",
+   "lessons": [
+    {
+     "id": "geology/C04/1",
+     "code": "4.1",
+     "title": "When does magma become lava?",
+     "big": [
+      {
+       "id": "4.1a",
+       "mark": "supported",
+       "text": "You name molten rock partly by where it is.",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "4.1b",
+       "mark": "supported",
+       "text": "The same melt can change names as it crosses the surface.",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "4.1c",
+       "mark": "supported",
+       "text": "Igneous rock forms when molten material cools and solidifies.",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "task": "Draw a rising path ending in a surface flow. Put labels below and above the surface. Then mark two places where the material could have become solid.",
+     "check": "Would a change from magma to lava require a new chemical mixture?",
+     "answer": "No. Eruption changes where the melt is, not what it is made of. Composition is measured separately."
+    },
+    {
+     "id": "geology/C04/2",
+     "code": "4.2",
+     "title": "Why are these crystals so large?",
+     "big": [
+      {
+       "id": "4.2a",
+       "mark": "supported",
+       "text": "Cooling history influences how large crystals can grow.",
+       "src": [
+        "S03",
+        "S12"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "4.2b",
+       "mark": "supported",
+       "text": "Some granite crystallizes kilometers underground.",
+       "src": [
+        "S03",
+        "S12"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "4.2c",
+       "mark": "supported",
+       "text": "Surrounding rock can slow heat loss enough for visible crystals to grow together.",
+       "src": [
+        "S03",
+        "S12"
+       ]
+      }
+     ],
+     "task": "Split the same melt between a thick buried body and a thin surface flow. Sketch the expected grain pattern in each. Use the same scale for both.",
+     "check": "Which body would you predict has more easily resolved crystals?",
+     "answer": "The thick buried body, which cools slowly, is the stronger candidate. Check an image with a scale before deciding."
+    },
+    {
+     "id": "geology/C04/3",
+     "code": "4.3",
+     "title": "Too fast for crystals?",
+     "big": [
+      {
+       "id": "4.3a",
+       "mark": "supported",
+       "text": "An igneous rock can solidify as glass.",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "4.3b",
+       "mark": "supported",
+       "text": "Obsidian is volcanic glass.",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "4.3c",
+       "mark": "supported",
+       "text": "Rapid cooling can also produce a very fine background containing crystals too small to see unaided.",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "task": "Put a blank rectangle next to one filled with tiny dots. Shrink both until the dots disappear. Ask for a sharper image before you label them.",
+     "check": "Does a photo that looks smooth prove the rock is glass?",
+     "answer": "No. The crystals might be below the image resolution. You need an image sharp enough to tell the two textures apart.",
+     "flashback": "What was lost when you erased a boundary in Unit 1?",
+     "flashback_answer": "Two shapes appeared to become one. Missing detail can also make fine crystals seem absent."
+    },
+    {
+     "id": "geology/C04/4",
+     "code": "4.4",
+     "title": "Two clocks in one rock?",
+     "big": [
+      {
+       "id": "4.4a",
+       "mark": "supported",
+       "text": "Large crystals can record an earlier stage than the surrounding solid.",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "4.4b",
+       "mark": "supported",
+       "text": "Some crystals grow inside a magma chamber before eruption.",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "4.4c",
+       "mark": "supported",
+       "text": "These larger crystals are called phenocrysts.",
+       "src": [
+        "S12"
+       ]
+      }
+     ],
+     "task": "Draw five large crystals first. Surround them with a field of tiny ones. Tell a history in which crystals begin growing slowly and the remaining melt cools more quickly. Label each inference.",
+     "check": "Which part could preserve the earlier stage?",
+     "answer": "The large crystals. The background records what happened to the surrounding material. The drawing alone does not prove eruption."
+    },
+    {
+     "id": "geology/C04/5",
+     "code": "4.5",
+     "title": "What left the holes?",
+     "big": [
+      {
+       "id": "4.5a",
+       "mark": "supported",
+       "text": "A gas bubble can leave a cavity called a vesicle in solidified lava.",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "4.5b",
+       "mark": "supported",
+       "text": "Some vesicles are stretched into long tubes.",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "4.5c",
+       "mark": "supported",
+       "text": "Bubbles rising through a lava flow can concentrate near its top.",
+       "src": [
+        "S13"
+       ]
+      }
+     ],
+     "task": "Give a flow three rows with two, five and twelve cavities. Draw an arrow toward the possible original top. Then turn the page around and check whether your arrow still follows the cavities.",
+     "check": "Why use this as a clue instead of a rule?",
+     "answer": "The upper part of a flow is often full of bubble holes, but not always. Check the contacts above and below."
+    },
+    {
+     "id": "geology/C04/6",
+     "code": "4.6",
+     "title": "What is a dark rock made of?",
+     "big": [
+      {
+       "id": "4.6a",
+       "mark": "supported",
+       "text": "Composition and texture answer separate questions about an igneous rock.",
+       "src": [
+        "S12",
+        "S03"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "4.6b",
+       "mark": "supported",
+       "text": "Basalt and rhyolite differ in silica content even though both can erupt.",
+       "src": [
+        "S12",
+        "S03"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "4.6c",
+       "mark": "supported",
+       "text": "Granite can include dark minerals among lighter grains.",
+       "src": [
+        "S12",
+        "S03"
+       ]
+      }
+     ],
+     "task": "Give two samples the same fine texture but different reported silica contents. Give a third a coarse texture with no analysis. Sort first by texture and then by chemistry.",
+     "check": "Can the third sample join a chemical group yet?",
+     "answer": "No. Ask for its composition, because texture tells you about cooling and cannot supply the missing chemical measurement.",
+     "flashback": "Which two properties did you keep apart in Unit 3?",
+     "flashback_answer": "Sorting and rounding. Here composition and crystal size also need separate columns."
+    }
+   ]
+  },
+  {
+   "code": "C05",
+   "kind": "core",
+   "title": "Change Under Pressure",
+   "prompt": "Two histories end at the same conditions.",
+   "notebook": "In each pair, relative pressure comes first and relative temperature second. The units are made up. They describe paths only and cannot identify a mineral.",
+   "notebook_table": [
+    [
+     "Stage",
+     "Path A",
+     "Path B"
+    ],
+    [
+     "Start",
+     "1 and 1",
+     "1 and 1"
+    ],
+    [
+     "Middle",
+     "1 and 4",
+     "4 and 1"
+    ],
+    [
+     "Finish",
+     "4 and 4",
+     "4 and 4"
+    ]
+   ],
+   "opening_answer": "A reaches the high temperature at the middle stage. B reaches the higher pressure first. Both end together.",
+   "clue_task": "Which history reaches high temperature first? Follow points one through three. Pressure increases upward and temperature increases to the right.",
+   "clue": [
+    {
+     "id": "5.0",
+     "mark": "supported",
+     "text": "A changed rock can change again as conditions shift.",
+     "src": [
+      "S14"
+     ]
+    }
+   ],
+   "case": {
+    "title": "The narrow pale rim",
+    "text": "A band of changed minerals follows an intrusion through one kind of rock but fades where the host changes. An editor draws the heat boundary at the last visible new mineral. What else could explain that limit?"
+   },
+   "case_answer": "The new host may not form the same minerals under the same conditions. Look at both sides within each parent type. Mark the last new mineral you can see as one line and the inferred edge of heating as another.",
+   "recap": [
+    "5.1a",
+    "5.2a",
+    "5.3a",
+    "5.4a",
+    "5.5a",
+    "5.6a"
+   ],
+   "boss": "A banded rock lies next to a massive one. Compare their parent materials and heating or pressure histories. Sketch a test that could tell the two histories apart.",
+   "boss_answer": "I would look at grain shapes first. Different starting materials could yield strong alignment in one and little in another under similar pressure. I would map changes with distance from the intrusion and check orientation across the region. A narrow rim supports local heat. Alignment that continues far beyond it points to a second, regional history.",
+   "flags": {
+    "invented": true,
+    "schematic": true,
+    "boss_two_answers": true,
+    "return_to_guess": true
+   },
+   "id": "geology/C05",
+   "lessons": [
+    {
+     "id": "geology/C05/1",
+     "code": "5.1",
+     "title": "Did it melt?",
+     "big": [
+      {
+       "id": "5.1a",
+       "mark": "supported",
+       "text": "Metamorphism changes rock while the material remains solid.",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "5.1b",
+       "mark": "supported",
+       "text": "A metamorphic rock can undergo metamorphism again.",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "5.1c",
+       "mark": "supported",
+       "text": "Heat, pressure and hot fluids can act together to rearrange minerals.",
+       "src": [
+        "S14"
+       ]
+      }
+     ],
+     "task": "Draw a solid block before and after a change. Rearrange its internal pattern without erasing the block. On a second line, show a different route that passes through liquid.",
+     "check": "Which route includes an igneous stage after cooling?",
+     "answer": "The route through melt. The other change can be explained without any melting.",
+     "flashback": "Which Unit 4 event would a solid change leave out?",
+     "flashback_answer": "Solidification from a melt. A metamorphic change can occur without that step."
+    },
+    {
+     "id": "geology/C05/2",
+     "code": "5.2",
+     "title": "What lined up the grains?",
+     "big": [
+      {
+       "id": "5.2a",
+       "mark": "supported",
+       "text": "Foliation is a repeated alignment of mineral grains.",
+       "src": [
+        "S14",
+        "S15"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "5.2b",
+       "mark": "supported",
+       "text": "Pressure can bring flat or elongated grains into a shared orientation.",
+       "src": [
+        "S14",
+        "S15"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Draw ten short marks at random angles. Make another panel where most lean the same way. Put a circle around any exception. Decide which panel shows stronger alignment.",
+     "check": "Does one long grain show foliation?",
+     "answer": "No. You need a pattern shared by many grains, and it should hold across the whole view."
+    },
+    {
+     "id": "geology/C05/3",
+     "code": "5.3",
+     "title": "Can pressure leave no stripes?",
+     "big": [
+      {
+       "id": "5.3a",
+       "mark": "supported",
+       "text": "The shapes of the available minerals influence the texture that develops.",
+       "src": [
+        "S16",
+        "S14"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "5.3b",
+       "mark": "supported",
+       "text": "Some metamorphic rocks show little alignment despite their history.",
+       "src": [
+        "S16",
+        "S14"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "5.3c",
+       "mark": "supported",
+       "text": "A parent rich in grains without a long or flat shape may develop no obvious sheets.",
+       "src": [
+        "S16",
+        "S14"
+       ]
+      }
+     ],
+     "task": "Draw two arrays using circles in one and thin ovals in the other. Rotate every shape to the same heading. Note which array shows the change clearly.",
+     "check": "Which drawing makes alignment hard to detect?",
+     "answer": "The circles look the same after rotation. A lack of visible alignment alone cannot rule out change under pressure."
+    },
+    {
+     "id": "geology/C05/4",
+     "code": "5.4",
+     "title": "What did the hot neighbor do?",
+     "big": [
+      {
+       "id": "5.4a",
+       "mark": "supported",
+       "text": "Contact metamorphism can change older rock beside an intrusion.",
+       "src": [
+        "S16",
+        "S18"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "5.4b",
+       "mark": "supported",
+       "text": "Molten rock can change the surrounding solid without turning it all into melt.",
+       "src": [
+        "S16",
+        "S18"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "5.4c",
+       "mark": "supported",
+       "text": "The intruding body is younger than the rock it cuts.",
+       "src": [
+        "S16",
+        "S18"
+       ]
+      }
+     ],
+     "task": "Draw a dark wedge entering three beds. Mark a narrow zone along both sides. Then write two predictions for where new minerals would appear, one if the wedge supplied the heat and one if the whole region changed.",
+     "check": "Which pattern would favor local heating?",
+     "answer": "A zone following both edges and fading away from the wedge would favor local heating. Make sure you are looking at the same parent rock at each distance.",
+     "flashback": "Which part of a two stage texture could predate final cooling?",
+     "flashback_answer": "The large crystals. A hot intrusion may also have a history before it reached the surrounding rock."
+    },
+    {
+     "id": "geology/C05/5",
+     "code": "5.5",
+     "title": "What happened to the sand?",
+     "big": [
+      {
+       "id": "5.5a",
+       "mark": "supported",
+       "text": "A quartz rich sandstone can become quartzite through metamorphism.",
+       "src": [
+        "S04",
+        "S15"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "5.5b",
+       "mark": "supported",
+       "text": "A block of quartzite can later travel inside ice.",
+       "src": [
+        "S04",
+        "S15"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "5.5c",
+       "mark": "supported",
+       "text": "Quartzite is among the metamorphic rocks that can lack foliation.",
+       "src": [
+        "S04",
+        "S15"
+       ]
+      }
+     ],
+     "task": "Give a block rounded sand grains, a later solid change and grooves on its outside. Put the processes in order, assuming ice moved the finished block.",
+     "check": "Which feature belongs to travel after the solid change?",
+     "answer": "The outside grooves could record ice transport. They do not tell you the parent rock."
+    },
+    {
+     "id": "geology/C05/6",
+     "code": "5.6",
+     "title": "Can you read a thermometer in a stripe?",
+     "big": [
+      {
+       "id": "5.6a",
+       "mark": "supported",
+       "text": "A texture can constrain a history without supplying an exact temperature.",
+       "src": [
+        "S14",
+        "S15"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "5.6b",
+       "mark": "supported",
+       "text": "Minerals can form through reactions with fluids entering a rock.",
+       "src": [
+        "S14",
+        "S15"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "5.6c",
+       "mark": "supported",
+       "text": "Pressure and temperature can overprint an earlier generation of minerals.",
+       "src": [
+        "S14",
+        "S15"
+       ]
+      }
+     ],
+     "task": "Use the opening table. Sketch a path that heats first and another that gains pressure first. Give both the same final readings. Mark where a surviving earlier mineral could tell them apart.",
+     "check": "Would matching final conditions mean the same path?",
+     "answer": "No. The earlier stages can differ. Look for signs of which minerals grew first and which replaced them."
+    }
+   ]
+  },
+  {
+   "code": "C06",
+   "kind": "core",
+   "title": "Many Routes Through Rock",
+   "prompt": "One pale grain arrives at the same destination by different routes.",
+   "notebook": "Read each row as three snapshots and fill in the processes between them. The entries describe materials, not the unbroken travel of one intact grain.",
+   "notebook_table": [
+    [
+     "Route",
+     "Start and middle",
+     "End"
+    ],
+    [
+     "A",
+     "Granite then sand",
+     "Sandstone"
+    ],
+    [
+     "B",
+     "Granite then sandstone",
+     "Sandstone again"
+    ],
+    [
+     "C",
+     "Gneiss then granite",
+     "Sandstone"
+    ]
+   ],
+   "opening_answer": "C requires a melt to produce the new granite. A and B can proceed through physical breakdown and deposition.",
+   "clue_task": "Which history must include melting between the first and middle snapshots? Read each route from left to right. Each link can include several processes.",
+   "clue": [
+    {
+     "id": "6.0",
+     "mark": "supported",
+     "text": "Rocks of all three main groups can undergo metamorphism.",
+     "src": [
+      "S14"
+     ]
+    }
+   ],
+   "case": {
+    "title": "The grain with a jacket",
+    "text": "A quartz grain retains a rim joined to two smaller grains. Another cement fills the gaps around the entire cluster. Give a history that allows both cements and a reason to hesitate."
+   },
+   "case_answer": "The cluster may have formed in an earlier bed and survived renewed transport. Cement could also have grown twice in the same deposit. Look for a worn edge cutting through the first cement.",
+   "recap": [
+    "6.1a",
+    "6.2a",
+    "6.3a",
+    "6.4a",
+    "6.5a",
+    "6.6a"
+   ],
+   "boss": "A quartz grain turns up in a sandstone. Draw two histories from the same granite to that grain. Name a clue that would point to the longer route.",
+   "boss_answer": "I would draw granite breaking down directly into sand that became the present bed. Isolated grains without earlier cement fit this short route. The longer route adds burial, cementation, renewed exposure and transport before final burial. An older cement cut off at the rounded edge of a fragment would favor it.",
+   "flags": {
+    "invented": true,
+    "schematic": true,
+    "boss_two_answers": true,
+    "return_to_guess": true
+   },
+   "id": "geology/C06",
+   "lessons": [
+    {
+     "id": "geology/C06/1",
+     "code": "6.1",
+     "title": "Where does a cycle start?",
+     "big": [
+      {
+       "id": "6.1a",
+       "mark": "supported",
+       "text": "You can begin a rock history at any preserved stage.",
+       "src": [
+        "S11",
+        "S03"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "6.1b",
+       "mark": "supported",
+       "text": "A granite crystal that formed underground can later be exposed to weathering.",
+       "src": [
+        "S11",
+        "S03"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "6.1c",
+       "mark": "supported",
+       "text": "Mechanical breakdown can release pieces without changing their mineral composition.",
+       "src": [
+        "S11",
+        "S03"
+       ]
+      }
+     ],
+     "task": "Start with a quartz grain in granite at the surface. Draw two destinations, one still in a cracked block and one separate from it. Leave transport for the next step.",
+     "check": "Must you add melting to free the grain?",
+     "answer": "No. Physical breakdown is one possible route. The exposure of the granite is a separate part of the history."
+    },
+    {
+     "id": "geology/C06/2",
+     "code": "6.2",
+     "title": "A path without a loose grain?",
+     "big": [
+      {
+       "id": "6.2a",
+       "mark": "supported",
+       "text": "Some material leaves rock in solution.",
+       "src": [
+        "S11",
+        "S09"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "6.2b",
+       "mark": "supported",
+       "text": "Water can remove mineral compounds from bedrock by dissolution.",
+       "src": [
+        "S11",
+        "S09"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "6.2c",
+       "mark": "supported",
+       "text": "Sedimentary rocks include a chemical group as well as rocks made from fragments.",
+       "src": [
+        "S11",
+        "S09"
+       ]
+      }
+     ],
+     "task": "Give a disappearing patch two histories. In one, tiny solid fragments leave. In the other, material leaves dissolved in water. Predict what a count of particles alone would miss.",
+     "check": "Does a low particle count prove little material left?",
+     "answer": "No. Dissolved material could escape a count of solid particles. Ask for the water chemistry too."
+    },
+    {
+     "id": "geology/C06/3",
+     "code": "6.3",
+     "title": "Sand again",
+     "big": [
+      {
+       "id": "6.3a",
+       "mark": "supported",
+       "text": "A grain can pass through more than one sedimentary rock.",
+       "src": [
+        "S09",
+        "S08"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "6.3b",
+       "mark": "supported",
+       "text": "Fragments of existing rock can become ingredients of new deposits.",
+       "src": [
+        "S09",
+        "S08"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "6.3c",
+       "mark": "supported",
+       "text": "Minerals in the spaces between grains can cement a new bed.",
+       "src": [
+        "S09",
+        "S08"
+       ]
+      }
+     ],
+     "task": "Follow a grain from granite to sand to sandstone. Repeat the breakdown and burial steps on your drawing. Circle the two separate times cement could grow.",
+     "check": "What would a fragment containing grains still joined by earlier cement suggest?",
+     "answer": "It would support recycling of an already solid rock. A single loose quartz grain says much less.",
+     "flashback": "What filled spaces in the third drawing of Unit 3?",
+     "flashback_answer": "Mineral cement. A broken piece may carry a record of that earlier cementation."
+    },
+    {
+     "id": "geology/C06/4",
+     "code": "6.4",
+     "title": "Another turn without melting",
+     "big": [
+      {
+       "id": "6.4a",
+       "mark": "supported",
+       "text": "A sedimentary rock can enter a solid state transformation before it breaks down again.",
+       "src": [
+        "S04",
+        "S14"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "6.4b",
+       "mark": "supported",
+       "text": "The original material of some quartzite was sandstone.",
+       "src": [
+        "S04",
+        "S14"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "6.4c",
+       "mark": "supported",
+       "text": "A later change can affect a rock that has already been metamorphosed.",
+       "src": [
+        "S04",
+        "S14"
+       ]
+      }
+     ],
+     "task": "Insert a quartzite stage into the previous route. Label heating and pressure on one arrow and surface breakdown on the next. Keep the final sandstone label unchanged.",
+     "check": "Which extra stage makes this route different from simple sediment recycling?",
+     "answer": "The sandstone underwent metamorphism before renewed breakdown. Look for surviving fragments of the quartzite."
+    },
+    {
+     "id": "geology/C06/5",
+     "code": "6.5",
+     "title": "Where would the old texture go?",
+     "big": [
+      {
+       "id": "6.5a",
+       "mark": "supported",
+       "text": "Melting opens a different route back to solid rock.",
+       "src": [
+        "S14",
+        "S12"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "6.5b",
+       "mark": "supported",
+       "text": "After melt cools, the result belongs to the igneous group even if the starting rock was metamorphic.",
+       "src": [
+        "S14",
+        "S12"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "6.5c",
+       "mark": "supported",
+       "text": "New crystal size can reflect the conditions of cooling.",
+       "src": [
+        "S14",
+        "S12"
+       ]
+      }
+     ],
+     "task": "Draw two identical source blocks. Let one remain solid and let the other melt completely before cooling. Decide at which point it stops making sense to follow one particular intact crystal.",
+     "check": "Can the same intact grain survive the complete melt in your drawing?",
+     "answer": "No. You can track material through that step, but you have ended the history of that intact crystal.",
+     "flashback": "What is the difference between the two kinds of change in Units 4 and 5?",
+     "flashback_answer": "One involves a melt and the other can proceed within a solid."
+    },
+    {
+     "id": "geology/C06/6",
+     "code": "6.6",
+     "title": "How many journeys fit one edge?",
+     "big": [
+      {
+       "id": "6.6a",
+       "mark": "supported",
+       "text": "The present shape of a grain can reflect more than one episode of wear.",
+       "src": [
+        "S22",
+        "S11",
+        "S08"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "6.6b",
+       "mark": "supported",
+       "text": "James Hutton used observations of erosion and sediment movement to reason about much longer histories.",
+       "src": [
+        "S22",
+        "S11",
+        "S08"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "6.6c",
+       "mark": "supported",
+       "text": "Roundness can reflect abrasion accumulated in transport.",
+       "src": [
+        "S22",
+        "S11",
+        "S08"
+       ]
+      }
+     ],
+     "task": "Give two routes the same amount of wear. Give one route a single long trip and the other several short trips interrupted by burial. Find what both histories predict you would see.",
+     "check": "Would a smooth edge tell you how many trips the grain made?",
+     "answer": "No. Both routes allow it. A surviving fragment of an earlier cemented bed would be a different kind of clue."
+    }
+   ]
+  },
+  {
+   "code": "C07",
+   "kind": "core",
+   "title": "Which Came First?",
+   "prompt": "A dark strip cuts across a stack. One corner is missing.",
+   "notebook": "The drawing is a made-up section, right way up. Ages are in millions of years before the present. Assume each reliable date gives the time the named feature formed.",
+   "notebook_table": [
+    [
+     "Feature",
+     "Relationship",
+     "Age"
+    ],
+    [
+     "Lower bed",
+     "Cut by strip",
+     "Unknown"
+    ],
+    [
+     "Dark strip",
+     "Cuts lower bed",
+     "80"
+    ],
+    [
+     "Flat cap",
+     "Over lower bed",
+     "50"
+    ]
+   ],
+   "opening_answer": "95 fits because the bed must predate the strip at 80. The date does not prove the bed formed exactly 95 million years ago.",
+   "clue_task": "Which age is possible for the lower bed, 55 or 95 million years? The dark strip crosses the lower beds. The gray patch masks the junction with the blue cap.",
+   "clue": [
+    {
+     "id": "7.0",
+     "mark": "supported",
+     "text": "An intrusion forms after the rock it cuts.",
+     "src": [
+      "S18"
+     ]
+    }
+   ],
+   "case": {
+    "title": "The troublesome date",
+    "text": "An assistant dates the dark strip at 80 million years and labels every grain in the cut bed 80 million years old. A separate report gives a grain age of 120 million years. Are the two measurements incompatible?"
+   },
+   "case_answer": "No. A grain could form at 120, enter a bed at 95 and be cut by the strip at 80 million years. The middle date is one possible example. It is not a measurement.",
+   "recap": [
+    "7.1a",
+    "7.2a",
+    "7.3a",
+    "7.4a",
+    "7.5a",
+    "7.6a"
+   ],
+   "boss": "A dark sheet cuts folded beds but vanishes beneath a flat cap. Give two event sequences that fit a hidden contact. Use a date from the sheet to narrow each one.",
+   "boss_answer": "With only an 80 million year strip date, I could put folding before the intrusion and erosion after it. A cap deposited at 50 fits. The folded beds must predate 80. With the cap date hidden I could put the cap after folding but before an intrusion that turns beneath it. A reliable cap age of 50 rules out that older cap in the opening example. I would look for an exposure where the contact can be followed without a gap.",
+   "flags": {
+    "invented": true,
+    "schematic": true,
+    "boss_two_answers": true,
+    "return_to_guess": true
+   },
+   "id": "geology/C07",
+   "lessons": [
+    {
+     "id": "geology/C07/1",
+     "code": "7.1",
+     "title": "Which bed came first?",
+     "big": [
+      {
+       "id": "7.1a",
+       "mark": "supported",
+       "text": "In an upright stack of successive deposits, a lower bed predates the one above.",
+       "src": [
+        "S17"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "7.1b",
+       "mark": "supported",
+       "text": "Nicolaus Steno set out a way to read history from beds in 1669.",
+       "src": [
+        "S17"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "7.1c",
+       "mark": "supported",
+       "text": "The same ordering principle can apply to successive lava flows.",
+       "src": [
+        "S17"
+       ]
+      }
+     ],
+     "task": "Stack three paper rectangles. Put the oldest at the bottom. Turn the whole page upside down and check the positions against the order you wrote down.",
+     "check": "Why does the word upright matter?",
+     "answer": "An overturned sequence reverses the apparent vertical order. Position on the page alone cannot tell you which way was originally up.",
+     "flashback": "What Unit 4 pattern might help identify the original top of a lava flow?",
+     "flashback_answer": "A concentration of gas cavities near one edge may help. Check it against another way-up clue."
+    },
+    {
+     "id": "geology/C07/2",
+     "code": "7.2",
+     "title": "When did the beds bend?",
+     "big": [
+      {
+       "id": "7.2a",
+       "mark": "supported",
+       "text": "A fold affecting a set of originally flat beds must postdate the beds it bends.",
+       "src": [
+        "S17",
+        "S21"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "7.2b",
+       "mark": "supported",
+       "text": "Tilted older beds can lie beneath much flatter younger ones.",
+       "src": [
+        "S17",
+        "S21"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "7.2c",
+       "mark": "supported",
+       "text": "Many sediments accumulate in nearly horizontal layers.",
+       "src": [
+        "S17",
+        "S21"
+       ]
+      }
+     ],
+     "task": "Draw three gently curved layers that bend together. Add a straight cap that crosses their cut ends. Mark the youngest layer definitely affected by bending.",
+     "check": "What shows the beds bent before the cap was laid down?",
+     "answer": "The cap crosses the trimmed ends and does not share the bend. Make sure the apparent contact is real."
+    },
+    {
+     "id": "geology/C07/3",
+     "code": "7.3",
+     "title": "What cuts what?",
+     "big": [
+      {
+       "id": "7.3a",
+       "mark": "supported",
+       "text": "A feature that cuts an existing rock must be younger than the material it cuts.",
+       "src": [
+        "S18"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "7.3b",
+       "mark": "supported",
+       "text": "The same logic can order an intrusion and a fault.",
+       "src": [
+        "S18"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "7.3c",
+       "mark": "supported",
+       "text": "A fault is younger than the layers it displaces.",
+       "src": [
+        "S18"
+       ]
+      }
+     ],
+     "task": "Draw a dark strip across two folded layers. Cut across the drawing with a pencil line and shift your sketch of the strip on one side. Then put the two cuts in order.",
+     "check": "Which event is later if the dark strip is displaced?",
+     "answer": "The fault movement that displaced it. A line that only touches the strip would prove much less."
+    },
+    {
+     "id": "geology/C07/4",
+     "code": "7.4",
+     "title": "Where did the ends go?",
+     "big": [
+      {
+       "id": "7.4a",
+       "mark": "supported",
+       "text": "An erosion surface forms after the material it removes.",
+       "src": [
+        "S18",
+        "S21"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "7.4b",
+       "mark": "supported",
+       "text": "The contact between two rock packages can represent a long interval with no preserved beds.",
+       "src": [
+        "S18",
+        "S21"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "7.4c",
+       "mark": "supported",
+       "text": "An angular unconformity can separate tilted strata from flatter overlying deposits.",
+       "src": [
+        "S18",
+        "S21"
+       ]
+      }
+     ],
+     "task": "Trim the upper ends of tilted lines on a drawing. Add a cap. Place one blank box in your timeline for the interval between the last surviving lower bed and the cap.",
+     "check": "Can you measure the length of the gap from the thickness of the drawn line?",
+     "answer": "No. You need ages from either side. The line shows how the rocks relate, but it leaves the duration open."
+    },
+    {
+     "id": "geology/C07/5",
+     "code": "7.5",
+     "title": "How does a clock lose half?",
+     "big": [
+      {
+       "id": "7.5a",
+       "mark": "supported",
+       "text": "A radioactive half life is the time for half of a starting population of unstable atoms to decay.",
+       "src": [
+        "S19"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "7.5b",
+       "mark": "supported",
+       "text": "After two half lives a quarter of the original parent population remains in the ideal model.",
+       "src": [
+        "S19"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "7.5c",
+       "mark": "supported",
+       "text": "Different isotope systems have different characteristic half lives.",
+       "src": [
+        "S19"
+       ]
+      }
+     ],
+     "task": "Start a made-up sealed sample with 80 parent units. Halve the remaining number twice. Give each step five million years. Write down what the clock is assumed to date.",
+     "check": "How long does reaching twenty parent units take in this model?",
+     "answer": "Ten million years. The model assumes the stated starting amount and no exchange with the surroundings."
+    },
+    {
+     "id": "geology/C07/6",
+     "code": "7.6",
+     "title": "How old is a bed full of older things?",
+     "big": [
+      {
+       "id": "7.6a",
+       "mark": "supported",
+       "text": "A reliable age for an original sediment grain can limit the age of deposition.",
+       "src": [
+        "S20",
+        "S19",
+        "S17"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "7.6b",
+       "mark": "supported",
+       "text": "The youngest trustworthy inherited grain sets an upper limit on how old the bed can be.",
+       "src": [
+        "S20",
+        "S19",
+        "S17"
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "7.6c",
+       "mark": "disputed",
+       "text": "Requiring several ages to match can reduce false leads while also excluding the actual youngest grain.",
+       "src": [
+        "S20",
+        "S19",
+        "S17"
+       ]
+      }
+     ],
+     "task": "Three grains date to 120, 95 and 70 million years ago. An overlying lava flow dates to 60 million years ago. Assume the dates are sound and the beds upright. Mark the range of ages the bed could have.",
+     "check": "Could the bed be 80 million years old?",
+     "answer": "No. The bed must be younger than the 70 million year grain it contains and older than the 60 million year flow above it. If the youngest grain turns out to be contamination, revisit the limit.",
+     "flashback": "How did the reused grain in Unit 6 acquire more than one history?",
+     "flashback_answer": "An older crystal could pass through several deposits. Its formation may long predate final burial."
+    }
+   ]
+  },
+  {
+   "code": "C08",
+   "kind": "core",
+   "title": "A Moving Crust",
+   "prompt": "You have six earthquake reports. A colleague pins each to a map and throws away the depth column. What have you lost?",
+   "notebook": "Plot depth downward. Which end of your line lies deepest?",
+   "notebook_table": [
+    [
+     "Distance inland in km",
+     "Depth in km",
+     "Feature"
+    ],
+    [
+     "0",
+     "12",
+     "Trench"
+    ],
+    [
+     "60",
+     "40",
+     "Plain"
+    ],
+    [
+     "120",
+     "85",
+     "First cone"
+    ],
+    [
+     "180",
+     "145",
+     "Ridge"
+    ],
+    [
+     "240",
+     "215",
+     "Plain"
+    ],
+    [
+     "300",
+     "300",
+     "Plateau"
+    ]
+   ],
+   "notebook_answer": "The inland end reaches 300 km in depth.",
+   "notebook_invented": true,
+   "case": {
+    "title": "A second look",
+    "text": "Your colleague finds three more shallow events just below the first cone. Should you erase the deeper line? Draw a second section with the new points."
+   },
+   "case_answer": "No. Keep both sets, since a shallow cluster and a deep band can sit on the same section. Ask whether the pattern continues on a parallel traverse before joining isolated points.",
+   "recap": [
+    "8.1a",
+    "8.2a",
+    "8.3a",
+    "8.4a",
+    "8.5a",
+    "8.6a"
+   ],
+   "boss": "Earthquakes deepen across a line of volcanoes. Draw two possible boundaries and choose one more observation that would tell them apart.",
+   "boss_answer": "Try a gently descending plate that steepens inland and a straighter slab with scattered events. Both allow deep shocks. Ask for more depths near the proposed bend. A simple sideways boundary alone fits the deep band poorly.",
+   "unit_flashback": "Unit 7 What does a cut tell you about timing?",
+   "unit_flashback_answer": "The cut is younger than the material it cuts. The relation alone gives no speed.",
+   "flags": {
+    "invented": true
+   },
+   "id": "geology/C08",
+   "lessons": [
+    {
+     "id": "geology/C08/1",
+     "code": "8.1",
+     "title": "Where did the dots go?",
+     "big": [
+      {
+       "id": "8.1a",
+       "mark": "supported",
+       "text": "You can trace many plate edges by following narrow belts of earthquakes.",
+       "src": [
+        "G27"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "8.1b",
+       "mark": "supported",
+       "text": "Much of the ocean between those belts has relatively few recorded shocks on the global map.",
+       "src": [
+        "G27"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Copy the six distances without depths. Then put the depths back. Compare what you can say about the shape of the belt in each view.",
+     "check": "Which view tells you whether the belt descends?",
+     "answer": "Use the side view with depth on its vertical axis."
+    },
+    {
+     "id": "geology/C08/2",
+     "code": "8.2",
+     "title": "Is a continent a plate?",
+     "big": [
+      {
+       "id": "8.2a",
+       "mark": "supported",
+       "text": "You can picture a continent riding on a thicker moving plate.",
+       "src": [
+        "G27"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "8.2b",
+       "mark": "supported",
+       "text": "Seismic waves slow in a region of the mantle beneath the plates.",
+       "src": [
+        "G27"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Draw a thin upper band on a thicker card. Move the whole card. Put the continent label on the band and the motion arrow on the card.",
+     "check": "Should your arrow stop at the base of the continental crust?",
+     "answer": "No. Show the motion of the whole plate."
+    },
+    {
+     "id": "geology/C08/3",
+     "code": "8.3",
+     "title": "Where is the youngest floor?",
+     "big": [
+      {
+       "id": "8.3a",
+       "mark": "supported",
+       "text": "You can look for newly formed ocean crust where plates pull apart.",
+       "src": [
+        "G36"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "8.3b",
+       "mark": "supported",
+       "text": "Opposite sides of a spreading system need not grow at one uniform rate.",
+       "src": [
+        "G36"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Read this age strip from left to right in millions of years. You have 12, 6, 0, 3 and 6 at equal spacings. Put a pencil on the youngest point and step out the same distance to each side.",
+     "check": "Which side spans more time in one step?",
+     "answer": "The left. Its first step from the center spans six million years, while the right spans three."
+    },
+    {
+     "id": "geology/C08/4",
+     "code": "8.4",
+     "title": "Why stripes under the sea?",
+     "big": [
+      {
+       "id": "8.4a",
+       "mark": "supported",
+       "text": "You can read alternating ocean magnetization as a record of spreading during magnetic reversals.",
+       "src": [
+        "G37"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "8.4b",
+       "mark": "supported",
+       "text": "A single magnetic grid combines measurements from ships, aircraft and satellites.",
+       "src": [
+        "G37"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "A ridge makes stripes in the order light, dark, dark edged with light. Sketch a copy on either side, placing the newest addition next to the ridge. Stretch just one side.",
+     "check": "What survives your stretch besides color?",
+     "answer": "The order from the ridge outward survives even if widths change."
+    },
+    {
+     "id": "geology/C08/5",
+     "code": "8.5",
+     "title": "A slide or a split?",
+     "big": [
+      {
+       "id": "8.5a",
+       "mark": "supported",
+       "text": "You can distinguish a sideways slide from separation by comparing motion across a boundary.",
+       "src": [
+        "G28"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "8.5b",
+       "mark": "supported",
+       "text": "Both a transform boundary and a spreading boundary can have shallow earthquakes.",
+       "src": [
+        "G28"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Draw arrows parallel to a seam in opposite directions. Then draw two pointing away from it. Add a shallow dot to both pictures.",
+     "check": "What else would favor opening?",
+     "answer": "Movement away from the seam or newly formed crust along it favors opening."
+    },
+    {
+     "id": "geology/C08/6",
+     "code": "8.6",
+     "title": "Why are the cones inland?",
+     "big": [
+      {
+       "id": "8.6a",
+       "mark": "supported",
+       "text": "You can connect an inland volcanic arc to the descent of an oceanic plate beneath another plate.",
+       "src": [
+        "G26"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "8.6b",
+       "mark": "supported",
+       "text": "Fluids released from the descending plate help rock melt above it.",
+       "src": [
+        "G26"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Point to the first cone in the table. Mark the deep event below it and leave room for rock between them. Do not make the event itself your source of molten rock.",
+     "check": "Which part of the section would you examine for melting?",
+     "answer": "Examine the region above the descending plate beneath the arc."
+    }
+   ]
+  },
+  {
+   "code": "C09",
+   "kind": "core",
+   "title": "What Shaped This Surface?",
+   "prompt": "A hollow ends in a low ridge. One observer sees a pile. Another sees the last piece of a surface that once stretched across the hollow.",
+   "notebook": "How far below the first point is the lowest one?",
+   "notebook_table": [
+    [
+     "Distance in m",
+     "Height in m",
+     "Surface"
+    ],
+    [
+     "0",
+     "10",
+     "Firm ledge"
+    ],
+    [
+     "5",
+     "7",
+     "Loose chips"
+    ],
+    [
+     "10",
+     "6",
+     "Loose chips"
+    ],
+    [
+     "15",
+     "9",
+     "Rounded gravel"
+    ],
+    [
+     "20",
+     "8",
+     "Firm ledge"
+    ]
+   ],
+   "notebook_answer": "The hollow lies four meters below your first point.",
+   "notebook_invented": true,
+   "case": {
+    "title": "A second look",
+    "text": "A second profile shows a continuous firm layer at height 7 beneath the ridge. Above it sit two meters of gravel. Does the whole ridge have one origin?"
+   },
+   "case_answer": "Not necessarily. Treat the firm base and the added gravel as two parts. The gravel explains two meters at the crest. You still need a matching profile under the hollow.",
+   "recap": [
+    "9.1a",
+    "9.2a",
+    "9.3a",
+    "9.4a",
+    "9.5a",
+    "9.6a"
+   ],
+   "boss": "A smooth hollow ends in a ridge. Compare removal, local breakdown and deposition as explanations. Which profile would you ask for?",
+   "boss_answer": "Ask for a section across both shoulders and the hollow that shows the base of loose material. Cut layers favor removal. Chips that match intact seams suggest local breakdown, and a thickening wedge suggests addition. All three could also have acted one after another.",
+   "unit_flashback": "Unit 3 Would rounded grains give you an exact travel distance?",
+   "unit_flashback_answer": "No. Keep the possibility of earlier wear open.",
+   "flags": {
+    "invented": true
+   },
+   "id": "geology/C09",
+   "lessons": [
+    {
+     "id": "geology/C09/1",
+     "code": "9.1",
+     "title": "Did anything leave?",
+     "big": [
+      {
+       "id": "9.1a",
+       "mark": "supported",
+       "text": "You can separate loosening in place from removal by tracing a fragment.",
+       "src": [
+        "G39"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "9.1b",
+       "mark": "supported",
+       "text": "Water freezing inside a crack can break rock apart.",
+       "src": [
+        "G03"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Sketch a chip still fitting its socket. In a second frame move it down the slope. Give the first frame a process name and the second a transport arrow.",
+     "check": "In which frame do you first see movement?",
+     "answer": "Only in frame two. The first shows breakdown in place."
+    },
+    {
+     "id": "geology/C09/2",
+     "code": "9.2",
+     "title": "What vanished without a pile?",
+     "big": [
+      {
+       "id": "9.2a",
+       "mark": "supported",
+       "text": "You can look for chemical change as well as broken pieces.",
+       "src": [
+        "G03"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "9.2b",
+       "mark": "supported",
+       "text": "Acidic water can carry dissolved material away in solution.",
+       "src": [
+        "G03"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "An old groove has widened without leaving visible chips. Write one prediction for dissolution and another for fragments carried away.",
+     "check": "Does the empty groove settle the choice?",
+     "answer": "No. Ask for water samples that show dissolved rock, or for fragments found downslope."
+    },
+    {
+     "id": "geology/C09/3",
+     "code": "9.3",
+     "title": "Who moved the grains?",
+     "big": [
+      {
+       "id": "9.3a",
+       "mark": "supported",
+       "text": "You can consider wind, water and ice as possible carriers.",
+       "src": [
+        "G39"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "9.3b",
+       "mark": "supported",
+       "text": "Wind can both remove sediment and build dunes.",
+       "src": [
+        "G04"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Write two histories for a patch of sand. In one, sand leaves the hollow. In the other, sand arrives at the ridge from beyond the drawing. Give each arrow a starting point.",
+     "check": "Which history requires the hollow to supply sand?",
+     "answer": "Only the first. Check whether the grains at both ends match."
+    },
+    {
+     "id": "geology/C09/4",
+     "code": "9.4",
+     "title": "Can a fall feed a beach?",
+     "big": [
+      {
+       "id": "9.4a",
+       "mark": "supported",
+       "text": "You can follow sediment from a slope into a coastal system.",
+       "src": [
+        "G38"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "9.4b",
+       "mark": "supported",
+       "text": "A coastal deposit can draw on offshore material as well as collapsing cliffs.",
+       "src": [
+        "G38"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "On paper connect a cliff, a shallow submerged store and a beach with arrows. Cover the cliff with a card. Leave any route that still works.",
+     "check": "Does a larger beach prove a nearby cliff collapsed?",
+     "answer": "No. Your offshore route gives another possible supply."
+    },
+    {
+     "id": "geology/C09/5",
+     "code": "9.5",
+     "title": "What did the ridge add?",
+     "big": [
+      {
+       "id": "9.5a",
+       "mark": "supported",
+       "text": "You can look for layers left by successive deposits.",
+       "src": [
+        "G66"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "9.5b",
+       "mark": "supported",
+       "text": "Loose sediment can become solid rock through compaction and cementation.",
+       "src": [
+        "G66"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Compare a ridge made of loose gravel with one in which cement joins the same grains. Draw the grain outlines before you shade the spaces.",
+     "check": "Does a firm ridge rule out earlier deposition?",
+     "answer": "No. You may be seeing a deposit that hardened later."
+    },
+    {
+     "id": "geology/C09/6",
+     "code": "9.6",
+     "title": "Where would you draw the floor?",
+     "big": [
+      {
+       "id": "9.6a",
+       "mark": "supported",
+       "text": "You can use a topographic map to compare slope and distance.",
+       "src": [
+        "G40"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "9.6b",
+       "mark": "supported",
+       "text": "Each contour on that map represents elevation.",
+       "src": [
+        "G40"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Plot the heights. Then sketch a buried floor that follows the surface and another that runs beneath the ridge without rising. Keep both beneath the observed top.",
+     "check": "Which sketch requires a thicker cover at the crest than beside it?",
+     "answer": "The floor that stays low requires extra material above it at the crest."
+    }
+   ]
+  },
+  {
+   "code": "C10",
+   "kind": "core",
+   "title": "The Time That Is Missing",
+   "prompt": "You receive two columns. The team has matched the top and bottom markers independently. One middle layer seems to have vanished.",
+   "notebook": "Which bed needs an explanation? White marker White marker Fine mud Fine mud Red sand ? Dark marker Dark marker West East",
+   "notebook_table": [
+    [
+     "Position",
+     "West",
+     "East"
+    ],
+    [
+     "Top",
+     "White marker",
+     "White marker"
+    ],
+    [
+     "Upper middle",
+     "Fine mud",
+     "Fine mud"
+    ],
+    [
+     "Lower middle",
+     "Red sand",
+     "No red sand"
+    ],
+    [
+     "Base",
+     "Dark marker",
+     "Dark marker"
+    ]
+   ],
+   "notebook_answer": "The red sand appears in only one column.",
+   "notebook_invented": true,
+   "case": {
+    "title": "A second look",
+    "text": "In a third column, the red sand ends against a scoop filled with mud. One more column shows it thinning gradually in the other direction. Explain both edges."
+   },
+   "case_answer": "The red sand can be cut off at one edge and simply thin out at the other, where less sand was laid down. Follow the base of the mud before you extend the scoop to the east.",
+   "recap": [
+    "10.1a",
+    "10.2a",
+    "10.3a",
+    "10.4a",
+    "10.5a",
+    "10.6a"
+   ],
+   "boss": "Two sections share an older and a younger bed but differ in between. Weigh erosion against a pause in deposition and say where you would want a third section.",
+   "boss_answer": "Draw removal of an earlier sand sheet and a second history in which sand never arrived in the east. Ask for a column between the two. A cut through internal bands favors removal. Smooth thinning points to sand that never reached that far, though gentle erosion could look the same.",
+   "unit_flashback": "Unit 7 What does a date from an older loose grain constrain?",
+   "unit_flashback_answer": "The deposit can be younger than the grain. You still need a date tied to deposition.",
+   "flags": {
+    "invented": true
+   },
+   "id": "geology/C10",
+   "lessons": [
+    {
+     "id": "geology/C10/1",
+     "code": "10.1",
+     "title": "Where did the chapter go?",
+     "big": [
+      {
+       "id": "10.1a",
+       "mark": "supported",
+       "text": "You can mark missing time at a contact called an unconformity.",
+       "src": [
+        "G05"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "10.1b",
+       "mark": "supported",
+       "text": "A single exposed junction can represent hundreds of millions of years of missing record.",
+       "src": [
+        "G05"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Copy the two columns. Leave space beside the eastern column for time with no surviving red bed. Do not draw a red bed there yet.",
+     "check": "What does the blank in your notebook mean?",
+     "answer": "It marks an open question about that interval. It does not say the red bed was removed."
+    },
+    {
+     "id": "geology/C10/2",
+     "code": "10.2",
+     "title": "Must beds tilt to lose time?",
+     "big": [
+      {
+       "id": "10.2a",
+       "mark": "supported",
+       "text": "You can find gaps between sedimentary layers even without a conspicuous change of tilt.",
+       "src": [
+        "G05"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "10.2b",
+       "mark": "supported",
+       "text": "A subtle pebble layer can mark an eroded surface between sedimentary units.",
+       "src": [
+        "G05"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Draw four parallel lines. Cut a tiny notch in the second and fill it with dots. Compare the view at arm’s length with the close view.",
+     "check": "What would a distant sketch miss?",
+     "answer": "It might miss the notch and the pebble layer while preserving the broad alignment."
+    },
+    {
+     "id": "geology/C10/3",
+     "code": "10.3",
+     "title": "What came before the tilt?",
+     "big": [
+      {
+       "id": "10.3a",
+       "mark": "supported",
+       "text": "You can compare the orientation of older beds with the younger cover at an angular unconformity.",
+       "src": [
+        "G05"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "10.3b",
+       "mark": "supported",
+       "text": "Younger sands once surrounded an island of tilted rock before mud buried it.",
+       "src": [
+        "G05"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Let three sloping lines end against a flat line. Add a hill that projects above it. Draw the first sand beside the hill and the later mud over it.",
+     "check": "Which material covers the summit in your model?",
+     "answer": "The mud reaches the summit after sand has accumulated around the sides."
+    },
+    {
+     "id": "geology/C10/4",
+     "code": "10.4",
+     "title": "Can a gap change sideways?",
+     "big": [
+      {
+       "id": "10.4a",
+       "mark": "supported",
+       "text": "You can compare which older rocks lie directly beneath a cover from place to place.",
+       "src": [
+        "G05"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "10.4b",
+       "mark": "supported",
+       "text": "Some intermediate rocks survive only in parts of the documented canyon region.",
+       "src": [
+        "G05"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Slide a straight paper edge across the western and eastern columns just below the mud. Name the material you touch in each.",
+     "check": "Does the mud sit on the same bed in both columns?",
+     "answer": "No. You touch red sand in the west and the dark marker in the east."
+    },
+    {
+     "id": "geology/C10/5",
+     "code": "10.5",
+     "title": "Did the map get the tilt right?",
+     "big": [
+      {
+       "id": "10.5a",
+       "mark": "disputed",
+       "text": "You can revise the history when you redraw a buried contact with the beds that moved above it.",
+       "src": [
+        "G05"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "10.5b",
+       "mark": "disputed",
+       "text": "An updated canyon section tilts a basal contact along with its overlying package, correcting an earlier drawing.",
+       "src": [
+        "G05"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Draw an inclined stack on a card. Rotate the whole card. Set its bottom edge beside a separate horizontal pencil, then ask which drawing treats that edge as part of the stack.",
+     "check": "What changed between the old drawing and the new one?",
+     "answer": "The new section tilts the base along with the rocks above it instead of leaving it level."
+    },
+    {
+     "id": "geology/C10/6",
+     "code": "10.6",
+     "title": "How long is the silence?",
+     "big": [
+      {
+       "id": "10.6a",
+       "mark": "supported",
+       "text": "You can estimate missing time by comparing ages on either side of a break.",
+       "src": [
+        "G05"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "10.6b",
+       "mark": "supported",
+       "text": "One documented contact places rocks about 1,250 million years old on rocks about 1,750 million years old.",
+       "src": [
+        "G05"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "In a practice log the last preserved lower layer formed 92 million years ago and the first upper layer formed 80 million years ago. Subtract to find the gap, then split it between removal and a pause in two different ways.",
+     "check": "Can you assign all twelve million years to erosion?",
+     "answer": "No. The dates bracket the interval. They do not divide it among processes."
+    }
+   ]
+  },
+  {
+   "code": "C11",
+   "kind": "core",
+   "title": "People Who Figured It Out",
+   "prompt": "Three names fit in the margin of a map. The archive has room for one caption. Write it without losing anyone’s work.",
+   "notebook": "Which record links the hills?",
+   "notebook_table": [
+    [
+     "Record",
+     "Contributor",
+     "Entry"
+    ],
+    [
+     "Field book",
+     "Sal",
+     "Shell in lower bed"
+    ],
+    [
+     "Map",
+     "Jo",
+     "Same bed on both hills"
+    ],
+    [
+     "Revision",
+     "Kim",
+     "Eastern label reversed"
+    ]
+   ],
+   "notebook_answer": "Jo’s map proposes the link between hills.",
+   "notebook_invented": true,
+   "case": {
+    "title": "A second look",
+    "text": "The field book has a drawing of a broken corner. The specimen photo has that corner. The drawer label says upper bed. What would you print today?"
+   },
+   "case_answer": "Credit Sal for the drawing and report the conflict. Check the original numbered envelope against the photo before deciding which bed supplied the specimen.",
+   "recap": [
+    "11.1a",
+    "11.2a",
+    "11.3a",
+    "11.4a",
+    "11.5a",
+    "11.6a"
+   ],
+   "boss": "A fossil finder, a surveyor and a later analyst disagree about an old map. Attribute each contribution and say what would change the order of events.",
+   "boss_answer": "Credit Sal for finding and recording, Jo for correlation and Kim for checking the labels. Look for independent drawings that show the order on each hill. A reversed label would change your match before it changed the field sequence.",
+   "unit_flashback": "Unit 10 Which feature changed in the corrected canyon section?",
+   "unit_flashback_answer": "The position of the basal contact changed relative to the tilted beds.",
+   "flags": {
+    "invented": true
+   },
+   "id": "geology/C11",
+   "lessons": [
+    {
+     "id": "geology/C11/1",
+     "code": "11.1",
+     "title": "Who found the skeleton?",
+     "big": [
+      {
+       "id": "11.1a",
+       "mark": "supported",
+       "text": "You can divide credit for a discovery by following the work over time.",
+       "src": [
+        "G06"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "11.1b",
+       "mark": "supported",
+       "text": "Joseph Anning found a skull before Mary Anning traced the rest of the large skeleton.",
+       "src": [
+        "G06"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Write a caption in which each sibling has a verb. Then suppose only the skull label survives. Underline the part of your caption that would need another source.",
+     "check": "Who gets credit for tracing the body?",
+     "answer": "Mary. Mention Joseph’s earlier skull find in the same caption."
+    },
+    {
+     "id": "geology/C11/2",
+     "code": "11.2",
+     "title": "Who got into print?",
+     "big": [
+      {
+       "id": "11.2a",
+       "mark": "supported",
+       "text": "You can recover work that a published account left out by comparing its credits with the discovery record.",
+       "src": [
+        "G06"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "11.2b",
+       "mark": "supported",
+       "text": "Scientists who published on specimens that Mary Anning prepared and identified often omitted her contribution.",
+       "src": [
+        "G06"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Make four boxes for finding, preparation, identification and writing. Put a question mark in any box for which you have only a paper title.",
+     "check": "Does first authorship settle who prepared the specimen?",
+     "answer": "No. Ask for preparation notes or correspondence."
+    },
+    {
+     "id": "geology/C11/3",
+     "code": "11.3",
+     "title": "Could those bones belong together?",
+     "big": [
+      {
+       "id": "11.3a",
+       "mark": "disputed",
+       "text": "You can trace how Georges Cuvier reconsidered a challenge to Anning’s complete plesiosaur.",
+       "src": [
+        "G06"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "11.3b",
+       "mark": "disputed",
+       "text": "Cuvier considered an error or a combination of specimens before further drawings supported a single genuine find.",
+       "src": [
+        "G06"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Draw two loose groups of bones on paper. Decide what a continuous drawing showing their original positions would add. Judge the drawing on what it shows, not on the reputation of whoever sent it.",
+     "check": "What answered the suspicion directly?",
+     "answer": "Additional illustrations of the specimen helped answer the objection about how the parts fit."
+    },
+    {
+     "id": "geology/C11/4",
+     "code": "11.4",
+     "title": "What did the surveyor follow?",
+     "big": [
+      {
+       "id": "11.4a",
+       "mark": "supported",
+       "text": "You can use recurring fossil associations to compare layers across a gap.",
+       "src": [
+        "G34"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "11.4b",
+       "mark": "supported",
+       "text": "Canal surveyor William Smith used fossil sequences to help construct his geological map.",
+       "src": [
+        "G34"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Give the western column three symbols in order. Hide the middle symbol in the eastern column. Predict what it is and write one reason to hold back the match.",
+     "check": "What would make you doubt the match?",
+     "answer": "A different sequence in the next exposure would challenge it. Check for a gap or a misplaced label."
+    },
+    {
+     "id": "geology/C11/5",
+     "code": "11.5",
+     "title": "Who drew the ocean floor?",
+     "big": [
+      {
+       "id": "11.5a",
+       "mark": "supported",
+       "text": "You can turn measured depths into a view of terrain without going to sea.",
+       "src": [
+        "G08"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "11.5b",
+       "mark": "supported",
+       "text": "Marie Tharp used colleagues’ sonar measurements to draw the seafloor while women were barred from those expeditions.",
+       "src": [
+        "G08"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Plot depths of 4, 2, 3, 2 and 4 kilometers at equal intervals downward. Draw one smooth line and one with a narrow trough between readings. Mark which parts you supplied.",
+     "check": "Which part of the picture has direct support?",
+     "answer": "The five points have measurements. The curves between them are your own guesses."
+    },
+    {
+     "id": "geology/C11/6",
+     "code": "11.6",
+     "title": "What made the valley matter?",
+     "big": [
+      {
+       "id": "11.6a",
+       "mark": "disputed",
+       "text": "You can follow how Tharp’s interpretation of a central ocean rift challenged earlier views of the seafloor.",
+       "src": [
+        "G08"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "11.6b",
+       "mark": "supported",
+       "text": "Her work met resistance before it helped change thinking about moving plates.",
+       "src": [
+        "G08"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Pair your depth profile with the age strip in Unit 8. Write one question the profile answers and one that needs an age measurement. Credit the mapping and the later tests separately.",
+     "check": "Can the profile alone establish the age of the valley floor?",
+     "answer": "No. It gives depths. Ages of the rock on either side would test the idea of spreading."
+    }
+   ]
+  },
+  {
+   "code": "C12",
+   "kind": "core",
+   "title": "Modern Tools",
+   "prompt": "The map and the shaded ground image disagree. Your team wants to move the boundary before the next printing.",
+   "notebook": "How far apart are the two central estimates? Map Step Distance in meters before aligning the images",
+   "notebook_table": [
+    [
+     "Feature",
+     "Distance in m",
+     "Uncertainty in m"
+    ],
+    [
+     "Mapped contact",
+     "40",
+     "10"
+    ],
+    [
+     "Ground step",
+     "54",
+     "2"
+    ],
+    [
+     "Last visible rock A",
+     "36",
+     "1"
+    ],
+    [
+     "First visible rock B",
+     "59",
+     "1"
+    ]
+   ],
+   "notebook_answer": "The central estimates differ by 14 m.",
+   "notebook_invented": true,
+   "case": {
+    "title": "A second look",
+    "text": "A survey marker drawn at 30 m appears at 42 m in the ground image. A second marker drawn at 70 m appears at 82 m. Align them before you redraw the contact."
+   },
+   "case_answer": "Both offsets are 12 m. Subtract 12 from 54 to get 42 m. The corrected step now lies inside the map interval. Cover still hides the ground between the two rock sightings.",
+   "recap": [
+    "12.1a",
+    "12.2a",
+    "12.3a",
+    "12.4a",
+    "12.5a",
+    "12.6a"
+   ],
+   "boss": "A mapped boundary misses a prominent step in an elevation image. Test scale, surface cover and a misplaced contact before redrawing it.",
+   "boss_answer": "First check scale and reference marks. Mask the covered interval. Keep the mapped contact as a working line unless new rock sightings move it. A step within the gap could have a different origin. Ask for a logged section through it.",
+   "unit_flashback": "Unit 9 Which line in a profile might tell you nothing about the base of the gravel?",
+   "unit_flashback_answer": "The topographic surface alone leaves the buried floor uncertain.",
+   "flags": {
+    "invented": true
+   },
+   "id": "geology/C12",
+   "lessons": [
+    {
+     "id": "geology/C12/1",
+     "code": "12.1",
+     "title": "Same hill, different questions?",
+     "big": [
+      {
+       "id": "12.1a",
+       "mark": "supported",
+       "text": "You can read rock distribution on a geologic map and terrain height on a topographic map.",
+       "src": [
+        "G40"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "12.1b",
+       "mark": "supported",
+       "text": "A geologic map can include rock inferred below the surface.",
+       "src": [
+        "G40"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Trace two copies of a hill. Draw a contour around one and a boundary between materials on the other. Make the boundary cross the contour twice.",
+     "check": "Which line would you use to compare elevations?",
+     "answer": "Use the contour. The rock boundary answers a different question."
+    },
+    {
+     "id": "geology/C12/2",
+     "code": "12.2",
+     "title": "What saw the tree?",
+     "big": [
+      {
+       "id": "12.2a",
+       "mark": "supported",
+       "text": "You can use lidar to locate objects by recording reflected laser pulses.",
+       "src": [
+        "G10"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "12.2b",
+       "mark": "supported",
+       "text": "An airborne survey can return points from both vegetation and the ground.",
+       "src": [
+        "G10"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Mark returns at heights 12, 11, 3 and 0 m. Suppose the first two are leaves and the last is ground. Leave the third undecided.",
+     "check": "Which return would you accept as confirmed ground?",
+     "answer": "The one at zero. The three meter point still needs classification."
+    },
+    {
+     "id": "geology/C12/3",
+     "code": "12.3",
+     "title": "Where did the roof go?",
+     "big": [
+      {
+       "id": "12.3a",
+       "mark": "supported",
+       "text": "You can use a bare earth elevation model to examine terrain beneath surface objects.",
+       "src": [
+        "G10"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "12.3b",
+       "mark": "supported",
+       "text": "You can obtain an elevation model without using lidar at all.",
+       "src": [
+        "G10"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Sketch a roof above a slope. Draw a second profile that excludes it. Shade the area beneath the roof where you would want to know how ground heights were estimated.",
+     "check": "Does a missing roof prove demolition?",
+     "answer": "No. You may be comparing a surface model with a ground model built to leave out buildings."
+    },
+    {
+     "id": "geology/C12/4",
+     "code": "12.4",
+     "title": "How thick is your pencil?",
+     "big": [
+      {
+       "id": "12.4a",
+       "mark": "supported",
+       "text": "You can use a map scale to translate a drawn distance into a ground distance.",
+       "src": [
+        "G40"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "12.4b",
+       "mark": "supported",
+       "text": "Contour maps support measurements of slope as well as position.",
+       "src": [
+        "G40"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "On this made-up map each millimeter represents 20 m. Draw a contact one millimeter wide. Compare its width with the gap between the two estimates. Ink width is not a measured error.",
+     "check": "Would the 14 m separation fill the width of your line?",
+     "answer": "No. It occupies seven tenths of a millimeter at this scale."
+    },
+    {
+     "id": "geology/C12/5",
+     "code": "12.5",
+     "title": "Can you line up yesterday?",
+     "big": [
+      {
+       "id": "12.5a",
+       "mark": "supported",
+       "text": "You can test a change by matching the earlier camera position and direction.",
+       "src": [
+        "G46"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "12.5b",
+       "mark": "supported",
+       "text": "Researchers have used paired photographs to document changes in the extent of ice.",
+       "src": [
+        "G42"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Take two transparent sheets. Shift one until two stable markers coincide. If only one matches, try rotating the sheet and check the scale.",
+     "check": "Why keep a second marker?",
+     "answer": "A single matched point still lets the sheet rotate around it."
+    },
+    {
+     "id": "geology/C12/6",
+     "code": "12.6",
+     "title": "Where should the line fade?",
+     "big": [
+      {
+       "id": "12.6a",
+       "mark": "supported",
+       "text": "You can distinguish the part you infer at depth from the part you see by changing the line style.",
+       "src": [
+        "G24"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "12.6b",
+       "mark": "supported",
+       "text": "An MIT mapping exercise explicitly leaves the depth of that change to your judgment.",
+       "src": [
+        "G24"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Copy the rock sightings onto a profile. Draw two possible contacts in the gap with broken lines. Write your reason for stopping the solid part where you did.",
+     "check": "Does a broken stroke specify an exact error in meters?",
+     "answer": "No. In this drawing it marks where you inferred the line. Give your numerical limits separately."
+    }
+   ]
+  },
+  {
+   "code": "C13",
+   "kind": "core",
+   "title": "Threats and Conservation",
+   "prompt": "A visitor wants a closer view of a fossil bearing bed. The path designer offers to move a viewing seat. Decide what you would need to know before agreeing.",
+   "notebook": "Which trial gave the most clear views? Original seat Display Moved seat Each dark circle represents one clear view.",
+   "notebook_table": [
+    [
+     "Trial",
+     "Clear views out of 20",
+     "New scars"
+    ],
+    [
+     "Original seat",
+     "8",
+     "3"
+    ],
+    [
+     "Raised display",
+     "17",
+     "2"
+    ],
+    [
+     "Moved seat",
+     "16",
+     "1"
+    ]
+   ],
+   "notebook_answer": "The raised display gave 17 clear views.",
+   "notebook_invented": true,
+   "case": {
+    "title": "A second look",
+    "text": "The original seat was watched for six weeks. The display and moved seat were each watched for two. Compare scars per week. Does your first impression survive?"
+   },
+   "case_answer": "You get 0.5, 1 and 0.5 scars per week. The moved seat improves the view in this trial, but its scar rate equals the original rate. Neither result identifies a cause.",
+   "recap": [
+    "13.1a",
+    "13.2a",
+    "13.3a",
+    "13.4a",
+    "13.5a",
+    "13.6a"
+   ],
+   "boss": "A path brings visitors close to a fragile boundary. Recommend a reversible way to protect the rock and measure whether access and preservation both improve.",
+   "boss_answer": "Try a removable viewing panel beside the original route. Count how many visitors get a usable view from a seat, and compare new damage over equal periods at the trial spot and at an unchanged one. Move the panel back if it conceals the junction or increases pressure on the bed.",
+   "unit_flashback": "Unit 12 What would you match before counting new marks in two photographs?",
+   "unit_flashback_answer": "Match viewpoint, direction, scale and the area visible in both.",
+   "flags": {
+    "invented": true
+   },
+   "id": "geology/C13",
+   "lessons": [
+    {
+     "id": "geology/C13/1",
+     "code": "13.1",
+     "title": "What was here before?",
+     "big": [
+      {
+       "id": "13.1a",
+       "mark": "supported",
+       "text": "You can judge change more fairly if you first document the condition and extent of the exposure.",
+       "src": [
+        "G11"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "13.1b",
+       "mark": "supported",
+       "text": "A fossil locality can remain on record even after specimens move into a museum.",
+       "src": [
+        "G11"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Sketch an outline for a fossil bed, then place two empty outlines within it. Label them as documented removals before the trial. Save this first sketch for later.",
+     "check": "Should those two spaces count as new losses?",
+     "answer": "No. They were gone before the trial started."
+    },
+    {
+     "id": "geology/C13/2",
+     "code": "13.2",
+     "title": "Who made the mark?",
+     "big": [
+      {
+       "id": "13.2a",
+       "mark": "supported",
+       "text": "You can weigh natural erosion and human damage as separate possibilities.",
+       "src": [
+        "G11"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "13.2b",
+       "mark": "supported",
+       "text": "Documented fossil sites also show damage from animal trampling.",
+       "src": [
+        "G11"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Write three possible causes for a fresh gap. For each, name one existing photo that would help. If the photos show only an empty patch, leave the cause open.",
+     "check": "Does a nearby path identify the cause?",
+     "answer": "No. It identifies a possible source of pressure to examine."
+    },
+    {
+     "id": "geology/C13/3",
+     "code": "13.3",
+     "title": "Can a better view cost evidence?",
+     "big": [
+      {
+       "id": "13.3a",
+       "mark": "supported",
+       "text": "You can include construction itself when you assess threats to a fossil site.",
+       "src": [
+        "G11"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "13.3b",
+       "mark": "supported",
+       "text": "Geological maps can inform decisions about trail placement.",
+       "src": [
+        "G40"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Mark the foundation, sign face and viewing area on separate pieces of paper. Slide each across a sketch of the exposure. Check what would be disturbed and what would be hidden.",
+     "check": "Which part might block a view while leaving the rock intact?",
+     "answer": "The sign face might conceal the junction even with its supports elsewhere."
+    },
+    {
+     "id": "geology/C13/4",
+     "code": "13.4",
+     "title": "What counts as access?",
+     "big": [
+      {
+       "id": "13.4a",
+       "mark": "supported",
+       "text": "You can record what visitors do as well as how many arrive.",
+       "src": [
+        "G11"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "13.4b",
+       "mark": "supported",
+       "text": "A monitoring plan can include how near development comes to exposed fossils.",
+       "src": [
+        "G11"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Give the trial two tests. Ask whether a seated visitor can see the whole boundary and whether someone can follow it using the text description. Score each test on its own.",
+     "check": "Does a total of twenty visits answer either test?",
+     "answer": "No. Count successful views and usable descriptions directly."
+    },
+    {
+     "id": "geology/C13/5",
+     "code": "13.5",
+     "title": "Would you show the location?",
+     "big": [
+      {
+       "id": "13.5a",
+       "mark": "supported",
+       "text": "You can consider the risk of deliberate damage when deciding what detail to publish.",
+       "src": [
+        "G11"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "13.5b",
+       "mark": "supported",
+       "text": "A documented track site lost pieces of the tracks to vandalism.",
+       "src": [
+        "G11"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Write two captions. Give the public one the sequence of events and a drawing. Reserve identifying details for a custodian. Check whether the public version still teaches the relationship.",
+     "check": "What can you leave out and still make the point?",
+     "answer": "Omit precise directions. Keep the order, scale and shape of the contact."
+    },
+    {
+     "id": "geology/C13/6",
+     "code": "13.6",
+     "title": "Which patch will you return to?",
+     "big": [
+      {
+       "id": "13.6a",
+       "mark": "supported",
+       "text": "You can make your own repeat record by choosing a view you can reproduce.",
+       "src": [
+        "G46"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "13.6b",
+       "mark": "supported",
+       "text": "A useful baseline includes a description, a map and photographs.",
+       "src": [
+        "G11"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Choose the supplied panorama or a familiar view from your seat. Give it a private name. Mark two fixed points, describe one boundary and write a prediction for your next look. Take that page into the Walk.",
+     "check": "What will you do if part of your boundary disappears behind a sign?",
+     "answer": "Note it as hidden. The earlier sketch lets you tell a hidden boundary from rock that is actually gone."
+    }
+   ]
+  },
+  {
+   "code": "B01",
+   "kind": "bonus",
+   "title": "A Fossil Out of Place",
+   "prompt": "One small spiral does not fit your map. Decide whether the map is wrong or the fossil has moved.",
+   "notebook": "Where is the odd spiral enclosed? Upper mud Middle sand Lower rock Spiral within a pebble",
+   "notebook_table": [
+    [
+     "Layer",
+     "Common shapes",
+     "Rare shape"
+    ],
+    [
+     "Upper mud",
+     "Fans",
+     "Spiral in pebble"
+    ],
+    [
+     "Middle sand",
+     "Fans",
+     "None"
+    ],
+    [
+     "Lower rock",
+     "Spirals",
+     "None"
+    ]
+   ],
+   "notebook_answer": "The spiral sits inside a pebble in the upper mud.",
+   "notebook_invented": true,
+   "case": {
+    "title": "A second look",
+    "text": "A second log has fans in the mud but lacks the pebble. A third has a loose spiral in a crack. Which of these would you combine?"
+   },
+   "case_answer": "Combine the fan records first. Keep separate notes for the spiral inside the pebble and the one in the crack, because each could have reached its spot by a different route.",
+   "recap": [
+    "B1.1a",
+    "B1.2a",
+    "B1.3a",
+    "B1.4a",
+    "B1.5a",
+    "B1.6a"
+   ],
+   "boss": "An old fossil appears in a younger layer. Weigh reuse of an older fragment against a wrong layer match, and decide what to date.",
+   "boss_answer": "Test whether the pebble came from the lower rock and check the order of surrounding beds independently. Look for volcanic ash layers just above and below the mud that can be dated. Dating the old fragment alone would not tell you the age of the mud.",
+   "unit_flashback": "Unit 10 Why might a thin line matter more than a thick bed?",
+   "unit_flashback_answer": "A single contact can stand for a long missing interval.",
+   "flags": {
+    "invented": true
+   },
+   "id": "geology/B01",
+   "lessons": [
+    {
+     "id": "geology/B01/1",
+     "code": "B1.1",
+     "title": "Did it live here?",
+     "big": [
+      {
+       "id": "B1.1a",
+       "mark": "supported",
+       "text": "You can ask where an organism lived separately from where its remains came to rest.",
+       "src": [
+        "G29"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "A second drawer contains the same shape in two entirely different sediments.",
+     "points": [],
+     "task": "Draw one route from death to burial at the same spot and one with movement before burial.",
+     "check": "Which route requires the living organism to occupy the burial site?",
+     "answer": "Only the first route requires that."
+    },
+    {
+     "id": "geology/B01/2",
+     "code": "B1.2",
+     "title": "Can the same fossil be buried twice?",
+     "big": [
+      {
+       "id": "B1.2a",
+       "mark": "supported",
+       "text": "You can recognize reworking as erosion of older fossil material followed by transport and burial in younger sediment.",
+       "src": [
+        "G29"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "The spiral has two outlines around it. One encloses the pebble and the other encloses the entire bed.",
+     "points": [],
+     "task": "Trace the pebble outline first and the mud second, then tell the story from the inside outward.",
+     "check": "Which event comes last in the reuse model?",
+     "answer": "The pebble carrying the spiral comes to rest in the younger mud."
+    },
+    {
+     "id": "geology/B01/3",
+     "code": "B1.3",
+     "title": "Did it slip in later?",
+     "big": [
+      {
+       "id": "B1.3a",
+       "mark": "supported",
+       "text": "You can also find fossils introduced through a burrow or root cavity.",
+       "src": [
+        "G29"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "A narrow filling cuts straight through three beds and holds the only fan in the lowest one.",
+     "points": [],
+     "task": "Color only the filling and see how its edges relate to the bed boundaries.",
+     "check": "Should the fan automatically join the lowest bed’s list?",
+     "answer": "No. Note that it sits in the filling, apart from the bed."
+    },
+    {
+     "id": "geology/B01/4",
+     "code": "B1.4",
+     "title": "How many ages fit in one bed?",
+     "big": [
+      {
+       "id": "B1.4a",
+       "mark": "supported",
+       "text": "You can find fossils of different ages crowded together where sediment accumulated very slowly.",
+       "src": [
+        "G29"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "The thinnest interval in a second log contains the widest mix of shapes.",
+     "points": [],
+     "task": "Sketch one layer receiving material at three widely spaced times. Set that history beside rapid burial of a mixed load.",
+     "check": "Does a mixed layer force you to choose rapid transport?",
+     "answer": "No. Slow accumulation also fits the mixture."
+    },
+    {
+     "id": "geology/B01/5",
+     "code": "B1.5",
+     "title": "What if the drawer is empty?",
+     "big": [
+      {
+       "id": "B1.5a",
+       "mark": "supported",
+       "text": "You need identifiable fossils to classify a layer by its fossil content.",
+       "src": [
+        "G29"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "A blank card lies between two richly illustrated cards. Its reverse says that no sample was described.",
+     "points": [],
+     "task": "Use three different labels in your notes for unexamined, examined without a find, and present but unrecognizable.",
+     "check": "Which label fits the blank card?",
+     "answer": "Use unexamined. The card does not show that the fossil was absent."
+    },
+    {
+     "id": "geology/B01/6",
+     "code": "B1.6",
+     "title": "How far does a match reach?",
+     "big": [
+      {
+       "id": "B1.6a",
+       "mark": "supported",
+       "text": "You can compare fossil zones without assuming equal thickness or duration.",
+       "src": [
+        "G29"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "The same recorded sequence occupies two meters in one log and nine in the next.",
+     "points": [],
+     "task": "Align the matching occurrences on two paper strips. Leave each original scale legible. Circle the point at which the spiral alone would pull the match away from the fans.",
+     "check": "Which observation deserves a separate test?",
+     "answer": "Check the isolated spiral inside the pebble before using it to change the match."
+    }
+   ]
+  },
+  {
+   "code": "B02",
+   "kind": "bonus",
+   "title": "Reading a Thin Section",
+   "prompt": "The microscope operator sends you a black square. In the next image it glows. Has the operator changed slides?",
+   "notebook": "Which brightness pattern repeats every quarter turn in this record? 0 degrees 45 degrees 90 degrees 135 degrees Same patch seen through crossed filters",
+   "notebook_table": [
+    [
+     "Stage angle",
+     "Plane light",
+     "Crossed filters"
+    ],
+    [
+     "0 degrees",
+     "Pale brown",
+     "Dark"
+    ],
+    [
+     "45 degrees",
+     "Brown",
+     "Bright"
+    ],
+    [
+     "90 degrees",
+     "Dark brown",
+     "Dark"
+    ],
+    [
+     "135 degrees",
+     "Brown",
+     "Bright"
+    ]
+   ],
+   "notebook_answer": "The crossed view repeats after 90 degrees.",
+   "notebook_invented": true,
+   "case": {
+    "title": "A second look",
+    "text": "A second patch stays black with crossed filters at every angle. A plane light view shows its transparent interior. Which explanation can you set aside?"
+   },
+   "case_answer": "Set aside complete opacity. Keep two options: a material with the same optical behavior in all directions and a special cut through a material that normally varies.",
+   "recap": [
+    "B2.1a",
+    "B2.2a",
+    "B2.3a",
+    "B2.4a",
+    "B2.5a",
+    "B2.6a"
+   ],
+   "boss": "A grain changes appearance between microscope views. Test lighting, orientation and a real mineral boundary with a third image.",
+   "boss_answer": "Ask for a plane light image lined up with a dark frame at the same angle. Then rotate with filters fixed. Follow the same corner and check whether the proposed boundary stays in place whatever the brightness does.",
+   "unit_flashback": "Unit 2 What was wrong with naming a mineral by color alone?",
+   "unit_flashback_answer": "Different candidates can share a color. Ask for another property.",
+   "flags": {
+    "invented": true
+   },
+   "id": "geology/B02",
+   "lessons": [
+    {
+     "id": "geology/B02/1",
+     "code": "B2.1",
+     "title": "Where did the edge go?",
+     "big": [
+      {
+       "id": "B2.1a",
+       "mark": "supported",
+       "text": "You can use relief to describe how strongly a grain stands out in plane polarized light.",
+       "src": [
+        "G14"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "A grain almost vanishes beside the glue yet reappears under a different setting.",
+     "points": [],
+     "task": "Draw one outline you can follow all the way around and one you can follow only at a corner. Leave missing edges open.",
+     "check": "Does the faint outline prove an empty space?",
+     "answer": "No. Low relief, where grain and glue bend light by similar amounts, can hide the boundary."
+    },
+    {
+     "id": "geology/B02/2",
+     "code": "B2.2",
+     "title": "Is that another grain?",
+     "big": [
+      {
+       "id": "B2.2a",
+       "mark": "supported",
+       "text": "You can recognize pleochroism when a mineral changes color as you rotate it in plane polarized light.",
+       "src": [
+        "G14"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "One corner stays beside the same nick while the patch turns from pale to dark brown.",
+     "points": [],
+     "task": "Hold the lighting mode fixed. Compare the first and third rows using the nick as your reference.",
+     "check": "What changed besides the angle?",
+     "answer": "The shade changed while the corner by the nick stayed with the patch."
+    },
+    {
+     "id": "geology/B02/3",
+     "code": "B2.3",
+     "title": "What makes a black square?",
+     "big": [
+      {
+       "id": "B2.3a",
+       "mark": "supported",
+       "text": "You can test opacity by checking whether light passes through in either viewing mode.",
+       "src": [
+        "G14"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "A neighboring patch stays black through the entire rotation in both modes.",
+     "points": [],
+     "task": "Write down what you expect for an opaque patch before returning to the first row.",
+     "check": "Is the brown patch opaque?",
+     "answer": "No. Light passes through it in the plane light view."
+    },
+    {
+     "id": "geology/B02/4",
+     "code": "B2.4",
+     "title": "When will it go dark again?",
+     "big": [
+      {
+       "id": "B2.4a",
+       "mark": "supported",
+       "text": "You can often recognize extinction in an anisotropic grain as repeated darkness at quarter turns under crossed filters.",
+       "src": [
+        "G14"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "An unseen fifth frame is labeled 180 degrees.",
+     "points": [],
+     "task": "Extend the sequence by two more steps of 45 degrees. Your prediction holds only if the pattern continues.",
+     "check": "What do you predict at 225 degrees?",
+     "answer": "Expect it to be bright again after going dark at 180 degrees."
+    },
+    {
+     "id": "geology/B02/5",
+     "code": "B2.5",
+     "title": "Can a crystal hide its differences?",
+     "big": [
+      {
+       "id": "B2.5a",
+       "mark": "supported",
+       "text": "You can cut some optically variable crystals in a direction that leaves them dark throughout rotation under crossed filters.",
+       "src": [
+        "G14"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "Two transparent grains stay dark all the way around. Only one belongs to a material with uniform optical behavior in every direction.",
+     "points": [],
+     "task": "Suppose each grain is cut again at a different angle. State which one might now change brightness.",
+     "check": "What would a bright interval in another cut challenge?",
+     "answer": "It would challenge uniform behavior in every direction for that material."
+    },
+    {
+     "id": "geology/B02/6",
+     "code": "B2.6",
+     "title": "What stays put when light changes?",
+     "big": [
+      {
+       "id": "B2.6a",
+       "mark": "supported",
+       "text": "You can use angles between cleavage traces as additional clues in a thin section.",
+       "src": [
+        "G14"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "A pair of straight traces meets at the same corner in every frame where you can see it.",
+     "points": [],
+     "task": "Copy the traces on a separate sheet and rotate it with the recorded angles. Check whether the crossing follows the grain.",
+     "check": "What would persuade you to draw two grains?",
+     "answer": "A persistent dividing edge with different optical responses on its two sides would point to two grains."
+    }
+   ]
+  },
+  {
+   "code": "B03",
+   "kind": "bonus",
+   "title": "A River Changes Course",
+   "prompt": "Two loops cross on your tracing. Your partner draws a junction there. You suspect the loops never carried the main flow at the same time.",
+   "notebook": "Which image conceals the crossing? What happened between them?",
+   "notebook_table": [
+    [
+     "Image year",
+     "Broad active route",
+     "Loop floor in m"
+    ],
+    [
+     "1",
+     "West loop",
+     "West 14"
+    ],
+    [
+     "5",
+     "Cloud at crossing",
+     "Unknown"
+    ],
+    [
+     "9",
+     "East loop",
+     "East 12"
+    ],
+    [
+     "12",
+     "Short central path",
+     "Center 11"
+    ]
+   ],
+   "notebook_answer": "Cloud covers the crossing in year 5.",
+   "notebook_invented": true,
+   "case": {
+    "title": "A second look",
+    "text": "A new image from year 6 shows both loops dark but only the eastern one connected at both ends. Can you move the date of the switch?"
+   },
+   "case_answer": "You can place an eastern connection by year 6. A dark loop alone does not tell you whether the west still carried flow, and more than one switch is still possible.",
+   "recap": [
+    "B3.1a",
+    "B3.2a",
+    "B3.3a",
+    "B3.4a",
+    "B3.5a",
+    "B3.6a"
+   ],
+   "boss": "Two looping channels cross. Compare two histories using elevations and image dates, then name the part the images cannot settle.",
+   "boss_answer": "Consider a direct west to east switch and a period of shared flow followed by abandonment. The lower eastern floor fits either history. Ask for a clear image of both connections during the gap. Without one, I would not give an exact day.",
+   "unit_flashback": "Unit 12 What must you align before comparing old images?",
+   "unit_flashback_answer": "Use common reference points, scale and orientation.",
+   "flags": {
+    "invented": true
+   },
+   "notebook_figure": true,
+   "id": "geology/B03",
+   "lessons": [
+    {
+     "id": "geology/B03/1",
+     "code": "B3.1",
+     "title": "Why does the bend grow?",
+     "big": [
+      {
+       "id": "B3.1a",
+       "mark": "supported",
+       "text": "You can follow a meander as erosion moves its outside bank.",
+       "src": [
+        "G15"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "A tree symbol remains at the same map coordinate but ends up inside the blue channel on the next tracing.",
+     "points": [],
+     "task": "Fix the symbol on your page and redraw the outside bank beyond it. Keep the other bank unchanged at first.",
+     "check": "Which moved in this drawing?",
+     "answer": "The bank moved relative to the fixed symbol."
+    },
+    {
+     "id": "geology/B03/2",
+     "code": "B3.2",
+     "title": "Where did the bar come from?",
+     "big": [
+      {
+       "id": "B3.2a",
+       "mark": "supported",
+       "text": "You can look for deposition along the slower inside of a bend.",
+       "src": [
+        "G15"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "One bank gains a wedge while the opposite bank retreats by the same distance.",
+     "points": [],
+     "task": "Draw both changes. Then note the channel width and the position of its midpoint before and after.",
+     "check": "Can the channel move without becoming wider?",
+     "answer": "Yes. Equal shifts in the same direction move the midpoint without changing width."
+    },
+    {
+     "id": "geology/B03/3",
+     "code": "B3.3",
+     "title": "How short is the shortcut?",
+     "big": [
+      {
+       "id": "B3.3a",
+       "mark": "supported",
+       "text": "You can recognize a cutoff when the river takes a shorter path across a loop.",
+       "src": [
+        "G16"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "A traced trip of 900 m becomes 140 m between the same marks.",
+     "points": [],
+     "task": "Subtract the distances. Draw the old route lightly so you can still locate it.",
+     "check": "How much shorter is the new route?",
+     "answer": "It saves 760 m along the traced path."
+    },
+    {
+     "id": "geology/B03/4",
+     "code": "B3.4",
+     "title": "Is the crescent still connected?",
+     "big": [
+      {
+       "id": "B3.4a",
+       "mark": "supported",
+       "text": "You can recognize an oxbow lake when a former bend becomes a separate body of water.",
+       "src": [
+        "G16"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "The photograph shows a blue crescent with one end under cloud.",
+     "points": [],
+     "task": "Draw both possible connections underneath the cloud. Label the uncertainty at the end of the loop.",
+     "check": "Can you confirm separation from this image?",
+     "answer": "No. You need to see the hidden end too."
+    },
+    {
+     "id": "geology/B03/5",
+     "code": "B3.5",
+     "title": "Which image dates the change?",
+     "big": [
+      {
+       "id": "B3.5a",
+       "mark": "supported",
+       "text": "You can document change by comparing matching views taken at different times.",
+       "src": [
+        "G42"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "Two clear frames eight years apart show different active loops. A cloudy frame falls halfway between them.",
+     "points": [],
+     "task": "Draw a time line and shade every year still compatible with the switch. Treat a crossing under cloud as missing.",
+     "check": "Does the middle frame halve your window?",
+     "answer": "No. Cloud hides the connection that matters."
+    },
+    {
+     "id": "geology/B03/6",
+     "code": "B3.6",
+     "title": "Which line is younger?",
+     "big": [
+      {
+       "id": "B3.6a",
+       "mark": "supported",
+       "text": "You can use a genuine cut to order events when one feature interrupts another.",
+       "src": [
+        "G72"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "Two lines cross on a composite map built from different years. Neither original image shows a cut.",
+     "points": [],
+     "task": "Pull the two tracings apart. Ask for a section showing whether one channel actually truncates the fill of the other.",
+     "check": "What would show that the eastern channel is younger?",
+     "answer": "An eastern channel cutting through already deposited western fill would show that order."
+    }
+   ]
+  },
+  {
+   "code": "B04",
+   "kind": "bonus",
+   "title": "Ice Leaves a Record",
+   "prompt": "A map shows scratches, a ridge and a belt of sand. Decide which clues belong together.",
+   "notebook": "Where does the sorting change? Aligned marks Mixed sizes Sorted sand",
+   "notebook_table": [
+    [
+     "Station",
+     "Surface",
+     "Loose material"
+    ],
+    [
+     "A",
+     "Polished rock",
+     "Sparse chips"
+    ],
+    [
+     "B",
+     "Parallel grooves",
+     "Mixed sizes"
+    ],
+    [
+     "C",
+     "Ridge",
+     "Mixed sizes"
+    ],
+    [
+     "D",
+     "Flat plain",
+     "Sorted sand"
+    ]
+   ],
+   "notebook_answer": "The change lies between C and D.",
+   "notebook_invented": true,
+   "case": {
+    "title": "A second look",
+    "text": "A second set of grooves runs across the first at B. The younger looking marks stop at the edge of the published photo. What should your next panel show?"
+   },
+   "case_answer": "Ask for a wider frame with intersections at several points. Look for repeated truncation of the same set. The edge of the photo does not show where the marks end.",
+   "recap": [
+    "B4.1a",
+    "B4.2a",
+    "B4.3a",
+    "B4.4a",
+    "B4.5a",
+    "B4.6a"
+   ],
+   "boss": "Parallel scratches and a pile of mixed debris appear together. Compare ice with another moving agent and predict a difference farther along the route.",
+   "boss_answer": "Weigh debris carried by ice against a local scrape by moving rock followed by unrelated debris. Ice would leave repeated aligned grooves over several exposures and sorted deposits beyond its margin. A single patch would fit either.",
+   "unit_flashback": "Unit 9 How does breakdown differ from transport?",
+   "unit_flashback_answer": "Breakdown can occur in place. Transport requires movement.",
+   "flags": {
+    "invented": true
+   },
+   "id": "geology/B04",
+   "lessons": [
+    {
+     "id": "geology/B04/1",
+     "code": "B4.1",
+     "title": "What scratched the floor?",
+     "big": [
+      {
+       "id": "B4.1a",
+       "mark": "supported",
+       "text": "You can look for the action of rock fragments carried along the base of moving ice.",
+       "src": [
+        "G17"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "A clean block of ice is drawn beside a second block studded with stones.",
+     "points": [],
+     "task": "Give each block a path across the same surface. Mark the contact points of the stones.",
+     "check": "Which sketch shows tools for making grooves?",
+     "answer": "The debris studded base puts hard fragments against the floor."
+    },
+    {
+     "id": "geology/B04/2",
+     "code": "B4.2",
+     "title": "Which way did it go?",
+     "big": [
+      {
+       "id": "B4.2a",
+       "mark": "supported",
+       "text": "You can use glacial striations to reconstruct a former line of movement.",
+       "src": [
+        "G17"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "A page of straight grooves still looks the same after a half turn.",
+     "points": [],
+     "task": "Place two opposite arrows along one groove. Ask for another clue before choosing the sense of motion.",
+     "check": "What can you report without choosing an arrowhead?",
+     "answer": "Report the alignment of the marks and leave the sense open."
+    },
+    {
+     "id": "geology/B04/3",
+     "code": "B4.3",
+     "title": "Why does scratched rock shine?",
+     "big": [
+      {
+       "id": "B4.3a",
+       "mark": "supported",
+       "text": "You can find polished bedrock and striations together after abrasion beneath a glacier.",
+       "src": [
+        "G17"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "The smoothest patch in the drawing also has the longest groove.",
+     "points": [],
+     "task": "Shade the smooth area lightly and draw the groove over it. Write the two observations as separate entries.",
+     "check": "Does polish rule out scratching?",
+     "answer": "No. The same surface can show both."
+    },
+    {
+     "id": "geology/B04/4",
+     "code": "B4.4",
+     "title": "Who packed this jumble?",
+     "big": [
+      {
+       "id": "B4.4a",
+       "mark": "supported",
+       "text": "You can describe till as a mixture of debris left by ice.",
+       "src": [
+        "G19"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "In one drawing a large block sits among grains too small to draw individually.",
+     "points": [],
+     "task": "Look at stations C and D. Describe the size mixture before you offer an origin, and hold on to a second explanation for the pile.",
+     "check": "Which record resembles till more closely?",
+     "answer": "C fits the mixture better. Size range alone leaves the origin open."
+    },
+    {
+     "id": "geology/B04/5",
+     "code": "B4.5",
+     "title": "Did the ice stop twice?",
+     "big": [
+      {
+       "id": "B4.5a",
+       "mark": "supported",
+       "text": "You can get a new moraine when a retreating ice margin pauses again.",
+       "src": [
+        "G19"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "Three ridges sit inside a fourth, much larger arc.",
+     "points": [],
+     "task": "Draw one outer margin and three later pauses. Compare that sketch with four separate advances to different limits.",
+     "check": "Do you need four separate advances?",
+     "answer": "No. The ice could have paused three times as it retreated."
+    },
+    {
+     "id": "geology/B04/6",
+     "code": "B4.6",
+     "title": "What sorted the last pile?",
+     "big": [
+      {
+       "id": "B4.6a",
+       "mark": "supported",
+       "text": "You can distinguish outwash by looking for sediment that meltwater has sorted beyond the ice.",
+       "src": [
+        "G18"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "B4.6b",
+       "mark": "supported",
+       "text": "The finest material on an outwash plain often lies farthest from the former ice margin.",
+       "src": [
+        "G18"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Add two more stations beyond D. Predict their grain sizes and say what would weaken your simple pattern.",
+     "check": "Would an uninterrupted jumble strengthen your sorting prediction?",
+     "answer": "No. Look for a change of route or a different deposit before extending the model."
+    }
+   ]
+  },
+  {
+   "code": "B05",
+   "kind": "bonus",
+   "title": "The Ground Beneath a Spring",
+   "prompt": "Two layers run toward a hillside opening. One route looks shorter. The other has a wider set of cracks. Choose one existing set of measurements to test your drawing.",
+   "notebook": "Which seam is closest in height to the opening? Fractured rock Tight layer Open seam Outlet",
+   "notebook_table": [
+    [
+     "Log",
+     "Height in m",
+     "Description"
+    ],
+    [
+     "Upper",
+     "92",
+     "Fractured rock"
+    ],
+    [
+     "Middle",
+     "86",
+     "Tight layer"
+    ],
+    [
+     "Lower",
+     "81",
+     "Open seam"
+    ],
+    [
+     "Outlet",
+     "80",
+     "Intermittent flow"
+    ]
+   ],
+   "notebook_answer": "The lower seam lies one meter above the outlet.",
+   "notebook_invented": true,
+   "case": {
+    "title": "A second look",
+    "text": "Archived readings show pressure in the lower seam falling during three interruptions of flow. Upper readings exist for only one interruption. How would you change your sketch?"
+   },
+   "case_answer": "Give the lower route more weight but retain the upper one. A shared change in supply might affect both. Ask for readings from both seams at the same times before dropping a route.",
+   "recap": [
+    "B5.1a",
+    "B5.2a",
+    "B5.3a",
+    "B5.4a",
+    "B5.5a",
+    "B5.6a"
+   ],
+   "boss": "A spring appears below two possible source layers. Draw both routes and name an existing set of measurements that would help tell them apart.",
+   "boss_answer": "Draw water descending through connected fractures and another path following the lower seam. Compare pressure and outlet flow recorded at the same times over several changes in rainfall. Say what result would favor each route, and leave room for a combined supply.",
+   "unit_flashback": "Unit 12 What does a bare earth model leave unresolved here?",
+   "unit_flashback_answer": "It does not show which buried cracks connect to the outlet.",
+   "flags": {
+    "invented": true
+   },
+   "id": "geology/B05",
+   "lessons": [
+    {
+     "id": "geology/B05/1",
+     "code": "B5.1",
+     "title": "Where does a spring begin?",
+     "big": [
+      {
+       "id": "B5.1a",
+       "mark": "supported",
+       "text": "You can locate a spring where groundwater emerges at the surface.",
+       "src": [
+        "G20"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "B5.1b",
+       "mark": "supported",
+       "text": "Some springs flow only after rain. Others flow continuously.",
+       "src": [
+        "G20"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Mark the opening on the log. Draw a second symbol for the place where water first entered the ground. Leave its location open.",
+     "check": "Which symbol can you place confidently?",
+     "answer": "Place the outlet at 80 m. You have no measured entry point."
+    },
+    {
+     "id": "geology/B05/2",
+     "code": "B5.2",
+     "title": "Must there be a buried river?",
+     "big": [
+      {
+       "id": "B5.2a",
+       "mark": "supported",
+       "text": "You can picture groundwater travelling through spaces in rock under gravity and pressure.",
+       "src": [
+        "G20"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "B5.2b",
+       "mark": "supported",
+       "text": "A change in the size of gaps between grains can affect spring flow.",
+       "src": [
+        "G20"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Draw ten narrow paths and one open seam. Connect only some of the narrow paths all the way to the outlet.",
+     "check": "What do the dead ends lack?",
+     "answer": "They lack a continuous route to the outlet in your sketch."
+    },
+    {
+     "id": "geology/B05/3",
+     "code": "B5.3",
+     "title": "What opens a narrow crack?",
+     "big": [
+      {
+       "id": "B5.3a",
+       "mark": "supported",
+       "text": "You can trace how weakly acidic water widens fractures in limestone by dissolving rock.",
+       "src": [
+        "G20"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "An old drawing shows a thread of open space where the next section shows a wide passage.",
+     "points": [],
+     "task": "Draw successive outlines around the fracture. Mark where rock must have been removed if your model is right.",
+     "check": "Does the wider passage tell you how quickly it grew?",
+     "answer": "No. You need dates for both drawings and proof that they show the same place."
+    },
+    {
+     "id": "geology/B05/4",
+     "code": "B5.4",
+     "title": "Why turn sideways?",
+     "big": [
+      {
+       "id": "B5.4a",
+       "mark": "supported",
+       "text": "You can follow water along a horizontal fracture when the route through dissolving rock changes.",
+       "src": [
+        "G20"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "B5.4b",
+       "mark": "supported",
+       "text": "A resistant layer beneath soluble rock can redirect the development of a passage.",
+       "src": [
+        "G20"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Draw a route along the top of the middle layer. On a second copy add a break through it. Mark the point where the predictions diverge.",
+     "check": "What would make the lower route possible in your second drawing?",
+     "answer": "The break provides a connection through the tight layer."
+    },
+    {
+     "id": "geology/B05/5",
+     "code": "B5.5",
+     "title": "What sets the flow?",
+     "big": [
+      {
+       "id": "B5.5a",
+       "mark": "supported",
+       "text": "You can compare rainfall, pressure and the size of the supplying area when explaining discharge.",
+       "src": [
+        "G20"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "Two equally wet weeks have very different outlet totals.",
+     "points": [],
+     "task": "Keep rainfall fixed on two cards. Change only pressure on one and only the contributing area on the other. Decide which measurements over time you would ask for.",
+     "check": "Does equal rainfall guarantee equal flow?",
+     "answer": "No. Pressure and contributing area can also change the flow."
+    },
+    {
+     "id": "geology/B05/6",
+     "code": "B5.6",
+     "title": "What changed uphill?",
+     "big": [
+      {
+       "id": "B5.6a",
+       "mark": "supported",
+       "text": "You can include groundwater withdrawals among possible causes of reduced spring flow.",
+       "src": [
+        "G20"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "B5.6b",
+       "mark": "supported",
+       "text": "Nearby pumping can lower the water level supplying a spring.",
+       "src": [
+        "G20"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Set existing rainfall, pumping and outlet flow data side by side. Look for periods when only one of rainfall and pumping changed.",
+     "check": "Why would a dry spell at the same time as pumping complicate your explanation?",
+     "answer": "Either change might contribute. You need a comparison that separates them."
+    }
+   ]
+  },
+  {
+   "code": "B06",
+   "kind": "bonus",
+   "title": "Ash as a Clock",
+   "prompt": "Two laboratories give you the same central age. A third sample has a different age but a closer chemical match. Decide what to compare first.",
+   "notebook": "Which pair shares the reported pattern? A B C Reported ranges in years before the reference date",
+   "notebook_table": [
+    [
+     "Band",
+     "Age range in years ago",
+     "Glass pattern"
+    ],
+    [
+     "A",
+     "960 to 1040",
+     "P"
+    ],
+    [
+     "B",
+     "980 to 1020",
+     "Q"
+    ],
+    [
+     "C",
+     "1000 to 1100",
+     "P"
+    ]
+   ],
+   "notebook_answer": "A and C both carry P.",
+   "notebook_invented": true,
+   "case": {
+    "title": "A second look",
+    "text": "The laboratory now reports that P and Q differ only in one element measured near the instrument limit. The third band fills a younger channel. Which comparison would you repeat?"
+   },
+   "case_answer": "Repeat the uncertain element across several shards and add other elements. Check whether C contains moved material before using the channel fill to date the eruption.",
+   "recap": [
+    "B6.1a",
+    "B6.2a",
+    "B6.3a",
+    "B6.4a",
+    "B6.5a",
+    "B6.6a"
+   ],
+   "boss": "Two ash bands share a date within uncertainty. Test whether they record one event and recommend a second comparison.",
+   "boss_answer": "Measure several properties of A and B with the same method. Check order against neighboring beds and look for later movement. A shared age interval allows one eruption or two close eruptions. A chemical difference that repeats across analyses would count against a single eruption.",
+   "unit_flashback": "Unit 10 What can neighboring dates give you even without an exact event date?",
+   "unit_flashback_answer": "They can bracket an interval if their order and association are reliable.",
+   "flags": {
+    "invented": true
+   },
+   "id": "geology/B06",
+   "lessons": [
+    {
+     "id": "geology/B06/1",
+     "code": "B6.1",
+     "title": "How far can one moment reach?",
+     "big": [
+      {
+       "id": "B6.1a",
+       "mark": "supported",
+       "text": "You can use primary ash deposits from one eruption to link separated sequences in time.",
+       "src": [
+        "G21"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "B6.1b",
+       "mark": "supported",
+       "text": "An eruption can leave a useful time marker in records far from its source.",
+       "src": [
+        "G21"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Draw two columns with different thicknesses above a single matched ash layer. Join the markers with a thread on paper.",
+     "check": "What does the thread connect?",
+     "answer": "It connects the proposed eruption horizon at both sites, regardless of later thickness."
+    },
+    {
+     "id": "geology/B06/2",
+     "code": "B6.2",
+     "title": "Where did the visible band go?",
+     "big": [
+      {
+       "id": "B6.2a",
+       "mark": "supported",
+       "text": "You can look for concentrations of tiny volcanic particles even where a bed is hard to see.",
+       "src": [
+        "G21"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "B6.2b",
+       "mark": "supported",
+       "text": "Analysts can measure individual glass shards for trace elements.",
+       "src": [
+        "G21"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Plot counts of 1, 2, 45, 3 and 1 at successive depths. Circle the peak and ask what the particles are made of.",
+     "check": "Is a peak alone a named eruption?",
+     "answer": "No. Find out what the particles are and check them against a reference."
+    },
+    {
+     "id": "geology/B06/3",
+     "code": "B6.3",
+     "title": "Why compare glass?",
+     "big": [
+      {
+       "id": "B6.3a",
+       "mark": "supported",
+       "text": "You can test a proposed ash match with the chemistry of glass or crystals.",
+       "src": [
+        "G21"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "B6.3b",
+       "mark": "supported",
+       "text": "Mineral observations can complement a chemical comparison.",
+       "src": [
+        "G21"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Sort the three samples by glass pattern. Then sort them again by central age, and leave both lists where you can see them.",
+     "check": "Which candidate resembles A chemically on the supplied summary?",
+     "answer": "C shares P. The summary leaves variation within P unknown."
+    },
+    {
+     "id": "geology/B06/4",
+     "code": "B6.4",
+     "title": "What if the dates overlap?",
+     "big": [
+      {
+       "id": "B6.4a",
+       "mark": "supported",
+       "text": "You can carry uncertainty into a proposed correlation instead of transferring one exact age.",
+       "src": [
+        "G21"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "All three supplied ranges include the year 1010 before the reference date.",
+     "points": [],
+     "task": "Find the latest lower limit and earliest upper limit. Shade the shared interval. Try placing two different eruption dates inside it.",
+     "check": "What is the common range?",
+     "answer": "It spans 1000 to 1020 years ago. Two eruptions could fit inside that overlap."
+    },
+    {
+     "id": "geology/B06/5",
+     "code": "B6.5",
+     "title": "Can ash arrive late?",
+     "big": [
+      {
+       "id": "B6.5a",
+       "mark": "supported",
+       "text": "You can distinguish the time of eruption from later redeposition of the particles.",
+       "src": [
+        "G21"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "An ash filled groove cuts a layer younger than the proposed eruption.",
+     "points": [],
+     "task": "Sketch the original fall, a later cut and the arrival of loose ash in that cut. Write the event each date would describe.",
+     "check": "Which age could be older than the groove?",
+     "answer": "The reworked ash could date from an eruption older than the groove."
+    },
+    {
+     "id": "geology/B06/6",
+     "code": "B6.6",
+     "title": "When should you share an age?",
+     "big": [
+      {
+       "id": "B6.6a",
+       "mark": "supported",
+       "text": "You can transfer an age more confidently when composition and stratigraphic position support the same primary event.",
+       "src": [
+        "G21"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "B6.6b",
+       "mark": "supported",
+       "text": "An incorrect correlation can carry a wrong age into a second record.",
+       "src": [
+        "G21"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Write a caption that gives C the age of A only if the two match. Name one finding that would cancel that and one that would strengthen it.",
+     "check": "Would identical letters alone justify the transfer?",
+     "answer": "No. Check the actual analyses and whether each band is ash where it first fell."
+    }
+   ]
+  },
+  {
+   "code": "B07",
+   "kind": "bonus",
+   "title": "The Story in Building Stone",
+   "prompt": "A pale band crosses two panels of a wall. Two other blocks have oblique stripes. Work out a history from the archive photos and drawings.",
+   "notebook": "Which panels acquired a visible band between pictures? Compare the band with each joint.",
+   "notebook_table": [
+    [
+     "Panel",
+     "First picture",
+     "Later picture"
+    ],
+    [
+     "A",
+     "Oblique stripe",
+     "Same stripe"
+    ],
+    [
+     "B",
+     "Plain",
+     "Pale band below ledge"
+    ],
+    [
+     "C",
+     "Plain",
+     "Pale band below ledge"
+    ],
+    [
+     "D",
+     "Oblique stripe",
+     "Stripe and dark crust"
+    ]
+   ],
+   "notebook_answer": "B and C show the new band.",
+   "notebook_invented": true,
+   "case": {
+    "title": "A second look",
+    "text": "The early photograph was taken in shadow. A construction drawing records a pale vein in A and D. A later image aligns a bright band with the ledge across B and C. How many features do you need?"
+   },
+   "case_answer": "At least two. The veins in the drawing belong to individual blocks. The ledge band may reflect surface change or lighting. Look at pictures taken in matched light before calling it wear.",
+   "recap": [
+    "B7.1a",
+    "B7.2a",
+    "B7.3a",
+    "B7.4a",
+    "B7.5a",
+    "B7.6a"
+   ],
+   "boss": "A pale stripe crosses several facade blocks. Decide what belongs to the stone and what might record later wear. Ask for one more image.",
+   "boss_answer": "Ask for an early image with the same lighting and a view of the band at a joint. Test a stripe that turns with a block against one following the ledge. Leave the dark crust out of the story until a material analysis identifies it.",
+   "unit_flashback": "Unit 2 Why ask for a material record before using the supplier’s name?",
+   "unit_flashback_answer": "A trade name may group stones that a geologist would separate.",
+   "flags": {
+    "invented": true
+   },
+   "notebook_figure": true,
+   "id": "geology/B07",
+   "lessons": [
+    {
+     "id": "geology/B07/1",
+     "code": "B7.1",
+     "title": "When did the line appear?",
+     "big": [
+      {
+       "id": "B7.1a",
+       "mark": "supported",
+       "text": "You can use aligned photographs to separate an early feature from an apparent later change.",
+       "src": [
+        "G46"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "The stripe on A appears even in a picture taken before the wall went up.",
+     "points": [],
+     "task": "Outline the block and stripe together. Rotate the pair. Set the result beside a stripe drawn across the assembled wall.",
+     "check": "Which explanation survives the early picture?",
+     "answer": "The A stripe predates installation. You still need to find out what made it."
+    },
+    {
+     "id": "geology/B07/2",
+     "code": "B7.2",
+     "title": "What does the joint interrupt?",
+     "big": [
+      {
+       "id": "B7.2a",
+       "mark": "supported",
+       "text": "You can order a cut and the feature it interrupts if you establish a real cutting relationship.",
+       "src": [
+        "G72"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "An archived cutting diagram shows a pale line ending on one cut face and resuming on its matching offcut.",
+     "points": [],
+     "task": "Reassemble the two outlines on paper. Keep a separate drawing of a mark added across a finished joint.",
+     "check": "Which line had to be there before the cut in this model?",
+     "answer": "The line that runs on from one piece into its offcut."
+    },
+    {
+     "id": "geology/B07/3",
+     "code": "B7.3",
+     "title": "Where did the lettering go?",
+     "big": [
+      {
+       "id": "B7.3a",
+       "mark": "supported",
+       "text": "You can explain loss of detail on some marble by dissolution of its calcite.",
+       "src": [
+        "G23"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "B7.3b",
+       "mark": "supported",
+       "text": "Exposed carvings can roughen unevenly as some areas lose more material.",
+       "src": [
+        "G23"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Give a letter a raised edge and a recessed center. Erase only part of the edge. Compare this with a drawing in which only the lighting changes.",
+     "check": "What would tell the two drawings apart?",
+     "answer": "A measured profile from both dates would test whether relief actually changed."
+    },
+    {
+     "id": "geology/B07/4",
+     "code": "B7.4",
+     "title": "Is shelter always protection?",
+     "big": [
+      {
+       "id": "B7.4a",
+       "mark": "supported",
+       "text": "You can find dark crusts on sheltered limestone and marble.",
+       "src": [
+        "G23"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "B7.4b",
+       "mark": "supported",
+       "text": "A crust can peel away to reveal weakened stone below.",
+       "src": [
+        "G23"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Shade the area beneath a ledge and leave a rain exposed panel beside it. Mark which part of the wall needs a separate description.",
+     "check": "Does dark color alone prove the material is a crust?",
+     "answer": "No. Ask for an existing close-up photo or a lab analysis of the material."
+    },
+    {
+     "id": "geology/B07/5",
+     "code": "B7.5",
+     "title": "Why does the crust stay there?",
+     "big": [
+      {
+       "id": "B7.5a",
+       "mark": "supported",
+       "text": "You can trace a documented crust to gypsum formed through reactions involving calcite, water and sulfuric acid.",
+       "src": [
+        "G23"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "B7.5b",
+       "mark": "supported",
+       "text": "Rain can wash soluble gypsum from more exposed surfaces.",
+       "src": [
+        "G23"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Draw the same initial coating on two panels. Add a path for direct rain on only one. Predict which patches would remain on each.",
+     "check": "Which panel might retain more gypsum?",
+     "answer": "The sheltered panel might retain more because direct washing is limited."
+    },
+    {
+     "id": "geology/B07/6",
+     "code": "B7.6",
+     "title": "How much does one picture prove?",
+     "big": [
+      {
+       "id": "B7.6a",
+       "mark": "supported",
+       "text": "You can separate a change in mineral chemistry from physical fragmentation in your account of wear.",
+       "src": [
+        "G03"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "A sharp chip and a pale surface patch appear side by side. Only the chip has a matching earlier outline.",
+     "points": [],
+     "task": "Give each observation its own row. Write what you can infer about lost shape and what remains unknown about chemistry.",
+     "check": "Can you call the pale area a reaction product yet?",
+     "answer": "No. The image shows only appearance. Ask for an analysis of the material."
+    }
+   ]
+  },
+  {
+   "code": "B08",
+   "kind": "bonus",
+   "title": "Drawing Below the Surface",
+   "prompt": "You have two logs and room for one more archive request. Choose the record where your two drawings disagree most.",
+   "notebook": "What is the depth difference between the ends? ? ? ?",
+   "notebook_table": [
+    [
+     "Distance in m",
+     "Depth to contact in m",
+     "Status"
+    ],
+    [
+     "0",
+     "4",
+     "Logged"
+    ],
+    [
+     "25",
+     "Unknown",
+     "Covered"
+    ],
+    [
+     "50",
+     "Unknown",
+     "Covered"
+    ],
+    [
+     "75",
+     "Unknown",
+     "Covered"
+    ],
+    [
+     "100",
+     "14",
+     "Logged"
+    ]
+   ],
+   "notebook_answer": "The contact lies ten meters deeper at the far end.",
+   "notebook_invented": true,
+   "case": {
+    "title": "A second look",
+    "text": "A third log at 50 m meets the boundary at 15 m. Your straight model predicted 9 m and your bowed model predicted 16 m. Both predictions had a tolerance of 2 m. What survives?"
+   },
+   "case_answer": "The bowed model misses by 1 m, inside the tolerance, while the straight model misses by 6 m. Keep the bowed model for now, though a different curve could also fit all three logs.",
+   "recap": [
+    "B8.1a",
+    "B8.2a",
+    "B8.3a",
+    "B8.4a",
+    "B8.5a",
+    "B8.6a"
+   ],
+   "boss": "A contact disappears under cover. Extend it below the surface in two ways that both fit the map and choose the subsurface record that would decide between them.",
+   "boss_answer": "Connect the two endpoints with a straight line and with a sag returning to the same endpoints. Ask for a central log where the two lines differ. Before choosing, confirm that the log describes the same boundary and uses the same height reference.",
+   "unit_flashback": "Unit 12 What does a change in line style communicate?",
+   "unit_flashback_answer": "It can show where your interpretation extends beyond the observed contact.",
+   "flags": {
+    "invented": true
+   },
+   "id": "geology/B08",
+   "lessons": [
+    {
+     "id": "geology/B08/1",
+     "code": "B8.1",
+     "title": "Where does the slice begin?",
+     "big": [
+      {
+       "id": "B8.1a",
+       "mark": "supported",
+       "text": "You can start a cross section by transferring intersections from a chosen map line.",
+       "src": [
+        "G24"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "You reverse the two endpoint labels and the apparent direction of descent reverses on the page.",
+     "points": [],
+     "task": "Write left and right distances before plotting depths. Assume a level top in this exercise. Draw depth increasing downward.",
+     "check": "Which end has the shallower contact?",
+     "answer": "The end at zero meters has the shallower contact at four meters."
+    },
+    {
+     "id": "geology/B08/2",
+     "code": "B8.2",
+     "title": "What can a log tell you?",
+     "big": [
+      {
+       "id": "B8.2a",
+       "mark": "supported",
+       "text": "You can compare records of rock types in wells to trace a buried interval.",
+       "src": [
+        "G45"
+       ]
+      }
+     ],
+     "hook": [
+      {
+       "id": "B8.2b",
+       "mark": "supported",
+       "text": "A published survey paired rock descriptions with gamma ray traces to match layers.",
+       "src": [
+        "G45"
+       ]
+      }
+     ],
+     "points": [],
+     "task": "Give each end a pair of labels for material above and below. Make sure you are following the same transition before you connect the ends.",
+     "check": "Why keep the material labels beside the depths?",
+     "answer": "Equal depths could refer to different contacts. The labels test the match."
+    },
+    {
+     "id": "geology/B08/3",
+     "code": "B8.3",
+     "title": "Which way is steepest?",
+     "big": [
+      {
+       "id": "B8.3a",
+       "mark": "supported",
+       "text": "You can show the full dip of a planar bed in a vertical section perpendicular to its strike.",
+       "src": [
+        "G24"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "Two sections through one tilted card give different slopes. One runs along a level pencil line on the card.",
+     "points": [],
+     "task": "Use that level line as strike. Draw a second line across it at a right angle on the plan view. Compare the downhill change in the two directions.",
+     "check": "Which section shows the full slope?",
+     "answer": "The section across strike shows the true dip."
+    },
+    {
+     "id": "geology/B08/4",
+     "code": "B8.4",
+     "title": "Can the same bed look flatter?",
+     "big": [
+      {
+       "id": "B8.4a",
+       "mark": "supported",
+       "text": "You can see a smaller apparent dip when your section crosses the strike obliquely.",
+       "src": [
+        "G24"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "One profile looks almost flat despite a steep slope in a crossing profile.",
+     "points": [],
+     "task": "Turn the proposed section toward the strike direction. Keep the bed fixed. Predict what happens as you approach a line along strike.",
+     "check": "Do two measured slopes force you to draw a fold?",
+     "answer": "No. Check the section directions first."
+    },
+    {
+     "id": "geology/B08/5",
+     "code": "B8.5",
+     "title": "What did you invent between logs?",
+     "big": [
+      {
+       "id": "B8.5a",
+       "mark": "supported",
+       "text": "You can distinguish extrapolated contacts from the parts constrained by observations.",
+       "src": [
+        "G24"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "Both end records fit a straight line and a curve that sags seven meters below it at the center.",
+     "points": [],
+     "task": "Plot the halfway depth on a straight connection. Add seven meters to make a second prediction. Draw each unseen segment with a broken stroke.",
+     "check": "What are your two central depths?",
+     "answer": "The straight prediction is 9 m and the sag gives 16 m."
+    },
+    {
+     "id": "geology/B08/6",
+     "code": "B8.6",
+     "title": "Which record is worth opening?",
+     "big": [
+      {
+       "id": "B8.6a",
+       "mark": "supported",
+       "text": "You can use a well record to constrain a proposed section at a particular position.",
+       "src": [
+        "G45"
+       ]
+      }
+     ],
+     "hook": [],
+     "hook_text": "An archive offers a duplicate end record and a central record. Your models agree exactly at both ends.",
+     "points": [],
+     "task": "Choose the record where the predictions differ. Then write one reason why the end record might still be worth checking.",
+     "check": "When would you check the duplicate first?",
+     "answer": "Check it first if you suspect the two ends were assigned to different contacts or reference levels."
+    }
+   ]
+  }
+ ],
+ "walk": {
+  "field": {
+   "title": "What should the path preserve?",
+   "intro": "Allow 45 to 90 minutes after Unit 13. A path team proposes covering part of a low exposure with a new sign. Decide which part of the rock the sign must not hide. Use the supplied panorama from a seat at home or sketch a distant view from a dry public path. Everyone uses the panorama for the final comparison.",
+   "parts": [
+    {
+     "t": "Pick a view",
+     "sub": "5 to 10 minutes",
+     "x": "Stay on a level public route away from traffic, slopes, rock faces, excavations, water, dams, weirs, mudflats and storm beaches. Use the indoor version if a view is unsuitable. Leave everything in place. Never approach a face, test a sample or move cover. Use your eyes and notebook only."
+    },
+    {
+     "t": "Make two sketches",
+     "sub": "15 to 30 minutes",
+     "x": "Draw the entire view, outlining two materials and a visible boundary. Enlarge one small area in a second box and mark the scale if you know it. Note two things about grains, texture or layers, and put a question mark where detail runs out. If drawing is awkward, use the text description."
+    },
+    {
+     "t": "Write a history",
+     "sub": "15 to 30 minutes",
+     "x": "Use the panorama. Order at least three events and give a visible reason for each link. Distinguish a loose piece from a feature you can trace in place. Draw two ways the dark strip could continue behind the screen. State how the two drawings change the age of the strip relative to the cap."
+    },
+    {
+     "t": "Decide",
+     "sub": "10 to 20 minutes",
+     "x": "Choose a sign position or a freestanding alternative. Give one cost and one way to check the result from the same viewpoint next season. Write a prediction before reading the archive note. Revise your decision if necessary. Keep sensitive locations private."
+    }
+   ]
+  },
+  "seated": {
+   "title": "The hidden junction",
+   "intro": "The drawings are schematic.",
+   "parts": [
+    {
+     "t": "The panorama",
+     "sub": "Invented section",
+     "x": "The scale bar represents two meters. Three tan beds tilt up to the right. Their ends meet a flat blue cap. A dark strip with sharp sides cuts across the tan beds. A gray screen hides its meeting with the cap. A loose dotted block lies in front. The detail box shows rounded grains in a lower bed. Colors separate map units only."
+    },
+    {
+     "t": "Archive note",
+     "sub": "Read after your prediction",
+     "x": "An earlier image shows the cap continuing across the top of the dark strip. A small dark fragment in the cap matches the strip in color alone. A sign placed over the screen would keep the junction hidden even if the screen came down."
+    },
+    {
+     "t": "One possible field note",
+     "sub": "",
+     "x": "I would place a freestanding sign beside the viewing seat despite the extra space it needs. I see tilted layers cut short beneath a flat cap. I propose deposition, tilting, removal of the upper ends and then deposition of the cap. The strip cuts the beds. It might have turned sideways beneath an existing cap or been cut off before the cap formed. The earlier image weakens my prediction that it pierced the cap. I still need a look at the contact itself."
+    },
+    {
+     "t": "Score your Walk",
+     "sub": "",
+     "x": "Give yourself one point each for two scales, a traced boundary, three ordered events with reasons, a genuine alternative under cover and a decision with a repeat check. Fill in anything missing. A different sign position can earn full credit."
+    }
+   ]
+  }
+ },
+ "sources": {
+  "S01": {
+   "text": "USGS • Minerals and rocks",
+   "url": "https://www.usgs.gov/faqs/what-difference-between-a-rock-and-a-mineral"
+  },
+  "S02": {
+   "text": "National Park Service • Visible rock exposures",
+   "url": "https://home.nps.gov/shen/learn/nature/rock-outcrops.htm"
+  },
+  "S03": {
+   "text": "National Park Service • Granite and its crystals",
+   "url": "https://www.nps.gov/yose/learn/nature/granite.htm"
+  },
+  "S04": {
+   "text": "Missouri DNR • Quartzite and transported blocks",
+   "url": "https://dnr.mo.gov/document-search/quartzite-pub2929/pub2929"
+  },
+  "S05": {
+   "text": "Utah Geological Survey • Mineral identification",
+   "url": "https://geology.utah.gov/map-pub/survey-notes/glad-you-asked/how-do-geologists-identify-minerals/"
+  },
+  "S06": {
+   "text": "Missouri DNR • Pyrite",
+   "url": "https://oembed-dnr.mo.gov/document-search/pyrite-pub2922/pub2922"
+  },
+  "S07": {
+   "text": "Missouri DNR • Capitol stone and its name",
+   "url": "https://dnr.mo.gov/document-search/capitol-stone-pub2707/pub2707"
+  },
+  "S08": {
+   "text": "South Carolina Geological Survey • Sediment textures",
+   "url": "https://www.dnr.sc.gov/geology/pdfs/education/Sedimentary%20Rocks.pdf#page=14"
+  },
+  "S09": {
+   "text": "National Park Service • Sedimentary rocks",
+   "url": "https://www.nps.gov/subjects/geology/sedimentary.htm"
+  },
+  "S10": {
+   "text": "USGS • Graded bedding and particle sorting",
+   "url": "https://www.usgs.gov/educational-resources/graded-bedding"
+  },
+  "S11": {
+   "text": "National Park Service • Physical and chemical weathering",
+   "url": "https://www.nps.gov/subjects/erosion/weathering.htm"
+  },
+  "S12": {
+   "text": "National Park Service • Igneous rock textures",
+   "url": "https://www.nps.gov/subjects/geology/igneous.htm"
+  },
+  "S13": {
+   "text": "National Park Service • Gas cavities in lava",
+   "url": "https://home.nps.gov/articles/000/lava-flow-surface-features.htm"
+  },
+  "S14": {
+   "text": "USGS • Metamorphism and parent materials",
+   "url": "https://www.usgs.gov/faqs/what-are-metamorphic-rocks"
+  },
+  "S15": {
+   "text": "National Park Service • Recrystallization and alignment",
+   "url": "https://home.nps.gov/subjects/geology/metamorphic.htm"
+  },
+  "S16": {
+   "text": "National Park Service • Classifying rocks",
+   "url": "https://www.nps.gov/subjects/geology/how-rocks-are-classified.htm"
+  },
+  "S17": {
+   "text": "National Park Service • Steno and the order of beds",
+   "url": "https://www.nps.gov/articles/geologic-principles-superposition-and-original-horizontality.htm"
+  },
+  "S18": {
+   "text": "National Park Service • Intrusions and crossing relationships",
+   "url": "https://home.nps.gov/articles/geologic-principles-cross-cutting-relationships.htm"
+  },
+  "S19": {
+   "text": "National Park Service • Radiometric ages",
+   "url": "https://www.nps.gov/subjects/geology/radiometric-age-dating.htm"
+  },
+  "S20": {
+   "text": "Johnstone and colleagues • Limits on depositional ages",
+   "url": "https://www.usgs.gov/publications/a-stratigraphic-approach-inferring-depositional-ages-detrital-geochronology-data"
+  },
+  "S21": {
+   "text": "National Park Service • Tilted contacts and missing time",
+   "url": "https://www.nps.gov/articles/000/grcatime-missing-time.htm"
+  },
+  "S22": {
+   "text": "National Park Service • Hutton and Lyell",
+   "url": "https://home.nps.gov/articles/geologic-principles-uniformitarianism.htm"
+  },
+  "S23": {
+   "text": "George Mason University • Physical Geology • Fall 2026",
+   "url": "https://science.gmu.edu/sites/default/files/2026-09/101-007_Fall_2026_Goldspiel.pdf#page=1"
+  },
+  "G03": {
+   "text": "NPS • Mechanical and chemical weathering",
+   "url": "https://www.nps.gov/subjects/erosion/weathering.htm"
+  },
+  "G04": {
+   "text": "NPS • Erosion by wind",
+   "url": "https://www.nps.gov/subjects/erosion/erosion.htm"
+  },
+  "G05": {
+   "text": "NPS • Missing time and the revised section in Figure 12",
+   "url": "https://home.nps.gov/articles/000/grcatime-missing-time.htm"
+  },
+  "G06": {
+   "text": "Natural History Museum • Mary Anning and the record of discovery",
+   "url": "https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html"
+  },
+  "G08": {
+   "text": "Library of Congress • Marie Tharp and the ocean floor",
+   "url": "https://blogs.loc.gov/loc/2026/03/marie-tharp-the-scientist-who-mapped-the-ocean-floor/"
+  },
+  "G10": {
+   "text": "USGS • Lidar points and elevation models",
+   "url": "https://www.usgs.gov/faqs/what-difference-between-lidar-data-and-a-digital-elevation-model-dem"
+  },
+  "G11": {
+   "text": "NPS • Monitoring paleontological resources",
+   "url": "https://www.nps.gov/articles/geomonitoring-paleontology.htm"
+  },
+  "G14": {
+   "text": "Open University • Reading minerals in a virtual microscope",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-2.3.2/"
+  },
+  "G15": {
+   "text": "USGS • How a meander changes",
+   "url": "https://www.usgs.gov/educational-resources/find-feature-meander"
+  },
+  "G16": {
+   "text": "USGS • Oxbow lakes in satellite images",
+   "url": "https://eros.usgs.gov/earthshots/oxbow-lakes"
+  },
+  "G17": {
+   "text": "NPS • Glacial striations and polish",
+   "url": "https://www.nps.gov/articles/glacialstriations.htm"
+  },
+  "G18": {
+   "text": "NPS • Outwash plains and eskers",
+   "url": "https://www.nps.gov/articles/outwashplainsandeskers.htm"
+  },
+  "G19": {
+   "text": "NPS • The work of ice and retreating margins",
+   "url": "https://home.nps.gov/glac/learn/education/a-waterton-glacier-story-the-work-of-ice.htm"
+  },
+  "G20": {
+   "text": "USGS • Springs and the water cycle",
+   "url": "https://www.usgs.gov/water-science-school/science/springs-and-water-cycle"
+  },
+  "G21": {
+   "text": "David Lowe • Tephrochronology and its application researchcommons.waikato.ac.nz",
+   "url": "https://researchcommons.waikato.ac.nz/bitstream/10289/4616/2/Tephrochronology%20and%20its%20application.pdf#page=2"
+  },
+  "G23": {
+   "text": "USGS • Acid precipitation on limestone and marble",
+   "url": "https://www.usgs.gov/faqs/how-does-acid-precipitation-affect-marble-and-limestone-buildings"
+  },
+  "G24": {
+   "text": "MIT • Geologic mapping laboratory, section instructions",
+   "url": "https://ocw.mit.edu/courses/12-001-introduction-to-geology-fall-2013/86fd88ad15c8ddaa6a5a1bd6d54abece_MIT12_001F13_Lab6-GeMa-InS.pdf#page=3"
+  },
+  "G25": {
+   "text": "George Mason University • GEOL 101 Physical Geology, Fall 2026",
+   "url": "https://science.gmu.edu/sites/default/files/2026-09/101-007_Fall_2026_Goldspiel.pdf#page=3"
+  },
+  "G26": {
+   "text": "NPS • Convergent boundaries and subduction zones",
+   "url": "https://www.nps.gov/subjects/geology/plate-tectonics-subduction-zones.htm"
+  },
+  "G27": {
+   "text": "NPS • Seismic evidence for moving plates",
+   "url": "https://www.nps.gov/subjects/geology/plate-tectonics-the-unifying-theory-of-geology.htm"
+  },
+  "G28": {
+   "text": "NPS • Types of plate boundaries",
+   "url": "https://home.nps.gov/subjects/geology/plate-tectonics-types-of-plate-boundaries.htm"
+  },
+  "G29": {
+   "text": "International Commission on Stratigraphy • Biostratigraphic units",
+   "url": "https://stratigraphy.org/guide/bio"
+  },
+  "G34": {
+   "text": "Geological Society of London • William Smith’s survey map",
+   "url": "https://www.geolsoc.org.uk/about-us/history/visiting-the-william-smith-map/a-delineation-of-the-strata-of-england-and-wales-with-part-of-scotland"
+  },
+  "G36": {
+   "text": "NOAA • Age of the seafloor",
+   "url": "https://sos.noaa.gov/catalog/datasets/age-of-the-seafloor-vegetation/"
+  },
+  "G37": {
+   "text": "NOAA • Earth magnetic anomaly grid and magnetic stripes",
+   "url": "https://www.ncei.noaa.gov/products/earth-magnetic-model-anomaly-grid-2"
+  },
+  "G38": {
+   "text": "NPS • Coastal sediment supply and movement",
+   "url": "https://www.nps.gov/articles/coastal-processes-sediment-transport-and-deposition.htm"
+  },
+  "G39": {
+   "text": "NPS • Weathering, erosion and sediment",
+   "url": "https://www.nps.gov/subjects/erosion/about.htm"
+  },
+  "G40": {
+   "text": "NPS • Geologic and topographic maps",
+   "url": "https://home.nps.gov/subjects/geology/park-maps.htm"
+  },
+  "G42": {
+   "text": "NPS • Repeat photography and glacier extent",
+   "url": "https://www.nps.gov/glba/learn/nature/time-lapse-sliders.htm"
+  },
+  "G45": {
+   "text": "USGS • Well logs and cross sections",
+   "url": "https://www.usgs.gov/publications/log-ascii-standard-las-files-geophysical-wireline-well-logs-and-their-application"
+  },
+  "G46": {
+   "text": "NPS • Interpreting repeat landscape photographs",
+   "url": "https://www.nps.gov/articles/interpreting-panoramic-lookout-photos.htm"
+  },
+  "G66": {
+   "text": "NPS • Sedimentary rocks and cementation",
+   "url": "https://www.nps.gov/subjects/geology/sedimentary.htm"
+  },
+  "G72": {
+   "text": "NPS • The relative timing of cuts",
+   "url": "https://home.nps.gov/articles/geologic-principles-cross-cutting-relationships.htm"
+  }
+ }
+}

@@ -2,7 +2,7 @@
  "id": "geology",
  "title": "Geology",
  "subtitle": "The line beneath the path",
- "intro": "A dark strip climbs through three sloping beds of rock. Just where it reaches a flat cap, a gray panel blocks your view. The path team wants to put a sign there. Draw what might lie behind the panel. Keep both your first guess and a second possibility. You will return to this junction on the final Walk.",
+ "intro": "A dark strip climbs through three sloping beds of rock. Just where it reaches a flat cap, a gray panel blocks your view. The path team wants to put a sign there. Draw what might lie behind the panel. Keep your first guess and a second possibility. The final Walk brings you back to this junction.",
  "imported_from": {
   "file": "Wildway-Complete.pdf",
   "pages": [
@@ -21,7 +21,7 @@
    "notebook_table": [
     [
      "View",
-     "Width in millimetres",
+     "Width in millimeters",
      "Feature"
     ],
     [
@@ -40,7 +40,7 @@
      "Band across face"
     ]
    ],
-   "opening_answer": "C shows the broadest area. A gives the greatest enlargement. Neither one can stand in for the intermediate view.",
+   "opening_answer": "C shows the broadest area. A gives the greatest enlargement. Neither can replace the middle window, B.",
    "clue_task": "Which view gives the best context for a long boundary? The three windows show a crystal, a block and an exposure. Each label gives the real width of its window.",
    "clue": [
     {
@@ -89,9 +89,9 @@
        ]
       }
      ],
-     "task": "Draw a box around a whole speckled block. Inside it circle one pale patch. Write a different question beside each outline. Try asking about the ingredients at one scale and the shape of a single ingredient at the other.",
+     "task": "Draw a box around a whole speckled block. Inside it circle one pale patch. Write a different question beside each outline. Ask about the mix of minerals at one scale and the shape of a single grain at the other.",
      "check": "Which outline would you use to describe the mix?",
-     "answer": "Use the outer box. One grain cannot show the full range of ingredients."
+     "answer": "Use the outer box. One grain cannot show the full mix of minerals."
     },
     {
      "code": "1.2",
@@ -166,7 +166,7 @@
        ]
       }
      ],
-     "task": "Draw a large rounded outline inside a bed. Fill that outline with tiny interlocking shapes. Trace the outside first and the small shapes second. Then decide which outline traveled as one piece in this history.",
+     "task": "Draw a large rounded outline inside a bed. Fill that outline with tiny interlocking shapes. Trace the outside first and the small shapes second. Then decide which outline traveled as one piece.",
      "check": "Can one grain in your sketch contain many crystals?",
      "answer": "Yes. The transported fragment can be a piece of a rock that already contained several crystals."
     },
@@ -243,7 +243,7 @@
        ]
       }
      ],
-     "task": "Draw a line across three grain outlines. On a second copy let the line follow their edges. Set both drawings beside an imagined line where the whole grain mixture changes.",
+     "task": "Draw a line across three grain outlines. On a second copy let the line follow their edges. Compare both with a line where the whole mix of grains changes, such as the contact between two beds.",
      "check": "Which pattern would make you investigate a later fracture first?",
      "answer": "An unbroken line that cuts through several grain interiors. It points you toward a fracture, but it does not tell you what opened the crack."
     },
@@ -286,16 +286,16 @@
        ]
       }
      ],
-     "task": "Go back to the opening windows and imagine each one printed at the same width. Convert a feature that spans one quarter of each window into millimetres, and write the unit beside the number.",
+     "task": "Go back to the opening windows, all printed at the same width. Convert a feature that spans one quarter of each window into millimeters, and write the unit beside the number.",
      "check": "How wide is the feature in view B?",
-     "answer": "Thirty millimetres. The same fraction in A is three millimetres. Printed size alone tells you nothing about real size."
+     "answer": "Thirty millimeters. The same fraction in A is three millimeters. Printed size alone tells you nothing about real size."
     }
    ],
    "case": {
     "title": "The missing edge",
     "text": "A photo editor crops away the entire base of a speckled object. A second image shows a shadow beneath it and a thin band continuing behind it. Should you map the object as part of that band?"
    },
-   "case_answer": "Map it separately for now. The band running on behind it suggests the object sits in front. A shadow can also form under a projecting ledge, though. Ask for an existing side view that shows the base.",
+   "case_answer": "Map it separately for now. The band running on behind it suggests the object sits in front. A shadow can also form under a projecting ledge, though. Ask for a photo from the side that shows the base.",
    "recap": [
     "1.1a",
     "1.2a",
@@ -318,8 +318,8 @@
    "kind": "core",
    "title": "Beyond Color",
    "pdf_page": 1015,
-   "prompt": "Records for three golden specimens have arrived without names.",
-   "notebook": "Work only from the written observations. You never need to scratch, break or collect anything.",
+   "prompt": "Notes on three golden specimens have arrived without names.",
+   "notebook": "Work only from the written notes. You never need to scratch, break or collect anything.",
    "notebook_table": [
     [
      "Card",
@@ -388,9 +388,9 @@
        ]
       }
      ],
-     "task": "Work from the prepared records only. Give one imaginary dark specimen a red streak and a second a black streak. Write what you saw on the surface in one place and what the recorder found in the powder in another.",
-     "check": "Which record better fits hematite?",
-     "answer": "The record with the red streak, since hematite leaves a red powder. Look for another property before giving a final name."
+     "task": "Use only the written notes. Give one dark specimen a red streak and a second a black streak. Write the surface color in one place and the powder color in another.",
+     "check": "Which specimen better fits hematite?",
+     "answer": "The one with the red streak, since hematite leaves a red powder. Look for another property before giving a final name."
     },
     {
      "code": "2.2",
@@ -428,8 +428,8 @@
        ]
       }
      ],
-     "task": "Check the opening records against a proposed label of pyrite. Mark a plus for a match, a question mark for missing evidence and a cross for conflict. Give the shine only one vote.",
-     "check": "Which record clashes with the pyrite account most clearly?",
+     "task": "Check the three specimens against the label pyrite. Mark a plus for a match, a question mark for a missing entry and a cross for a conflict. Give the shine only one vote.",
+     "check": "Which specimen clashes most clearly with pyrite?",
      "answer": "B. Its red streak does not match the dark streak in the reference. A fits better, and C still needs a streak entry.",
      "flashback": "How did two pale patches mislead you in Unit 1?",
      "flashback_answer": "Several minerals can look pale. A second property can tell apart candidates that look alike."
@@ -470,7 +470,7 @@
        ]
       }
      ],
-     "task": "Read an invented comparison in which X marks Y and Y marks Z. Place the letters in order from least to most resistant. Note the breaking behavior in its own column.",
+     "task": "In this made-up test, X scratches Y and Y scratches Z. Put the letters in order from softest to hardest. Note the breaking behavior in its own column.",
      "check": "Does breaking easily place X below Y?",
      "answer": "No. The recorded order is Z, Y, X. Breaking behavior answers a different question."
     },
@@ -500,7 +500,7 @@
        ]
       }
      ],
-     "task": "Draw a cube. Imagine its inner broken surface is uneven. Highlight the original outside faces in one color and the new break in another. Use only the drawing.",
+     "task": "Draw a cube broken in two, with an uneven break surface. Color the original outside faces one way and the new break another. Use only the drawing.",
      "check": "Which faces should inform a claim about cleavage?",
      "answer": "The repeated break surfaces. The original cube faces describe only how the crystal grew.",
      "hook_text": "A mineral grew as a neat cube. Will it break into cubes too?"
@@ -538,7 +538,7 @@
        ]
       }
      ],
-     "task": "In fictional records, equal volumes of A and water weigh twelve and four units. B weighs eighteen units but fills twice the volume of A. Convert both records to the same volume.",
+     "task": "In these made-up results, equal volumes of A and water weigh twelve and four units. B weighs eighteen units but fills twice the volume of A. Convert both records to the same volume.",
      "check": "Which mineral has the larger ratio?",
      "answer": "A has a ratio of three. B has a ratio of eighteen to eight, or 2.25. B weighed more only in the larger sample."
     },
@@ -578,9 +578,9 @@
        ]
       }
      ],
-     "task": "Imagine a catalog with a trade name, a supplier record and a microscopic description. Place the polished finish in its own column. Then ask which entry actually describes a change in minerals or texture.",
+     "task": "A catalog entry has a trade name, a supplier’s note and a description under the microscope. Place the polished finish in its own column. Then ask which entry actually describes a change in minerals or texture.",
      "check": "What should you keep if only the original building label survives?",
-     "answer": "Keep the historical wording as a label. Leave the geological identity open until you have evidence about the material.",
+     "answer": "Keep the historical wording as a label. Leave the rock type open until someone examines the stone itself.",
      "flashback": "What did a wide view add in Unit 1?",
      "flashback_answer": "It linked a small patch to a larger structure. Here a building record adds context to the finish."
     }
@@ -598,7 +598,7 @@
     "2.5a",
     "2.6a"
    ],
-   "boss": "A curator groups three golden samples together. Use two independent properties from the records to propose a better grouping. What uncertainty would you leave on the labels?",
+   "boss": "A curator groups three golden samples together. Use two independent properties from the notes to propose a better grouping. What uncertainty would you leave on the labels?",
    "boss_answer": "First I would group by streak and then check hardness. A dark streak and resistance greater than glass support pyrite. Missing entries stay open. A second grouping would use cleavage and then external form. A cube with clear cleavage needs another explanation. A poor photograph of a break might reverse the grouping.",
    "flags": {
     "invented": true,
@@ -613,7 +613,7 @@
    "title": "From Grains to Layers",
    "pdf_page": 1021,
    "prompt": "The coarsest grains lie at the bottom.",
-   "notebook": "These are typical diameters in millimetres. The intervals are equal in thickness. Read upward from the base.",
+   "notebook": "These are typical diameters in millimeters. The intervals are equal in thickness. Read upward from the base.",
    "notebook_table": [
     [
      "Level",
@@ -685,7 +685,7 @@
        ]
       }
      ],
-     "task": "Draw three frames showing an intact face, a fractured face and a separate fragment farther away. Mark the first frame where you have evidence for movement. Add a question mark for the carrier.",
+     "task": "Draw three frames showing an intact face, a fractured face and a separate fragment farther away. Mark the first frame that shows movement. Add a question mark for whatever carried it.",
      "check": "Does a crack prove transport?",
      "answer": "No. A change in position first appears in your third frame, and only if you can match the fragment to the face."
     },
@@ -722,7 +722,7 @@
        ]
       }
      ],
-     "task": "Give two imaginary currents equal water depth and similar grain material. Let one carry sand alone and the other also move gravel. Draw an alternative in which the first route has no gravel available.",
+     "task": "Give two streams equal water depth and similar grain material. Let one carry sand alone and the other also move gravel. Draw an alternative in which the first route has no gravel available.",
      "check": "Why does a lack of gravel leave the current uncertain?",
      "answer": "It may have lacked the capacity or simply lacked gravel to move. Check what was available upstream."
     },
@@ -759,9 +759,9 @@
        ]
       }
      ],
-     "task": "Make one row with diameters of 8, 8 and 9 millimetres and another with 1, 3 and 6. Mark the smallest and largest in each. Use these as simple examples rather than a formal sorting index.",
+     "task": "Make one row with diameters of 8, 8 and 9 millimeters and another with 1, 3 and 6. Mark the smallest and largest in each. Use these as simple examples rather than a formal sorting index.",
      "check": "Which row has the narrower range?",
-     "answer": "The first spans one millimetre and the second five. Typical size and spread describe different properties.",
+     "answer": "The first spans one millimeter and the second five. Typical size and spread describe different properties.",
      "flashback": "How did scale affect the grain in Unit 1?",
      "flashback_answer": "Equal printed sizes can represent different real widths. Measure grains against the same scale."
     },
@@ -800,7 +800,7 @@
      ],
      "task": "Draw four equal triangles. Round the corners of two without changing their overall width. Next draw four circles of different sizes. Then judge the two groups on both size and shape.",
      "check": "Which group is rounder yet less uniform in size?",
-     "answer": "The circles. You cannot translate their shapes into a unique distance traveled."
+     "answer": "The circles. Their shapes do not tell you how far they traveled."
     },
     {
      "code": "3.5",
@@ -839,8 +839,8 @@
       }
      ],
      "task": "Read the opening table from bottom to top. Sketch a weakening flow that drops its coarse load first. Then sketch two separate deliveries with a sharp seam between them. Mark the seam as a prediction.",
-     "check": "Which missing view would help choose between them?",
-     "answer": "A close record across the change. It could show a gradual transition or a distinct break, so look at more than one position."
+     "check": "What would help you choose between them?",
+     "answer": "A close photo across the change. It could show a gradual transition or a distinct break, so look at more than one position."
     },
     {
      "code": "3.6",
@@ -879,14 +879,14 @@
      "check": "Which drawing shows added cement?",
      "answer": "The third. The second reduces space by rearranging grains. Both processes can leave a compact rock.",
      "flashback": "Why would a color change alone leave a cement label open?",
-     "flashback_answer": "Unit 2 showed that different materials can share a color. Look for material occupying spaces between grains."
+     "flashback_answer": "Unit 2 showed that different materials can share a color. Look for new mineral filling the spaces between grains."
     }
    ],
    "case": {
     "title": "A seam in the middle",
-    "text": "A second image shows a sharp irregular line across the middle interval. Several coarse grains sit just above it, although the typical size still decreases upward. Does the original single flow account survive?"
+    "text": "A second image shows a sharp irregular line across the middle interval. Several coarse grains sit just above it, although the typical size still decreases upward. Does the idea of a single flow survive?"
    },
-   "case_answer": "It survives as an option, but you now need a second pulse or a break. The typical sizes conceal a local return to coarse material. Follow the seam sideways and ask for observations spaced more closely.",
+   "case_answer": "It survives as an option, but you now need a second pulse or a break. The typical sizes conceal a local return to coarse material. Follow the seam sideways and ask for photos taken at closer spacing.",
    "recap": [
     "3.1a",
     "3.2a",
@@ -910,7 +910,7 @@
    "title": "Cooling into Rock",
    "pdf_page": 1027,
    "prompt": "A large crystal interrupts a field of tiny ones.",
-   "notebook": "All three sketches cover the same width. The numbers are approximate widths in millimetres. Unknown means the detail cannot be resolved.",
+   "notebook": "All three sketches cover the same width. The numbers are approximate widths in millimeters. Unknown means the detail cannot be resolved.",
    "notebook_table": [
     [
      "Panel",
@@ -981,7 +981,7 @@
      ],
      "task": "Draw a rising path ending in a surface flow. Put labels below and above the surface. Then mark two places where the material could have become solid.",
      "check": "Would a change from magma to lava require a new chemical mixture?",
-     "answer": "No. Eruption changes the setting. Composition is a separate observation."
+     "answer": "No. Eruption changes where the melt is, not what it is made of. Composition is measured separately."
     },
     {
      "code": "4.2",
@@ -1001,7 +1001,7 @@
       {
        "id": "4.2b",
        "mark": "supported",
-       "text": "Some granite crystallizes kilometres underground.",
+       "text": "Some granite crystallizes kilometers underground.",
        "src": [
         "S03",
         "S12"
@@ -1019,9 +1019,9 @@
        ]
       }
      ],
-     "task": "Imagine the same melt divided between a thick buried body and a thin surface flow. Sketch the expected grain pattern in each. Use the same scale for both.",
+     "task": "Split the same melt between a thick buried body and a thin surface flow. Sketch the expected grain pattern in each. Use the same scale for both.",
      "check": "Which body would you predict has more easily resolved crystals?",
-     "answer": "The thick buried body, which cools slowly, is the stronger candidate. Check a record with a scale before deciding."
+     "answer": "The thick buried body, which cools slowly, is the stronger candidate. Check an image with a scale before deciding."
     },
     {
      "code": "4.3",
@@ -1056,8 +1056,8 @@
        ]
       }
      ],
-     "task": "Put a blank rectangle next to one filled with tiny dots. Imagine both printed at a size that hides the dots. Ask for a more detailed view before you label them.",
-     "check": "Does an apparently smooth photograph establish glass?",
+     "task": "Put a blank rectangle next to one filled with tiny dots. Shrink both until the dots disappear. Ask for a sharper image before you label them.",
+     "check": "Does a photo that looks smooth prove the rock is glass?",
      "answer": "No. The crystals might be below the image resolution. You need an image sharp enough to tell the two textures apart.",
      "flashback": "What was lost when you erased a boundary in Unit 1?",
      "flashback_answer": "Two shapes appeared to become one. Missing detail can also make fine crystals seem absent."
@@ -1132,9 +1132,9 @@
        ]
       }
      ],
-     "task": "Give a flow three rows with two, five and twelve cavities. Draw an arrow toward the possible original top. Now rotate the page and check whether your arrow still follows the evidence.",
+     "task": "Give a flow three rows with two, five and twelve cavities. Draw an arrow toward the possible original top. Then turn the page around and check whether your arrow still follows the cavities.",
      "check": "Why use this as a clue instead of a rule?",
-     "answer": "The upper part is often rich in bubbles, but a single pattern does not establish every flow’s orientation. Check neighboring contacts."
+     "answer": "The upper part of a flow is often full of bubble holes, but not always. Check the contacts above and below."
     },
     {
      "code": "4.6",
@@ -1172,18 +1172,18 @@
        ]
       }
      ],
-     "task": "Give two records the same fine texture but different reported silica contents. Give a third a coarse texture with no analysis. Sort first by texture and then by chemistry.",
-     "check": "Can the third record join a chemical group yet?",
+     "task": "Give two samples the same fine texture but different reported silica contents. Give a third a coarse texture with no analysis. Sort first by texture and then by chemistry.",
+     "check": "Can the third sample join a chemical group yet?",
      "answer": "No. Ask for its composition, because texture tells you about cooling and cannot supply the missing chemical measurement.",
      "flashback": "Which two properties did you keep apart in Unit 3?",
-     "flashback_answer": "Sorting and rounding. Here composition and crystal size also need separate records."
+     "flashback_answer": "Sorting and rounding. Here composition and crystal size also need separate columns."
     }
    ],
    "case": {
     "title": "A coarse surprise",
     "text": "A pale crystal in a fine field turns out to contain several smaller interlocking minerals separated from the field by one rounded edge. Which term would you reconsider?"
    },
-   "case_answer": "I would drop the single crystal label and test whether the pale object is a fragment. The evidence for two stages of crystal growth is now weaker.",
+   "case_answer": "I would drop the single crystal label and test whether the pale object is a fragment. The case for two stages of crystal growth is now weaker.",
    "recap": [
     "4.1a",
     "4.2a",
@@ -1193,7 +1193,7 @@
     "4.6a"
    ],
    "boss": "A dark body has large crystals in a fine background. Compare its cooling history with that of a uniformly coarse neighbor. What would tell you where the last cooling took place?",
-   "boss_answer": "I would test early growth followed by rapid cooling against steady slow cooling in the coarse neighbor. A fine margin with abundant upper cavities could support a flow. The fine background could come from a shallow intrusion or an erupted body. A strip crossing older layers could record cooling underground. Check the setting before treating a fine texture as proof of eruption.",
+   "boss_answer": "I would test early growth followed by rapid cooling against steady slow cooling in the coarse neighbor. A fine edge with many bubble holes near the top would point to a lava flow. The fine background could come from a shallow intrusion or an erupted body. A strip crossing older layers could record cooling underground. Check the setting before treating a fine texture as proof of eruption.",
    "flags": {
     "invented": true,
     "schematic": true,
@@ -1207,7 +1207,7 @@
    "title": "Change Under Pressure",
    "pdf_page": 1033,
    "prompt": "Two histories end at the same conditions.",
-   "notebook": "In each pair, relative pressure comes first and relative temperature second. The units are invented and describe paths only, so they cannot identify a mineral.",
+   "notebook": "In each pair, relative pressure comes first and relative temperature second. The units are made up. They describe paths only and cannot identify a mineral.",
    "notebook_table": [
     [
      "Stage",
@@ -1309,8 +1309,8 @@
      ],
      "points": [],
      "task": "Draw ten short marks at random angles. Make another panel where most lean the same way. Put a circle around any exception. Decide which panel shows stronger alignment.",
-     "check": "Does one long grain establish foliation?",
-     "answer": "No. You need a pattern shared by many grains, and you should check that it holds across the view."
+     "check": "Does one long grain show foliation?",
+     "answer": "No. You need a pattern shared by many grains, and it should hold across the whole view."
     },
     {
      "code": "5.3",
@@ -1348,7 +1348,7 @@
        ]
       }
      ],
-     "task": "Draw two arrays using circles in one and thin ovals in the other. Rotate every shape to the same heading. Notice in which array the change is easy to see.",
+     "task": "Draw two arrays using circles in one and thin ovals in the other. Rotate every shape to the same heading. Note which array shows the change clearly.",
      "check": "Which drawing makes alignment hard to detect?",
      "answer": "The circles look the same after rotation. A lack of visible alignment alone cannot rule out change under pressure."
     },
@@ -1430,9 +1430,9 @@
        ]
       }
      ],
-     "task": "Give a block a record of rounded source grains, a later solid change and grooves on its outside. Put the processes in order under a history where ice moves the finished block.",
+     "task": "Give a block rounded sand grains, a later solid change and grooves on its outside. Put the processes in order, assuming ice moved the finished block.",
      "check": "Which feature belongs to travel after the solid change?",
-     "answer": "The outside grooves could record ice transport. They do not by themselves establish the parent rock."
+     "answer": "The outside grooves could record ice transport. They do not tell you the parent rock."
     },
     {
      "code": "5.6",
@@ -1470,9 +1470,9 @@
        ]
       }
      ],
-     "task": "Use the opening records. Sketch a path that heats first and another that gains pressure first. Give both the same final readings. Mark where a surviving earlier mineral could tell them apart.",
-     "check": "Would matching final conditions establish the same path?",
-     "answer": "No. The earlier stages can differ. Look for a record of which minerals grew first and which replaced them."
+     "task": "Use the opening table. Sketch a path that heats first and another that gains pressure first. Give both the same final readings. Mark where a surviving earlier mineral could tell them apart.",
+     "check": "Would matching final conditions mean the same path?",
+     "answer": "No. The earlier stages can differ. Look for signs of which minerals grew first and which replaced them."
     }
    ],
    "case": {
@@ -1489,7 +1489,7 @@
     "5.6a"
    ],
    "boss": "A banded rock lies next to a massive one. Compare their parent materials and heating or pressure histories. Sketch a test that could tell the two histories apart.",
-   "boss_answer": "I would look at grain shapes first. Different starting materials could yield strong alignment in one and little in another under similar pressure. I would map changes with distance from the intrusion and check orientation across the region. A narrow rim supports local heat. Alignment continuing far beyond it suggests an additional history.",
+   "boss_answer": "I would look at grain shapes first. Different starting materials could yield strong alignment in one and little in another under similar pressure. I would map changes with distance from the intrusion and check orientation across the region. A narrow rim supports local heat. Alignment that continues far beyond it points to a second, regional history.",
    "flags": {
     "invented": true,
     "schematic": true,
@@ -1615,9 +1615,9 @@
        ]
       }
      ],
-     "task": "Give a disappearing patch two histories. In one, tiny solid fragments leave. In the other, material leaves dissolved in water. Predict what a record of particles alone would miss.",
+     "task": "Give a disappearing patch two histories. In one, tiny solid fragments leave. In the other, material leaves dissolved in water. Predict what a count of particles alone would miss.",
      "check": "Does a low particle count prove little material left?",
-     "answer": "No. Dissolved material could escape a count of solid particles. Ask for the water chemistry record too."
+     "answer": "No. Dissolved material could escape a count of solid particles. Ask for the water chemistry too."
     },
     {
      "code": "6.3",
@@ -1657,7 +1657,7 @@
      ],
      "task": "Follow a grain from granite to sand to sandstone. Repeat the breakdown and burial steps on your drawing. Circle the two separate times cement could grow.",
      "check": "What would a fragment containing grains still joined by earlier cement suggest?",
-     "answer": "It would support recycling of an already solid rock. An isolated quartz grain alone is much less decisive.",
+     "answer": "It would support recycling of an already solid rock. A single loose quartz grain says much less.",
      "flashback": "What filled spaces in the third drawing of Unit 3?",
      "flashback_answer": "Mineral cement. A broken piece may carry a record of that earlier cementation."
     },
@@ -1782,9 +1782,9 @@
        ]
       }
      ],
-     "task": "Put the same amount of imagined wear on two routes. Give one route a single long trip and the other several short trips interrupted by burial. Find the observation both histories predict.",
-     "check": "Would a smooth edge tell you how many journeys occurred?",
-     "answer": "No. Both routes allow it. A surviving fragment of an earlier cemented bed would add a different kind of evidence."
+     "task": "Give two routes the same amount of wear. Give one route a single long trip and the other several short trips interrupted by burial. Find what both histories predict you would see.",
+     "check": "Would a smooth edge tell you how many trips the grain made?",
+     "answer": "No. Both routes allow it. A surviving fragment of an earlier cemented bed would be a different kind of clue."
     }
    ],
    "case": {
@@ -1801,7 +1801,7 @@
     "6.6a"
    ],
    "boss": "A quartz grain turns up in a sandstone. Draw two histories from the same granite to that grain. Name a clue that would point to the longer route.",
-   "boss_answer": "I would draw granite breaking down directly into sand that became the present bed. Isolated grains without earlier cement fit this short account. The longer route adds burial, cementation, renewed exposure and transport before final burial. An older cement cut off at the rounded edge of a fragment would favor it.",
+   "boss_answer": "I would draw granite breaking down directly into sand that became the present bed. Isolated grains without earlier cement fit this short route. The longer route adds burial, cementation, renewed exposure and transport before final burial. An older cement cut off at the rounded edge of a fragment would favor it.",
    "flags": {
     "invented": true,
     "schematic": true,
@@ -1815,7 +1815,7 @@
    "title": "Which Came First?",
    "pdf_page": 1045,
    "prompt": "A dark strip cuts across a stack. One corner is missing.",
-   "notebook": "The drawing is an invented upright section. Ages are in millions of years before the present. Assume each reliable date gives the time the named feature formed.",
+   "notebook": "The drawing is a made-up section, right way up. Ages are in millions of years before the present. Assume each reliable date gives the time the named feature formed.",
    "notebook_table": [
     [
      "Feature",
@@ -1886,9 +1886,9 @@
      ],
      "task": "Stack three paper rectangles. Put the oldest at the bottom. Turn the whole page upside down and check the positions against the order you wrote down.",
      "check": "Why does the word upright matter?",
-     "answer": "An overturned sequence reverses the apparent vertical order. A position on a page alone cannot establish the original top.",
+     "answer": "An overturned sequence reverses the apparent vertical order. Position on the page alone cannot tell you which way was originally up.",
      "flashback": "What Unit 4 pattern might help identify the original top of a lava flow?",
-     "flashback_answer": "A concentration of gas cavities near one edge may help. Check it against independent evidence."
+     "flashback_answer": "A concentration of gas cavities near one edge may help. Check it against another way-up clue."
     },
     {
      "code": "7.2",
@@ -1927,7 +1927,7 @@
       }
      ],
      "task": "Draw three gently curved layers that bend together. Add a straight cap that crosses their cut ends. Mark the youngest layer definitely affected by bending.",
-     "check": "Which observation supports bending before the cap was deposited?",
+     "check": "What shows the beds bent before the cap was laid down?",
      "answer": "The cap crosses the trimmed ends and does not share the bend. Make sure the apparent contact is real."
     },
     {
@@ -1965,7 +1965,7 @@
      ],
      "task": "Draw a dark strip across two folded layers. Cut across the drawing with a pencil line and shift your sketch of the strip on one side. Then put the two cuts in order.",
      "check": "Which event is later if the dark strip is displaced?",
-     "answer": "The fault movement that displaced it. A line simply touching the strip would offer weaker evidence."
+     "answer": "The fault movement that displaced it. A line that only touches the strip would prove much less."
     },
     {
      "code": "7.4",
@@ -2040,7 +2040,7 @@
        ]
       }
      ],
-     "task": "Use an imaginary closed sample starting with 80 parent units. Halve the remaining number twice. Give each step five million years. Write down what the clock is assumed to date.",
+     "task": "Start a made-up sealed sample with 80 parent units. Halve the remaining number twice. Give each step five million years. Write down what the clock is assumed to date.",
      "check": "How long does reaching twenty parent units take in this model?",
      "answer": "Ten million years. The model assumes the stated starting amount and no exchange with the surroundings."
     },
@@ -2083,7 +2083,7 @@
        ]
       }
      ],
-     "task": "Suppose three grains date to 120, 95 and 70 million years ago. An overlying lava flow dates to 60 million years ago. Assume the dates are sound and the beds upright. Mark the range of ages the bed could have.",
+     "task": "Three grains date to 120, 95 and 70 million years ago. An overlying lava flow dates to 60 million years ago. Assume the dates are sound and the beds upright. Mark the range of ages the bed could have.",
      "check": "Could the bed be 80 million years old?",
      "answer": "No. The bed must be younger than the 70 million year grain it contains and older than the 60 million year flow above it. If the youngest grain turns out to be contamination, revisit the limit.",
      "flashback": "How did the reused grain in Unit 6 acquire more than one history?",
@@ -2092,7 +2092,7 @@
    ],
    "case": {
     "title": "The troublesome date",
-    "text": "An assistant dates the dark strip at 80 million years and labels every grain in the cut bed 80 million years old. An independent report gives a grain age of 120 million years. Are the two measurements incompatible?"
+    "text": "An assistant dates the dark strip at 80 million years and labels every grain in the cut bed 80 million years old. A separate report gives a grain age of 120 million years. Are the two measurements incompatible?"
    },
    "case_answer": "No. A grain could form at 120, enter a bed at 95 and be cut by the strip at 80 million years. The middle date is one possible example. It is not a measurement.",
    "recap": [
@@ -2183,7 +2183,7 @@
       }
      ],
      "points": [],
-     "task": "Copy the six distances without depths. Now put the depths back. Compare what you can say about the shape of the belt in each view.",
+     "task": "Copy the six distances without depths. Then put the depths back. Compare what you can say about the shape of the belt in each view.",
      "check": "Which view tells you whether the belt descends?",
      "answer": "Use the side view with depth on its vertical axis."
     },
@@ -2267,7 +2267,7 @@
       }
      ],
      "points": [],
-     "task": "Imagine a ridge making stripes in the order light, dark, dark edged with light. Sketch a copy on either side, placing the newest addition next to the ridge. Stretch just one side.",
+     "task": "A ridge makes stripes in the order light, dark, dark edged with light. Sketch a copy on either side, placing the newest addition next to the ridge. Stretch just one side.",
      "check": "What survives your stretch besides color?",
      "answer": "The order from the ridge outward survives even if widths change."
     },
@@ -2296,7 +2296,7 @@
      ],
      "points": [],
      "task": "Draw arrows parallel to a seam in opposite directions. Then draw two pointing away from it. Add a shallow dot to both pictures.",
-     "check": "What extra evidence favors opening?",
+     "check": "What else would favor opening?",
      "answer": "Movement away from the seam or newly formed crust along it favors opening."
     },
     {
@@ -2330,7 +2330,7 @@
    ],
    "case": {
     "title": "A second look",
-    "text": "Then new evidence comes in. Your colleague finds another three shallow events just below the first cone. Should you erase the deeper line? Draw a second section with the new points."
+    "text": "Your colleague finds three more shallow events just below the first cone. Should you erase the deeper line? Draw a second section with the new points."
    },
    "case_answer": "No. Keep both sets, since a shallow cluster and a deep band can sit on the same section. Ask whether the pattern continues on a parallel traverse before joining isolated points.",
    "recap": [
@@ -2388,7 +2388,7 @@
      "Firm ledge"
     ]
    ],
-   "notebook_answer": "The hollow lies four metres below your first point.",
+   "notebook_answer": "The hollow lies four meters below your first point.",
    "notebook_invented": true,
    "lessons": [
     {
@@ -2416,7 +2416,7 @@
      ],
      "points": [],
      "task": "Sketch a chip still fitting its socket. In a second frame move it down the slope. Give the first frame a process name and the second a transport arrow.",
-     "check": "Where do you first have evidence of movement?",
+     "check": "In which frame do you first see movement?",
      "answer": "Only in frame two. The first shows breakdown in place."
     },
     {
@@ -2443,9 +2443,9 @@
       }
      ],
      "points": [],
-     "task": "Imagine that an old groove has widened without leaving visible chips. Write one prediction for dissolution and another for fragments carried away.",
+     "task": "An old groove has widened without leaving visible chips. Write one prediction for dissolution and another for fragments carried away.",
      "check": "Does the empty groove settle the choice?",
-     "answer": "No. Ask for a record of dissolved material or transported fragments."
+     "answer": "No. Ask for water samples that show dissolved rock, or for fragments found downslope."
     },
     {
      "code": "9.3",
@@ -2555,16 +2555,16 @@
       }
      ],
      "points": [],
-     "task": "Plot the heights. Now sketch a buried floor that follows the surface and another that runs beneath the ridge without rising. Keep both beneath the observed top.",
+     "task": "Plot the heights. Then sketch a buried floor that follows the surface and another that runs beneath the ridge without rising. Keep both beneath the observed top.",
      "check": "Which sketch requires a thicker cover at the crest than beside it?",
      "answer": "The floor that stays low requires extra material above it at the crest."
     }
    ],
    "case": {
     "title": "A second look",
-    "text": "Then new evidence comes in. A second profile shows a continuous firm layer at height 7 beneath the ridge. Above it sit two metres of gravel. Does the whole ridge have one origin?"
+    "text": "A second profile shows a continuous firm layer at height 7 beneath the ridge. Above it sit two meters of gravel. Does the whole ridge have one origin?"
    },
-   "case_answer": "Not necessarily. Treat the firm base and the added gravel as two parts. The gravel explains two metres at the crest. You still need a comparable record under the hollow.",
+   "case_answer": "Not necessarily. Treat the firm base and the added gravel as two parts. The gravel explains two meters at the crest. You still need a matching profile under the hollow.",
    "recap": [
     "9.1a",
     "9.2a",
@@ -2727,7 +2727,7 @@
      ],
      "points": [],
      "task": "Slide a straight paper edge across the western and eastern columns just below the mud. Name the material you touch in each.",
-     "check": "Can you assume one lower neighbor for the mud?",
+     "check": "Does the mud sit on the same bed in both columns?",
      "answer": "No. You touch red sand in the west and the dark marker in the east."
     },
     {
@@ -2755,8 +2755,8 @@
      ],
      "points": [],
      "task": "Draw an inclined stack on a card. Rotate the whole card. Set its bottom edge beside a separate horizontal pencil, then ask which drawing treats that edge as part of the stack.",
-     "check": "What changed between the interpretations?",
-     "answer": "The revised reconstruction rotates the basal surface with the package instead of leaving it level."
+     "check": "What changed between the old drawing and the new one?",
+     "answer": "The new section tilts the base along with the rocks above it instead of leaving it level."
     },
     {
      "code": "10.6",
@@ -2789,9 +2789,9 @@
    ],
    "case": {
     "title": "A second look",
-    "text": "Then new evidence comes in. In a third column, the red sand ends against a scoop filled with mud. One more column shows it thinning gradually in the other direction. Try explaining both edges."
+    "text": "In a third column, the red sand ends against a scoop filled with mud. One more column shows it thinning gradually in the other direction. Explain both edges."
    },
-   "case_answer": "A cut at one edge can coexist with a gradual limit of deposition at the other. Follow the base of the mud before you extend the scoop to the east.",
+   "case_answer": "The red sand can be cut off at one edge and simply thin out at the other, where less sand was laid down. Follow the base of the mud before you extend the scoop to the east.",
    "recap": [
     "10.1a",
     "10.2a",
@@ -2801,7 +2801,7 @@
     "10.6a"
    ],
    "boss": "Two sections share an older and a younger bed but differ in between. Weigh erosion against a pause in deposition and say where you would want a third section.",
-   "boss_answer": "Draw removal of an earlier sand sheet and a second history in which sand never arrived in the east. Ask for a column between the two. A cut through internal bands favors removal. Smooth thinning supports a depositional edge but cannot exclude gentle erosion.",
+   "boss_answer": "Draw removal of an earlier sand sheet and a second history in which sand never arrived in the east. Ask for a column between the two. A cut through internal bands favors removal. Smooth thinning points to sand that never reached that far, though gentle erosion could look the same.",
    "unit_flashback": "Unit 7 What does a date from an older loose grain constrain?",
    "unit_flashback_answer": "The deposit can be younger than the grain. You still need a date tied to deposition.",
    "flags": {
@@ -2813,7 +2813,7 @@
    "kind": "core",
    "title": "People Who Figured It Out",
    "pdf_page": 1070,
-   "prompt": "Three names fit in the margin of a map. The archive offers you room for only one caption. Write it without losing anyone’s work.",
+   "prompt": "Three names fit in the margin of a map. The archive has room for one caption. Write it without losing anyone’s work.",
    "notebook": "Which record links the hills?",
    "notebook_table": [
     [
@@ -2864,7 +2864,7 @@
       }
      ],
      "points": [],
-     "task": "Write a caption in which each sibling has a verb. Now imagine that only the skull label survives. Underline the part of your caption that would need another source.",
+     "task": "Write a caption in which each sibling has a verb. Then suppose only the skull label survives. Underline the part of your caption that would need another source.",
      "check": "Who gets credit for tracing the body?",
      "answer": "Mary. Mention Joseph’s earlier skull find in the same caption."
     },
@@ -2921,7 +2921,7 @@
      ],
      "points": [],
      "task": "Draw two loose groups of bones on paper. Decide what a continuous drawing showing their original positions would add. Judge the drawing on what it shows, not on the reputation of whoever sent it.",
-     "check": "What evidence addressed the suspicion directly?",
+     "check": "What answered the suspicion directly?",
      "answer": "Additional illustrations of the specimen helped answer the objection about how the parts fit."
     },
     {
@@ -2949,7 +2949,7 @@
      ],
      "points": [],
      "task": "Give the western column three symbols in order. Hide the middle symbol in the eastern column. Predict what it is and write one reason to hold back the match.",
-     "check": "What would make you reopen the correlation?",
+     "check": "What would make you doubt the match?",
      "answer": "A different sequence in the next exposure would challenge it. Check for a gap or a misplaced label."
     },
     {
@@ -2976,9 +2976,9 @@
       }
      ],
      "points": [],
-     "task": "Plot depths of 4, 2, 3, 2 and 4 kilometres at equal intervals downward. Draw one smooth line and one with a narrow trough between readings. Mark which parts you supplied.",
+     "task": "Plot depths of 4, 2, 3, 2 and 4 kilometers at equal intervals downward. Draw one smooth line and one with a narrow trough between readings. Mark which parts you supplied.",
      "check": "Which part of the picture has direct support?",
-     "answer": "The five points have measurements. The curves between them are your interpretations."
+     "answer": "The five points have measurements. The curves between them are your own guesses."
     },
     {
      "code": "11.6",
@@ -3006,12 +3006,12 @@
      "points": [],
      "task": "Pair your depth profile with the age strip in Unit 8. Write one question the profile answers and one that needs an age measurement. Credit the mapping and the later tests separately.",
      "check": "Can the profile alone establish the age of the valley floor?",
-     "answer": "No. It gives depths. An independent age record would test the spreading interpretation."
+     "answer": "No. It gives depths. Ages of the rock on either side would test the idea of spreading."
     }
    ],
    "case": {
     "title": "A second look",
-    "text": "Then new evidence comes in. The field book has a drawing of a broken corner. The specimen photo has that corner. The drawer label says upper bed. What would you print today?"
+    "text": "The field book has a drawing of a broken corner. The specimen photo has that corner. The drawer label says upper bed. What would you print today?"
    },
    "case_answer": "Credit Sal for the drawing and report the conflict. Check the original numbered envelope against the photo before deciding which bed supplied the specimen.",
    "recap": [
@@ -3022,7 +3022,7 @@
     "11.5a",
     "11.6a"
    ],
-   "boss": "A fossil finder, a surveyor and a later analyst disagree about an old map. Attribute each contribution and identify the evidence needed to change the order of events.",
+   "boss": "A fossil finder, a surveyor and a later analyst disagree about an old map. Attribute each contribution and say what would change the order of events.",
    "boss_answer": "Credit Sal for finding and recording, Jo for correlation and Kim for checking the labels. Look for independent drawings that show the order on each hill. A reversed label would change your match before it changed the field sequence.",
    "unit_flashback": "Unit 10 Which feature changed in the corrected canyon section?",
    "unit_flashback_answer": "The position of the basal contact changed relative to the tilted beds.",
@@ -3036,7 +3036,7 @@
    "title": "Modern Tools",
    "pdf_page": 1076,
    "prompt": "The map and the shaded ground image disagree. Your team wants to move the boundary before the next printing.",
-   "notebook": "How far apart are the two central estimates? Map Step Distance in metres before aligning the images",
+   "notebook": "How far apart are the two central estimates? Map Step Distance in meters before aligning the images",
    "notebook_table": [
     [
      "Feature",
@@ -3121,7 +3121,7 @@
      "points": [],
      "task": "Mark returns at heights 12, 11, 3 and 0 m. Suppose the first two are leaves and the last is ground. Leave the third undecided.",
      "check": "Which return would you accept as confirmed ground?",
-     "answer": "The one at zero. The three metre point still needs classification."
+     "answer": "The one at zero. The three meter point still needs classification."
     },
     {
      "code": "12.3",
@@ -3149,7 +3149,7 @@
      "points": [],
      "task": "Sketch a roof above a slope. Draw a second profile that excludes it. Shade the area beneath the roof where you would want to know how ground heights were estimated.",
      "check": "Does a missing roof prove demolition?",
-     "answer": "No. You may be comparing a surface record with a model designed to exclude buildings."
+     "answer": "No. You may be comparing a surface model with a ground model built to leave out buildings."
     },
     {
      "code": "12.4",
@@ -3175,9 +3175,9 @@
       }
      ],
      "points": [],
-     "task": "On this invented map each millimetre represents 20 m. Draw a contact one millimetre wide. Set its width against the gap between the two estimates. Ink width is not a measured error.",
+     "task": "On this made-up map each millimeter represents 20 m. Draw a contact one millimeter wide. Compare its width with the gap between the two estimates. Ink width is not a measured error.",
      "check": "Would the 14 m separation fill the width of your line?",
-     "answer": "No. It occupies seven tenths of a millimetre at this scale."
+     "answer": "No. It occupies seven tenths of a millimeter at this scale."
     },
     {
      "code": "12.5",
@@ -3203,7 +3203,7 @@
       }
      ],
      "points": [],
-     "task": "Imagine two transparent sheets. Shift one until two stable markers coincide. If only one matches, try rotating the sheet and check the scale.",
+     "task": "Take two transparent sheets. Shift one until two stable markers coincide. If only one matches, try rotating the sheet and check the scale.",
      "check": "Why keep a second marker?",
      "answer": "A single matched point still lets the sheet rotate around it."
     },
@@ -3232,15 +3232,15 @@
      ],
      "points": [],
      "task": "Copy the rock sightings onto a profile. Draw two possible contacts in the gap with broken lines. Write your reason for stopping the solid part where you did.",
-     "check": "Does a broken stroke specify an exact error in metres?",
-     "answer": "No. In this drawing it marks inference. Give your numerical limits separately."
+     "check": "Does a broken stroke specify an exact error in meters?",
+     "answer": "No. In this drawing it marks where you inferred the line. Give your numerical limits separately."
     }
    ],
    "case": {
     "title": "A second look",
-    "text": "Then new evidence comes in. A survey marker drawn at 30 m appears at 42 m in the ground image. A second marker drawn at 70 m appears at 82 m. Try aligning them before you redraw the contact."
+    "text": "A survey marker drawn at 30 m appears at 42 m in the ground image. A second marker drawn at 70 m appears at 82 m. Align them before you redraw the contact."
    },
-   "case_answer": "Both offsets are 12 m. Subtract 12 from 54 to get 42 m. The corrected step now lies inside the map interval. That agreement still leaves cover between the two rock sightings.",
+   "case_answer": "Both offsets are 12 m. Subtract 12 from 54 to get 42 m. The corrected step now lies inside the map interval. Cover still hides the ground between the two rock sightings.",
    "recap": [
     "12.1a",
     "12.2a",
@@ -3250,7 +3250,7 @@
     "12.6a"
    ],
    "boss": "A mapped boundary misses a prominent step in an elevation image. Test scale, surface cover and a misplaced contact before redrawing it.",
-   "boss_answer": "First check scale and reference marks. Mask the covered interval. Treat the mapped contact as provisional unless independent rock records move it. A step within the gap could have a different origin. Ask for a logged section through it.",
+   "boss_answer": "First check scale and reference marks. Mask the covered interval. Keep the mapped contact as a working line unless new rock sightings move it. A step within the gap could have a different origin. Ask for a logged section through it.",
    "unit_flashback": "Unit 9 Which line in a profile might tell you nothing about the base of the gravel?",
    "unit_flashback_answer": "The topographic surface alone leaves the buried floor uncertain.",
    "flags": {
@@ -3315,7 +3315,7 @@
      "points": [],
      "task": "Sketch an outline for a fossil bed, then place two empty outlines within it. Label them as documented removals before the trial. Save this first sketch for later.",
      "check": "Should those two spaces count as new losses?",
-     "answer": "No. They belong to your starting record."
+     "answer": "No. They were gone before the trial started."
     },
     {
      "code": "13.2",
@@ -3341,7 +3341,7 @@
       }
      ],
      "points": [],
-     "task": "Invent three explanations for a fresh gap. For each, name one existing picture that would help. Leave the cause open when the record shows only an empty patch.",
+     "task": "Write three possible causes for a fresh gap. For each, name one existing photo that would help. If the photos show only an empty patch, leave the cause open.",
      "check": "Does a nearby path identify the cause?",
      "answer": "No. It identifies a possible source of pressure to examine."
     },
@@ -3426,7 +3426,7 @@
      ],
      "points": [],
      "task": "Write two captions. Give the public one the sequence of events and a drawing. Reserve identifying details for a custodian. Check whether the public version still teaches the relationship.",
-     "check": "What can you omit while preserving the argument?",
+     "check": "What can you leave out and still make the point?",
      "answer": "Omit precise directions. Keep the order, scale and shape of the contact."
     },
     {
@@ -3455,12 +3455,12 @@
      "points": [],
      "task": "Choose the supplied panorama or a familiar view from your seat. Give it a private name. Mark two fixed points, describe one boundary and write a prediction for your next look. Take that page into the Walk.",
      "check": "What will you do if part of your boundary disappears behind a sign?",
-     "answer": "Note it as hidden. The earlier sketch lets you tell lost visibility apart from confirmed loss of rock."
+     "answer": "Note it as hidden. The earlier sketch lets you tell a hidden boundary from rock that is actually gone."
     }
    ],
    "case": {
     "title": "A second look",
-    "text": "Then new evidence comes in. The original seat was watched for six weeks. The display and moved seat were each watched for two. Compare scars per week. Does your first impression survive?"
+    "text": "The original seat was watched for six weeks. The display and moved seat were each watched for two. Compare scars per week. Does your first impression survive?"
    },
    "case_answer": "You get 0.5, 1 and 0.5 scars per week. The moved seat improves the view in this trial, but its scar rate equals the original rate. Neither result identifies a cause.",
    "recap": [
@@ -3471,7 +3471,7 @@
     "13.5a",
     "13.6a"
    ],
-   "boss": "A path brings visitors close to a fragile boundary. Recommend a reversible way to protect evidence and measure whether access and preservation both improve.",
+   "boss": "A path brings visitors close to a fragile boundary. Recommend a reversible way to protect the rock and measure whether access and preservation both improve.",
    "boss_answer": "Try a removable viewing panel beside the original route. Count how many visitors get a usable view from a seat, and compare new damage over equal periods at the trial spot and at an unchanged one. Move the panel back if it conceals the junction or increases pressure on the bed.",
    "unit_flashback": "Unit 12 What would you match before counting new marks in two photographs?",
    "unit_flashback_answer": "Match viewpoint, direction, scale and the area visible in both.",
@@ -3484,7 +3484,7 @@
    "kind": "bonus",
    "title": "A Fossil Out of Place",
    "pdf_page": 1088,
-   "prompt": "One small spiral threatens to overturn your map. Decide whether the map or the fossil has traveled.",
+   "prompt": "One small spiral does not fit your map. Decide whether the map is wrong or the fossil has moved.",
    "notebook": "Where is the odd spiral enclosed? Upper mud Middle sand Lower rock Spiral within a pebble",
    "notebook_table": [
     [
@@ -3609,7 +3609,7 @@
      "points": [],
      "task": "Use three different labels in your notes for unexamined, examined without a find, and present but unrecognizable.",
      "check": "Which label fits the blank card?",
-     "answer": "Use unexamined. The card gives no evidence for absence."
+     "answer": "Use unexamined. The card does not show that the fossil was absent."
     },
     {
      "code": "B1.6",
@@ -3625,7 +3625,7 @@
       }
      ],
      "hook": [],
-     "hook_text": "The same recorded sequence occupies two metres in one log and nine in the next.",
+     "hook_text": "The same recorded sequence occupies two meters in one log and nine in the next.",
      "points": [],
      "task": "Align the matching occurrences on two paper strips. Leave each original scale legible. Circle the point at which the spiral alone would pull the match away from the fans.",
      "check": "Which observation deserves a separate test?",
@@ -3634,9 +3634,9 @@
    ],
    "case": {
     "title": "A second look",
-    "text": "Then new evidence comes in. A second log has fans in the mud but lacks the pebble. A third has a loose spiral in a crack. Which of these records would you combine?"
+    "text": "A second log has fans in the mud but lacks the pebble. A third has a loose spiral in a crack. Which of these would you combine?"
    },
-   "case_answer": "Combine the fan records first. Keep separate notes for the spiral inside the pebble and the one in the crack, because each could have entered the record by a different route.",
+   "case_answer": "Combine the fan records first. Keep separate notes for the spiral inside the pebble and the one in the crack, because each could have reached its spot by a different route.",
    "recap": [
     "B1.1a",
     "B1.2a",
@@ -3646,7 +3646,7 @@
     "B1.6a"
    ],
    "boss": "An old fossil appears in a younger layer. Weigh reuse of an older fragment against a wrong layer match, and decide what to date.",
-   "boss_answer": "Test whether the pebble came from the lower rock and check the order of surrounding beds independently. Look for dates from primary ash just above and below the mud. Dating the old fragment alone would leave the age of the mud unresolved.",
+   "boss_answer": "Test whether the pebble came from the lower rock and check the order of surrounding beds independently. Look for volcanic ash layers just above and below the mud that can be dated. Dating the old fragment alone would not tell you the age of the mud.",
    "unit_flashback": "Unit 10 Why might a thin line matter more than a thick bed?",
    "unit_flashback_answer": "A single contact can stand for a long missing interval.",
    "flags": {
@@ -3708,7 +3708,7 @@
      "points": [],
      "task": "Draw one outline you can follow all the way around and one you can follow only at a corner. Leave missing edges open.",
      "check": "Does the faint outline prove an empty space?",
-     "answer": "No. Low optical relief can hide the boundary."
+     "answer": "No. Low relief, where grain and glue bend light by similar amounts, can hide the boundary."
     },
     {
      "code": "B2.2",
@@ -3728,7 +3728,7 @@
      "points": [],
      "task": "Hold the lighting mode fixed. Compare the first and third rows using the nick as your reference.",
      "check": "What changed besides the angle?",
-     "answer": "The recorded shade changed while the reference corner stayed with the patch."
+     "answer": "The shade changed while the corner by the nick stayed with the patch."
     },
     {
      "code": "B2.3",
@@ -3748,7 +3748,7 @@
      "points": [],
      "task": "Write down what you expect for an opaque patch before returning to the first row.",
      "check": "Is the brown patch opaque?",
-     "answer": "No. It transmits light in the plane light view."
+     "answer": "No. Light passes through it in the plane light view."
     },
     {
      "code": "B2.4",
@@ -3764,11 +3764,11 @@
       }
      ],
      "hook": [],
-     "hook_text": "An unseen fifth frame is labelled 180 degrees.",
+     "hook_text": "An unseen fifth frame is labeled 180 degrees.",
      "points": [],
-     "task": "Extend the sequence by two more steps of 45 degrees. Keep your prediction conditional on the pattern continuing.",
+     "task": "Extend the sequence by two more steps of 45 degrees. Your prediction holds only if the pattern continues.",
      "check": "What do you predict at 225 degrees?",
-     "answer": "Expect brightness after darkness at 180 degrees."
+     "answer": "Expect it to be bright again after going dark at 180 degrees."
     },
     {
      "code": "B2.5",
@@ -3786,7 +3786,7 @@
      "hook": [],
      "hook_text": "Two transparent grains stay dark all the way around. Only one belongs to a material with uniform optical behavior in every direction.",
      "points": [],
-     "task": "Imagine another slice through each at a different angle. State which one might now change brightness.",
+     "task": "Suppose each grain is cut again at a different angle. State which one might now change brightness.",
      "check": "What would a bright interval in another cut challenge?",
      "answer": "It would challenge uniform behavior in every direction for that material."
     },
@@ -3808,14 +3808,14 @@
      "points": [],
      "task": "Copy the traces on a separate sheet and rotate it with the recorded angles. Check whether the crossing follows the grain.",
      "check": "What would persuade you to draw two grains?",
-     "answer": "A persistent dividing edge with different optical responses on its two sides would support that interpretation."
+     "answer": "A persistent dividing edge with different optical responses on its two sides would point to two grains."
     }
    ],
    "case": {
     "title": "A second look",
-    "text": "Then new evidence comes in. A second patch stays black with crossed filters at every angle. A plane light view shows its transparent interior. Which explanation can you set aside?"
+    "text": "A second patch stays black with crossed filters at every angle. A plane light view shows its transparent interior. Which explanation can you set aside?"
    },
-   "case_answer": "Set aside complete opacity. Retain a material with the same optical behavior in all directions and a special cut through a material that normally varies.",
+   "case_answer": "Set aside complete opacity. Keep two options: a material with the same optical behavior in all directions and a special cut through a material that normally varies.",
    "recap": [
     "B2.1a",
     "B2.2a",
@@ -3825,7 +3825,7 @@
     "B2.6a"
    ],
    "boss": "A grain changes appearance between microscope views. Test lighting, orientation and a real mineral boundary with a third image.",
-   "boss_answer": "Ask for a registered plane light image at the same angle as a dark frame. Then rotate with filters fixed. Follow the same corner and check whether the proposed boundary stays in place whatever the brightness does.",
+   "boss_answer": "Ask for a plane light image lined up with a dark frame at the same angle. Then rotate with filters fixed. Follow the same corner and check whether the proposed boundary stays in place whatever the brightness does.",
    "unit_flashback": "Unit 2 What was wrong with naming a mineral by color alone?",
    "unit_flashback_answer": "Different candidates can share a color. Ask for another property.",
    "flags": {
@@ -3947,7 +3947,7 @@
      "points": [],
      "task": "Draw both possible connections underneath the cloud. Label the uncertainty at the end of the loop.",
      "check": "Can you confirm separation from this image?",
-     "answer": "No. You need a view of the hidden end as well."
+     "answer": "No. You need to see the hidden end too."
     },
     {
      "code": "B3.5",
@@ -3965,9 +3965,9 @@
      "hook": [],
      "hook_text": "Two clear frames eight years apart show different active loops. A cloudy frame falls halfway between them.",
      "points": [],
-     "task": "Draw a time line and shade every year still compatible with the switch. Treat a cloudy crossing as missing evidence.",
+     "task": "Draw a time line and shade every year still compatible with the switch. Treat a crossing under cloud as missing.",
      "check": "Does the middle frame halve your window?",
-     "answer": "No. It leaves the relevant connection hidden."
+     "answer": "No. Cloud hides the connection that matters."
     },
     {
      "code": "B3.6",
@@ -3986,13 +3986,13 @@
      "hook_text": "Two lines cross on a composite map built from different years. Neither original image shows a cut.",
      "points": [],
      "task": "Pull the two tracings apart. Ask for a section showing whether one channel actually truncates the fill of the other.",
-     "check": "What would establish a younger eastern cut?",
-     "answer": "An eastern channel cutting through already deposited western fill would establish that relative order."
+     "check": "What would show that the eastern channel is younger?",
+     "answer": "An eastern channel cutting through already deposited western fill would show that order."
     }
    ],
    "case": {
     "title": "A second look",
-    "text": "Then new evidence comes in. A new image from year 6 shows both loops dark but only the eastern one connected at both ends. Can you move the date of the switch?"
+    "text": "A new image from year 6 shows both loops dark but only the eastern one connected at both ends. Can you move the date of the switch?"
    },
    "case_answer": "You can place an eastern connection by year 6. A dark loop alone does not tell you whether the west still carried flow, and more than one switch is still possible.",
    "recap": [
@@ -4003,7 +4003,7 @@
     "B3.5a",
     "B3.6a"
    ],
-   "boss": "Two looping channels cross. Compare two histories using elevations and image dates, then identify the part the images cannot resolve.",
+   "boss": "Two looping channels cross. Compare two histories using elevations and image dates, then name the part the images cannot settle.",
    "boss_answer": "Consider a direct west to east switch and a period of shared flow followed by abandonment. The lower eastern floor fits either history. Ask for a clear image of both connections during the gap. Without one, I would not give an exact day.",
    "unit_flashback": "Unit 12 What must you align before comparing old images?",
    "unit_flashback_answer": "Use common reference points, scale and orientation.",
@@ -4147,7 +4147,7 @@
      "points": [],
      "task": "Draw one outer margin and three later pauses. Compare that sketch with four separate advances to different limits.",
      "check": "Do you need four separate advances?",
-     "answer": "No. Pauses during retreat provide another possible sequence."
+     "answer": "No. The ice could have paused three times as it retreated."
     },
     {
      "code": "B4.6",
@@ -4173,16 +4173,16 @@
       }
      ],
      "points": [],
-     "task": "Add two imaginary stations beyond D. Predict their grain sizes and say what would weaken your simple pattern.",
+     "task": "Add two more stations beyond D. Predict their grain sizes and say what would weaken your simple pattern.",
      "check": "Would an uninterrupted jumble strengthen your sorting prediction?",
      "answer": "No. Look for a change of route or a different deposit before extending the model."
     }
    ],
    "case": {
     "title": "A second look",
-    "text": "Then new evidence comes in. A second set of grooves runs across the first at B. The younger looking marks stop at the edge of the published photo. What should your next panel show?"
+    "text": "A second set of grooves runs across the first at B. The younger looking marks stop at the edge of the published photo. What should your next panel show?"
    },
-   "case_answer": "Ask for a wider frame with intersections at several points. Look for repeated truncation of the same set. The picture edge gives no evidence that the marks themselves end.",
+   "case_answer": "Ask for a wider frame with intersections at several points. Look for repeated truncation of the same set. The edge of the photo does not show where the marks end.",
    "recap": [
     "B4.1a",
     "B4.2a",
@@ -4192,7 +4192,7 @@
     "B4.6a"
    ],
    "boss": "Parallel scratches and a pile of mixed debris appear together. Compare ice with another moving agent and predict a difference farther along the route.",
-   "boss_answer": "Weigh debris carried by ice against a local scrape by moving rock followed by unrelated debris. Ice would leave repeated aligned grooves over several exposures and sorted deposits beyond its margin. A single patch would leave both accounts open.",
+   "boss_answer": "Weigh debris carried by ice against a local scrape by moving rock followed by unrelated debris. Ice would leave repeated aligned grooves over several exposures and sorted deposits beyond its margin. A single patch would fit either.",
    "unit_flashback": "Unit 9 How does breakdown differ from transport?",
    "unit_flashback_answer": "Breakdown can occur in place. Transport requires movement.",
    "flags": {
@@ -4204,7 +4204,7 @@
    "kind": "bonus",
    "title": "The Ground Beneath a Spring",
    "pdf_page": 1112,
-   "prompt": "Two layers run toward a hillside opening. One route looks shorter. The other has a wider set of cracks. Choose an existing record to test your drawing.",
+   "prompt": "Two layers run toward a hillside opening. One route looks shorter. The other has a wider set of cracks. Choose one existing set of measurements to test your drawing.",
    "notebook": "Which seam is closest in height to the opening? Fractured rock Tight layer Open seam Outlet",
    "notebook_table": [
     [
@@ -4233,7 +4233,7 @@
      "Intermittent flow"
     ]
    ],
-   "notebook_answer": "The lower seam lies one metre above the outlet.",
+   "notebook_answer": "The lower seam lies one meter above the outlet.",
    "notebook_invented": true,
    "lessons": [
     {
@@ -4310,7 +4310,7 @@
      "points": [],
      "task": "Draw successive outlines around the fracture. Mark where rock must have been removed if your model is right.",
      "check": "Does the wider passage tell you how quickly it grew?",
-     "answer": "No. You need dates and evidence that both drawings show the same place."
+     "answer": "No. You need dates for both drawings and proof that they show the same place."
     },
     {
      "code": "B5.4",
@@ -4356,9 +4356,9 @@
      "hook": [],
      "hook_text": "Two equally wet weeks have very different outlet totals.",
      "points": [],
-     "task": "Keep rainfall fixed on two cards. Change only pressure on one and only the contributing area on the other. Decide what time series to request.",
+     "task": "Keep rainfall fixed on two cards. Change only pressure on one and only the contributing area on the other. Decide which measurements over time you would ask for.",
      "check": "Does equal rainfall guarantee equal flow?",
-     "answer": "No. The two cards show other factors worth testing."
+     "answer": "No. Pressure and contributing area can also change the flow."
     },
     {
      "code": "B5.6",
@@ -4384,16 +4384,16 @@
       }
      ],
      "points": [],
-     "task": "Set existing records of rainfall, pumping and outlet flow side by side. Look for intervals when rainfall and pumping changed independently.",
-     "check": "Why would a simultaneous dry spell complicate your account?",
+     "task": "Set existing rainfall, pumping and outlet flow data side by side. Look for periods when only one of rainfall and pumping changed.",
+     "check": "Why would a dry spell at the same time as pumping complicate your explanation?",
      "answer": "Either change might contribute. You need a comparison that separates them."
     }
    ],
    "case": {
     "title": "A second look",
-    "text": "Then new evidence comes in. An archive shows pressure in the lower seam falling during three interruptions of flow. Upper readings exist for only one interruption. How would you change your sketch?"
+    "text": "Archived readings show pressure in the lower seam falling during three interruptions of flow. Upper readings exist for only one interruption. How would you change your sketch?"
    },
-   "case_answer": "Give the lower route more weight but retain the upper one. A shared change in supply might affect both. Request simultaneous records before dropping a route.",
+   "case_answer": "Give the lower route more weight but retain the upper one. A shared change in supply might affect both. Ask for readings from both seams at the same times before dropping a route.",
    "recap": [
     "B5.1a",
     "B5.2a",
@@ -4402,8 +4402,8 @@
     "B5.5a",
     "B5.6a"
    ],
-   "boss": "A spring appears below two possible source layers. Draw both routes and identify an existing record that would help tell them apart.",
-   "boss_answer": "Draw water descending through connected fractures and another path following the lower seam. Set synchronized pressure and outlet records side by side over several changes in rainfall. Say what result would favor each route, and leave room for a combined supply.",
+   "boss": "A spring appears below two possible source layers. Draw both routes and name an existing set of measurements that would help tell them apart.",
+   "boss_answer": "Draw water descending through connected fractures and another path following the lower seam. Compare pressure and outlet flow recorded at the same times over several changes in rainfall. Say what result would favor each route, and leave room for a combined supply.",
    "unit_flashback": "Unit 12 What does a bare earth model leave unresolved here?",
    "unit_flashback_answer": "It does not show which buried cracks connect to the outlet.",
    "flags": {
@@ -4522,7 +4522,7 @@
       }
      ],
      "points": [],
-     "task": "Sort the opening records by glass pattern. Then sort them again by central age, and leave both lists where you can see them.",
+     "task": "Sort the three samples by glass pattern. Then sort them again by central age, and leave both lists where you can see them.",
      "check": "Which candidate resembles A chemically on the supplied summary?",
      "answer": "C shares P. The summary leaves variation within P unknown."
     },
@@ -4544,7 +4544,7 @@
      "points": [],
      "task": "Find the latest lower limit and earliest upper limit. Shade the shared interval. Try placing two different eruption dates inside it.",
      "check": "What is the common range?",
-     "answer": "It spans 1000 to 1020 years ago. That overlap permits more than one event."
+     "answer": "It spans 1000 to 1020 years ago. Two eruptions could fit inside that overlap."
     },
     {
      "code": "B6.5",
@@ -4564,7 +4564,7 @@
      "points": [],
      "task": "Sketch the original fall, a later cut and the arrival of loose ash in that cut. Write the event each date would describe.",
      "check": "Which age could be older than the groove?",
-     "answer": "The eruption age of the reused ash could precede the groove."
+     "answer": "The reworked ash could date from an eruption older than the groove."
     },
     {
      "code": "B6.6",
@@ -4590,16 +4590,16 @@
       }
      ],
      "points": [],
-     "task": "Write a conditional caption for A and C. Include one observation that would cancel the age transfer and one that would strengthen it.",
+     "task": "Write a caption that gives C the age of A only if the two match. Name one finding that would cancel that and one that would strengthen it.",
      "check": "Would identical letters alone justify the transfer?",
-     "answer": "No. Check the actual analyses and whether each band records original deposition."
+     "answer": "No. Check the actual analyses and whether each band is ash where it first fell."
     }
    ],
    "case": {
     "title": "A second look",
-    "text": "Then new evidence comes in. The laboratory now reports that P and Q differ only in one element measured near the instrument limit. The third band fills a younger channel. Which comparison would you repeat?"
+    "text": "The laboratory now reports that P and Q differ only in one element measured near the instrument limit. The third band fills a younger channel. Which comparison would you repeat?"
    },
-   "case_answer": "Repeat the uncertain element across several shards and add other elements. Check whether C contains moved material before treating the channel as the age of the eruption.",
+   "case_answer": "Repeat the uncertain element across several shards and add other elements. Check whether C contains moved material before using the channel fill to date the eruption.",
    "recap": [
     "B6.1a",
     "B6.2a",
@@ -4609,7 +4609,7 @@
     "B6.6a"
    ],
    "boss": "Two ash bands share a date within uncertainty. Test whether they record one event and recommend a second comparison.",
-   "boss_answer": "Measure several properties of A and B with the same method. Check order against neighboring beds and look for later movement. A shared age interval allows one eruption or two close eruptions. A reproducible chemical mismatch would weaken the first account.",
+   "boss_answer": "Measure several properties of A and B with the same method. Check order against neighboring beds and look for later movement. A shared age interval allows one eruption or two close eruptions. A chemical difference that repeats across analyses would count against a single eruption.",
    "unit_flashback": "Unit 10 What can neighboring dates give you even without an exact event date?",
    "unit_flashback_answer": "They can bracket an interval if their order and association are reliable.",
    "flags": {
@@ -4621,7 +4621,7 @@
    "kind": "bonus",
    "title": "The Story in Building Stone",
    "pdf_page": 1124,
-   "prompt": "A pale band crosses two panels of a wall. Two other blocks have oblique stripes. Build a history from the supplied archive.",
+   "prompt": "A pale band crosses two panels of a wall. Two other blocks have oblique stripes. Work out a history from the archive photos and drawings.",
    "notebook": "Which panels acquired a visible band between pictures? Compare the band with each joint.",
    "notebook_table": [
     [
@@ -4671,7 +4671,7 @@
      "points": [],
      "task": "Outline the block and stripe together. Rotate the pair. Set the result beside a stripe drawn across the assembled wall.",
      "check": "Which explanation survives the early picture?",
-     "answer": "The A stripe predates installation. You still need evidence for its origin."
+     "answer": "The A stripe predates installation. You still need to find out what made it."
     },
     {
      "code": "B7.2",
@@ -4691,7 +4691,7 @@
      "points": [],
      "task": "Reassemble the two outlines on paper. Keep a separate drawing of a mark added across a finished joint.",
      "check": "Which line had to be there before the cut in this model?",
-     "answer": "The continuous line reconstructed from the matching pieces was already present."
+     "answer": "The line that runs on from one piece into its offcut."
     },
     {
      "code": "B7.3",
@@ -4718,7 +4718,7 @@
      ],
      "points": [],
      "task": "Give a letter a raised edge and a recessed center. Erase only part of the edge. Compare this with a drawing in which only the lighting changes.",
-     "check": "What record would distinguish the drawings?",
+     "check": "What would tell the two drawings apart?",
      "answer": "A measured profile from both dates would test whether relief actually changed."
     },
     {
@@ -4747,7 +4747,7 @@
      "points": [],
      "task": "Shade the area beneath a ledge and leave a rain exposed panel beside it. Mark which part of the wall needs a separate description.",
      "check": "Does dark color alone prove the material is a crust?",
-     "answer": "No. Ask for an existing close view or material analysis."
+     "answer": "No. Ask for an existing close-up photo or a lab analysis of the material."
     },
     {
      "code": "B7.5",
@@ -4795,12 +4795,12 @@
      "points": [],
      "task": "Give each observation its own row. Write what you can infer about lost shape and what remains unknown about chemistry.",
      "check": "Can you call the pale area a reaction product yet?",
-     "answer": "No. The image shows only appearance. Ask for evidence about the material."
+     "answer": "No. The image shows only appearance. Ask for an analysis of the material."
     }
    ],
    "case": {
     "title": "A second look",
-    "text": "Then new evidence comes in. The early photograph was taken in shadow. A construction drawing records a pale vein in A and D. A later image aligns a bright band with the ledge across B and C. How many features do you need?"
+    "text": "The early photograph was taken in shadow. A construction drawing records a pale vein in A and D. A later image aligns a bright band with the ledge across B and C. How many features do you need?"
    },
    "case_answer": "At least two. The veins in the drawing belong to individual blocks. The ledge band may reflect surface change or lighting. Look at pictures taken in matched light before calling it wear.",
    "recap": [
@@ -4859,7 +4859,7 @@
      "Logged"
     ]
    ],
-   "notebook_answer": "The contact lies ten metres deeper at the far end.",
+   "notebook_answer": "The contact lies ten meters deeper at the far end.",
    "notebook_invented": true,
    "lessons": [
     {
@@ -4880,7 +4880,7 @@
      "points": [],
      "task": "Write left and right distances before plotting depths. Assume a level top in this exercise. Draw depth increasing downward.",
      "check": "Which end has the shallower contact?",
-     "answer": "The end at zero metres has the shallower contact at four metres."
+     "answer": "The end at zero meters has the shallower contact at four meters."
     },
     {
      "code": "B8.2",
@@ -4946,7 +4946,7 @@
      "hook": [],
      "hook_text": "One profile looks almost flat despite a steep slope in a crossing profile.",
      "points": [],
-     "task": "Turn the proposed section toward the strike direction. Keep the imagined bed fixed. Predict what happens as you approach a line along strike.",
+     "task": "Turn the proposed section toward the strike direction. Keep the bed fixed. Predict what happens as you approach a line along strike.",
      "check": "Do two measured slopes force you to draw a fold?",
      "answer": "No. Check the section directions first."
     },
@@ -4964,9 +4964,9 @@
       }
      ],
      "hook": [],
-     "hook_text": "Both end records fit a straight line and a curve that sags seven metres below it at the center.",
+     "hook_text": "Both end records fit a straight line and a curve that sags seven meters below it at the center.",
      "points": [],
-     "task": "Plot the halfway depth on a straight connection. Add seven metres to make a second prediction. Draw each unseen segment with a broken stroke.",
+     "task": "Plot the halfway depth on a straight connection. Add seven meters to make a second prediction. Draw each unseen segment with a broken stroke.",
      "check": "What are your two central depths?",
      "answer": "The straight prediction is 9 m and the sag gives 16 m."
     },
@@ -4993,9 +4993,9 @@
    ],
    "case": {
     "title": "A second look",
-    "text": "Then new evidence comes in. A third log at 50 m meets the boundary at 15 m. Your straight model predicted 9 m and your bowed model predicted 16 m. Both predictions had a tolerance of 2 m. What survives?"
+    "text": "A third log at 50 m meets the boundary at 15 m. Your straight model predicted 9 m and your bowed model predicted 16 m. Both predictions had a tolerance of 2 m. What survives?"
    },
-   "case_answer": "The bowed model misses by 1 m, inside the tolerance, while the straight model misses by 6 m. Keep the bowed model for now, though a different curve could also meet all three records.",
+   "case_answer": "The bowed model misses by 1 m, inside the tolerance, while the straight model misses by 6 m. Keep the bowed model for now, though a different curve could also fit all three logs.",
    "recap": [
     "B8.1a",
     "B8.2a",
@@ -5004,7 +5004,7 @@
     "B8.5a",
     "B8.6a"
    ],
-   "boss": "A contact disappears under cover. Extend it below the surface in two ways that honor the same map and choose the subsurface record that would decide between them.",
+   "boss": "A contact disappears under cover. Extend it below the surface in two ways that both fit the map and choose the subsurface record that would decide between them.",
    "boss_answer": "Connect the two endpoints with a straight line and with a sag returning to the same endpoints. Ask for a central log where the two lines differ. Before choosing, confirm that the log describes the same boundary and uses the same height reference.",
    "unit_flashback": "Unit 12 What does a change in line style communicate?",
    "unit_flashback_answer": "It can show where your interpretation extends beyond the observed contact.",
@@ -5016,7 +5016,7 @@
  "walk": {
   "field": {
    "title": "What should the path preserve?",
-   "intro": "Allow 45 to 90 minutes after Unit 13. A path team proposes covering part of a low exposure with a new sign. Choose which evidence to keep visible. Use the supplied panorama from a seat at home or sketch a distant view from a dry public path. Everyone uses the panorama for the final comparison.",
+   "intro": "Allow 45 to 90 minutes after Unit 13. A path team proposes covering part of a low exposure with a new sign. Decide which part of the rock the sign must not hide. Use the supplied panorama from a seat at home or sketch a distant view from a dry public path. Everyone uses the panorama for the final comparison.",
    "parts": [
     {
      "t": "Pick a view",
@@ -5026,7 +5026,7 @@
     {
      "t": "Make two sketches",
      "sub": "15 to 30 minutes",
-     "x": "Draw the entire view. Outline two materials and a visible boundary. Enlarge one small area in a second box. Mark the scale if known. Record two observations about grains, texture or layers. Put a question mark where detail runs out. Use the text description if drawing is inconvenient."
+     "x": "Draw the entire view, outlining two materials and a visible boundary. Enlarge one small area in a second box and mark the scale if you know it. Note two things about grains, texture or layers, and put a question mark where detail runs out. If drawing is awkward, use the text description."
     },
     {
      "t": "Write a history",
@@ -5042,12 +5042,12 @@
   },
   "seated": {
    "title": "The hidden junction",
-   "intro": "contact. The drawings are schematic.",
+   "intro": "The drawings are schematic.",
    "parts": [
     {
      "t": "The panorama",
      "sub": "Invented section",
-     "x": "The scale bar represents two metres. Three tan beds tilt up to the right. Their ends meet a flat blue cap. A dark strip with sharp sides cuts across the tan beds. A gray screen hides its meeting with the cap. A loose dotted block lies in front. The detail box shows rounded grains in a lower bed. Colors separate map units only."
+     "x": "The scale bar represents two meters. Three tan beds tilt up to the right. Their ends meet a flat blue cap. A dark strip with sharp sides cuts across the tan beds. A gray screen hides its meeting with the cap. A loose dotted block lies in front. The detail box shows rounded grains in a lower bed. Colors separate map units only."
     },
     {
      "t": "Archive note",
@@ -5057,12 +5057,12 @@
     {
      "t": "One possible field note",
      "sub": "",
-     "x": "I would place a freestanding sign beside the viewing seat despite the extra space it needs. I see tilted layers cut short beneath a flat cap. I propose deposition, tilting, removal of the upper ends and then deposition of the cap. The strip cuts the beds. It might have turned sideways beneath an existing cap or been cut off before the cap formed. The earlier image weakens my prediction that it pierced the cap. I still need evidence from the contact."
+     "x": "I would place a freestanding sign beside the viewing seat despite the extra space it needs. I see tilted layers cut short beneath a flat cap. I propose deposition, tilting, removal of the upper ends and then deposition of the cap. The strip cuts the beds. It might have turned sideways beneath an existing cap or been cut off before the cap formed. The earlier image weakens my prediction that it pierced the cap. I still need a look at the contact itself."
     },
     {
      "t": "Score your Walk",
      "sub": "",
-     "x": "Give yourself one point each for two scales, a traced boundary, three ordered events with reasons, a genuine alternative under cover and a decision with a repeat check. Revise any missing part. A different sign position can earn full credit."
+     "x": "Give yourself one point each for two scales, a traced boundary, three ordered events with reasons, a genuine alternative under cover and a decision with a repeat check. Fill in anything missing. A different sign position can earn full credit."
     }
    ]
   }
