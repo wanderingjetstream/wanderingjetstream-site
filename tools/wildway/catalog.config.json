@@ -30,7 +30,7 @@
    "tags": {"regions": ["anywhere"], "habitat": ["coast", "ocean"], "setting": ["seated"], "season": ["any"], "level": "introductory"}},
   {"id": "geology", "plate": 66,
    "tags": {"regions": ["anywhere"], "habitat": ["rock", "street", "park"], "setting": ["outdoor", "seated"], "season": ["any"], "level": "introductory"}},
-  {"id": "ecology", "plate": 65,
+  {"id": "ecology", "style": "strict", "plate": 65,
    "unit_art": {"C01": 92, "C04": 91, "C05": 90, "C06": 100, "C07": 92, "C08": 99, "C13": 87, "B03": 99, "B04": 91, "B06": 90},
    "tags": {"regions": ["anywhere"], "habitat": ["garden", "park", "meadow"], "setting": ["outdoor", "window", "seated"], "season": ["any"], "level": "introductory"}}
  ]

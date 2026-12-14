@@ -150,34 +150,34 @@
         var on = S.interests.indexOf(s.id) > -1;
         h += '<button class="sub-tile" data-act="interest" data-id="' + s.id + '" aria-pressed="' + on + '" style="' + (on ? 'outline:3px solid var(--forest)' : '') + '"><img src="' + thumb(s.plate) + '" alt=""><span>' + s.name + (S.interests[0] === s.id ? ' <i class="tag live">First</i>' : '') + (s.live ? '' : ' <i class="tag">Preview</i>') + '</span></button>';
       });
-      h += '</div>' + (S.interests.length ? '<button class="btn" data-act="ob-next">Continue</button>' : '<button class="btn" disabled>Pick at least one</button>') + '<button class="btn ghost" data-act="ob-skip">Skip setup</button>';
+      h += '</div>' + (S.interests.length ? '<button class="btn" data-act="ob-next">Next: your experience</button>' : '<button class="btn" disabled>Pick at least one</button>') + '<button class="btn ghost" data-act="ob-skip">Skip setup</button>';
     } else if (n === 2) {
       h += '<div class="p-h">How much do you know already?</div>';
       ['Complete beginner', 'Casual nature enthusiast', 'Experienced naturalist', 'Professional or educator'].forEach(function (l, i) {
         h += '<button class="choice" data-act="level" data-i="' + i + '" aria-pressed="' + (S.level === i) + '">' + l + '</button>';
       });
-      h += '<button class="btn" data-act="ob-next">Continue</button>';
+      h += '<button class="btn" data-act="ob-next">Next: time and access</button>';
     } else if (n === 3) {
       h += '<div class="p-h">Time and access</div><p class="p-sm">How long is a good session?</p>';
       [5, 10, 20].forEach(function (m) { h += '<button class="choice" data-act="minutes" data-m="' + m + '" aria-pressed="' + (S.minutes === m) + '">' + m + ' minutes</button>'; });
-      h += '<label class="switch">I\'ll mostly do missions from home or seated<input type="checkbox" data-act="home"' + (S.home ? ' checked' : '') + '></label><button class="btn" data-act="ob-next">Continue</button>';
+      h += '<label class="switch">I\'ll mostly do missions from home or seated<input type="checkbox" data-act="home"' + (S.home ? ' checked' : '') + '></label><button class="btn" data-act="ob-next">Next: your region</button>';
     } else if (n === 4) {
       var rr = reg(S.region);
       h += '<div class="p-h">Where are you, roughly?</div><p class="p-sm">Tap your region on the map. You choose it yourself, and Wildway never reads your location. Near me and Garden use it.</p>' + mapHtml(S.region);
       h += '<p class="p-sm">' + (rr ? '<b>' + esc(rr.name) + '.</b> Near me and Garden will use it.' : 'Colored regions have a regional bird course. Every course works anywhere, so you can skip this.') + '</p>';
-      h += '<button class="btn" data-act="ob-next">' + (rr ? 'Continue' : 'Skip for now') + '</button>';
+      h += '<button class="btn" data-act="ob-next">' + (rr ? 'Next: your first unit' : 'Skip the region for now') + '</button>';
     } else {
       var first = picks()[0] || 'birds', rest = picks().slice(1), fc = course(first);
       if (fc) {
         var sc = cunitMeta(first, startCode(fc)), core = fc.units.filter(function (u) { return u.kind === 'core'; });
         h += '<div class="p-h">Your course</div><p class="p-sm">' + esc(fc.title) + ' has ' + core.length + ' units, ' + (fc.units.length - core.length) + ' optional bonus units and a closing walk. You can take the units in any order.</p><div class="card">';
-        core.forEach(function (u) { h += '<div class="list-row' + (u.code === sc.code ? ' pick' : '') + '"><span>' + u.n + '. ' + esc(u.t) + '</span>' + (u.code === sc.code ? '<b class="tag live">Start</b>' : '') + '</div>'; });
+        core.forEach(function (u) { h += '<div class="list-row' + (u.code === sc.code ? ' pick' : '') + '"><span>' + u.n + '. ' + esc(u.t) + '</span>' + (u.code === sc.code ? '<b class="tag live">First unit</b>' : '') + '</div>'; });
         h += '</div><p><b>Suggested start: Unit ' + sc.n + ', ' + esc(sc.t) + '.</b> ' + START_WHY_C[S.level] + '</p>';
         h += '<button class="btn" data-act="ob-start" data-id="' + first + '" data-u="' + sc.code + '">Open Unit ' + sc.n + '</button>';
       } else {
         var su = units('birds')[START[S.level] - 1];
         h += '<div class="p-h">Your course</div><p class="p-sm">The bird course has ten units. It starts in the backyard and ends with conservation, and you can take it in any order.</p><div class="card">';
-        units('birds').forEach(function (u) { h += '<div class="list-row' + (u.n === su.n ? ' pick' : '') + '"><span>' + u.n + '. ' + esc(u.t) + '</span>' + (u.n === su.n ? '<b class="tag live">Start</b>' : '') + '</div>'; });
+        units('birds').forEach(function (u) { h += '<div class="list-row' + (u.n === su.n ? ' pick' : '') + '"><span>' + u.n + '. ' + esc(u.t) + '</span>' + (u.n === su.n ? '<b class="tag live">First unit</b>' : '') + '</div>'; });
         h += '</div><p><b>Suggested start: Unit ' + su.n + ', ' + esc(su.t) + '.</b> ' + START_WHY[S.level] + '</p><button class="btn" data-act="ob-start" data-id="birds">Open Unit ' + su.n + '</button>';
       }
       h += '<button class="btn ghost" data-act="ob-done" data-id="' + first + '">See the whole course</button>';
@@ -186,7 +186,7 @@
     return h + '</div>';
   };
   V.welcome = function () {
-    return '<div class="pad"><div class="full"><img src="' + img(78) + '" alt="A painted trail toward a mountain valley"></div><div class="p-h">Wildway</div><p>Get back out into the real world. Learn what lives around you, then go and find it.</p><button class="btn" data-act="ob-next">Get started</button><p class="p-sm" style="text-align:center">No account. Works offline.</p></div>';
+    return '<div class="pad"><div class="full"><img src="' + img(78) + '" alt="A painted trail toward a mountain valley"></div><div class="p-h">Wildway</div><p>Get back out into the real world. Learn what lives around you, then go and find it.</p><button class="btn" data-act="ob-next">Set up your courses</button><p class="p-sm" style="text-align:center">No account. Works offline.</p></div>';
   };
 
   V.learn = function () {
@@ -200,7 +200,7 @@
     }
     if (S.view === 'now') {
       var pk = picks();
-      h += '<div class="p-h">Right now</div><div class="p-h2" style="margin-top:0">' + (S.pts ? 'Pick up where you left off' : 'Start here') + '</div>';
+      h += '<div class="p-h">Right now</div><div class="p-h2" style="margin-top:0">' + (S.pts ? 'Pick up where you left off' : 'Suggested first unit') + '</div>';
       if (!pk.length) h += '<div class="card"><p style="margin-top:0">You haven\'t picked a course yet.</p><button class="btn" data-act="sheet">Choose a course</button></div>';
       pk.forEach(function (id) {
         var x = subj(id), cx = course(id);
@@ -268,7 +268,7 @@
   V.unlock = function (r) {
     var cm = r.c && cunitMeta(r.c, r.u), u = cm ? { t: cm.t } : units(r.s)[r.n - 1], tot = cm ? course(r.c).counts.core : units(r.s).length;
     var go2 = cm ? 'data-c="' + r.c + '" data-u="' + r.u + '"' : 'data-s="' + r.s + '" data-n="' + r.n + '"';
-    return V.learn() + '<div class="sheet" data-act="close-sheet"><div role="dialog" aria-label="Unlock the course" data-stop="1"><span class="tag beta">Demo</span><div class="p-h" style="margin-top:8px">Level 2 · The full course</div><p>Units 3 to ' + tot + (cm ? ', the bonus units' : '') + ', every field mission, and the walk that ends the course. You were opening <b>' + esc(u.t) + '</b>.</p><p class="note">If a course ever costs money, this is where you would be asked. In this demo the unlock costs nothing.</p><button class="btn" data-act="do-unlock" ' + go2 + '>Unlock</button><button class="btn ghost" data-act="close-sheet">Not now</button></div></div>';
+    return V.learn() + '<div class="sheet" data-act="close-sheet"><div role="dialog" aria-label="Unlock the course" data-stop="1"><span class="tag beta">Demo</span><div class="p-h" style="margin-top:8px">Level 2 · The full course</div><p>Units 3 to ' + tot + (cm ? ', the bonus units' : '') + ', every field mission, and the walk that ends the course. You were opening <b>' + esc(u.t) + '</b>.</p><p class="note">If a course ever costs money, this is where you would be asked. In this demo the unlock costs nothing.</p><button class="btn" data-act="do-unlock" ' + go2 + '>Unlock Level 2 at no cost</button><button class="btn ghost" data-act="close-sheet">Not now</button></div></div>';
   };
   V.lesson = function (r) {
     var L = C.play[r.id], n = L.cards.length, tot = n + L.qs.length + 1, h = '<div class="pad">' + backBtn('Unit ' + L.unit) + '<div class="progress"><i style="width:' + Math.round(((S.li + S.lq + 1) / tot) * 100) + '%"></i></div>';
@@ -282,13 +282,13 @@
       h += '<p class="ctext' + (c.k === 'discover' ? ' q' : '') + '">' + esc(c.x) + '</p>';
       if (c.cap) h += '<p class="p-sm"><b>What you\'d hear:</b> ' + esc(c.cap) + ' The app plays a real, credited recording; this page has no audio.</p>';
       if (c.s.length) h += '<p class="src">Source: ' + c.s.map(esc).join(', ') + '</p>';
-      return h + '<button class="btn" data-act="l-next">' + (c.k === 'arrive' ? 'Begin' : 'Continue') + '</button></div>';
+      return h + '<button class="btn" data-act="l-next">' + (c.k === 'arrive' ? 'Begin the lesson' : 'Next card') + '</button></div>';
     }
     if (S.lq < L.qs.length) {
       var Q = L.qs[S.lq], a = S.lans[S.lq];
       h += '<p class="kind">Recall ' + (S.lq + 1) + ' of ' + L.qs.length + '</p><p class="ctext q">' + esc(Q.p) + '</p>';
       Q.o.forEach(function (o, i) { h += '<button class="choice' + (a === undefined ? '' : i === Q.a ? ' right' : a === i ? ' wrong' : '') + '" data-act="l-ans" data-i="' + i + '"' + (a !== undefined ? ' disabled' : '') + '>' + esc(o) + '</button>'; });
-      if (a !== undefined) h += '<button class="btn" data-act="l-qnext">Continue</button>';
+      if (a !== undefined) h += '<button class="btn" data-act="l-qnext">' + (S.lq + 1 < L.qs.length ? 'Next question' : 'Finish the lesson') + '</button>';
       return h + '</div>';
     }
     var rk = rank();
@@ -332,7 +332,7 @@
   };
   V.reflect = function (id) {
     var m = id === 'birds' ? BIRD_MISSION : subj(id).mission;
-    return '<div class="pad"><div class="p-h">Mission done</div><p>' + m.prompt + '</p><textarea id="jr" rows="3" maxlength="200" aria-label="One line for your journal" placeholder="One line is enough"></textarea><button class="btn" data-act="journal-save" data-id="' + id + '">Save to journal</button><button class="btn ghost" data-act="journal-skip">Skip</button></div>';
+    return '<div class="pad"><div class="p-h">Mission done</div><p>' + m.prompt + '</p><textarea id="jr" rows="3" maxlength="200" aria-label="One line for your journal" placeholder="One line is enough"></textarea><button class="btn" data-act="journal-save" data-id="' + id + '">Save to journal</button><button class="btn ghost" data-act="journal-skip">Skip the journal</button></div>';
   };
 
   var GUIDES = {
@@ -437,7 +437,7 @@
     if (!u) return waiting(r.c);
     var f = u.flags || {}, all = cunits(r.c), i = all.indexOf(m), core = all.filter(function (x) { return x.kind === 'core'; }).length;
     var h = '<div class="pad">' + backBtn(c.title + ' course') + (m.art ? '<img class="uart" src="' + img(m.art) + '" alt="' + esc(ART_ALT[m.art] || '') + '"><p class="p-sm" style="margin:4px 0 0">AI illustration</p>' : '') + '<p class="p-sm" style="margin:6px 0 0">' + esc(c.title) + ' · ' + (m.kind === 'bonus' ? m.label + ', optional' : 'Level ' + m.level + ' · Unit ' + m.n + ' of ' + core) + '</p><div class="p-h">' + esc(u.title) + '</div>';
-    h += '<p class="kind">Before the lessons</p><p class="ctext q">' + esc(u.prompt) + '</p>';
+    h += /\?\s*$/.test(u.prompt) ? '<p class="kind">Before the lessons</p><p class="ctext q">' + esc(u.prompt) + '</p>' : '<p class="kind">Unit focus</p><p class="ctext">' + esc(u.prompt) + '</p>';
     if (f.before_guess) h += '<p class="note">Write one guess in pencil and leave room beside it for the observation that could change your mind. You come back to it after the boss question.</p>';
     if (u.notebook || u.notebook_table) {
       h += '<div class="p-h2">Your notebook</div><div class="card">' + (u.notebook_invented || f.invented ? '<p class="kind">Invented record for practice</p>' : '');
@@ -457,7 +457,7 @@
     h += '<div class="p-h2">Lessons</div>';
     u.lessons.forEach(function (l, j) {
       var dn = S.done[l.id];
-      h += '<button class="card row" data-act="clesson" data-c="' + r.c + '" data-u="' + r.u + '" data-i="' + j + '"><span class="mark' + (dn ? ' gold' : '') + '">' + (dn ? '✓' : j + 1) + '</span><div><b>' + esc(l.title) + '</b><span>' + (dn ? 'Done · +10' : 'About five minutes') + '</span></div></button>';
+      h += '<button class="card row" data-act="clesson" data-c="' + r.c + '" data-u="' + r.u + '" data-i="' + j + '"><span class="mark' + (dn ? ' gold' : '') + '">' + (dn ? '✓' : j + 1) + '</span><div><b>' + esc(l.title) + '</b><span>' + (dn ? 'Done · +10' : 'Lesson ' + (j + 1) + ' of ' + u.lessons.length + (l.objectives ? ' · about ten minutes' : ' · about five minutes')) + '</span></div></button>';
     });
     h += '<button class="btn small ghost" data-act="pick" data-id="set:unit:' + m.id + '">Add this unit\'s ' + u.lessons.length + ' cards to a deck</button>';
     h += '<div class="p-h2">Put it together</div>';
@@ -468,7 +468,23 @@
     return h + '</div>';
   };
 
-  function csteps(l) { var a = ['hook', 'points', 'task', 'check']; if (l.flashback) a.push('flashback'); a.push('big'); return a; }
+  /* Lessons written to STYLE.md carry objectives and follow concept, evidence, worked example, check,
+     field task and key idea. Older lessons keep the hook, points, task and check shape until their course is rewritten. */
+  function csteps(l) {
+    if (l.objectives) { var b = ['concept']; if (l.points && l.points.length) b.push('points'); if (l.example) b.push('example'); b.push('check', 'task'); if (l.flashback) b.push('flashback'); b.push('big'); return b; }
+    var a = ['hook', 'points', 'task', 'check']; if (l.flashback) a.push('flashback'); a.push('big'); return a;
+  }
+  var STEP_OLD = { hook: 'Opening question', points: 'What we know', task: 'Your turn', check: 'Quick check', flashback: 'Looking back', big: 'The big idea' };
+  var STEP_NEW = { concept: 'Concept', points: 'Evidence', example: 'Worked example', check: 'Check your understanding', task: 'Field task', flashback: 'Connection to an earlier unit', big: 'Key idea' };
+  function cmcq(l) {
+    var a = (S.cpick || {})[l.id], h = '<p class="ctext q">' + esc(l.check) + '</p>';
+    l.options.forEach(function (o, i) {
+      var cls = a === undefined ? '' : o.correct ? ' right' : a === i ? ' wrong' : '';
+      h += '<button class="choice' + cls + '" data-act="c-ans" data-i="' + i + '"' + (a !== undefined ? ' disabled' : '') + '>' + esc(o.text) + (a !== undefined ? '<span class="why">' + (o.correct ? 'Correct. ' : a === i ? 'Your answer, and not correct. ' : 'Not correct. ') + esc(o.why) + '</span>' : '') + '</button>';
+    });
+    if (a === undefined) h += '<p class="p-sm">Choose an answer to see the feedback on every option.</p>';
+    return h;
+  }
   V.clesson = function (r) {
     var u = cunitBody(r.c, r.u);
     if (!u) return waiting(r.c);
@@ -478,8 +494,22 @@
       var nx = u.lessons[r.i + 1];
       return h + '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Lesson complete</div><p>+10 field points. Its quick check is now in your From lessons deck in Review.</p></div>' + nearBox(r.c + '/' + r.u, r.c) + (nx ? '<button class="btn" data-act="clesson" data-c="' + r.c + '" data-u="' + r.u + '" data-i="' + (r.i + 1) + '">Next: ' + esc(nx.title) + '</button>' : '<button class="btn" data-act="ccase" data-c="' + r.c + '" data-u="' + r.u + '">Go to the case study</button>') + '<button class="btn ghost" data-act="back">Back to ' + cunitMeta(r.c, r.u).label + '</button></div>';
     }
-    var label = { hook: 'Start here', points: 'What we know', task: 'Your turn', check: 'Quick check', flashback: 'Looking back', big: 'The big idea' }[k];
+    var NAMES = l.objectives ? STEP_NEW : STEP_OLD, label = NAMES[k];
     h += '<p class="kind">' + label + ' · Lesson ' + (r.i + 1) + ' of ' + u.lessons.length + '</p>';
+    if (l.objectives) {
+      if (k === 'concept') {
+        h += '<div class="p-h">' + esc(l.title) + '</div><div class="card"><p class="kind" style="margin-top:0">Learning objectives</p><ul class="recap">' + l.objectives.map(function (o) { return '<li>' + esc(o.text) + '<span class="codes">' + esc(o.codes.join(' · ')) + '</span></li>'; }).join('') + '</ul></div>';
+        h += '<p class="ctext">' + esc(l.concept) + '</p>';
+        if (l.terms && l.terms.length) h += '<dl class="terms">' + l.terms.map(function (t) { return '<dt>' + esc(t.term) + '</dt><dd>' + esc(t.def) + '</dd>'; }).join('') + '</dl>';
+      } else if (k === 'points') h += claims(r.c, l.points);
+      else if (k === 'example') h += '<p class="ctext">' + esc(l.example) + '</p>';
+      else if (k === 'check') h += cmcq(l);
+      else if (k === 'task') h += '<p class="ctext">' + esc(l.task) + '</p><p class="p-sm">Paper and pencil are enough. Nothing you write leaves this page.</p>';
+      else if (k === 'flashback') h += '<p class="ctext q">' + esc(l.flashback) + '</p>' + reveal(l.id + '/fb', 'Answer', l.flashback_answer);
+      else h += claims(r.c, l.big, 'ctext q');
+      if (k === 'check' && (S.cpick || {})[l.id] === undefined) return h + '</div>';
+      return h + '<button class="btn" data-act="c-next">' + (S.cs + 1 >= st.length ? 'Finish the lesson' : 'Next: ' + NAMES[st[S.cs + 1]]) + '</button></div>';
+    }
     if (k === 'hook') {
       h += '<div class="p-h">' + esc(l.title) + '</div>' + (l.hook.length ? claims(r.c, l.hook) : '<p class="ctext">' + esc(l.hook_text || '') + '</p>');
       h += '<p class="note">Pause here and predict what comes next before you go on.</p>';
@@ -488,7 +518,7 @@
     else if (k === 'check') h += '<p class="ctext q">' + esc(l.check) + '</p><p class="p-sm">Answer in your head or on paper first.</p>' + reveal(l.id + '/check', 'Answer', l.answer);
     else if (k === 'flashback') h += '<p class="ctext q">' + esc(l.flashback) + '</p>' + reveal(l.id + '/fb', 'Answer', l.flashback_answer);
     else h += claims(r.c, l.big, 'ctext q');
-    return h + '<button class="btn" data-act="c-next">' + (k === 'big' ? 'Finish the lesson' : 'Continue') + '</button></div>';
+    return h + '<button class="btn" data-act="c-next">' + (S.cs + 1 >= st.length ? 'Finish the lesson' : 'Next: ' + NAMES[st[S.cs + 1]].toLowerCase()) + '</button></div>';
   };
 
   function bigIdea(u, id) { var c = null; u.lessons.forEach(function (l) { l.big.forEach(function (b) { if (b.id === id) c = b; }); }); return c; }
@@ -808,7 +838,7 @@
   }
   function setRow(s) {
     var n = setCards(s).length;
-    return '<div class="card row" style="cursor:default"><div style="flex:1"><b>' + esc(s.title) + '</b><span>' + n + ' cards</span></div><button class="btn small ghost" data-act="pick" data-id="' + esc(s.id) + '">Add</button></div>';
+    return '<div class="card row" style="cursor:default"><div style="flex:1"><b>' + esc(s.title) + '</b><span>' + n + ' cards</span></div><button class="btn small ghost" data-act="pick" data-id="' + esc(s.id) + '">Add to a deck</button></div>';
   }
   V.deck = function (id) {
     var d = deckBy(id); if (!d) return '<div class="pad">' + backBtn('Decks') + '<p>This deck was deleted.</p></div>';
@@ -876,7 +906,7 @@
       h += '<p class="p-sm">State or province, if you like:</p><div class="chips">' + r.subs.map(function (x) { return '<button class="chip" data-act="p-sub" data-id="' + x.key + '" aria-pressed="' + (x.key === S.psub) + '">' + esc(x.name) + '</button>'; }).join('') + '</div>';
       if (r.ecoregions.length) h += '<p class="p-sm">Landscape, if you know it. This narrows the list further.</p><div class="chips">' + r.ecoregions.map(function (x) { return '<button class="chip" data-act="p-eco" data-id="' + x.key + '" aria-pressed="' + (x.key === S.peco) + '">' + esc(x.name) + '</button>'; }).join('') + '</div>';
     }
-    return h + '<button class="btn small" data-act="p-done">Done</button></div>';
+    return h + '<button class="btn small" data-act="p-done">Save this place</button></div>';
   }
   V.near = function () {
     var h = '<div class="pad"><div class="p-h">Near me</div>';
@@ -935,7 +965,7 @@
       var on = q.type === 'one' ? a === o.id : (a || []).indexOf(o.id) > -1;
       h += '<button class="choice" data-act="g-ans" data-q="' + q.id + '" data-id="' + o.id + '" aria-pressed="' + on + '">' + esc(o.label) + (o.hint ? '<br><span class="p-sm">' + esc(o.hint) + '</span>' : '') + '</button>';
     });
-    if (q.type === 'many') h += '<button class="btn" data-act="g-next"' + (!q.optional && !(a && a.length) ? ' disabled' : '') + '>' + (q.optional && !(a && a.length) ? 'None of these' : 'Continue') + '</button>';
+    if (q.type === 'many') h += '<button class="btn" data-act="g-next"' + (!q.optional && !(a && a.length) ? ' disabled' : '') + '>' + (q.optional && !(a && a.length) ? 'None of these' : 'Next question') + '</button>';
     if (S.gs > 0) h += '<button class="btn ghost" data-act="g-back">Back</button>';
     return h + '</div>';
   };
@@ -1044,7 +1074,8 @@
         else if (top() && top().k === 'safety') { S.route = []; S.subject = d.id; S.view = 'trail'; } break;
       case 'cunit': if (subj(d.c) && subj(d.c).safety && !S['safe_' + d.c]) { S.route = []; S.tab = 'learn'; S.pendingUnit = { c: d.c, u: d.u }; go({ k: 'safety', id: d.c }); } else openCUnit(d.c, d.u); break;
       case 'cunit-nav': back(); if (clocked(cunitMeta(d.c, d.u))) go({ k: 'unlock', c: d.c, u: d.u }); else go({ k: 'cunit', c: d.c, u: d.u }); break;
-      case 'clesson': if (top() && top().k === 'clesson') back(); go({ k: 'clesson', c: d.c, u: d.u, i: +d.i }); S.cs = 0; break;
+      case 'clesson': if (top() && top().k === 'clesson') back(); go({ k: 'clesson', c: d.c, u: d.u, i: +d.i }); S.cs = 0; if (S.cpick) delete S.cpick[d.c + '/' + d.u + '/' + (+d.i + 1)]; break;
+      case 'c-ans': var ql = top(), qu = cunitBody(ql.c, ql.u), qx = qu && qu.lessons[ql.i]; if (qx) { S.cpick = S.cpick || {}; if (S.cpick[qx.id] === undefined) S.cpick[qx.id] = +d.i; } keep = true; break;
       case 'c-next': var cl = top(), cu = cunitBody(cl.c, cl.u); S.cs++; if (cu && S.cs >= csteps(cu.lessons[cl.i]).length) finishLesson(cu.lessons[cl.i].id); break;
       case 'cshow': S.cshow[d.key] = 1; keep = true; break;
       case 'ccase': if (top() && top().k === 'clesson') back(); go({ k: 'ccase', c: d.c, u: d.u }); break;

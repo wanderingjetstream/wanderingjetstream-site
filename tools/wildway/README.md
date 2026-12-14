@@ -50,11 +50,24 @@ Every course, unit and lesson has a stable id: `plants`, `plants/C03`, `plants/C
 
 ### Inside a bundle
 
-A unit has an opening prompt, an optional notebook exercise (with a table and a note when its records are invented), an optional clue, six lessons, a case study, a boss question and their model answers. A lesson has a hook, key points, a task, a quick check with its answer, an optional look back at an earlier unit, and its big idea.
+A unit has an opening prompt, an optional notebook exercise (with a table and a note when its records are invented), an optional clue, six lessons, a case study, a boss question and their model answers.
 
-Every factual statement is a claim: `{id, mark, text, src}`. `mark` is `supported`, `disputed` or `popular`, and the app labels the last two so a learner can see where the record is less settled. `src` lists source codes from the course's `sources`, each with a title and a link. Claims are kept word for word from the PDF. The copy edit only touched the prose around them. The one exception is the fact check below.
+A lesson written to `STYLE.md` (today, every ecology lesson) has `objectives` (one or two, each with College Board and NGSS codes from `style/standards.json`), `terms` with definitions, a `concept`, evidence claims in `points`, a worked `example`, a `check` with three or four `options` (each with `correct` and `why`) and its `answer`, a field `task`, an optional look back at an earlier unit, and one key-idea claim in `big`. The app shows those steps in that order and names the next step on each button. A lesson not yet rewritten keeps the older shape: a hook, key points, a task, a quick check with its answer, an optional look back and its big idea. The app tells the two apart by the presence of `objectives`. A review card is the lesson's `check` on the front and its `answer` on the back in both shapes.
+
+Every factual statement is a claim: `{id, mark, text, src}`. `mark` is `supported`, `disputed` or `popular`, and the app labels the last two so a learner can see where the record is less settled. `src` lists source codes from the course's `sources`, each with a title and a link. In the courses not yet rewritten, claims are kept word for word from the PDF apart from the fact check below. In ecology, the December 2026 style pass restated every claim impersonally and precisely, keeping its id, mark and sources, and added 171 claims, each checked on its listed source page. The supporting sentences for those are in `review/ecology-2026-12/`.
 
 The PDF repeated the same instructions in most units ("Write one guess in pencil", "Write your first answer, then defend a different one" and so on, 154 times in all). The edit took those out of the text and turned them into flags on the unit: `before_guess`, `boss_two_answers`, `return_to_guess`, `table_prediction`, `invented` and `schematic`. The app words each instruction once, where it belongs. A field ending in `_figure` (30 of them) means the exercise depended on a practice drawing that isn't on the website yet, and the app says so.
+
+## Style
+
+`STYLE.md` sets the register, titles, learning objectives, lesson shape and reading level for every course. `validate.py` runs `style/check.py` on every lesson course. A course with `"style": "strict"` in `catalog.config.json` fails the build on any style problem. The others are counted and printed, and `python3 -I tools/wildway/validate.py --style-detail` lists each problem. The rollout rewrites one course and then marks it strict, so the old patterns cannot come back.
+
+The checker can also run on one source file or one unit while a course is being rewritten:
+
+```
+python3 -I tools/wildway/style/check.py tools/wildway/source/ecology.json
+python3 -I tools/wildway/style/check.py path/to/C01.json --unit
+```
 
 ## Free and paid
 
@@ -104,6 +117,7 @@ The same data works in the app with no change of shape:
 
 - 30 exercises mention a practice drawing that isn't on the site yet.
 - The PDF's Notes on Accuracy and Who's Who sections aren't imported.
-- The walks were imported as written and not line-edited.
+- The walks were imported as written and not line-edited, apart from the ecology walk's titles and introductions.
+- Only ecology is written to `STYLE.md` so far. The other eight courses, the bird course and the page copy still use the older style, and `validate.py` prints how many style problems each has.
 - Near me and Garden run on made-up examples. Real local lessons, walks and listings, and garden plant lists outside the Mid-Atlantic, are not built.
 - The bird course in `course.js` still uses British spelling (colour, centre). It is generated in the private bird-data repo, so it wasn't changed here.

@@ -266,3 +266,6 @@ button.chip[aria-pressed="true"]{background:var(--forest);color:var(--on-forest)
 .bloom span b{display:block;font-size:12px;color:var(--text-2)}
 .bloom span.gap{background:var(--surface);border-style:dashed}
 .choice .p-sm{color:var(--text-2)}
+.choice .why{display:block;overflow-wrap:anywhere;margin-top:8px;font-size:15px;line-height:1.4;color:var(--text-2)}
+.recap .codes{display:block;font-size:13px;color:var(--text-2);margin-top:2px}
+.terms{margin:12px 0;overflow-wrap:anywhere}.terms dt{font-weight:600;margin-top:10px}.terms dd{margin:2px 0 0;color:var(--text-2);font-size:15px;line-height:1.4}

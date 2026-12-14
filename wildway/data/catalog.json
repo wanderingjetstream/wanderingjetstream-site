@@ -6830,8 +6830,8 @@
   {
    "id": "ecology",
    "title": "Ecology",
-   "subtitle": "Two windows in the same garden",
-   "intro": "Eight flowers stand under a branch. Four stand beside a pale wall. You have time to watch both. The caretaker asks which patch deserves a seat. What would you count before you answered?",
+   "subtitle": "Populations, communities and ecosystems in the field",
+   "intro": "This course covers field ecology at the level of AP Biology and AP Environmental Science: sampling design, detection, population growth, species interactions, food webs, energy flow and nutrient cycling, biodiversity, succession, connectivity, evolution and conservation. Each lesson states its learning objectives and their AP and NGSS codes, presents evidence from published studies and reference texts, and works through an example before a check and a field task.",
    "author": {
     "kind": "wildway",
     "drafted": "ai",
@@ -6874,32 +6874,32 @@
      "kind": "core",
      "n": 1,
      "label": "Unit 1",
-     "t": "Where Does a Patch End?",
+     "t": "Sampling design and boundaries",
      "level": 1,
      "lessons": [
       {
        "id": "ecology/C01/1",
-       "t": "Who owns the edge?"
+       "t": "Boundary rules for quadrat counts"
       },
       {
        "id": "ecology/C01/2",
-       "t": "What counts as one?"
+       "t": "Presence and intensity in flowering records"
       },
       {
        "id": "ecology/C01/3",
-       "t": "Which patch looks fuller?"
+       "t": "Population density"
       },
       {
        "id": "ecology/C01/4",
-       "t": "Could the middle mislead you?"
+       "t": "Dispersion patterns and sample placement"
       },
       {
        "id": "ecology/C01/5",
-       "t": "Would you choose the prettiest square?"
+       "t": "Random placement of quadrats"
       },
       {
        "id": "ecology/C01/6",
-       "t": "Where would you look again?"
+       "t": "Stratified sampling and weighted means"
       }
      ],
      "art": 92
@@ -6910,32 +6910,32 @@
      "kind": "core",
      "n": 2,
      "label": "Unit 2",
-     "t": "Counting What You Cannot See",
+     "t": "Detection and occupancy",
      "level": 1,
      "lessons": [
       {
        "id": "ecology/C02/1",
-       "t": "Was anything there?"
+       "t": "Imperfect detection and false absences"
       },
       {
        "id": "ecology/C02/2",
-       "t": "Who had longer to look?"
+       "t": "Survey effort and detection rates"
       },
       {
        "id": "ecology/C02/3",
-       "t": "Six visits or six visitors?"
+       "t": "Detections, individuals and N-mixture models"
       },
       {
        "id": "ecology/C02/4",
-       "t": "Can the first sight change the next?"
+       "t": "Observer effects on redetection"
       },
       {
        "id": "ecology/C02/5",
-       "t": "What did the zero mean?"
+       "t": "Zero counts and valid survey effort"
       },
       {
        "id": "ecology/C02/6",
-       "t": "How often should you return?"
+       "t": "The closure assumption in occupancy models"
       }
      ]
     },
@@ -6945,32 +6945,32 @@
      "kind": "core",
      "n": 3,
      "label": "Unit 3",
-     "t": "How Many Can Live Here?",
+     "t": "Population growth and carrying capacity",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/C03/1",
-       "t": "What came through the gate?"
+       "t": "The BIDE model of population change"
       },
       {
        "id": "ecology/C03/2",
-       "t": "Can nothing change while everything moves?"
+       "t": "Net change and hidden demographic turnover"
       },
       {
        "id": "ecology/C03/3",
-       "t": "What would doubling cost?"
+       "t": "Exponential growth"
       },
       {
        "id": "ecology/C03/4",
-       "t": "Why might growth slow?"
+       "t": "Logistic growth and carrying capacity"
       },
       {
        "id": "ecology/C03/5",
-       "t": "Is there a hard ceiling?"
+       "t": "Overshoot and oscillation around carrying capacity"
       },
       {
        "id": "ecology/C03/6",
-       "t": "What if the limit moves?"
+       "t": "Changing carrying capacity"
       }
      ]
     },
@@ -6980,32 +6980,32 @@
      "kind": "core",
      "n": 4,
      "label": "Unit 4",
-     "t": "Living Together",
+     "t": "Species interactions and community ecology",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/C04/1",
-       "t": "Would you call them friends?"
+       "t": "Co-occurrence and direct interaction"
       },
       {
        "id": "ecology/C04/2",
-       "t": "Who runs short first?"
+       "t": "Interspecific competition"
       },
       {
        "id": "ecology/C04/3",
-       "t": "Same effect everywhere?"
+       "t": "The niche and context-dependent competition"
       },
       {
        "id": "ecology/C04/4",
-       "t": "What would count as help?"
+       "t": "Mutualism, commensalism and parasitism"
       },
       {
        "id": "ecology/C04/5",
-       "t": "Can sharing hide competition?"
+       "t": "Resource partitioning"
       },
       {
        "id": "ecology/C04/6",
-       "t": "What if both kept moving?"
+       "t": "Temporal aggregation in co-occurrence surveys"
       }
      ],
      "art": 91
@@ -7016,32 +7016,32 @@
      "kind": "core",
      "n": 5,
      "label": "Unit 5",
-     "t": "Pull One Thread",
+     "t": "Food webs and trophic cascades",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/C05/1",
-       "t": "Which way does the arrow point?"
+       "t": "Energy flow arrows in food webs"
       },
       {
        "id": "ecology/C05/2",
-       "t": "Can one mouth join two chains?"
+       "t": "Food chains within food webs"
       },
       {
        "id": "ecology/C05/3",
-       "t": "Who benefits two steps away?"
+       "t": "Indirect effects and trophic cascades"
       },
       {
        "id": "ecology/C05/4",
-       "t": "Why can an uncommon member matter?"
+       "t": "Keystone species and interaction strength"
       },
       {
        "id": "ecology/C05/5",
-       "t": "Where is the alternative route?"
+       "t": "Alternative prey and diet composition"
       },
       {
        "id": "ecology/C05/6",
-       "t": "Could the bottom move first?"
+       "t": "Bottom-up and top-down control"
       }
      ],
      "art": 90
@@ -7052,32 +7052,32 @@
      "kind": "core",
      "n": 6,
      "label": "Unit 6",
-     "t": "What Returns and What Moves On?",
+     "t": "Energy flow and matter cycling",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/C06/1",
-       "t": "Where did the leaf get its carbon?"
+       "t": "Carbon fixation in photosynthesis"
       },
       {
        "id": "ecology/C06/2",
-       "t": "What does the plant spend?"
+       "t": "Gross and net primary productivity"
       },
       {
        "id": "ecology/C06/3",
-       "t": "Does every bite become growth?"
+       "t": "Assimilation and net production efficiency"
       },
       {
        "id": "ecology/C06/4",
-       "t": "Where does the missing energy go?"
+       "t": "Respiration and metabolic heat loss"
       },
       {
        "id": "ecology/C06/5",
-       "t": "Can an atom come back?"
+       "t": "Carbon cycling and one-way energy flow"
       },
       {
        "id": "ecology/C06/6",
-       "t": "Where did the boundary move?"
+       "t": "System boundaries and nutrient runoff"
       }
      ],
      "art": 100
@@ -7088,32 +7088,32 @@
      "kind": "core",
      "n": 7,
      "label": "Unit 7",
-     "t": "Many Ways to Be Diverse",
+     "t": "Measuring biodiversity",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/C07/1",
-       "t": "How many different kinds?"
+       "t": "Species richness"
       },
       {
        "id": "ecology/C07/2",
-       "t": "Who fills the frame?"
+       "t": "Relative abundance and species evenness"
       },
       {
        "id": "ecology/C07/3",
-       "t": "What escaped your list?"
+       "t": "Sampling effort and undetected species"
       },
       {
        "id": "ecology/C07/4",
-       "t": "What does each kind do?"
+       "t": "Functional traits and functional diversity"
       },
       {
        "id": "ecology/C07/5",
-       "t": "Can traits reach another layer?"
+       "t": "Plant trait diversity and litter communities"
       },
       {
        "id": "ecology/C07/6",
-       "t": "Could two plots tie and share nothing?"
+       "t": "Species composition and shared species"
       }
      ],
      "art": 92
@@ -7124,32 +7124,32 @@
      "kind": "core",
      "n": 8,
      "label": "Unit 8",
-     "t": "After a Disturbance",
+     "t": "Disturbance and ecological succession",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/C08/1",
-       "t": "Did anything survive?"
+       "t": "Biological legacies after disturbance"
       },
       {
        "id": "ecology/C08/2",
-       "t": "Where does succession start?"
+       "t": "Primary and secondary succession"
       },
       {
        "id": "ecology/C08/3",
-       "t": "Who came from next door?"
+       "t": "Colonization from margins and refuges"
       },
       {
        "id": "ecology/C08/4",
-       "t": "Which recovery ran faster?"
+       "t": "Rates of recovery"
       },
       {
        "id": "ecology/C08/5",
-       "t": "Why did the line turn down?"
+       "t": "Species turnover during succession"
       },
       {
        "id": "ecology/C08/6",
-       "t": "Back to which past?"
+       "t": "Historical reference conditions in restoration"
       }
      ],
      "art": 99
@@ -7160,32 +7160,32 @@
      "kind": "core",
      "n": 9,
      "label": "Unit 9",
-     "t": "A Connected World for Whom?",
+     "t": "Landscape connectivity and wildlife corridors",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/C09/1",
-       "t": "Does a line make a corridor?"
+       "t": "Structural and functional connectivity"
       },
       {
        "id": "ecology/C09/2",
-       "t": "Whose map is it?"
+       "t": "Corridor evaluation for species with different dispersal"
       },
       {
        "id": "ecology/C09/3",
-       "t": "What does a crossing cost?"
+       "t": "Movement cost and least-cost paths"
       },
       {
        "id": "ecology/C09/4",
-       "t": "Can an obstacle matter without stopping anyone?"
+       "t": "Delay and partial barriers to movement"
       },
       {
        "id": "ecology/C09/5",
-       "t": "What lies beyond the gate?"
+       "t": "Corridor endpoints and dispersal beyond protected areas"
       },
       {
        "id": "ecology/C09/6",
-       "t": "Did genes cross too?"
+       "t": "Gene flow and movement records"
       }
      ]
     },
@@ -7195,32 +7195,32 @@
      "kind": "core",
      "n": 10,
      "label": "Unit 10",
-     "t": "Change Across Generations",
+     "t": "Mechanisms of evolution in populations",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/C10/1",
-       "t": "Did the individual evolve?"
+       "t": "Phenotypic plasticity and environmental effects on traits"
       },
       {
        "id": "ecology/C10/2",
-       "t": "What did the offspring keep?"
+       "t": "Common garden comparisons"
       },
       {
        "id": "ecology/C10/3",
-       "t": "Who leaves descendants?"
+       "t": "Relative fitness and natural selection"
       },
       {
        "id": "ecology/C10/4",
-       "t": "Could luck do it?"
+       "t": "Genetic drift and the bottleneck effect"
       },
       {
        "id": "ecology/C10/5",
-       "t": "What came from elsewhere?"
+       "t": "Gene flow and allele frequencies"
       },
       {
        "id": "ecology/C10/6",
-       "t": "Which heights are favored?"
+       "t": "Stabilizing and directional selection"
       }
      ]
     },
@@ -7230,32 +7230,32 @@
      "kind": "core",
      "n": 11,
      "label": "Unit 11",
-     "t": "People Who Figured It Out",
+     "t": "History and methods of field ecology",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/C11/1",
-       "t": "Who taught the observer?"
+       "t": "Mentorship and the transmission of field methods"
       },
       {
        "id": "ecology/C11/2",
-       "t": "Was it the same sparrow?"
+       "t": "Marked individuals and individual histories"
       },
       {
        "id": "ecology/C11/3",
-       "t": "Who made a continent countable?"
+       "t": "Standardized surveys and the Breeding Bird Survey"
       },
       {
        "id": "ecology/C11/4",
-       "t": "Why change one thing?"
+       "t": "Manipulative experiments and keystone species"
       },
       {
        "id": "ecology/C11/5",
-       "t": "Who checked the watchers?"
+       "t": "Observer effects in long-term records"
       },
       {
        "id": "ecology/C11/6",
-       "t": "How much credit fits on a label?"
+       "t": "Observer identifiers in group projects"
       }
      ]
     },
@@ -7265,32 +7265,32 @@
      "kind": "core",
      "n": 12,
      "label": "Unit 12",
-     "t": "Modern Tools",
+     "t": "Remote sensing and vegetation indices",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/C12/1",
-       "t": "What light escapes a leaf?"
+       "t": "Leaf reflectance in visible and near infrared light"
       },
       {
        "id": "ecology/C12/2",
-       "t": "How green is a number?"
+       "t": "The Normalized Difference Vegetation Index"
       },
       {
        "id": "ecology/C12/3",
-       "t": "Can a pixel tell you who lives there?"
+       "t": "Greenness versus species richness"
       },
       {
        "id": "ecology/C12/4",
-       "t": "Compared with which season?"
+       "t": "Seasonal baselines and NDVI anomalies"
       },
       {
        "id": "ecology/C12/5",
-       "t": "What could explain the match?"
+       "t": "Correlation, confounding and rainfall anomalies"
       },
       {
        "id": "ecology/C12/6",
-       "t": "Where should the model fail?"
+       "t": "Testing competing models with targeted monitoring"
       }
      ]
     },
@@ -7300,32 +7300,32 @@
      "kind": "core",
      "n": 13,
      "label": "Unit 13",
-     "t": "Threats and Conservation",
+     "t": "Adaptive management and conservation monitoring",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/C13/1",
-       "t": "What deserves protection?"
+       "t": "Measurable management objectives"
       },
       {
        "id": "ecology/C13/2",
-       "t": "What changed next door?"
+       "t": "Before-after control-impact design"
       },
       {
        "id": "ecology/C13/3",
-       "t": "Is the cure working everywhere?"
+       "t": "Evaluating actions against success criteria"
       },
       {
        "id": "ecology/C13/4",
-       "t": "How much uncertainty matters?"
+       "t": "Value of information in monitoring"
       },
       {
        "id": "ecology/C13/5",
-       "t": "When would you stop?"
+       "t": "Decision rules in the adaptive management cycle"
       },
       {
        "id": "ecology/C13/6",
-       "t": "Which patch is yours?"
+       "t": "Permanent plots and repeat observation"
       }
      ],
      "art": 87
@@ -7336,32 +7336,32 @@
      "kind": "bonus",
      "n": 1,
      "label": "Bonus 1",
-     "t": "A Better Comparison",
+     "t": "Controlled comparisons and reference sites",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/B01/1",
-       "t": "Would you trust the later count alone?"
+       "t": "Baseline differences and the BACI design"
       },
       {
        "id": "ecology/B01/2",
-       "t": "What makes a useful twin?"
+       "t": "Choosing a matched reference site"
       },
       {
        "id": "ecology/B01/3",
-       "t": "How many trials did you run?"
+       "t": "Experimental units and pseudoreplication"
       },
       {
        "id": "ecology/B01/4",
-       "t": "A difference without a change?"
+       "t": "Main effects and interactions in BACI analysis"
       },
       {
        "id": "ecology/B01/5",
-       "t": "Who chose the reference?"
+       "t": "Defining reference conditions in advance"
       },
       {
        "id": "ecology/B01/6",
-       "t": "What would convince a skeptic?"
+       "t": "Directing further monitoring at key uncertainty"
       }
      ]
     },
@@ -7371,32 +7371,32 @@
      "kind": "bonus",
      "n": 2,
      "label": "Bonus 2",
-     "t": "The Shape of a Population",
+     "t": "Age structure and survivorship",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/B02/1",
-       "t": "Can a hundred have two futures?"
+       "t": "Age structure and population composition"
       },
       {
        "id": "ecology/B02/2",
-       "t": "Who is still here?"
+       "t": "Cohorts and age-specific mortality"
       },
       {
        "id": "ecology/B02/3",
-       "t": "Where is the steep part?"
+       "t": "Survivorship curves"
       },
       {
        "id": "ecology/B02/4",
-       "t": "How many reach adulthood?"
+       "t": "Projecting adult numbers from vital rates"
       },
       {
        "id": "ecology/B02/5",
-       "t": "Where did the adults come from?"
+       "t": "Recruitment and immigration"
       },
       {
        "id": "ecology/B02/6",
-       "t": "Which rate matters most here?"
+       "t": "Sensitivity of adult numbers to vital rates"
       }
      ]
     },
@@ -7406,32 +7406,32 @@
      "kind": "bonus",
      "n": 3,
      "label": "Bonus 3",
-     "t": "A Partnership Under Strain",
+     "t": "Mutualism and nutrient exchange",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/B03/1",
-       "t": "What travels in each direction?"
+       "t": "Bidirectional exchange in mycorrhizal associations"
       },
       {
        "id": "ecology/B03/2",
-       "t": "Who pays for nitrogen?"
+       "t": "Nitrogen fixation in legume root nodules"
       },
       {
        "id": "ecology/B03/3",
-       "t": "What is the value of one partner?"
+       "t": "Additive expectations for two partners"
       },
       {
        "id": "ecology/B03/4",
-       "t": "More than the sum?"
+       "t": "Synergy between symbionts"
       },
       {
        "id": "ecology/B03/5",
-       "t": "Did everyone gain?"
+       "t": "Measuring benefit to each partner"
       },
       {
        "id": "ecology/B03/6",
-       "t": "Will the offer hold?"
+       "t": "Context dependence in mutualism"
       }
      ],
      "art": 99
@@ -7442,32 +7442,32 @@
      "kind": "bonus",
      "n": 4,
      "label": "Bonus 4",
-     "t": "A Network of Visits",
+     "t": "Interaction networks and sampling completeness",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/B04/1",
-       "t": "What is one link?"
+       "t": "Interactions as links in a network"
       },
       {
        "id": "ecology/B04/2",
-       "t": "Who looks specialized?"
+       "t": "Apparent specialization and sampling effort"
       },
       {
        "id": "ecology/B04/3",
-       "t": "How many links are possible?"
+       "t": "Observed and possible links"
       },
       {
        "id": "ecology/B04/4",
-       "t": "Did you finish the list?"
+       "t": "Completeness of species and link inventories"
       },
       {
        "id": "ecology/B04/5",
-       "t": "Would twice the time do it?"
+       "t": "Sampling effort and accumulation curves"
       },
       {
        "id": "ecology/B04/6",
-       "t": "Did a visit do the job?"
+       "t": "Visitation and pollen deposition"
       }
      ],
      "art": 91
@@ -7478,32 +7478,32 @@
      "kind": "bonus",
      "n": 5,
      "label": "Bonus 5",
-     "t": "Nutrients on the Move",
+     "t": "Nitrogen budgets and watershed retention",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/B05/1",
-       "t": "Whose boundary does the leaf cross?"
+       "t": "Compartments and internal transfers in a nutrient budget"
       },
       {
        "id": "ecology/B05/2",
-       "t": "Where does usable nitrogen begin?"
+       "t": "Biological nitrogen fixation"
       },
       {
        "id": "ecology/B05/3",
-       "t": "What arrives from above?"
+       "t": "Atmospheric deposition as a nitrogen input"
       },
       {
        "id": "ecology/B05/4",
-       "t": "Which way did the rain carry it?"
+       "t": "Runoff and stream export of nitrogen"
       },
       {
        "id": "ecology/B05/5",
-       "t": "Is the remainder stored?"
+       "t": "Nitrogen retention and the unexplained balance"
       },
       {
        "id": "ecology/B05/6",
-       "t": "How would you close the ledger?"
+       "t": "Closing a nitrogen budget with stock measurements"
       }
      ]
     },
@@ -7513,32 +7513,32 @@
      "kind": "bonus",
      "n": 6,
      "label": "Bonus 6",
-     "t": "When Timing Slips",
+     "t": "Phenology and phenological mismatch",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/B06/1",
-       "t": "What marks the beginning?"
+       "t": "Phenophase status and the timing of onset"
       },
       {
        "id": "ecology/B06/2",
-       "t": "Does a peak last all season?"
+       "t": "Flowering intensity and peak timing"
       },
       {
        "id": "ecology/B06/3",
-       "t": "When do they meet?"
+       "t": "Overlap between flowering and visitor activity"
       },
       {
        "id": "ecology/B06/4",
-       "t": "What if both move?"
+       "t": "Timing shifts and changes in synchrony"
       },
       {
        "id": "ecology/B06/5",
-       "t": "Can overlap fall without a timing shift?"
+       "t": "Overlap measured as shared activity"
       },
       {
        "id": "ecology/B06/6",
-       "t": "Did the mismatch matter?"
+       "t": "Ecological consequences of a mismatch"
       }
      ],
      "art": 90
@@ -7549,32 +7549,32 @@
      "kind": "bonus",
      "n": 7,
      "label": "Bonus 7",
-     "t": "What Counts as Recovery?",
+     "t": "Reference conditions and restoration goals",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/B07/1",
-       "t": "Which past would you choose?"
+       "t": "Historical baselines as restoration references"
       },
       {
        "id": "ecology/B07/2",
-       "t": "Can a neighbor stand in for the past?"
+       "t": "Contemporary reference sites and comparable effort"
       },
       {
        "id": "ecology/B07/3",
-       "t": "What can history still tell you?"
+       "t": "Historical ecology and ecological legacies"
       },
       {
        "id": "ecology/B07/4",
-       "t": "Is the new state temporary?"
+       "t": "Transitional stages and persistent alternative states"
       },
       {
        "id": "ecology/B07/5",
-       "t": "What does success cost?"
+       "t": "Explicit success criteria for restoration"
       },
       {
        "id": "ecology/B07/6",
-       "t": "When should you revise the goal?"
+       "t": "Adaptive management and goal revision"
       }
      ]
     },
@@ -7584,32 +7584,32 @@
      "kind": "bonus",
      "n": 8,
      "label": "Bonus 8",
-     "t": "A Record Someone Else Can Use",
+     "t": "Data documentation and reproducibility",
      "level": 2,
      "lessons": [
       {
        "id": "ecology/B08/1",
-       "t": "Could a stranger find your window?"
+       "t": "Metadata and site documentation"
       },
       {
        "id": "ecology/B08/2",
-       "t": "Did we mean the same thing?"
+       "t": "Operational definitions and observer training"
       },
       {
        "id": "ecology/B08/3",
-       "t": "Which disagreement matters?"
+       "t": "Percent agreement between observers"
       },
       {
        "id": "ecology/B08/4",
-       "t": "Was the zero real?"
+       "t": "Missing values, true zeros and quality flags"
       },
       {
        "id": "ecology/B08/5",
-       "t": "Which version did you use?"
+       "t": "Dataset versioning and protocol changes"
       },
       {
        "id": "ecology/B08/6",
-       "t": "Would tomorrow’s reader agree?"
+       "t": "Reporting rates with units and documentation"
       }
      ]
     }
@@ -7621,13 +7621,13 @@
     "lessons": 126
    },
    "walk": {
-    "title": "Which patch deserves a second look?",
-    "seated": "The two garden windows"
+    "title": "Field investigation: visitation rates at two flower patches",
+    "seated": "Seated investigation: visitation rates from an invented record"
    },
    "bundle": {
     "src": "courses/ecology.js",
-    "bytes": 126397,
-    "sha256": "e141e13869513125"
+    "bytes": 530905,
+    "sha256": "0c517196372e328d"
    }
   }
  ]

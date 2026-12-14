@@ -6,12 +6,20 @@ Run from the repo root:  python3 -I tools/wildway/validate.py
 Checks the schema, ids, tags against the vocabulary, that the catalog and each bundle
 agree, that every claim's source code is in the course's source list, the access rules
 (a paid course never ships its lessons in the static site), and the house copy rules.
+
+It also runs the style checker in style/check.py (the rules in STYLE.md) on every lesson
+course. A course with "style": "strict" in catalog.config.json fails on any style problem.
+The others are counted and printed, so the rollout can switch them on one at a time.
+Pass --style-detail to list every style problem in the courses that are not yet strict.
 """
 import hashlib
 import json
 import os
 import re
 import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "style"))
+import check as style  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SITE = os.path.join(ROOT, "wildway")
@@ -78,6 +86,9 @@ def walk_text(where, o, claim=""):
 
 
 def main():
+    cfg = json.load(open(os.path.join(ROOT, "tools", "wildway", "catalog.config.json"), encoding="utf-8"))
+    strict = {c["id"] for c in cfg["courses"] if c.get("style") == "strict"}
+    style_counts = {}
     cat = read_js(os.path.join(SITE, "catalog.js"))
     regions = read_js(os.path.join(SITE, "regions.js"))
     V = cat["vocab"]
@@ -180,6 +191,20 @@ def main():
             if not b["walk"].get(k, {}).get("parts"):
                 bad(wb, "walk has no %s parts" % k)
         walk_text(wb + ".walk", b["walk"])
+        sb = dict(b, title=c["title"], subtitle=c.get("subtitle", ""), intro=c.get("intro", ""))
+        rep, grades = style.check_course(sb)
+        if c["id"] in strict:
+            for where, kind, msg in rep.items:
+                bad("style/" + where, "%s: %s" % (kind, msg))
+        else:
+            style_counts[c["id"]] = rep
+            if "--style-detail" in sys.argv:
+                for where, kind, msg in rep.items:
+                    print("style (not yet strict) %s: %s: %s" % (where, kind, msg))
+        if grades:
+            print("style %-14s %-6s reading grade %.1f, %d problems" % (c["id"], "strict" if c["id"] in strict else "count", sum(grades) / len(grades), len(rep.items)))
+    for cid, rep in sorted(style_counts.items()):
+        print("style %s not yet strict: %d problems %s" % (cid, len(rep.items), json.dumps(rep.by_kind())))
     app_checks()
     for p in problems[:200]:
         print(p)
