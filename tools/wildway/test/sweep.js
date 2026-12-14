@@ -15,7 +15,7 @@ CAT.courses.forEach(c => {
     if (!/data-act="pick"/.test(H.html)) fail('no add button ' + c.id + '/' + u.code);
     for (let i = 0; i < nL; i++) {
       H.click('clesson', { c: c.id, u: u.code, i });
-      let k = 0; while (H.find('c-next') && k++ < 20) H.click('c-next');
+      let k = 0; while ((H.find('c-next') || H.find('c-ans', { i: 0 })) && k++ < 20) { if (H.find('c-ans', { i: 0 })) { if (!/Choose an answer/.test(H.html)) fail('check without prompt ' + c.id + '/' + u.code + '/' + i); H.click('c-ans', { i: 0 }); if (!/class="why"/.test(H.html)) fail('no feedback ' + c.id + '/' + u.code + '/' + i); } else H.click('c-next'); }
       if (!/Lesson complete/.test(H.html)) fail('lesson did not finish ' + c.id + '/' + u.code + '/' + i);
       lessons++;
       H.click('back', {}, { soft: true });

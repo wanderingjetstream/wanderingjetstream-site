@@ -2462,7 +2462,7 @@
   {
    "id": "set:unit:ecology/C01",
    "kind": "unit",
-   "title": "Ecology, Unit 1: Where Does a Patch End?",
+   "title": "Ecology, Unit 1: Sampling design and boundaries",
    "cards": [
     "lesson:ecology/C01/1",
     "lesson:ecology/C01/2",
@@ -2475,7 +2475,7 @@
   {
    "id": "set:unit:ecology/C02",
    "kind": "unit",
-   "title": "Ecology, Unit 2: Counting What You Cannot See",
+   "title": "Ecology, Unit 2: Detection and occupancy",
    "cards": [
     "lesson:ecology/C02/1",
     "lesson:ecology/C02/2",
@@ -2488,7 +2488,7 @@
   {
    "id": "set:unit:ecology/C03",
    "kind": "unit",
-   "title": "Ecology, Unit 3: How Many Can Live Here?",
+   "title": "Ecology, Unit 3: Population growth and carrying capacity",
    "cards": [
     "lesson:ecology/C03/1",
     "lesson:ecology/C03/2",
@@ -2501,7 +2501,7 @@
   {
    "id": "set:unit:ecology/C04",
    "kind": "unit",
-   "title": "Ecology, Unit 4: Living Together",
+   "title": "Ecology, Unit 4: Species interactions and community ecology",
    "cards": [
     "lesson:ecology/C04/1",
     "lesson:ecology/C04/2",
@@ -2514,7 +2514,7 @@
   {
    "id": "set:unit:ecology/C05",
    "kind": "unit",
-   "title": "Ecology, Unit 5: Pull One Thread",
+   "title": "Ecology, Unit 5: Food webs and trophic cascades",
    "cards": [
     "lesson:ecology/C05/1",
     "lesson:ecology/C05/2",
@@ -2527,7 +2527,7 @@
   {
    "id": "set:unit:ecology/C06",
    "kind": "unit",
-   "title": "Ecology, Unit 6: What Returns and What Moves On?",
+   "title": "Ecology, Unit 6: Energy flow and matter cycling",
    "cards": [
     "lesson:ecology/C06/1",
     "lesson:ecology/C06/2",
@@ -2540,7 +2540,7 @@
   {
    "id": "set:unit:ecology/C07",
    "kind": "unit",
-   "title": "Ecology, Unit 7: Many Ways to Be Diverse",
+   "title": "Ecology, Unit 7: Measuring biodiversity",
    "cards": [
     "lesson:ecology/C07/1",
     "lesson:ecology/C07/2",
@@ -2553,7 +2553,7 @@
   {
    "id": "set:unit:ecology/C08",
    "kind": "unit",
-   "title": "Ecology, Unit 8: After a Disturbance",
+   "title": "Ecology, Unit 8: Disturbance and ecological succession",
    "cards": [
     "lesson:ecology/C08/1",
     "lesson:ecology/C08/2",
@@ -2566,7 +2566,7 @@
   {
    "id": "set:unit:ecology/C09",
    "kind": "unit",
-   "title": "Ecology, Unit 9: A Connected World for Whom?",
+   "title": "Ecology, Unit 9: Landscape connectivity and wildlife corridors",
    "cards": [
     "lesson:ecology/C09/1",
     "lesson:ecology/C09/2",
@@ -2579,7 +2579,7 @@
   {
    "id": "set:unit:ecology/C10",
    "kind": "unit",
-   "title": "Ecology, Unit 10: Change Across Generations",
+   "title": "Ecology, Unit 10: Mechanisms of evolution in populations",
    "cards": [
     "lesson:ecology/C10/1",
     "lesson:ecology/C10/2",
@@ -2592,7 +2592,7 @@
   {
    "id": "set:unit:ecology/C11",
    "kind": "unit",
-   "title": "Ecology, Unit 11: People Who Figured It Out",
+   "title": "Ecology, Unit 11: History and methods of field ecology",
    "cards": [
     "lesson:ecology/C11/1",
     "lesson:ecology/C11/2",
@@ -2605,7 +2605,7 @@
   {
    "id": "set:unit:ecology/C12",
    "kind": "unit",
-   "title": "Ecology, Unit 12: Modern Tools",
+   "title": "Ecology, Unit 12: Remote sensing and vegetation indices",
    "cards": [
     "lesson:ecology/C12/1",
     "lesson:ecology/C12/2",
@@ -2618,7 +2618,7 @@
   {
    "id": "set:unit:ecology/C13",
    "kind": "unit",
-   "title": "Ecology, Unit 13: Threats and Conservation",
+   "title": "Ecology, Unit 13: Adaptive management and conservation monitoring",
    "cards": [
     "lesson:ecology/C13/1",
     "lesson:ecology/C13/2",
@@ -2631,7 +2631,7 @@
   {
    "id": "set:unit:ecology/B01",
    "kind": "unit",
-   "title": "Ecology, Bonus 1: A Better Comparison",
+   "title": "Ecology, Bonus 1: Controlled comparisons and reference sites",
    "cards": [
     "lesson:ecology/B01/1",
     "lesson:ecology/B01/2",
@@ -2644,7 +2644,7 @@
   {
    "id": "set:unit:ecology/B02",
    "kind": "unit",
-   "title": "Ecology, Bonus 2: The Shape of a Population",
+   "title": "Ecology, Bonus 2: Age structure and survivorship",
    "cards": [
     "lesson:ecology/B02/1",
     "lesson:ecology/B02/2",
@@ -2657,7 +2657,7 @@
   {
    "id": "set:unit:ecology/B03",
    "kind": "unit",
-   "title": "Ecology, Bonus 3: A Partnership Under Strain",
+   "title": "Ecology, Bonus 3: Mutualism and nutrient exchange",
    "cards": [
     "lesson:ecology/B03/1",
     "lesson:ecology/B03/2",
@@ -2670,7 +2670,7 @@
   {
    "id": "set:unit:ecology/B04",
    "kind": "unit",
-   "title": "Ecology, Bonus 4: A Network of Visits",
+   "title": "Ecology, Bonus 4: Interaction networks and sampling completeness",
    "cards": [
     "lesson:ecology/B04/1",
     "lesson:ecology/B04/2",
@@ -2683,7 +2683,7 @@
   {
    "id": "set:unit:ecology/B05",
    "kind": "unit",
-   "title": "Ecology, Bonus 5: Nutrients on the Move",
+   "title": "Ecology, Bonus 5: Nitrogen budgets and watershed retention",
    "cards": [
     "lesson:ecology/B05/1",
     "lesson:ecology/B05/2",
@@ -2696,7 +2696,7 @@
   {
    "id": "set:unit:ecology/B06",
    "kind": "unit",
-   "title": "Ecology, Bonus 6: When Timing Slips",
+   "title": "Ecology, Bonus 6: Phenology and phenological mismatch",
    "cards": [
     "lesson:ecology/B06/1",
     "lesson:ecology/B06/2",
@@ -2709,7 +2709,7 @@
   {
    "id": "set:unit:ecology/B07",
    "kind": "unit",
-   "title": "Ecology, Bonus 7: What Counts as Recovery?",
+   "title": "Ecology, Bonus 7: Reference conditions and restoration goals",
    "cards": [
     "lesson:ecology/B07/1",
     "lesson:ecology/B07/2",
@@ -2722,7 +2722,7 @@
   {
    "id": "set:unit:ecology/B08",
    "kind": "unit",
-   "title": "Ecology, Bonus 8: A Record Someone Else Can Use",
+   "title": "Ecology, Bonus 8: Data documentation and reproducibility",
    "cards": [
     "lesson:ecology/B08/1",
     "lesson:ecology/B08/2",

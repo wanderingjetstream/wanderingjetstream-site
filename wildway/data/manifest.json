@@ -5,8 +5,8 @@
  "files": [
   {
    "path": "catalog.json",
-   "bytes": 155295,
-   "sha256": "90d66900f90b5c3beba4dbd55c99f6d250fc5544046c8b858df8e23ea974c09c"
+   "bytes": 157382,
+   "sha256": "59847d53e07d18418483df4cfd74051f5a785b4535efb6f23648c1ecb2db6b22"
   },
   {
    "path": "concepts.json",
@@ -20,8 +20,8 @@
   },
   {
    "path": "courses/ecology.json",
-   "bytes": 156194,
-   "sha256": "4643fa1026ff61b5261dab578db4b7e743b3952d80537709c214d25e8bb9c9f7"
+   "bytes": 616192,
+   "sha256": "f15bb6850d93222f3964d29e7d8d4b7e0409eb43fa8742cc115b331a30af9043"
   },
   {
    "path": "courses/fish.json",
@@ -85,8 +85,8 @@
   },
   {
    "path": "sets.json",
-   "bytes": 70250,
-   "sha256": "37ef5a0ad5d8436494a436844f91ff27fc1c9d2f03c7460d46e6adc99dda16e2"
+   "bytes": 70540,
+   "sha256": "2dffe646a8c73f89d86b734b5fae3f5b1ca0d345d86aa7ea3bbb3bb01bb1e607"
   }
  ]
 }

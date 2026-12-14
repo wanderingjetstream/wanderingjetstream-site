@@ -20,6 +20,20 @@ H.click('flip'); ok(/data-act="rate"/.test(H.html) && /1 day/.test(H.html), 'rat
 H.click('rate', { i: 2 }); S = H.state();
 ok(S.sched['lesson:plants/C01/1'] && S.sched['lesson:plants/C01/1'].iv === 1440, 'Good on a new card gives one day');
 ok(/Nothing due/.test(H.html), 'nothing due after rating');
+// an ecology lesson written to STYLE.md: objectives, steps named on the buttons, a check with feedback
+H.tab('learn'); H.click('cunit', { c: 'ecology', u: 'C01' }, { soft: true }) || (H.click('cunit-nav', { c: 'ecology', u: 'C01' }, { soft: true }));
+if (!H.find('clesson', { c: 'ecology', u: 'C01', i: 0 })) { H.boot(Object.assign({}, H.state(), { tab: 'learn', route: [{ k: 'cunit', c: 'ecology', u: 'C01' }] })); }
+ok(/Unit focus/.test(H.html) && /Sampling design and boundaries/.test(H.html), 'ecology unit shows its focus statement and concept title');
+H.click('clesson', { c: 'ecology', u: 'C01', i: 0 });
+ok(/Learning objectives/.test(H.html) && /APES SP4/.test(H.html) && /<dt>quadrat<\/dt>/.test(H.html), 'concept step shows objectives, codes and terms');
+ok(/Next: Evidence/.test(H.html) && !/>Continue</.test(H.html), 'button names the next step');
+let guard = 0; while (!H.find('c-ans', { i: 0 }) && guard++ < 6) H.click('c-next');
+ok(/Check your understanding/.test(H.html) && !H.find('c-next'), 'check waits for an answer');
+H.click('c-ans', { i: 1 });
+ok(/Your answer, and not correct/.test(H.html) && /class="why"/.test(H.html) && H.find('c-next'), 'wrong answer gets feedback on every option');
+guard = 0; while (H.find('c-next') && guard++ < 6) H.click('c-next');
+ok(/Lesson complete/.test(H.html), 'ecology lesson completes');
+ok(!/>Start</.test(H.html), 'no bare Start label');
 // add a unit set to a new deck, then the whole fungi course to From lessons
 H.tab('learn'); H.click('cunit', { c: 'plants', u: 'C02' }, { soft: true }) || H.click('cunit-nav', { c: 'plants', u: 'C02' });
 H.click('pick', { id: 'set:unit:plants/C02' }); H.click('pick-new', { id: 'set:unit:plants/C02' });
