@@ -5,15 +5,15 @@
  "themes": [
   {
    "id": "identify",
-   "label": "Telling kinds apart"
+   "label": "Identification and classification"
   },
   {
    "id": "body",
-   "label": "Bodies and form"
+   "label": "Anatomy and form"
   },
   {
    "id": "habitat",
-   "label": "Where things live"
+   "label": "Habitat"
   },
   {
    "id": "water",
@@ -41,7 +41,7 @@
   },
   {
    "id": "seasons",
-   "label": "Seasons and timing"
+   "label": "Seasonality and phenology"
   },
   {
    "id": "disturbance",
@@ -49,15 +49,15 @@
   },
   {
    "id": "partners",
-   "label": "Partnerships between species"
+   "label": "Symbiosis and species interactions"
   },
   {
    "id": "pollination",
-   "label": "Flowers and pollinators"
+   "label": "Pollination"
   },
   {
    "id": "decay",
-   "label": "Decay and recycling"
+   "label": "Decomposition and nutrient cycling"
   },
   {
    "id": "deep-time",
@@ -65,11 +65,11 @@
   },
   {
    "id": "people",
-   "label": "People who figured it out"
+   "label": "History of science"
   },
   {
    "id": "methods",
-   "label": "Counting, recording and tools"
+   "label": "Field methods and tools"
   },
   {
    "id": "conservation",
@@ -77,7 +77,7 @@
   },
   {
    "id": "city",
-   "label": "Nature in towns and cities"
+   "label": "Urban ecology"
   },
   {
    "id": "gardens",
@@ -1628,7 +1628,7 @@
   {
    "unit": "ecology/C01",
    "concept": "ecology:where-does-a-patch-end",
-   "label": "Where Does a Patch End?",
+   "label": "Sampling design and boundaries",
    "themes": [
     "habitat",
     "methods"
@@ -1637,7 +1637,7 @@
   {
    "unit": "ecology/C02",
    "concept": "ecology:counting-what-you-cannot-see",
-   "label": "Counting What You Cannot See",
+   "label": "Detection and occupancy",
    "themes": [
     "methods"
    ]
@@ -1645,7 +1645,7 @@
   {
    "unit": "ecology/C03",
    "concept": "ecology:how-many-can-live-here",
-   "label": "How Many Can Live Here?",
+   "label": "Population growth and carrying capacity",
    "themes": [
     "food",
     "habitat"
@@ -1654,7 +1654,7 @@
   {
    "unit": "ecology/C04",
    "concept": "ecology:living-together",
-   "label": "Living Together",
+   "label": "Species interactions and community ecology",
    "themes": [
     "partners"
    ]
@@ -1662,7 +1662,7 @@
   {
    "unit": "ecology/C05",
    "concept": "ecology:pull-one-thread",
-   "label": "Pull One Thread",
+   "label": "Food webs and trophic cascades",
    "themes": [
     "food",
     "partners"
@@ -1671,7 +1671,7 @@
   {
    "unit": "ecology/C06",
    "concept": "ecology:what-returns-and-what-moves-on",
-   "label": "What Returns and What Moves On?",
+   "label": "Energy flow and matter cycling",
    "themes": [
     "seasons",
     "movement"
@@ -1680,7 +1680,7 @@
   {
    "unit": "ecology/C07",
    "concept": "ecology:many-ways-to-be-diverse",
-   "label": "Many Ways to Be Diverse",
+   "label": "Measuring biodiversity",
    "themes": [
     "identify",
     "methods"
@@ -1689,7 +1689,7 @@
   {
    "unit": "ecology/C08",
    "concept": "ecology:after-a-disturbance",
-   "label": "After a Disturbance",
+   "label": "Disturbance and ecological succession",
    "themes": [
     "disturbance"
    ]
@@ -1697,7 +1697,7 @@
   {
    "unit": "ecology/C09",
    "concept": "ecology:a-connected-world-for-whom",
-   "label": "A Connected World for Whom?",
+   "label": "Landscape connectivity and wildlife corridors",
    "themes": [
     "movement",
     "conservation",
@@ -1707,7 +1707,7 @@
   {
    "unit": "ecology/C10",
    "concept": "ecology:change-across-generations",
-   "label": "Change Across Generations",
+   "label": "Mechanisms of evolution in populations",
    "themes": [
     "deep-time"
    ]
@@ -1715,7 +1715,7 @@
   {
    "unit": "ecology/C11",
    "concept": "ecology:people-who-figured-it-out",
-   "label": "People Who Figured It Out",
+   "label": "History and methods of field ecology",
    "themes": [
     "people"
    ]
@@ -1723,7 +1723,7 @@
   {
    "unit": "ecology/C12",
    "concept": "ecology:modern-tools",
-   "label": "Modern Tools",
+   "label": "Remote sensing and vegetation indices",
    "themes": [
     "methods"
    ]
@@ -1731,7 +1731,7 @@
   {
    "unit": "ecology/C13",
    "concept": "ecology:threats-and-conservation",
-   "label": "Threats and Conservation",
+   "label": "Adaptive management and conservation monitoring",
    "themes": [
     "conservation"
    ]
@@ -1739,7 +1739,7 @@
   {
    "unit": "ecology/B01",
    "concept": "ecology:a-better-comparison",
-   "label": "A Better Comparison",
+   "label": "Controlled comparisons and reference sites",
    "themes": [
     "methods"
    ]
@@ -1747,7 +1747,7 @@
   {
    "unit": "ecology/B02",
    "concept": "ecology:the-shape-of-a-population",
-   "label": "The Shape of a Population",
+   "label": "Age structure and survivorship",
    "themes": [
     "methods"
    ]
@@ -1755,7 +1755,7 @@
   {
    "unit": "ecology/B03",
    "concept": "ecology:a-partnership-under-strain",
-   "label": "A Partnership Under Strain",
+   "label": "Mutualism and nutrient exchange",
    "themes": [
     "partners"
    ]
@@ -1763,7 +1763,7 @@
   {
    "unit": "ecology/B04",
    "concept": "ecology:a-network-of-visits",
-   "label": "A Network of Visits",
+   "label": "Interaction networks and sampling completeness",
    "themes": [
     "pollination",
     "partners"
@@ -1772,7 +1772,7 @@
   {
    "unit": "ecology/B05",
    "concept": "ecology:nutrients-on-the-move",
-   "label": "Nutrients on the Move",
+   "label": "Nitrogen budgets and watershed retention",
    "themes": [
     "decay",
     "food"
@@ -1781,7 +1781,7 @@
   {
    "unit": "ecology/B06",
    "concept": "ecology:when-timing-slips",
-   "label": "When Timing Slips",
+   "label": "Phenology and phenological mismatch",
    "themes": [
     "seasons",
     "pollination"
@@ -1790,7 +1790,7 @@
   {
    "unit": "ecology/B07",
    "concept": "ecology:what-counts-as-recovery",
-   "label": "What Counts as Recovery?",
+   "label": "Reference conditions and restoration goals",
    "themes": [
     "disturbance",
     "conservation"
@@ -1799,7 +1799,7 @@
   {
    "unit": "ecology/B08",
    "concept": "ecology:a-record-someone-else-can-use",
-   "label": "A Record Someone Else Can Use",
+   "label": "Data documentation and reproducibility",
    "themes": [
     "methods"
    ]

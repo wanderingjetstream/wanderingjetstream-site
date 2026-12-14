@@ -470,8 +470,8 @@
   {
    "id": "plants",
    "title": "Plants",
-   "subtitle": "From a shoot to a patch",
-   "intro": "You have ten minutes beside an ordinary patch of green. There are no flowers, no labels and no one to ask. What could you draw today that would let you spot a change when you return? Keep a page for that patch, starting with the junction of one leaf and one stem. That small detail is enough to question a plant count, reconstruct a disturbance and defend a decision about care.",
+   "subtitle": "Plant structure, growth and ecology in the field",
+   "intro": "This course covers plant biology and plant ecology at the level of AP Biology and AP Environmental Science: shoot and leaf structure, disturbance and urban vegetation, lawns and human management, pollination, seed dispersal, water transport, wood and climbing growth, photosynthesis and light, seasonal change, the history of botanical evidence, identification tools and conservation. Bonus units extend the course to plant life cycles, clonal growth, root systems and tree rings. Each lesson states its learning objectives and their AP and NGSS codes, presents evidence from published studies and reference texts, and works through an example before a check and a field task.",
    "author": {
     "kind": "wildway",
     "drafted": "ai",
@@ -517,32 +517,32 @@
      "kind": "core",
      "n": 1,
      "label": "Unit 1",
-     "t": "Looking at Plants",
+     "t": "Shoot structure and vegetative organs",
      "level": 1,
      "lessons": [
       {
        "id": "plants/C01/1",
-       "t": "What if nothing blooms?"
+       "t": "Leaf attachment on crowns and runners"
       },
       {
        "id": "plants/C01/2",
-       "t": "Where does a stem start over?"
+       "t": "Nodes and internodes"
       },
       {
        "id": "plants/C01/3",
-       "t": "What is inside that point?"
+       "t": "Terminal and lateral buds"
       },
       {
        "id": "plants/C01/4",
-       "t": "Is everything below ground a root?"
+       "t": "Underground stems: tubers and rhizomes"
       },
       {
        "id": "plants/C01/5",
-       "t": "How many plants are here?"
+       "t": "Stolons and vegetative reproduction"
       },
       {
        "id": "plants/C01/6",
-       "t": "Can you trust one bud?"
+       "t": "Adventitious buds and the evidence for a stem"
       }
      ],
      "art": 96
@@ -553,32 +553,32 @@
      "kind": "core",
      "n": 2,
      "label": "Unit 2",
-     "t": "The Language of Leaves",
+     "t": "Leaf morphology and arrangement",
      "level": 1,
      "lessons": [
       {
        "id": "plants/C02/1",
-       "t": "Where does one leaf end?"
+       "t": "Leaves and leaflets in compound leaves"
       },
       {
        "id": "plants/C02/2",
-       "t": "How deep is the cut?"
+       "t": "Lobed simple leaves and compound leaves"
       },
       {
        "id": "plants/C02/3",
-       "t": "Are they really paired?"
+       "t": "Opposite and alternate leaf arrangement"
       },
       {
        "id": "plants/C02/4",
-       "t": "Where did the stalk go?"
+       "t": "Sessile leaves and whorled arrangement"
       },
       {
        "id": "plants/C02/5",
-       "t": "A fan or a feather?"
+       "t": "Pinnate and palmate venation"
       },
       {
        "id": "plants/C02/6",
-       "t": "When did the difference begin?"
+       "t": "Developmental timing of leaflet formation"
       }
      ],
      "art": 88
@@ -589,32 +589,32 @@
      "kind": "core",
      "n": 3,
      "label": "Unit 3",
-     "t": "Disturbance: Why Cities Have These Plants",
+     "t": "Disturbance and urban plant communities",
      "level": 2,
      "lessons": [
       {
        "id": "plants/C03/1",
-       "t": "Where was the wall?"
+       "t": "Land use legacies in urban vacant lots"
       },
       {
        "id": "plants/C03/2",
-       "t": "Can you borrow time?"
+       "t": "Chronosequences and space for time substitution"
       },
       {
        "id": "plants/C03/3",
-       "t": "What survives a footstep?"
+       "t": "Resistance of vegetation to trampling"
       },
       {
        "id": "plants/C03/4",
-       "t": "Who comes back?"
+       "t": "Resilience and tolerance after disturbance"
       },
       {
        "id": "plants/C03/5",
-       "t": "Who could reach the gap?"
+       "t": "Seed limitation and microsite limitation"
       },
       {
        "id": "plants/C03/6",
-       "t": "Which history fits?"
+       "t": "Dispersal and local history as competing explanations"
       }
      ],
      "art": 94
@@ -625,32 +625,32 @@
      "kind": "core",
      "n": 4,
      "label": "Unit 4",
-     "t": "Weeds, Lawns and Human Choices",
+     "t": "Lawn management and pollinator communities",
      "level": 2,
      "lessons": [
       {
        "id": "plants/C04/1",
-       "t": "Who named the weed?"
+       "t": "Weeds as a category defined by human purpose"
       },
       {
        "id": "plants/C04/2",
-       "t": "How long between cuts?"
+       "t": "Mowing frequency and lawn flower abundance"
       },
       {
        "id": "plants/C04/3",
-       "t": "Where did you count?"
+       "t": "Sampling boundaries in flower counts"
       },
       {
        "id": "plants/C04/4",
-       "t": "How many kinds showed up?"
+       "t": "Abundance and species richness"
       },
       {
        "id": "plants/C04/5",
-       "t": "Could one kind dominate?"
+       "t": "Species evenness and dominance"
       },
       {
        "id": "plants/C04/6",
-       "t": "Should everyone copy the winner?"
+       "t": "Observed results and proposed explanations"
       }
      ],
      "art": 92
@@ -661,32 +661,32 @@
      "kind": "core",
      "n": 5,
      "label": "Unit 5",
-     "t": "Flowers and Who They're For",
+     "t": "Pollination biology and pollinator effectiveness",
      "level": 2,
      "lessons": [
       {
        "id": "plants/C05/1",
-       "t": "How many flowers did you visit?"
+       "t": "Inflorescences and counting units"
       },
       {
        "id": "plants/C05/2",
-       "t": "Where must the pollen land?"
+       "t": "Stamens, pistils and the pollen route"
       },
       {
        "id": "plants/C05/3",
-       "t": "Who came when nobody landed?"
+       "t": "Wind pollination and the empty visitor log"
       },
       {
        "id": "plants/C05/4",
-       "t": "Is a long visit better?"
+       "t": "Single-visit pollen deposition"
       },
       {
        "id": "plants/C05/5",
-       "t": "Can a flower predict its visitor?"
+       "t": "Pollination syndromes and their predictions"
       },
       {
        "id": "plants/C05/6",
-       "t": "Has a seed begun?"
+       "t": "Pollination, pollen tubes and fertilization"
       }
      ],
      "art": 90
@@ -697,32 +697,32 @@
      "kind": "core",
      "n": 6,
      "label": "Unit 6",
-     "t": "Seeds and How They Travel",
+     "t": "Seed dispersal and seedling establishment",
      "level": 2,
      "lessons": [
       {
        "id": "plants/C06/1",
-       "t": "What exactly is falling?"
+       "t": "Seeds, fruits and the dispersal unit"
       },
       {
        "id": "plants/C06/2",
-       "t": "Why spin on the way down?"
+       "t": "Spinning descent and time aloft"
       },
       {
        "id": "plants/C06/3",
-       "t": "How far could the wind carry it?"
+       "t": "A reference model for wind dispersal distance"
       },
       {
        "id": "plants/C06/4",
-       "t": "What would catch on a sleeve?"
+       "t": "Attachment and wind as dispersal routes"
       },
       {
        "id": "plants/C06/5",
-       "t": "Could a stream do the work?"
+       "t": "Hydrochory and river seed transport"
       },
       {
        "id": "plants/C06/6",
-       "t": "Why did nothing grow there?"
+       "t": "Recruitment limited by seeds or by microsites"
       }
      ],
      "art": 95
@@ -733,32 +733,32 @@
      "kind": "core",
      "n": 7,
      "label": "Unit 7",
-     "t": "Water, and Plants That Live In It",
+     "t": "Water transport and wetland plant adaptations",
      "level": 2,
      "lessons": [
       {
        "id": "plants/C07/1",
-       "t": "Where does a root take in water?"
+       "t": "Root hairs and absorptive surface area"
       },
       {
        "id": "plants/C07/2",
-       "t": "Which pipe leads up?"
+       "t": "Xylem and phloem as transport tissues"
       },
       {
        "id": "plants/C07/3",
-       "t": "Where does the water go?"
+       "t": "Transpiration and stomatal control"
       },
       {
        "id": "plants/C07/4",
-       "t": "Why wilt in wet soil?"
+       "t": "Aeration deficit and wilting in wet soil"
       },
       {
        "id": "plants/C07/5",
-       "t": "Which side faces air?"
+       "t": "Floating and submerged leaves"
       },
       {
        "id": "plants/C07/6",
-       "t": "Can a leaf ventilate a root?"
+       "t": "Aerenchyma and internal ventilation"
       }
      ],
      "art": 97
@@ -769,32 +769,32 @@
      "kind": "core",
      "n": 8,
      "label": "Unit 8",
-     "t": "Growing Tall: Wood, Bark and Climbing",
+     "t": "Stem growth, wood formation and climbing plants",
      "level": 2,
      "lessons": [
       {
        "id": "plants/C08/1",
-       "t": "Where does height begin?"
+       "t": "Extension at the shoot tip and growth in girth"
       },
       {
        "id": "plants/C08/2",
-       "t": "What is under the bark?"
+       "t": "Vascular cambium, xylem and bark"
       },
       {
        "id": "plants/C08/3",
-       "t": "Where did the pale band come from?"
+       "t": "Earlywood, latewood and annual rings"
       },
       {
        "id": "plants/C08/4",
-       "t": "Which part wraps around?"
+       "t": "Twining stems, tendrils and petioles"
       },
       {
        "id": "plants/C08/5",
-       "t": "What grips a wall?"
+       "t": "Adhesive pads and aerial roots"
       },
       {
        "id": "plants/C08/6",
-       "t": "Whose height are you measuring?"
+       "t": "Supported height and self-supported height"
       }
      ],
      "art": 87
@@ -805,32 +805,32 @@
      "kind": "core",
      "n": 9,
      "label": "Unit 9",
-     "t": "Light and Shade",
+     "t": "Photosynthesis and the carbon budget of a plant",
      "level": 2,
      "lessons": [
       {
        "id": "plants/C09/1",
-       "t": "Could a trunk come from thin air?"
+       "t": "Atmospheric carbon as the source of plant biomass"
       },
       {
        "id": "plants/C09/2",
-       "t": "Where does green get you?"
+       "t": "Chloroplasts, chlorophyll and the capture of light"
       },
       {
        "id": "plants/C09/3",
-       "t": "Can a leaf have enough light?"
+       "t": "Light intensity, light saturation and limiting factors"
       },
       {
        "id": "plants/C09/4",
-       "t": "What happens after dark?"
+       "t": "Cellular respiration in plant cells"
       },
       {
        "id": "plants/C09/5",
-       "t": "Could a shaded root spend sunlight?"
+       "t": "Transport and storage of photosynthates"
       },
       {
        "id": "plants/C09/6",
-       "t": "When does shade matter?"
+       "t": "Net carbon gain over a day"
       }
      ],
      "art": 93
@@ -841,32 +841,32 @@
      "kind": "core",
      "n": 10,
      "label": "Unit 10",
-     "t": "Season, Loss and Return",
+     "t": "Seasonal leaf loss, dormancy and bud break",
      "level": 2,
      "lessons": [
       {
        "id": "plants/C10/1",
-       "t": "Why go bare?"
+       "t": "Deciduous leaf loss as a winter strategy"
       },
       {
        "id": "plants/C10/2",
-       "t": "Was yellow there all along?"
+       "t": "Autumn leaf color and masked pigments"
       },
       {
        "id": "plants/C10/3",
-       "t": "What does a leaf give back?"
+       "t": "Nutrient withdrawal before leaf fall"
       },
       {
        "id": "plants/C10/4",
-       "t": "Where does the break form?"
+       "t": "The abscission zone and the leaf scar"
       },
       {
        "id": "plants/C10/5",
-       "t": "What did the bud experience earlier?"
+       "t": "Chilling, forcing and the timing of budburst"
       },
       {
        "id": "plants/C10/6",
-       "t": "Is a tip a leaf yet?"
+       "t": "Phenophases of breaking leaf buds and unfolded leaves"
       }
      ],
      "art": 100
@@ -877,32 +877,32 @@
      "kind": "core",
      "n": 11,
      "label": "Unit 11",
-     "t": "People Who Figured It Out",
+     "t": "Scientific credit and the history of botanical evidence",
      "level": 2,
      "lessons": [
       {
        "id": "plants/C11/1",
-       "t": "Which peas would you trust?"
+       "t": "True-breeding lines and the choice of characters"
       },
       {
        "id": "plants/C11/2",
-       "t": "Did the missing shape disappear?"
+       "t": "Dominant and recessive characters"
       },
       {
        "id": "plants/C11/3",
-       "t": "Did every pod agree?"
+       "t": "Pooled ratios and variation among pods"
       },
       {
        "id": "plants/C11/4",
-       "t": "Whose name is on the painting?"
+       "t": "Provenance in botanical illustration"
       },
       {
        "id": "plants/C11/5",
-       "t": "Who kept the evidence usable?"
+       "t": "Specimen preparation and herbarium imaging"
       },
       {
        "id": "plants/C11/6",
-       "t": "Who changed the order of the shelves?"
+       "t": "Reclassification of herbarium collections"
       }
      ],
      "art": 101
@@ -913,32 +913,32 @@
      "kind": "core",
      "n": 12,
      "label": "Unit 12",
-     "t": "Modern Tools",
+     "t": "Plant identification tools and their limits",
      "level": 2,
      "lessons": [
       {
        "id": "plants/C12/1",
-       "t": "Why does a key skip a page?"
+       "t": "Dichotomous keys and couplets"
       },
       {
        "id": "plants/C12/2",
-       "t": "Is the newest date the oldest clue?"
+       "t": "Herbarium annotations and the chronology of a specimen"
       },
       {
        "id": "plants/C12/3",
-       "t": "Why are there two names?"
+       "t": "Synonymy, name updates and new determinations"
       },
       {
        "id": "plants/C12/4",
-       "t": "What did the camera miss?"
+       "t": "Organ choice and the accuracy of image classifiers"
       },
       {
        "id": "plants/C12/5",
-       "t": "How far down the list?"
+       "t": "Scoring ranked suggestions from identification applications"
       },
       {
        "id": "plants/C12/6",
-       "t": "When should you stop at a group?"
+       "t": "Identification at the rank the evidence supports"
       }
      ],
      "art": 98
@@ -949,32 +949,32 @@
      "kind": "core",
      "n": 13,
      "label": "Unit 13",
-     "t": "Threats and Conservation",
+     "t": "Pollinator conservation and habitat management",
      "level": 2,
      "lessons": [
       {
        "id": "plants/C13/1",
-       "t": "What went missing with the flowers?"
+       "t": "Pollinator habitat requirements beyond flowers"
       },
       {
        "id": "plants/C13/2",
-       "t": "How far is the next patch?"
+       "t": "Habitat fragmentation and connectivity"
       },
       {
        "id": "plants/C13/3",
-       "t": "Can a plant persist without setting seed?"
+       "t": "Vegetative persistence and sexual reproduction"
       },
       {
        "id": "plants/C13/4",
-       "t": "Who arrived too late?"
+       "t": "Phenological mismatch between plants and pollinators"
       },
       {
        "id": "plants/C13/5",
-       "t": "Which year tells the truth?"
+       "t": "Peak and mean counts in population monitoring"
       },
       {
        "id": "plants/C13/6",
-       "t": "Which patch will you return to?"
+       "t": "Management tradeoffs and monitoring design"
       }
      ],
      "art": 91
@@ -985,32 +985,32 @@
      "kind": "bonus",
      "n": 1,
      "label": "Bonus 1",
-     "t": "Before the Seed",
+     "t": "Alternation of generations in mosses and ferns",
      "level": 2,
      "lessons": [
       {
        "id": "plants/B01/1",
-       "t": "Which green part are you seeing?"
+       "t": "Gametophyte and sporophyte generations"
       },
       {
        "id": "plants/B01/2",
-       "t": "Why does the stalk look different?"
+       "t": "Development of the moss sporophyte"
       },
       {
        "id": "plants/B01/3",
-       "t": "Where does the number halve?"
+       "t": "Chromosome sets in the moss life cycle"
       },
       {
        "id": "plants/B01/4",
-       "t": "What are the dots beneath a frond?"
+       "t": "Sori and spore production in ferns"
       },
       {
        "id": "plants/B01/5",
-       "t": "What comes before the frond?"
+       "t": "The fern gametophyte"
       },
       {
        "id": "plants/B01/6",
-       "t": "Why does a film of water matter?"
+       "t": "Comparing moss and fern life cycles"
       }
      ],
      "art": 99
@@ -1021,32 +1021,32 @@
      "kind": "bonus",
      "n": 2,
      "label": "Bonus 2",
-     "t": "What Counts as One Plant?",
+     "t": "Clonal growth and genetic individuals",
      "level": 2,
      "lessons": [
       {
        "id": "plants/B02/1",
-       "t": "What exactly survived?"
+       "t": "Genets and ramets in clonal plants"
       },
       {
        "id": "plants/B02/2",
-       "t": "Where is the link?"
+       "t": "Stolons as a means of clonal spread"
       },
       {
        "id": "plants/B02/3",
-       "t": "How would you test a boundary?"
+       "t": "Genetic markers and clone boundaries"
       },
       {
        "id": "plants/B02/4",
-       "t": "Did the grid miss a neighbor?"
+       "t": "Sampling scale and the detection of clones"
       },
       {
        "id": "plants/B02/5",
-       "t": "Is the largest clone the oldest?"
+       "t": "Inferring the age of a clone"
       },
       {
        "id": "plants/B02/6",
-       "t": "What was lost in the gap?"
+       "t": "Fragmented clones and the aims of a survey"
       }
      ]
     },
@@ -1056,32 +1056,32 @@
      "kind": "bonus",
      "n": 3,
      "label": "Bonus 3",
-     "t": "Roots Beyond Sight",
+     "t": "Root systems and soil conditions",
      "level": 2,
      "lessons": [
       {
        "id": "plants/B03/1",
-       "t": "Where does the first root go?"
+       "t": "Primary roots and taproot systems"
       },
       {
        "id": "plants/B03/2",
-       "t": "Can a root system have no clear leader?"
+       "t": "Fibrous root systems and root reach"
       },
       {
        "id": "plants/B03/3",
-       "t": "How much lies beyond the crown?"
+       "t": "Lateral spread of tree roots beyond the crown"
       },
       {
        "id": "plants/B03/4",
-       "t": "What stops the downward route?"
+       "t": "Soil compaction and rooting depth"
       },
       {
        "id": "plants/B03/5",
-       "t": "Where would nutrients be reached?"
+       "t": "Root hairs and the location of nutrient uptake"
       },
       {
        "id": "plants/B03/6",
-       "t": "Can identical surfaces hide different worlds?"
+       "t": "Soil saturation and root aeration"
       }
      ],
      "art": 96
@@ -1092,32 +1092,32 @@
      "kind": "bonus",
      "n": 4,
      "label": "Bonus 4",
-     "t": "The Record in Wood",
+     "t": "Tree rings and dendrochronology",
      "level": 2,
      "lessons": [
       {
        "id": "plants/B04/1",
-       "t": "Is this one year or two?"
+       "t": "Earlywood, latewood and the annual ring"
       },
       {
        "id": "plants/B04/2",
-       "t": "Can a season start twice?"
+       "t": "False rings and intra-annual growth bands"
       },
       {
        "id": "plants/B04/3",
-       "t": "Where did a year go?"
+       "t": "Locally absent rings"
       },
       {
        "id": "plants/B04/4",
-       "t": "What makes a match persuasive?"
+       "t": "Crossdating overlapping ring sequences"
       },
       {
        "id": "plants/B04/5",
-       "t": "Was it necessarily dry?"
+       "t": "Limiting factors and climate signals in tree rings"
       },
       {
        "id": "plants/B04/6",
-       "t": "Whose signal is it?"
+       "t": "Shared and local signals among samples"
       }
      ],
      "art": 87
@@ -1128,32 +1128,32 @@
      "kind": "bonus",
      "n": 5,
      "label": "Bonus 5",
-     "t": "A Flower’s Family Tree",
+     "t": "Phylogenetic trees and convergent flower color",
      "level": 2,
      "lessons": [
       {
        "id": "plants/B05/1",
-       "t": "Where do you start reading?"
+       "t": "Nodes, tips and the root of a phylogenetic tree"
       },
       {
        "id": "plants/B05/2",
-       "t": "Can you turn a branch around?"
+       "t": "Branch rotation and equivalent tree drawings"
       },
       {
        "id": "plants/B05/3",
-       "t": "What travels down a branch?"
+       "t": "Shared derived characters and synapomorphies"
       },
       {
        "id": "plants/B05/4",
-       "t": "How many times did red appear?"
+       "t": "Ancestral state reconstruction and repeated origins"
       },
       {
        "id": "plants/B05/5",
-       "t": "Can two reds be different?"
+       "t": "Pigment mechanisms behind red flower color"
       },
       {
        "id": "plants/B05/6",
-       "t": "Should you redraw the tree?"
+       "t": "Convergence and common ancestry as rival explanations"
       }
      ]
     },
@@ -1163,32 +1163,32 @@
      "kind": "bonus",
      "n": 6,
      "label": "Bonus 6",
-     "t": "How a Bud Opens",
+     "t": "Budburst phenology and its environmental cues",
      "level": 2,
      "lessons": [
       {
        "id": "plants/B06/1",
-       "t": "What starts folded up?"
+       "t": "Leaf buds, flower buds and the undeveloped shoot"
       },
       {
        "id": "plants/B06/2",
-       "t": "Which clock are you using?"
+       "t": "Budburst and leafout as separate phenological events"
       },
       {
        "id": "plants/B06/3",
-       "t": "What if you change yesterday?"
+       "t": "Winter chilling as a cue for budburst"
       },
       {
        "id": "plants/B06/4",
-       "t": "How long was the light on?"
+       "t": "Photoperiod and temperature in a factorial design"
       },
       {
        "id": "plants/B06/5",
-       "t": "Did every species get every treatment?"
+       "t": "Incomplete designs and the scope of inference"
       },
       {
        "id": "plants/B06/6",
-       "t": "Can warmth make up for a short chill?"
+       "t": "Interactions between chilling and forcing"
       }
      ],
      "art": 89
@@ -1199,32 +1199,32 @@
      "kind": "bonus",
      "n": 7,
      "label": "Bonus 7",
-     "t": "A Flora in Your Hands",
+     "t": "Dichotomous keys and the documentation of identifications",
      "level": 2,
      "lessons": [
       {
        "id": "plants/B07/1",
-       "t": "What makes a good first fork?"
+       "t": "Couplets in a dichotomous key"
       },
       {
        "id": "plants/B07/2",
-       "t": "Did you choose the right unit?"
+       "t": "Leaves, leaflets and the counting of leaf arrangement"
       },
       {
        "id": "plants/B07/3",
-       "t": "What if the measurement falls on the line?"
+       "t": "Measurement boundaries and exhaustive couplets"
       },
       {
        "id": "plants/B07/4",
-       "t": "Which clue disappeared?"
+       "t": "Hidden characters and provisional identifications"
       },
       {
        "id": "plants/B07/5",
-       "t": "How old is the name?"
+       "t": "Herbarium annotations and changes of name"
       },
       {
        "id": "plants/B07/6",
-       "t": "Could someone retrace your answer?"
+       "t": "Reproducible identification records"
       }
      ]
     },
@@ -1234,32 +1234,32 @@
      "kind": "bonus",
      "n": 8,
      "label": "Bonus 8",
-     "t": "A Calendar for One Branch",
+     "t": "Phenological monitoring and the dating of change",
      "level": 2,
      "lessons": [
       {
        "id": "plants/B08/1",
-       "t": "What will count as a change?"
+       "t": "Phenophase definitions and the unit of observation"
       },
       {
        "id": "plants/B08/2",
-       "t": "Did you look and see nothing?"
+       "t": "Uncertain, missing and negative observations"
       },
       {
        "id": "plants/B08/3",
-       "t": "How many are opening?"
+       "t": "Abundance classes for phenophase intensity"
       },
       {
        "id": "plants/B08/4",
-       "t": "Can two boxes be true?"
+       "t": "Logical consistency between phenophases"
       },
       {
        "id": "plants/B08/5",
-       "t": "How wide is the missing interval?"
+       "t": "Bounding the date of a phenological transition"
       },
       {
        "id": "plants/B08/6",
-       "t": "Who will see your patch next?"
+       "t": "Status, intensity and records that others can continue"
       }
      ],
      "art": 89
@@ -1272,13 +1272,13 @@
     "lessons": 126
    },
    "walk": {
-    "title": "Your patch, twice",
-    "seated": "Two squares beside a path"
+    "title": "Field investigation: care decisions for two neighboring plant patches",
+    "seated": "Seated investigation: two patches from an invented record"
    },
    "bundle": {
     "src": "courses/plants.js",
-    "bytes": 175317,
-    "sha256": "66689f1d57d2ab68"
+    "bytes": 588874,
+    "sha256": "e2492ddd272349e6"
    }
   },
   {

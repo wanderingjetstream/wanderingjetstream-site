@@ -5,13 +5,13 @@
  "files": [
   {
    "path": "catalog.json",
-   "bytes": 157382,
-   "sha256": "59847d53e07d18418483df4cfd74051f5a785b4535efb6f23648c1ecb2db6b22"
+   "bytes": 159841,
+   "sha256": "4ef9de9893e4d8e36940f4ce8523aca0068bbb351405462cdcf59fbc334502c4"
   },
   {
    "path": "concepts.json",
-   "bytes": 33704,
-   "sha256": "555d0ae3cec3c838bb69c0843d5d829396c2c2e4a402c58630cf4602092ea55e"
+   "bytes": 33989,
+   "sha256": "2172b2d7b0cb6345a44d574808767d652fcfd6978ef4cf93c375d0b3cfd067be"
   },
   {
    "path": "courses/birds.json",
@@ -60,23 +60,23 @@
   },
   {
    "path": "courses/plants.json",
-   "bytes": 225479,
-   "sha256": "e869600eb378e8583abdc7cad563e64b806990401ebdc032dffe67d412330bc4"
+   "bytes": 682874,
+   "sha256": "8b5e0045834e78f43cbc3d6cb302894bc373a61bfa69f97178d8233096f3e164"
   },
   {
    "path": "garden/flow.json",
-   "bytes": 4644,
-   "sha256": "89a91038ab9bff7608e9f334c525cf41bf83575b1439cb9330fbce2ea021e40c"
+   "bytes": 4743,
+   "sha256": "e5b90b022801220e22185dc596fc358022eb2b87180c88a9acfe05639a9b2719"
   },
   {
    "path": "garden/mid-atlantic.json",
-   "bytes": 116154,
-   "sha256": "9b9dbe4f2df60471fdbcc1c5d904992d618fe18a0e458b1c35ca90941f814b57"
+   "bytes": 116299,
+   "sha256": "fb1e7ff2e4be95198cf0a2c7e4f2770da5a6a8ba207a9d54f1909ee228902376"
   },
   {
    "path": "local.json",
-   "bytes": 8477,
-   "sha256": "5abebe495d71f458b06b1f1bbf4a97f60347ffd0c307e1ab99afb95134745f93"
+   "bytes": 8664,
+   "sha256": "21fbaf0781c6da28dca5760af20f598a5678a39bfb2f496de10adf172de438e5"
   },
   {
    "path": "places.json",
@@ -85,8 +85,8 @@
   },
   {
    "path": "sets.json",
-   "bytes": 70540,
-   "sha256": "2dffe646a8c73f89d86b734b5fae3f5b1ca0d345d86aa7ea3bbb3bb01bb1e607"
+   "bytes": 70953,
+   "sha256": "d2beecae663c8a19b3ce6f6dc578c16b272bd2e3e5f383e9f896900954928211"
   }
  ]
 }

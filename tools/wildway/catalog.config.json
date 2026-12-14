@@ -13,7 +13,7 @@
  "courses": [
   {"id": "birds", "legacy": "course.js", "title": "Birds", "plate": 74, "banner": 59,
    "tags": {"regions": "from-regions-js", "habitat": ["garden", "park", "woodland", "wetland", "coast"], "setting": ["outdoor", "window", "seated"], "season": ["any"], "level": "introductory"}},
-  {"id": "plants", "plate": 76, "banner": 56,
+  {"id": "plants", "style": "strict", "plate": 76, "banner": 56,
    "unit_art": {"C01": 96, "C02": 88, "C03": 94, "C04": 92, "C05": 90, "C06": 95, "C07": 97, "C08": 87, "C09": 93, "C10": 100, "C11": 101, "C12": 98, "C13": 91, "B01": 99, "B03": 96, "B04": 87, "B06": 89, "B08": 89},
    "tags": {"regions": ["anywhere"], "habitat": ["garden", "park", "street", "woodland", "meadow", "wetland"], "setting": ["outdoor", "window", "seated"], "season": ["any"], "level": "introductory"}},
   {"id": "fish", "plate": 73, "banner": 58,

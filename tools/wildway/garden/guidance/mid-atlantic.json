@@ -14,8 +14,8 @@
  "practices": [
   {
    "id": "keystone-first",
-   "title": "Start with keystone plants",
-   "summary": "A few groups of native plants, oaks above all, feed most of the caterpillars that birds need.",
+   "title": "Keystone plants",
+   "summary": "A small share of native plant groups, led by the oaks, hosts most of the caterpillar species that birds depend on.",
    "goals": [
     "butterflies",
     "seed-birds",
@@ -62,8 +62,8 @@
   },
   {
    "id": "insects-for-nestlings",
-   "title": "Grow insects to feed young birds",
-   "summary": "Most songbirds raise their young on insects, so a yard that feeds birds is one that feeds caterpillars.",
+   "title": "Insect food for nestlings",
+   "summary": "Most songbirds raise their young on insects, so a yard that feeds birds must also feed caterpillars.",
    "goals": [
     "butterflies",
     "seed-birds",
@@ -111,8 +111,8 @@
   },
   {
    "id": "leave-leaves",
-   "title": "Leave the leaves",
-   "summary": "Rake leaves into beds instead of bagging them. Insects spend the winter in them.",
+   "title": "Leaf litter",
+   "summary": "Raking leaves into beds instead of bagging them keeps the insects that spend the winter in the litter.",
    "goals": [
     "bees",
     "butterflies",
@@ -151,8 +151,8 @@
   },
   {
    "id": "leave-stems",
-   "title": "Cut stems in spring, not fall",
-   "summary": "Some bees nest in last year's hollow stems.",
+   "title": "Cutting stems in spring",
+   "summary": "Some bees nest in the hollow stems of the previous year's plants, so stems are cut in spring rather than fall.",
    "goals": [
     "bees",
     "butterflies",
@@ -190,8 +190,8 @@
   },
   {
    "id": "seed-heads",
-   "title": "Leave seed heads standing",
-   "summary": "Finches and other seed eaters feed on them into winter.",
+   "title": "Standing seed heads",
+   "summary": "Seed heads left standing feed finches and other seed eaters into winter.",
    "goals": [
     "seed-birds",
     "songbirds"
@@ -228,8 +228,8 @@
   },
   {
    "id": "no-pesticides",
-   "title": "Skip the pesticides",
-   "summary": "Insecticides kill the insects the rest of this plan is meant to feed.",
+   "title": "Avoiding pesticides",
+   "summary": "Insecticides kill the insects that the rest of the plan is meant to support.",
    "goals": [
     "bees",
     "butterflies",
@@ -269,8 +269,8 @@
   },
   {
    "id": "water",
-   "title": "Add shallow water",
-   "summary": "A shallow birdbath, cleaned often, draws birds a planting alone may not.",
+   "title": "Shallow water",
+   "summary": "A shallow birdbath, cleaned often, attracts birds that planting alone may not.",
    "goals": [
     "seed-birds",
     "songbirds"
@@ -305,7 +305,7 @@
   },
   {
    "id": "bloom-sequence",
-   "title": "Keep something in bloom",
+   "title": "Continuous bloom",
    "summary": "Bees need flowers from early spring to late fall, not only in June.",
    "goals": [
     "bees",
@@ -336,8 +336,8 @@
   },
   {
    "id": "bare-ground",
-   "title": "Leave some bare ground",
-   "summary": "Most native bees nest in the ground, in sunny soil nobody digs.",
+   "title": "Bare ground for nesting bees",
+   "summary": "Most native bees nest in the ground, in sunny soil that is left undug.",
    "goals": [
     "bees"
    ],
@@ -376,8 +376,8 @@
   },
   {
    "id": "hummingbirds",
-   "title": "Plant red and orange tubes",
-   "summary": "Hummingbirds feed at tubular red and orange flowers, and on small insects.",
+   "title": "Tubular red and orange flowers",
+   "summary": "Hummingbirds feed at tubular red and orange flowers and also eat small insects.",
    "goals": [
     "hummingbirds"
    ],
@@ -413,8 +413,8 @@
   },
   {
    "id": "monarchs",
-   "title": "Plant milkweed",
-   "summary": "Monarch caterpillars eat nothing else.",
+   "title": "Milkweed for monarchs",
+   "summary": "Monarch caterpillars eat only milkweed.",
    "goals": [
     "butterflies",
     "monarchs"
@@ -434,7 +434,7 @@
     {
      "id": "monarchs/c2",
      "mark": "supported",
-     "text": "For the Mid-Atlantic, including DC, Xerces lists common milkweed (Asclepias syriaca), swamp milkweed (A. Incarnata) and butterfly milkweed (A. Tuberosa).",
+     "text": "For the Mid-Atlantic, including DC, Xerces lists common milkweed (Asclepias syriaca), swamp milkweed (A. incarnata) and butterfly milkweed (A. tuberosa).",
      "src": [
       "XER-MON-MA"
      ]
@@ -451,8 +451,8 @@
   },
   {
    "id": "lawn",
-   "title": "Shrink the lawn",
-   "summary": "Mown grass gives wildlife almost nothing. Any bed you cut out of it helps.",
+   "title": "Reducing lawn area",
+   "summary": "Mown grass gives wildlife almost no food or shelter, so any bed cut out of a lawn adds habitat.",
    "goals": [
     "bees",
     "butterflies",

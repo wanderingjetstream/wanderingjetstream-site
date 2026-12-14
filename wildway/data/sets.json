@@ -54,7 +54,7 @@
   {
    "id": "set:unit:plants/C01",
    "kind": "unit",
-   "title": "Plants, Unit 1: Looking at Plants",
+   "title": "Plants, Unit 1: Shoot structure and vegetative organs",
    "cards": [
     "lesson:plants/C01/1",
     "lesson:plants/C01/2",
@@ -67,7 +67,7 @@
   {
    "id": "set:unit:plants/C02",
    "kind": "unit",
-   "title": "Plants, Unit 2: The Language of Leaves",
+   "title": "Plants, Unit 2: Leaf morphology and arrangement",
    "cards": [
     "lesson:plants/C02/1",
     "lesson:plants/C02/2",
@@ -80,7 +80,7 @@
   {
    "id": "set:unit:plants/C03",
    "kind": "unit",
-   "title": "Plants, Unit 3: Disturbance: Why Cities Have These Plants",
+   "title": "Plants, Unit 3: Disturbance and urban plant communities",
    "cards": [
     "lesson:plants/C03/1",
     "lesson:plants/C03/2",
@@ -93,7 +93,7 @@
   {
    "id": "set:unit:plants/C04",
    "kind": "unit",
-   "title": "Plants, Unit 4: Weeds, Lawns and Human Choices",
+   "title": "Plants, Unit 4: Lawn management and pollinator communities",
    "cards": [
     "lesson:plants/C04/1",
     "lesson:plants/C04/2",
@@ -106,7 +106,7 @@
   {
    "id": "set:unit:plants/C05",
    "kind": "unit",
-   "title": "Plants, Unit 5: Flowers and Who They're For",
+   "title": "Plants, Unit 5: Pollination biology and pollinator effectiveness",
    "cards": [
     "lesson:plants/C05/1",
     "lesson:plants/C05/2",
@@ -119,7 +119,7 @@
   {
    "id": "set:unit:plants/C06",
    "kind": "unit",
-   "title": "Plants, Unit 6: Seeds and How They Travel",
+   "title": "Plants, Unit 6: Seed dispersal and seedling establishment",
    "cards": [
     "lesson:plants/C06/1",
     "lesson:plants/C06/2",
@@ -132,7 +132,7 @@
   {
    "id": "set:unit:plants/C07",
    "kind": "unit",
-   "title": "Plants, Unit 7: Water, and Plants That Live In It",
+   "title": "Plants, Unit 7: Water transport and wetland plant adaptations",
    "cards": [
     "lesson:plants/C07/1",
     "lesson:plants/C07/2",
@@ -145,7 +145,7 @@
   {
    "id": "set:unit:plants/C08",
    "kind": "unit",
-   "title": "Plants, Unit 8: Growing Tall: Wood, Bark and Climbing",
+   "title": "Plants, Unit 8: Stem growth, wood formation and climbing plants",
    "cards": [
     "lesson:plants/C08/1",
     "lesson:plants/C08/2",
@@ -158,7 +158,7 @@
   {
    "id": "set:unit:plants/C09",
    "kind": "unit",
-   "title": "Plants, Unit 9: Light and Shade",
+   "title": "Plants, Unit 9: Photosynthesis and the carbon budget of a plant",
    "cards": [
     "lesson:plants/C09/1",
     "lesson:plants/C09/2",
@@ -171,7 +171,7 @@
   {
    "id": "set:unit:plants/C10",
    "kind": "unit",
-   "title": "Plants, Unit 10: Season, Loss and Return",
+   "title": "Plants, Unit 10: Seasonal leaf loss, dormancy and bud break",
    "cards": [
     "lesson:plants/C10/1",
     "lesson:plants/C10/2",
@@ -184,7 +184,7 @@
   {
    "id": "set:unit:plants/C11",
    "kind": "unit",
-   "title": "Plants, Unit 11: People Who Figured It Out",
+   "title": "Plants, Unit 11: Scientific credit and the history of botanical evidence",
    "cards": [
     "lesson:plants/C11/1",
     "lesson:plants/C11/2",
@@ -197,7 +197,7 @@
   {
    "id": "set:unit:plants/C12",
    "kind": "unit",
-   "title": "Plants, Unit 12: Modern Tools",
+   "title": "Plants, Unit 12: Plant identification tools and their limits",
    "cards": [
     "lesson:plants/C12/1",
     "lesson:plants/C12/2",
@@ -210,7 +210,7 @@
   {
    "id": "set:unit:plants/C13",
    "kind": "unit",
-   "title": "Plants, Unit 13: Threats and Conservation",
+   "title": "Plants, Unit 13: Pollinator conservation and habitat management",
    "cards": [
     "lesson:plants/C13/1",
     "lesson:plants/C13/2",
@@ -223,7 +223,7 @@
   {
    "id": "set:unit:plants/B01",
    "kind": "unit",
-   "title": "Plants, Bonus 1: Before the Seed",
+   "title": "Plants, Bonus 1: Alternation of generations in mosses and ferns",
    "cards": [
     "lesson:plants/B01/1",
     "lesson:plants/B01/2",
@@ -236,7 +236,7 @@
   {
    "id": "set:unit:plants/B02",
    "kind": "unit",
-   "title": "Plants, Bonus 2: What Counts as One Plant?",
+   "title": "Plants, Bonus 2: Clonal growth and genetic individuals",
    "cards": [
     "lesson:plants/B02/1",
     "lesson:plants/B02/2",
@@ -249,7 +249,7 @@
   {
    "id": "set:unit:plants/B03",
    "kind": "unit",
-   "title": "Plants, Bonus 3: Roots Beyond Sight",
+   "title": "Plants, Bonus 3: Root systems and soil conditions",
    "cards": [
     "lesson:plants/B03/1",
     "lesson:plants/B03/2",
@@ -262,7 +262,7 @@
   {
    "id": "set:unit:plants/B04",
    "kind": "unit",
-   "title": "Plants, Bonus 4: The Record in Wood",
+   "title": "Plants, Bonus 4: Tree rings and dendrochronology",
    "cards": [
     "lesson:plants/B04/1",
     "lesson:plants/B04/2",
@@ -275,7 +275,7 @@
   {
    "id": "set:unit:plants/B05",
    "kind": "unit",
-   "title": "Plants, Bonus 5: A Flower’s Family Tree",
+   "title": "Plants, Bonus 5: Phylogenetic trees and convergent flower color",
    "cards": [
     "lesson:plants/B05/1",
     "lesson:plants/B05/2",
@@ -288,7 +288,7 @@
   {
    "id": "set:unit:plants/B06",
    "kind": "unit",
-   "title": "Plants, Bonus 6: How a Bud Opens",
+   "title": "Plants, Bonus 6: Budburst phenology and its environmental cues",
    "cards": [
     "lesson:plants/B06/1",
     "lesson:plants/B06/2",
@@ -301,7 +301,7 @@
   {
    "id": "set:unit:plants/B07",
    "kind": "unit",
-   "title": "Plants, Bonus 7: A Flora in Your Hands",
+   "title": "Plants, Bonus 7: Dichotomous keys and the documentation of identifications",
    "cards": [
     "lesson:plants/B07/1",
     "lesson:plants/B07/2",
@@ -314,7 +314,7 @@
   {
    "id": "set:unit:plants/B08",
    "kind": "unit",
-   "title": "Plants, Bonus 8: A Calendar for One Branch",
+   "title": "Plants, Bonus 8: Phenological monitoring and the dating of change",
    "cards": [
     "lesson:plants/B08/1",
     "lesson:plants/B08/2",

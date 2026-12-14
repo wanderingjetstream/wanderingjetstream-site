@@ -5,7 +5,7 @@
  "questions": [
   {
    "id": "space",
-   "q": "What are you planting?",
+   "q": "What kind of space will you plant?",
    "type": "one",
    "options": [
     {
@@ -28,7 +28,7 @@
   },
   {
    "id": "size",
-   "q": "How big is the space?",
+   "q": "How large is the space?",
    "type": "one",
    "skip_if": {
     "space": [
@@ -57,7 +57,7 @@
    "id": "sun",
    "q": "How much direct sun does it get on a summer day?",
    "type": "many",
-   "hint": "Pick more than one if parts of it differ.",
+   "hint": "Choose more than one if parts of the space differ.",
    "options": [
     {
      "id": "full",
@@ -77,25 +77,25 @@
    "id": "moisture",
    "q": "How wet is the soil a day after rain?",
    "type": "many",
-   "hint": "Pick more than one if parts of it differ.",
+   "hint": "Choose more than one if parts of the space differ.",
    "options": [
     {
      "id": "dry",
-     "label": "Dry, it drains fast"
+     "label": "Dry: water drains quickly"
     },
     {
      "id": "average",
-     "label": "Damp but not soggy"
+     "label": "Moist but not saturated"
     },
     {
      "id": "wet",
-     "label": "Soggy, or water stands"
+     "label": "Saturated, or with standing water"
     }
    ]
   },
   {
    "id": "goals",
-   "q": "What would you like to bring in?",
+   "q": "Which wildlife should the planting support?",
    "type": "many",
    "options": [
     {
@@ -150,21 +150,21 @@
   },
   {
    "id": "limits",
-   "q": "Anything to plan around?",
+   "q": "Which constraints apply?",
    "type": "many",
    "optional": true,
    "options": [
     {
      "id": "deer",
-     "label": "Deer eat things here"
+     "label": "Deer browse plants here"
     },
     {
      "id": "upkeep",
-     "label": "I want it to need little work"
+     "label": "Low maintenance is a priority"
     },
     {
      "id": "renting",
-     "label": "I rent, so nothing permanent"
+     "label": "Rented property, so nothing permanent"
     }
    ]
   }
@@ -244,5 +244,5 @@
   },
   "ties": "Broken by scientific name, so the same answers always give the same plan."
  },
- "fallback": "Wildway has no plant list for your area yet. The practices below work almost anywhere. A local native plant society or extension office can name the plants."
+ "fallback": "Wildway has no plant list for your area yet. The practices below apply in most regions. A local native plant society or cooperative extension office can recommend native species."
 }
