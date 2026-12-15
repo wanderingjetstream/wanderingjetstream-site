@@ -5,8 +5,8 @@
  "files": [
   {
    "path": "catalog.json",
-   "bytes": 159841,
-   "sha256": "4ef9de9893e4d8e36940f4ce8523aca0068bbb351405462cdcf59fbc334502c4"
+   "bytes": 162656,
+   "sha256": "a23a39fd8c79f62860713cff3398914d9a9740acffc95bacdd025c1563daf529"
   },
   {
    "path": "concepts.json",
@@ -35,8 +35,8 @@
   },
   {
    "path": "courses/geology.json",
-   "bytes": 176900,
-   "sha256": "15a5dfebc4510946aebec10376dde5dd98f6c600cbe773c73b7948bb724a234a"
+   "bytes": 654558,
+   "sha256": "f580f13a5fc7406b44ef0ae3a2f3f26ebecd0a21f96ca26c55706c9e9f042da2"
   },
   {
    "path": "courses/herps.json",
@@ -85,8 +85,8 @@
   },
   {
    "path": "sets.json",
-   "bytes": 70953,
-   "sha256": "d2beecae663c8a19b3ce6f6dc578c16b272bd2e3e5f383e9f896900954928211"
+   "bytes": 71407,
+   "sha256": "5dba9c5a1446e22f5b04983d0acf75305282d6ba27036fc8ee3f71497b31b929"
   }
  ]
 }

@@ -2161,7 +2161,7 @@
   {
    "id": "set:unit:geology/C01",
    "kind": "unit",
-   "title": "Geology, Unit 1: Seeing the Pieces",
+   "title": "Geology, Unit 1: Minerals, rocks and the scale of observation",
    "cards": [
     "lesson:geology/C01/1",
     "lesson:geology/C01/2",
@@ -2174,7 +2174,7 @@
   {
    "id": "set:unit:geology/C02",
    "kind": "unit",
-   "title": "Geology, Unit 2: Beyond Color",
+   "title": "Geology, Unit 2: Physical properties for mineral identification",
    "cards": [
     "lesson:geology/C02/1",
     "lesson:geology/C02/2",
@@ -2187,7 +2187,7 @@
   {
    "id": "set:unit:geology/C03",
    "kind": "unit",
-   "title": "Geology, Unit 3: From Grains to Layers",
+   "title": "Geology, Unit 3: Sediment transport, sorting and lithification",
    "cards": [
     "lesson:geology/C03/1",
     "lesson:geology/C03/2",
@@ -2200,7 +2200,7 @@
   {
    "id": "set:unit:geology/C04",
    "kind": "unit",
-   "title": "Geology, Unit 4: Cooling into Rock",
+   "title": "Geology, Unit 4: Igneous rock formation and texture",
    "cards": [
     "lesson:geology/C04/1",
     "lesson:geology/C04/2",
@@ -2213,7 +2213,7 @@
   {
    "id": "set:unit:geology/C05",
    "kind": "unit",
-   "title": "Geology, Unit 5: Change Under Pressure",
+   "title": "Geology, Unit 5: Metamorphic rocks and metamorphism",
    "cards": [
     "lesson:geology/C05/1",
     "lesson:geology/C05/2",
@@ -2226,7 +2226,7 @@
   {
    "id": "set:unit:geology/C06",
    "kind": "unit",
-   "title": "Geology, Unit 6: Many Routes Through Rock",
+   "title": "Geology, Unit 6: The rock cycle and the recycling of rock material",
    "cards": [
     "lesson:geology/C06/1",
     "lesson:geology/C06/2",
@@ -2239,7 +2239,7 @@
   {
    "id": "set:unit:geology/C07",
    "kind": "unit",
-   "title": "Geology, Unit 7: Which Came First?",
+   "title": "Geology, Unit 7: Relative and numerical dating of rock sequences",
    "cards": [
     "lesson:geology/C07/1",
     "lesson:geology/C07/2",
@@ -2252,7 +2252,7 @@
   {
    "id": "set:unit:geology/C08",
    "kind": "unit",
-   "title": "Geology, Unit 8: A Moving Crust",
+   "title": "Geology, Unit 8: Plate tectonics and plate boundaries",
    "cards": [
     "lesson:geology/C08/1",
     "lesson:geology/C08/2",
@@ -2265,7 +2265,7 @@
   {
    "id": "set:unit:geology/C09",
    "kind": "unit",
-   "title": "Geology, Unit 9: What Shaped This Surface?",
+   "title": "Geology, Unit 9: Landforms shaped by weathering, erosion and deposition",
    "cards": [
     "lesson:geology/C09/1",
     "lesson:geology/C09/2",
@@ -2278,7 +2278,7 @@
   {
    "id": "set:unit:geology/C10",
    "kind": "unit",
-   "title": "Geology, Unit 10: The Time That Is Missing",
+   "title": "Geology, Unit 10: Unconformities and gaps in the rock record",
    "cards": [
     "lesson:geology/C10/1",
     "lesson:geology/C10/2",
@@ -2291,7 +2291,7 @@
   {
    "id": "set:unit:geology/C11",
    "kind": "unit",
-   "title": "Geology, Unit 11: People Who Figured It Out",
+   "title": "Geology, Unit 11: Discovery, credit and evidence in the history of geology",
    "cards": [
     "lesson:geology/C11/1",
     "lesson:geology/C11/2",
@@ -2304,7 +2304,7 @@
   {
    "id": "set:unit:geology/C12",
    "kind": "unit",
-   "title": "Geology, Unit 12: Modern Tools",
+   "title": "Geology, Unit 12: Geologic maps, lidar and spatial uncertainty",
    "cards": [
     "lesson:geology/C12/1",
     "lesson:geology/C12/2",
@@ -2317,7 +2317,7 @@
   {
    "id": "set:unit:geology/C13",
    "kind": "unit",
-   "title": "Geology, Unit 13: Threats and Conservation",
+   "title": "Geology, Unit 13: Threats to fossil sites and geologic conservation",
    "cards": [
     "lesson:geology/C13/1",
     "lesson:geology/C13/2",
@@ -2330,7 +2330,7 @@
   {
    "id": "set:unit:geology/B01",
    "kind": "unit",
-   "title": "Geology, Bonus 1: A Fossil Out of Place",
+   "title": "Geology, Bonus 1: Biostratigraphy and displaced fossils",
    "cards": [
     "lesson:geology/B01/1",
     "lesson:geology/B01/2",
@@ -2343,7 +2343,7 @@
   {
    "id": "set:unit:geology/B02",
    "kind": "unit",
-   "title": "Geology, Bonus 2: Reading a Thin Section",
+   "title": "Geology, Bonus 2: Optical mineralogy in thin section",
    "cards": [
     "lesson:geology/B02/1",
     "lesson:geology/B02/2",
@@ -2356,7 +2356,7 @@
   {
    "id": "set:unit:geology/B03",
    "kind": "unit",
-   "title": "Geology, Bonus 3: A River Changes Course",
+   "title": "Geology, Bonus 3: Meandering rivers and channel change",
    "cards": [
     "lesson:geology/B03/1",
     "lesson:geology/B03/2",
@@ -2369,7 +2369,7 @@
   {
    "id": "set:unit:geology/B04",
    "kind": "unit",
-   "title": "Geology, Bonus 4: Ice Leaves a Record",
+   "title": "Geology, Bonus 4: Glacial erosion and deposition",
    "cards": [
     "lesson:geology/B04/1",
     "lesson:geology/B04/2",
@@ -2382,7 +2382,7 @@
   {
    "id": "set:unit:geology/B05",
    "kind": "unit",
-   "title": "Geology, Bonus 5: The Ground Beneath a Spring",
+   "title": "Geology, Bonus 5: Springs and groundwater flow through rock",
    "cards": [
     "lesson:geology/B05/1",
     "lesson:geology/B05/2",
@@ -2395,7 +2395,7 @@
   {
    "id": "set:unit:geology/B06",
    "kind": "unit",
-   "title": "Geology, Bonus 6: Ash as a Clock",
+   "title": "Geology, Bonus 6: Tephrochronology and volcanic ash correlation",
    "cards": [
     "lesson:geology/B06/1",
     "lesson:geology/B06/2",
@@ -2408,7 +2408,7 @@
   {
    "id": "set:unit:geology/B07",
    "kind": "unit",
-   "title": "Geology, Bonus 7: The Story in Building Stone",
+   "title": "Geology, Bonus 7: Weathering of building stone",
    "cards": [
     "lesson:geology/B07/1",
     "lesson:geology/B07/2",
@@ -2421,7 +2421,7 @@
   {
    "id": "set:unit:geology/B08",
    "kind": "unit",
-   "title": "Geology, Bonus 8: Drawing Below the Surface",
+   "title": "Geology, Bonus 8: Geologic cross sections and subsurface interpretation",
    "cards": [
     "lesson:geology/B08/1",
     "lesson:geology/B08/2",

@@ -6038,8 +6038,8 @@
   {
    "id": "geology",
    "title": "Geology",
-   "subtitle": "The line beneath the path",
-   "intro": "A dark strip climbs through three sloping beds of rock. Just where it reaches a flat cap, a gray panel blocks your view. The path team wants to put a sign there. Draw what might lie behind the panel. Keep your first guess and a second possibility. The final Walk brings you back to this junction.",
+   "subtitle": "Rocks, landforms and Earth history in the field",
+   "intro": "This course covers physical geology at the level of AP Environmental Science and AP Biology: minerals and their identification, sedimentary, igneous and metamorphic rocks, the rock cycle, relative and radiometric dating, plate tectonics, the processes that shape land surfaces, gaps in the rock record, the history of the science, modern mapping tools and the conservation of geological sites. Bonus units extend the course to displaced fossils, thin sections under the microscope, meandering rivers, glacial landforms, groundwater and springs, volcanic ash as a dating tool, building stone and subsurface cross-sections. Each lesson states its learning objectives and their AP and NGSS codes, presents evidence from geological surveys, park services and reference texts, and works through an example before a check and a field task. The final investigation applies these methods to a single rock exposure beside a path.",
    "author": {
     "kind": "wildway",
     "drafted": "ai",
@@ -6081,32 +6081,32 @@
      "kind": "core",
      "n": 1,
      "label": "Unit 1",
-     "t": "Seeing the Pieces",
+     "t": "Minerals, rocks and the scale of observation",
      "level": 1,
      "lessons": [
       {
        "id": "geology/C01/1",
-       "t": "One thing or a crowd?"
+       "t": "Minerals and rocks"
       },
       {
        "id": "geology/C01/2",
-       "t": "Where does one piece end?"
+       "t": "Crystal boundaries and interlocking texture"
       },
       {
        "id": "geology/C01/3",
-       "t": "What counts as a grain?"
+       "t": "Clasts and clastic sedimentary rocks"
       },
       {
        "id": "geology/C01/4",
-       "t": "Is it still in place?"
+       "t": "Outcrops and glacial erratics"
       },
       {
        "id": "geology/C01/5",
-       "t": "A crack or a boundary?"
+       "t": "Fractures and mechanical weathering"
       },
       {
        "id": "geology/C01/6",
-       "t": "How wide is your window?"
+       "t": "Image scale and field of view in rock description"
       }
      ]
     },
@@ -6116,32 +6116,32 @@
      "kind": "core",
      "n": 2,
      "label": "Unit 2",
-     "t": "Beyond Color",
+     "t": "Physical properties for mineral identification",
      "level": 1,
      "lessons": [
       {
        "id": "geology/C02/1",
-       "t": "How many colors can one mineral wear?"
+       "t": "Streak and surface color"
       },
       {
        "id": "geology/C02/2",
-       "t": "Is that gold?"
+       "t": "Pyrite, gold and independent tests"
       },
       {
        "id": "geology/C02/3",
-       "t": "What does harder mean?"
+       "t": "Hardness and the Mohs scale"
       },
       {
        "id": "geology/C02/4",
-       "t": "Does a cube break into cubes?"
+       "t": "Crystal form and cleavage"
       },
       {
        "id": "geology/C02/5",
-       "t": "How much space did it take?"
+       "t": "Specific gravity"
       },
       {
        "id": "geology/C02/6",
-       "t": "The building label says marble"
+       "t": "Trade names and rock classification"
       }
      ]
     },
@@ -6151,32 +6151,32 @@
      "kind": "core",
      "n": 3,
      "label": "Unit 3",
-     "t": "From Grains to Layers",
+     "t": "Sediment transport, sorting and lithification",
      "level": 2,
      "lessons": [
       {
        "id": "geology/C03/1",
-       "t": "Did it move yet?"
+       "t": "Weathering and sediment transport"
       },
       {
        "id": "geology/C03/2",
-       "t": "Which load takes more energy?"
+       "t": "Grain size and transport energy"
       },
       {
        "id": "geology/C03/3",
-       "t": "Are the grains well sorted?"
+       "t": "Sorting and the range of grain sizes"
       },
       {
        "id": "geology/C03/4",
-       "t": "How far did the corners go?"
+       "t": "Rounding and abrasion during transport"
       },
       {
        "id": "geology/C03/5",
-       "t": "Why is the top finer?"
+       "t": "Graded bedding"
       },
       {
        "id": "geology/C03/6",
-       "t": "What holds the bed together?"
+       "t": "Lithification by compaction and cementation"
       }
      ]
     },
@@ -6186,32 +6186,32 @@
      "kind": "core",
      "n": 4,
      "label": "Unit 4",
-     "t": "Cooling into Rock",
+     "t": "Igneous rock formation and texture",
      "level": 2,
      "lessons": [
       {
        "id": "geology/C04/1",
-       "t": "When does magma become lava?"
+       "t": "Magma, lava and igneous rock"
       },
       {
        "id": "geology/C04/2",
-       "t": "Why are these crystals so large?"
+       "t": "Cooling rate and crystal size"
       },
       {
        "id": "geology/C04/3",
-       "t": "Too fast for crystals?"
+       "t": "Volcanic glass and aphanitic texture"
       },
       {
        "id": "geology/C04/4",
-       "t": "Two clocks in one rock?"
+       "t": "Phenocrysts and porphyritic texture"
       },
       {
        "id": "geology/C04/5",
-       "t": "What left the holes?"
+       "t": "Vesicles in lava flows"
       },
       {
        "id": "geology/C04/6",
-       "t": "What is a dark rock made of?"
+       "t": "Composition and texture in igneous classification"
       }
      ]
     },
@@ -6221,32 +6221,32 @@
      "kind": "core",
      "n": 5,
      "label": "Unit 5",
-     "t": "Change Under Pressure",
+     "t": "Metamorphic rocks and metamorphism",
      "level": 2,
      "lessons": [
       {
        "id": "geology/C05/1",
-       "t": "Did it melt?"
+       "t": "Metamorphism without melting"
       },
       {
        "id": "geology/C05/2",
-       "t": "What lined up the grains?"
+       "t": "Foliation and mineral alignment"
       },
       {
        "id": "geology/C05/3",
-       "t": "Can pressure leave no stripes?"
+       "t": "Nonfoliated metamorphic rocks"
       },
       {
        "id": "geology/C05/4",
-       "t": "What did the hot neighbor do?"
+       "t": "Contact metamorphism beside intrusions"
       },
       {
        "id": "geology/C05/5",
-       "t": "What happened to the sand?"
+       "t": "Quartzite and its sandstone parent"
       },
       {
        "id": "geology/C05/6",
-       "t": "Can you read a thermometer in a stripe?"
+       "t": "Overprinting and metamorphic history"
       }
      ]
     },
@@ -6256,32 +6256,32 @@
      "kind": "core",
      "n": 6,
      "label": "Unit 6",
-     "t": "Many Routes Through Rock",
+     "t": "The rock cycle and the recycling of rock material",
      "level": 2,
      "lessons": [
       {
        "id": "geology/C06/1",
-       "t": "Where does a cycle start?"
+       "t": "Exposure and mechanical weathering in the rock cycle"
       },
       {
        "id": "geology/C06/2",
-       "t": "A path without a loose grain?"
+       "t": "Dissolution and chemical sedimentary rocks"
       },
       {
        "id": "geology/C06/3",
-       "t": "Sand again"
+       "t": "Sediment recycling and cementation"
       },
       {
        "id": "geology/C06/4",
-       "t": "Another turn without melting"
+       "t": "Metamorphic stages within sediment recycling"
       },
       {
        "id": "geology/C06/5",
-       "t": "Where would the old texture go?"
+       "t": "Melting as a route to igneous rock"
       },
       {
        "id": "geology/C06/6",
-       "t": "How many journeys fit one edge?"
+       "t": "Grain roundness as a record of cumulative wear"
       }
      ]
     },
@@ -6291,32 +6291,32 @@
      "kind": "core",
      "n": 7,
      "label": "Unit 7",
-     "t": "Which Came First?",
+     "t": "Relative and numerical dating of rock sequences",
      "level": 2,
      "lessons": [
       {
        "id": "geology/C07/1",
-       "t": "Which bed came first?"
+       "t": "The principle of superposition"
       },
       {
        "id": "geology/C07/2",
-       "t": "When did the beds bend?"
+       "t": "Original horizontality and folded beds"
       },
       {
        "id": "geology/C07/3",
-       "t": "What cuts what?"
+       "t": "Cross-cutting relationships among intrusions and faults"
       },
       {
        "id": "geology/C07/4",
-       "t": "Where did the ends go?"
+       "t": "Erosion surfaces and missing time in a sequence"
       },
       {
        "id": "geology/C07/5",
-       "t": "How does a clock lose half?"
+       "t": "Radioactive decay and half-life"
       },
       {
        "id": "geology/C07/6",
-       "t": "How old is a bed full of older things?"
+       "t": "Maximum depositional age from detrital grains"
       }
      ]
     },
@@ -6326,32 +6326,32 @@
      "kind": "core",
      "n": 8,
      "label": "Unit 8",
-     "t": "A Moving Crust",
+     "t": "Plate tectonics and plate boundaries",
      "level": 2,
      "lessons": [
       {
        "id": "geology/C08/1",
-       "t": "Where did the dots go?"
+       "t": "Earthquake belts and plate boundaries"
       },
       {
        "id": "geology/C08/2",
-       "t": "Is a continent a plate?"
+       "t": "Lithosphere, asthenosphere and continents"
       },
       {
        "id": "geology/C08/3",
-       "t": "Where is the youngest floor?"
+       "t": "Seafloor age and spreading rates"
       },
       {
        "id": "geology/C08/4",
-       "t": "Why stripes under the sea?"
+       "t": "Magnetic stripes and polarity reversals"
       },
       {
        "id": "geology/C08/5",
-       "t": "A slide or a split?"
+       "t": "Transform and divergent boundaries"
       },
       {
        "id": "geology/C08/6",
-       "t": "Why are the cones inland?"
+       "t": "Subduction zones and volcanic arcs"
       }
      ]
     },
@@ -6361,32 +6361,32 @@
      "kind": "core",
      "n": 9,
      "label": "Unit 9",
-     "t": "What Shaped This Surface?",
+     "t": "Landforms shaped by weathering, erosion and deposition",
      "level": 2,
      "lessons": [
       {
        "id": "geology/C09/1",
-       "t": "Did anything leave?"
+       "t": "Weathering in place and erosion by transport"
       },
       {
        "id": "geology/C09/2",
-       "t": "What vanished without a pile?"
+       "t": "Chemical weathering and dissolution"
       },
       {
        "id": "geology/C09/3",
-       "t": "Who moved the grains?"
+       "t": "Wind, water and ice as agents of erosion"
       },
       {
        "id": "geology/C09/4",
-       "t": "Can a fall feed a beach?"
+       "t": "Coastal sediment supply and beach growth"
       },
       {
        "id": "geology/C09/5",
-       "t": "What did the ridge add?"
+       "t": "Successive deposits and sedimentary bedding"
       },
       {
        "id": "geology/C09/6",
-       "t": "Where would you draw the floor?"
+       "t": "Topographic profiles and buried surfaces"
       }
      ]
     },
@@ -6396,32 +6396,32 @@
      "kind": "core",
      "n": 10,
      "label": "Unit 10",
-     "t": "The Time That Is Missing",
+     "t": "Unconformities and gaps in the rock record",
      "level": 2,
      "lessons": [
       {
        "id": "geology/C10/1",
-       "t": "Where did the chapter go?"
+       "t": "Unconformities as gaps in the rock record"
       },
       {
        "id": "geology/C10/2",
-       "t": "Must beds tilt to lose time?"
+       "t": "Disconformities between parallel beds"
       },
       {
        "id": "geology/C10/3",
-       "t": "What came before the tilt?"
+       "t": "Angular unconformities and buried hills"
       },
       {
        "id": "geology/C10/4",
-       "t": "Can a gap change sideways?"
+       "t": "Lateral variation beneath an unconformity"
       },
       {
        "id": "geology/C10/5",
-       "t": "Did the map get the tilt right?"
+       "t": "Revised interpretations of a tilted basal contact"
       },
       {
        "id": "geology/C10/6",
-       "t": "How long is the silence?"
+       "t": "Estimating the duration of an unconformity"
       }
      ]
     },
@@ -6431,32 +6431,32 @@
      "kind": "core",
      "n": 11,
      "label": "Unit 11",
-     "t": "People Who Figured It Out",
+     "t": "Discovery, credit and evidence in the history of geology",
      "level": 2,
      "lessons": [
       {
        "id": "geology/C11/1",
-       "t": "Who found the skeleton?"
+       "t": "Mary Anning and the first ichthyosaur skeleton"
       },
       {
        "id": "geology/C11/2",
-       "t": "Who got into print?"
+       "t": "Publication and the recognition of fossil collectors"
       },
       {
        "id": "geology/C11/3",
-       "t": "Could those bones belong together?"
+       "t": "Cuvier's challenge to the plesiosaur"
       },
       {
        "id": "geology/C11/4",
-       "t": "What did the surveyor follow?"
+       "t": "William Smith and correlation by fossils"
       },
       {
        "id": "geology/C11/5",
-       "t": "Who drew the ocean floor?"
+       "t": "Marie Tharp and mapping the seafloor"
       },
       {
        "id": "geology/C11/6",
-       "t": "What made the valley matter?"
+       "t": "The mid-ocean rift valley and plate tectonics"
       }
      ]
     },
@@ -6466,32 +6466,32 @@
      "kind": "core",
      "n": 12,
      "label": "Unit 12",
-     "t": "Modern Tools",
+     "t": "Geologic maps, lidar and spatial uncertainty",
      "level": 2,
      "lessons": [
       {
        "id": "geology/C12/1",
-       "t": "Same hill, different questions?"
+       "t": "Geologic maps and topographic maps compared"
       },
       {
        "id": "geology/C12/2",
-       "t": "What saw the tree?"
+       "t": "Lidar returns and point clouds"
       },
       {
        "id": "geology/C12/3",
-       "t": "Where did the roof go?"
+       "t": "Bare-earth digital elevation models"
       },
       {
        "id": "geology/C12/4",
-       "t": "How thick is your pencil?"
+       "t": "Map scale and positional uncertainty"
       },
       {
        "id": "geology/C12/5",
-       "t": "Can you line up yesterday?"
+       "t": "Repeat photography and image alignment"
       },
       {
        "id": "geology/C12/6",
-       "t": "Where should the line fade?"
+       "t": "Observed and inferred contacts in cross sections"
       }
      ]
     },
@@ -6501,32 +6501,32 @@
      "kind": "core",
      "n": 13,
      "label": "Unit 13",
-     "t": "Threats and Conservation",
+     "t": "Threats to fossil sites and geologic conservation",
      "level": 2,
      "lessons": [
       {
        "id": "geology/C13/1",
-       "t": "What was here before?"
+       "t": "Baseline documentation of fossil localities"
       },
       {
        "id": "geology/C13/2",
-       "t": "Who made the mark?"
+       "t": "Natural and human causes of damage to fossil sites"
       },
       {
        "id": "geology/C13/3",
-       "t": "Can a better view cost evidence?"
+       "t": "Construction as a threat to fossil sites"
       },
       {
        "id": "geology/C13/4",
-       "t": "What counts as access?"
+       "t": "Measuring visitor access and use"
       },
       {
        "id": "geology/C13/5",
-       "t": "Would you show the location?"
+       "t": "Location data and the risk of vandalism"
       },
       {
        "id": "geology/C13/6",
-       "t": "Which patch will you return to?"
+       "t": "Repeat records and photo points for monitoring"
       }
      ]
     },
@@ -6536,32 +6536,32 @@
      "kind": "bonus",
      "n": 1,
      "label": "Bonus 1",
-     "t": "A Fossil Out of Place",
+     "t": "Biostratigraphy and displaced fossils",
      "level": 2,
      "lessons": [
       {
        "id": "geology/B01/1",
-       "t": "Did it live here?"
+       "t": "Life position and burial position of fossils"
       },
       {
        "id": "geology/B01/2",
-       "t": "Can the same fossil be buried twice?"
+       "t": "Reworked fossils and the age of the enclosing bed"
       },
       {
        "id": "geology/B01/3",
-       "t": "Did it slip in later?"
+       "t": "Fossils introduced through burrows and root cavities"
       },
       {
        "id": "geology/B01/4",
-       "t": "How many ages fit in one bed?"
+       "t": "Sedimentation rate and mixed fossil assemblages"
       },
       {
        "id": "geology/B01/5",
-       "t": "What if the drawer is empty?"
+       "t": "Barren intervals and missing samples"
       },
       {
        "id": "geology/B01/6",
-       "t": "How far does a match reach?"
+       "t": "Biostratigraphic correlation between sections"
       }
      ]
     },
@@ -6571,32 +6571,32 @@
      "kind": "bonus",
      "n": 2,
      "label": "Bonus 2",
-     "t": "Reading a Thin Section",
+     "t": "Optical mineralogy in thin section",
      "level": 2,
      "lessons": [
       {
        "id": "geology/B02/1",
-       "t": "Where did the edge go?"
+       "t": "Relief and refractive index"
       },
       {
        "id": "geology/B02/2",
-       "t": "Is that another grain?"
+       "t": "Pleochroism in plane-polarized light"
       },
       {
        "id": "geology/B02/3",
-       "t": "What makes a black square?"
+       "t": "Opaque minerals and transmitted light"
       },
       {
        "id": "geology/B02/4",
-       "t": "When will it go dark again?"
+       "t": "Extinction in anisotropic minerals"
       },
       {
        "id": "geology/B02/5",
-       "t": "Can a crystal hide its differences?"
+       "t": "Isotropic minerals and basal sections"
       },
       {
        "id": "geology/B02/6",
-       "t": "What stays put when light changes?"
+       "t": "Cleavage traces and grain boundaries"
       }
      ]
     },
@@ -6606,32 +6606,32 @@
      "kind": "bonus",
      "n": 3,
      "label": "Bonus 3",
-     "t": "A River Changes Course",
+     "t": "Meandering rivers and channel change",
      "level": 2,
      "lessons": [
       {
        "id": "geology/B03/1",
-       "t": "Why does the bend grow?"
+       "t": "Meander growth by erosion of the outer bank"
       },
       {
        "id": "geology/B03/2",
-       "t": "Where did the bar come from?"
+       "t": "Inner-bank deposition and lateral channel migration"
       },
       {
        "id": "geology/B03/3",
-       "t": "How short is the shortcut?"
+       "t": "Cutoffs and the shortening of a river course"
       },
       {
        "id": "geology/B03/4",
-       "t": "Is the crescent still connected?"
+       "t": "Oxbow lakes and evidence of separation"
       },
       {
        "id": "geology/B03/5",
-       "t": "Which image dates the change?"
+       "t": "Repeat imagery and the timing of channel change"
       },
       {
        "id": "geology/B03/6",
-       "t": "Which line is younger?"
+       "t": "Cross-cutting channels and relative age"
       }
      ]
     },
@@ -6641,32 +6641,32 @@
      "kind": "bonus",
      "n": 4,
      "label": "Bonus 4",
-     "t": "Ice Leaves a Record",
+     "t": "Glacial erosion and deposition",
      "level": 2,
      "lessons": [
       {
        "id": "geology/B04/1",
-       "t": "What scratched the floor?"
+       "t": "Glacial abrasion by debris in basal ice"
       },
       {
        "id": "geology/B04/2",
-       "t": "Which way did it go?"
+       "t": "Glacial striations and the line of ice movement"
       },
       {
        "id": "geology/B04/3",
-       "t": "Why does scratched rock shine?"
+       "t": "Glacial polish on abraded bedrock"
       },
       {
        "id": "geology/B04/4",
-       "t": "Who packed this jumble?"
+       "t": "Glacial till and unsorted sediment"
       },
       {
        "id": "geology/B04/5",
-       "t": "Did the ice stop twice?"
+       "t": "Terminal and recessional moraines"
       },
       {
        "id": "geology/B04/6",
-       "t": "What sorted the last pile?"
+       "t": "Outwash plains and sorting by meltwater"
       }
      ]
     },
@@ -6676,32 +6676,32 @@
      "kind": "bonus",
      "n": 5,
      "label": "Bonus 5",
-     "t": "The Ground Beneath a Spring",
+     "t": "Springs and groundwater flow through rock",
      "level": 2,
      "lessons": [
       {
        "id": "geology/B05/1",
-       "t": "Where does a spring begin?"
+       "t": "Springs and the water table"
       },
       {
        "id": "geology/B05/2",
-       "t": "Must there be a buried river?"
+       "t": "Groundwater movement through connected openings"
       },
       {
        "id": "geology/B05/3",
-       "t": "What opens a narrow crack?"
+       "t": "Dissolution of limestone along fractures"
       },
       {
        "id": "geology/B05/4",
-       "t": "Why turn sideways?"
+       "t": "Insoluble layers and sideways passage growth"
       },
       {
        "id": "geology/B05/5",
-       "t": "What sets the flow?"
+       "t": "Controls on spring discharge"
       },
       {
        "id": "geology/B05/6",
-       "t": "What changed uphill?"
+       "t": "Groundwater withdrawal and declining spring flow"
       }
      ]
     },
@@ -6711,32 +6711,32 @@
      "kind": "bonus",
      "n": 6,
      "label": "Bonus 6",
-     "t": "Ash as a Clock",
+     "t": "Tephrochronology and volcanic ash correlation",
      "level": 2,
      "lessons": [
       {
        "id": "geology/B06/1",
-       "t": "How far can one moment reach?"
+       "t": "Tephra layers as isochrons"
       },
       {
        "id": "geology/B06/2",
-       "t": "Where did the visible band go?"
+       "t": "Cryptotephra and glass shard counts"
       },
       {
        "id": "geology/B06/3",
-       "t": "Why compare glass?"
+       "t": "Geochemical fingerprinting of tephra"
       },
       {
        "id": "geology/B06/4",
-       "t": "What if the dates overlap?"
+       "t": "Overlapping age ranges and correlation uncertainty"
       },
       {
        "id": "geology/B06/5",
-       "t": "Can ash arrive late?"
+       "t": "Reworked tephra and diachronous deposits"
       },
       {
        "id": "geology/B06/6",
-       "t": "When should you share an age?"
+       "t": "Criteria for transferring a tephra age"
       }
      ]
     },
@@ -6746,32 +6746,32 @@
      "kind": "bonus",
      "n": 7,
      "label": "Bonus 7",
-     "t": "The Story in Building Stone",
+     "t": "Weathering of building stone",
      "level": 2,
      "lessons": [
       {
        "id": "geology/B07/1",
-       "t": "When did the line appear?"
+       "t": "Repeat photography and the timing of surface features"
       },
       {
        "id": "geology/B07/2",
-       "t": "What does the joint interrupt?"
+       "t": "Crosscutting relationships at cut stone faces"
       },
       {
        "id": "geology/B07/3",
-       "t": "Where did the lettering go?"
+       "t": "Dissolution of calcite in marble and limestone"
       },
       {
        "id": "geology/B07/4",
-       "t": "Is shelter always protection?"
+       "t": "Black crusts on sheltered stone surfaces"
       },
       {
        "id": "geology/B07/5",
-       "t": "Why does the crust stay there?"
+       "t": "Gypsum formation and removal by rain"
       },
       {
        "id": "geology/B07/6",
-       "t": "How much does one picture prove?"
+       "t": "Chemical and mechanical weathering of building stone"
       }
      ]
     },
@@ -6781,32 +6781,32 @@
      "kind": "bonus",
      "n": 8,
      "label": "Bonus 8",
-     "t": "Drawing Below the Surface",
+     "t": "Geologic cross sections and subsurface interpretation",
      "level": 2,
      "lessons": [
       {
        "id": "geology/B08/1",
-       "t": "Where does the slice begin?"
+       "t": "Constructing a cross section from a map line"
       },
       {
        "id": "geology/B08/2",
-       "t": "What can a log tell you?"
+       "t": "Correlation of lithologic and gamma ray well logs"
       },
       {
        "id": "geology/B08/3",
-       "t": "Which way is steepest?"
+       "t": "Strike and true dip of a planar bed"
       },
       {
        "id": "geology/B08/4",
-       "t": "Can the same bed look flatter?"
+       "t": "Apparent dip in oblique sections"
       },
       {
        "id": "geology/B08/5",
-       "t": "What did you invent between logs?"
+       "t": "Interpolated and extrapolated contacts between logs"
       },
       {
        "id": "geology/B08/6",
-       "t": "Which record is worth opening?"
+       "t": "Selecting subsurface records to test competing sections"
       }
      ]
     }
@@ -6818,13 +6818,13 @@
     "lessons": 126
    },
    "walk": {
-    "title": "What should the path preserve?",
-    "seated": "The hidden junction"
+    "title": "Field investigation: protecting a rock exposure beside a path",
+    "seated": "Seated investigation: a hidden junction in an invented section"
    },
    "bundle": {
     "src": "courses/geology.js",
-    "bytes": 139967,
-    "sha256": "62905806a40319b7"
+    "bytes": 565939,
+    "sha256": "b5be69e6eac2945f"
    }
   },
   {
