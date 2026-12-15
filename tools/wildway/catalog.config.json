@@ -18,7 +18,7 @@
    "tags": {"regions": ["anywhere"], "habitat": ["garden", "park", "street", "woodland", "meadow", "wetland"], "setting": ["outdoor", "window", "seated"], "season": ["any"], "level": "introductory"}},
   {"id": "fish", "plate": 73, "banner": 58,
    "tags": {"regions": ["anywhere"], "habitat": ["freshwater", "coast"], "setting": ["outdoor", "seated"], "season": ["any"], "level": "introductory"}},
-  {"id": "fungi", "plate": 75, "safety": "fungi",
+  {"id": "fungi", "style": "strict", "plate": 75, "safety": "fungi",
    "tags": {"regions": ["anywhere"], "habitat": ["woodland", "park", "garden"], "setting": ["outdoor", "seated"], "season": ["any"], "level": "introductory"}},
   {"id": "invertebrates", "plate": 77,
    "tags": {"regions": ["anywhere"], "habitat": ["garden", "park", "meadow", "woodland"], "setting": ["outdoor", "window", "seated"], "season": ["any"], "level": "introductory"}},

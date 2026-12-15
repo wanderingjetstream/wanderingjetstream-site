@@ -2075,8 +2075,8 @@
   {
    "id": "fungi",
    "title": "Fungi",
-   "subtitle": "Caps, threads and what they feed on",
-   "intro": "Six caps appeared along an arc in the grass. A week later you can see only two. How many organisms have you lost? Keep that question open. Draw six dots today and give yourself enough space to change the lines between them. The course gives you several ways to explain the same six dots.",
+   "subtitle": "Fungal biology, decomposition and symbiosis in the field",
+   "intro": "This course covers the biology and ecology of fungi at the level of AP Biology and AP Environmental Science: how fungi differ from plants and animals, the substrates they grow on, decomposition and nutrient cycling, mycorrhizal partnerships, spores and dispersal, the limits of identification, the timing of fruiting, the boundaries of an individual, life cycles, changing relationships with hosts, the history of mycology, molecular tools and conservation. Bonus units extend the course to lichens, carbon transfer between trees, yeast budding, wood decay, spore dispersal, fungi in fresh water, the rules of naming and long-term fruiting records. Each lesson states its learning objectives and their AP and NGSS codes, presents evidence from published studies and reference texts, and works through an example before a check and a field task. Every field task is for observation only, and no fungus is to be tasted, picked or collected for eating.",
    "author": {
     "kind": "wildway",
     "drafted": "ai",
@@ -2119,32 +2119,32 @@
      "kind": "core",
      "n": 1,
      "label": "Unit 1",
-     "t": "Not a Plant",
+     "t": "Fungal biology and the mycelium",
      "level": 1,
      "lessons": [
       {
        "id": "fungi/C01/1",
-       "t": "What would you put beside a mushroom?"
+       "t": "Fungi in the tree of life"
       },
       {
        "id": "fungi/C01/2",
-       "t": "Where did the carbon start?"
+       "t": "Autotrophs, heterotrophs and the source of fungal carbon"
       },
       {
        "id": "fungi/C01/3",
-       "t": "Where is the stomach?"
+       "t": "Extracellular digestion and absorption"
       },
       {
        "id": "fungi/C01/4",
-       "t": "How does a thread become a map?"
+       "t": "Hyphal growth and mycelial networks"
       },
       {
        "id": "fungi/C01/5",
-       "t": "What is the cap made of?"
+       "t": "Fruiting bodies and the persistent mycelium"
       },
       {
        "id": "fungi/C01/6",
-       "t": "Six caps, how many lives?"
+       "t": "Fruiting bodies, clones and genetic individuals"
       }
      ]
     },
@@ -2154,32 +2154,32 @@
      "kind": "core",
      "n": 2,
      "label": "Unit 2",
-     "t": "What It Grows On",
+     "t": "Substrates, attachment and fungal nutrition",
      "level": 1,
      "lessons": [
       {
        "id": "fungi/C02/1",
-       "t": "What is under the cup?"
+       "t": "Substrate and the visible surface"
       },
       {
        "id": "fungi/C02/2",
-       "t": "Where did the stem go?"
+       "t": "Attachment of stemless caps to wood"
       },
       {
        "id": "fungi/C02/3",
-       "t": "Can a living tree hold dead wood?"
+       "t": "Dead heartwood in living trees"
       },
       {
        "id": "fungi/C02/4",
-       "t": "Which came first?"
+       "t": "Parasites, saprotrophs and the sequence of decay"
       },
       {
        "id": "fungi/C02/5",
-       "t": "Is that a root or a cord?"
+       "t": "Rhizomorphs and the bundling of hyphae"
       },
       {
        "id": "fungi/C02/6",
-       "t": "Why a line of caps?"
+       "t": "Linear patterns of fruiting and hidden resources"
       }
      ]
     },
@@ -2189,32 +2189,32 @@
      "kind": "core",
      "n": 3,
      "label": "Unit 3",
-     "t": "The Recyclers",
+     "t": "Wood decay and the deadwood carbon budget",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/C03/1",
-       "t": "What crossed the line?"
+       "t": "Carbon budgets and pathways out of deadwood"
       },
       {
        "id": "fungi/C03/2",
-       "t": "What gives way first?"
+       "t": "Cellulose, hemicellulose and lignin in wood decay"
       },
       {
        "id": "fungi/C03/3",
-       "t": "Why does one log turn stringy?"
+       "t": "White rot and the breakdown of lignin"
       },
       {
        "id": "fungi/C03/4",
-       "t": "Why little blocks?"
+       "t": "Brown rot and residual lignin"
       },
       {
        "id": "fungi/C03/5",
-       "t": "Two bins or a gradient?"
+       "t": "Genomic evidence for a continuum of wood decay"
       },
       {
        "id": "fungi/C03/6",
-       "t": "Why did decay slow down?"
+       "t": "Limiting factors across stages of decomposition"
       }
      ]
     },
@@ -2224,32 +2224,32 @@
      "kind": "core",
      "n": 4,
      "label": "Unit 4",
-     "t": "Partners",
+     "t": "Mycorrhizal partnerships and resource exchange",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/C04/1",
-       "t": "Who meets at a root?"
+       "t": "Mycorrhizal associations and two-way exchange"
       },
       {
        "id": "fungi/C04/2",
-       "t": "A coat or a little tree?"
+       "t": "Arbuscular mycorrhizas and ectomycorrhizas"
       },
       {
        "id": "fungi/C04/3",
-       "t": "How far is a nutrient?"
+       "t": "Soil exploration and the accessibility of nutrients"
       },
       {
        "id": "fungi/C04/4",
-       "t": "Does the return change?"
+       "t": "Reciprocal rewards in mycorrhizal exchange"
       },
       {
        "id": "fungi/C04/5",
-       "t": "Did the plant actually gain?"
+       "t": "Growth costs of mycorrhizas measured against controls"
       },
       {
        "id": "fungi/C04/6",
-       "t": "Did one tree help another?"
+       "t": "Common mycorrhizal networks and evidence of benefit"
       }
      ]
     },
@@ -2259,32 +2259,32 @@
      "kind": "core",
      "n": 5,
      "label": "Unit 5",
-     "t": "Spores and Surfaces",
+     "t": "Spore production and release in mushrooms",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/C05/1",
-       "t": "Inside a sac or out on a tip?"
+       "t": "Spore formation in asci and basidia"
       },
       {
        "id": "fungi/C05/2",
-       "t": "Why all those blades?"
+       "t": "Gills and the path of a spore beneath the cap"
       },
       {
        "id": "fungi/C05/3",
-       "t": "What is behind a pore?"
+       "t": "Pores and tubes in boletes"
       },
       {
        "id": "fungi/C05/4",
-       "t": "Can a drop throw a spore?"
+       "t": "Buller's drop and the launch of a spore"
       },
       {
        "id": "fungi/C05/5",
-       "t": "How far is enough?"
+       "t": "Discharge distance and gill spacing"
       },
       {
        "id": "fungi/C05/6",
-       "t": "What happens when rain lands?"
+       "t": "Raindrop impact and puffball spore release"
       }
      ]
     },
@@ -2294,32 +2294,32 @@
      "kind": "core",
      "n": 6,
      "label": "Unit 6",
-     "t": "Why Identification Is Hard",
+     "t": "Evidence and uncertainty in fungal identification",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/C06/1",
-       "t": "Was it purple yesterday?"
+       "t": "Color change with age as an identification character"
       },
       {
        "id": "fungi/C06/2",
-       "t": "What did the frame cut off?"
+       "t": "Veil remnants and features hidden from view"
       },
       {
        "id": "fungi/C06/3",
-       "t": "Can the same top hide different undersides?"
+       "t": "Stalkless caps and the underside as decisive evidence"
       },
       {
        "id": "fungi/C06/4",
-       "t": "What can a microscope change?"
+       "t": "Microscopic and macroscopic characters in classification"
       },
       {
        "id": "fungi/C06/5",
-       "t": "What if the computer agrees?"
+       "t": "DNA barcodes and the limits of the ITS marker"
       },
       {
        "id": "fungi/C06/6",
-       "t": "When do you stop?"
+       "t": "Stopping at the level the evidence supports"
       }
      ]
     },
@@ -2329,32 +2329,32 @@
      "kind": "core",
      "n": 7,
      "label": "Unit 7",
-     "t": "When to Appear",
+     "t": "Fruiting phenology and survey effort",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/C07/1",
-       "t": "Where did it go?"
+       "t": "Mushroom lifetimes and the persistence of mycelium"
       },
       {
        "id": "fungi/C07/2",
-       "t": "How often would you have to look?"
+       "t": "Visit frequency and the detection of fruiting pulses"
       },
       {
        "id": "fungi/C07/3",
-       "t": "Did more kinds appear?"
+       "t": "Species richness and the abundance of fruiting bodies"
       },
       {
        "id": "fungi/C07/4",
-       "t": "Did the rain do it?"
+       "t": "Weather correlations and fruiting"
       },
       {
        "id": "fungi/C07/5",
-       "t": "Whose season are you plotting?"
+       "t": "Fruiting calendars grouped by ecological role"
       },
       {
        "id": "fungi/C07/6",
-       "t": "Did the season move past you?"
+       "t": "Shifts in the fruiting season"
       }
      ]
     },
@@ -2364,32 +2364,32 @@
      "kind": "core",
      "n": 8,
      "label": "Unit 8",
-     "t": "Where Does One End?",
+     "t": "Fungal individuals, clones and their boundaries",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/C08/1",
-       "t": "Can a circle have a hole?"
+       "t": "Ring growth and the active margin of a mycelium"
       },
       {
        "id": "fungi/C08/2",
-       "t": "Why does the arc break?"
+       "t": "Disturbance and irregular expansion of a mycelium"
       },
       {
        "id": "fungi/C08/3",
-       "t": "Whose tree is this?"
+       "t": "Clones, genetic markers and host trees"
       },
       {
        "id": "fungi/C08/4",
-       "t": "How big is one?"
+       "t": "Mapping the extent of a fungal individual"
       },
       {
        "id": "fungi/C08/5",
-       "t": "Would a clone change?"
+       "t": "Somatic mutation within a large clone"
       },
       {
        "id": "fungi/C08/6",
-       "t": "How old is a boundary?"
+       "t": "Estimating the age of a fungal individual from growth rates"
       }
      ]
     },
@@ -2399,32 +2399,32 @@
      "kind": "core",
      "n": 9,
      "label": "Unit 9",
-     "t": "More Than One Life Stage",
+     "t": "Fungal life cycles and alternate hosts",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/C09/1",
-       "t": "When does a ball become a cup?"
+       "t": "Development of the devil's urn"
       },
       {
        "id": "fungi/C09/2",
-       "t": "What did the veil leave behind?"
+       "t": "Veil remnants on mature mushrooms"
       },
       {
        "id": "fungi/C09/3",
-       "t": "Why are there two trees in one cycle?"
+       "t": "Host alternation in cedar apple rust"
       },
       {
        "id": "fungi/C09/4",
-       "t": "What did the rain reveal?"
+       "t": "Galls and spore horns on juniper"
       },
       {
        "id": "fungi/C09/5",
-       "t": "Which way does the arrow go?"
+       "t": "Spore type and host specificity"
       },
       {
        "id": "fungi/C09/6",
-       "t": "What counts as continuity?"
+       "t": "Evidence for continuity across life stages"
       }
      ]
     },
@@ -2434,32 +2434,32 @@
      "kind": "core",
      "n": 10,
      "label": "Unit 10",
-     "t": "When a Relationship Changes",
+     "t": "Root disease and tree decline",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/C10/1",
-       "t": "Which part was alive?"
+       "t": "Living and dead tissue inside a tree"
       },
       {
        "id": "fungi/C10/2",
-       "t": "What did the crown tell you?"
+       "t": "Crown symptoms of root disease"
       },
       {
        "id": "fungi/C10/3",
-       "t": "Whose fan is it?"
+       "t": "Signs of the pathogen and symptoms of the host"
       },
       {
        "id": "fungi/C10/4",
-       "t": "Can a cord cross the gap?"
+       "t": "Rhizomorphs and spread between roots"
       },
       {
        "id": "fungi/C10/5",
-       "t": "Did the dry spell decide it?"
+       "t": "Host vigor and drought as contributing factors"
       },
       {
        "id": "fungi/C10/6",
-       "t": "Can the order run backward?"
+       "t": "Contributing causes and later colonization"
       }
      ]
     },
@@ -2469,32 +2469,32 @@
      "kind": "core",
      "n": 11,
      "label": "Unit 11",
-     "t": "People Who Figured It Out",
+     "t": "Attribution in the history of mycology",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/C11/1",
-       "t": "Who kept the notebook?"
+       "t": "Collectors, observers and the published record"
       },
       {
        "id": "fungi/C11/2",
-       "t": "Why is the name missing?"
+       "t": "Acknowledgment without individual attribution"
       },
       {
        "id": "fungi/C11/3",
-       "t": "What did the drawing save?"
+       "t": "Drawings, sections and notes as scientific records"
       },
       {
        "id": "fungi/C11/4",
-       "t": "Who helped the illustrator?"
+       "t": "Assistance and authorship in scientific illustration"
       },
       {
        "id": "fungi/C11/5",
-       "t": "What did the microscope add?"
+       "t": "Spore germination and timed observation"
       },
       {
        "id": "fungi/C11/6",
-       "t": "Can you cite a lost paper?"
+       "t": "Lost originals and later reconstructions"
       }
      ]
     },
@@ -2504,32 +2504,32 @@
      "kind": "core",
      "n": 12,
      "label": "Unit 12",
-     "t": "Modern Tools",
+     "t": "Microscopy, DNA barcodes and reference databases",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/C12/1",
-       "t": "Where does a measurement belong?"
+       "t": "Spore arrangement in asci and basidia"
       },
       {
        "id": "fungi/C12/2",
-       "t": "How often did a barcode fail?"
+       "t": "Resolution limits of the ITS barcode"
       },
       {
        "id": "fungi/C12/3",
-       "t": "Would another marker settle it?"
+       "t": "Combining genetic markers to improve resolution"
       },
       {
        "id": "fungi/C12/4",
-       "t": "Why call it a hypothesis?"
+       "t": "Species hypotheses in the UNITE database"
       },
       {
        "id": "fungi/C12/5",
-       "t": "Who picked the reference?"
+       "t": "Reference sequences and voucher specimens"
       },
       {
        "id": "fungi/C12/6",
-       "t": "What if the records disagree?"
+       "t": "Auditing the chain from image to sequence"
       }
      ]
     },
@@ -2539,32 +2539,32 @@
      "kind": "core",
      "n": 13,
      "label": "Unit 13",
-     "t": "Threats and Conservation",
+     "t": "Conservation of fungal habitat",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/C13/1",
-       "t": "What would removal erase?"
+       "t": "Decay stages in dead wood habitat"
       },
       {
        "id": "fungi/C13/2",
-       "t": "Are two logs interchangeable?"
+       "t": "Tree species identity and fungal richness in wood"
       },
       {
        "id": "fungi/C13/3",
-       "t": "Does shade settle it?"
+       "t": "Moisture, shade and fungal activity"
       },
       {
        "id": "fungi/C13/4",
-       "t": "What if the busy patch wins every vote?"
+       "t": "Survey timing and fruiting schedules"
       },
       {
        "id": "fungi/C13/5",
-       "t": "What should you tell the grounds team?"
+       "t": "Reporting a possible tree concern"
       },
       {
        "id": "fungi/C13/6",
-       "t": "Which patch will you return to?"
+       "t": "Designing a repeat survey of a fixed plot"
       }
      ]
     },
@@ -2574,32 +2574,32 @@
      "kind": "bonus",
      "n": 1,
      "label": "Bonus 1",
-     "t": "A Closer Look at Lichens",
+     "t": "Lichen structure and carbon balance",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/B01/1",
-       "t": "What is the whole shape called?"
+       "t": "Lichen thalli and growth forms"
       },
       {
        "id": "fungi/B01/2",
-       "t": "Where does the light enter?"
+       "t": "Cortex and photobiont layer in lichen cross sections"
       },
       {
        "id": "fungi/B01/3",
-       "t": "What fills the middle?"
+       "t": "The medulla and the packing of fungal tissue"
       },
       {
        "id": "fungi/B01/4",
-       "t": "How many outside faces?"
+       "t": "Lower surfaces of crustose and foliose thalli"
       },
       {
        "id": "fungi/B01/5",
-       "t": "What if the outside goes all the way around?"
+       "t": "Concentric layers in fruticose branches"
       },
       {
        "id": "fungi/B01/6",
-       "t": "Can a wet morning start with a loss?"
+       "t": "Carbon balance of a lichen after rehydration"
       }
      ]
     },
@@ -2609,32 +2609,32 @@
      "kind": "bonus",
      "n": 2,
      "label": "Bonus 2",
-     "t": "A Forest Below Ground",
+     "t": "Carbon transfer between trees",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/B02/1",
-       "t": "What joins two roots?"
+       "t": "Common mycorrhizal networks"
       },
       {
        "id": "fungi/B02/2",
-       "t": "Why label both sides?"
+       "t": "Reciprocal isotope labeling"
       },
       {
        "id": "fungi/B02/3",
-       "t": "Who came out ahead?"
+       "t": "Gross and net carbon transfer"
       },
       {
        "id": "fungi/B02/4",
-       "t": "Did shade matter?"
+       "t": "Light, carbon sources and carbon sinks"
       },
       {
        "id": "fungi/B02/5",
-       "t": "Was the route underground settled?"
+       "t": "Fungal and soil pathways for carbon transfer"
       },
       {
        "id": "fungi/B02/6",
-       "t": "Does receiving mean thriving?"
+       "t": "Tracer arrival and recipient performance"
       }
      ]
     },
@@ -2644,32 +2644,32 @@
      "kind": "bonus",
      "n": 3,
      "label": "Bonus 3",
-     "t": "Life as a Single Cell",
+     "t": "Budding patterns in yeast",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/B03/1",
-       "t": "Which cell came first?"
+       "t": "Birth scars as landmarks on yeast cells"
       },
       {
        "id": "fungi/B03/2",
-       "t": "What counts as next door?"
+       "t": "The axial budding pattern"
       },
       {
        "id": "fungi/B03/3",
-       "t": "Can the far end go first?"
+       "t": "The bipolar budding pattern"
       },
       {
        "id": "fungi/B03/4",
-       "t": "Which history fits one photograph?"
+       "t": "Inferring a budding pattern from a sequence"
       },
       {
        "id": "fungi/B03/5",
-       "t": "When does a chain look like a thread?"
+       "t": "Pseudohyphal growth in budding yeast"
       },
       {
        "id": "fungi/B03/6",
-       "t": "Could the old label be incomplete?"
+       "t": "Revising a description of a yeast strain"
       }
      ]
     },
@@ -2679,32 +2679,32 @@
      "kind": "bonus",
      "n": 4,
      "label": "Bonus 4",
-     "t": "The Architecture of Decay",
+     "t": "Wood decay and structural change",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/B04/1",
-       "t": "Where does the beam begin?"
+       "t": "Heartwood and internal decay"
       },
       {
        "id": "fungi/B04/2",
-       "t": "Which color did you erase?"
+       "t": "White rot and brown rot chemistry"
       },
       {
        "id": "fungi/B04/3",
-       "t": "Which way does the crack run?"
+       "t": "Fracture patterns in decayed wood"
       },
       {
        "id": "fungi/B04/4",
-       "t": "Do the genes fit the texture?"
+       "t": "Genomic tests of wood decay categories"
       },
       {
        "id": "fungi/B04/5",
-       "t": "Who was there at that stage?"
+       "t": "Linking fungal communities to enzyme activity"
       },
       {
        "id": "fungi/B04/6",
-       "t": "Can two losses tell different stories?"
+       "t": "Carbon loss pathways from deadwood"
       }
      ]
     },
@@ -2714,32 +2714,32 @@
      "kind": "bonus",
      "n": 5,
      "label": "Bonus 5",
-     "t": "A Spore on the Move",
+     "t": "Ballistospore launch and wind transport of spores",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/B05/1",
-       "t": "Where is the starting line?"
+       "t": "The sterigma and the moment of launch"
       },
       {
        "id": "fungi/B05/2",
-       "t": "Where does the water gather?"
+       "t": "Buller's drop and the surface film"
       },
       {
        "id": "fungi/B05/3",
-       "t": "What moves first?"
+       "t": "Surface tension and the ballistospore launch"
       },
       {
        "id": "fungi/B05/4",
-       "t": "Is a bigger spore enough?"
+       "t": "Spore size, drop size and discharge distance"
       },
       {
        "id": "fungi/B05/5",
-       "t": "Could a long launch be wasted?"
+       "t": "Gill and tube geometry as a limit on launch"
       },
       {
        "id": "fungi/B05/6",
-       "t": "Where does the breeze take over?"
+       "t": "From departure to wind dispersal"
       }
      ]
     },
@@ -2749,32 +2749,32 @@
      "kind": "bonus",
      "n": 6,
      "label": "Bonus 6",
-     "t": "Fungi in Fresh Water",
+     "t": "Aquatic fungi and leaf breakdown in streams",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/B06/1",
-       "t": "What travels with a leaf?"
+       "t": "Leaf litter as a carbon source in stream food webs"
       },
       {
        "id": "fungi/B06/2",
-       "t": "Did every fungus arrive downstream?"
+       "t": "Fungal taxa shared by tree leaves and stream litter"
       },
       {
        "id": "fungi/B06/3",
-       "t": "Who is breaking it down?"
+       "t": "Partitioning leaf breakdown among decomposers"
       },
       {
        "id": "fungi/B06/4",
-       "t": "What does the film prove?"
+       "t": "Microbial film cover versus community composition"
       },
       {
        "id": "fungi/B06/5",
-       "t": "Did the missing piece travel?"
+       "t": "Fragmentation and leaf area accounting"
       },
       {
        "id": "fungi/B06/6",
-       "t": "What would settle the comparison?"
+       "t": "Fungal biomass compared with leaf fragmentation"
       }
      ]
     },
@@ -2784,32 +2784,32 @@
      "kind": "bonus",
      "n": 7,
      "label": "Bonus 7",
-     "t": "The Trouble with Old Names",
+     "t": "Nomenclatural types and historical fungus records",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/B07/1",
-       "t": "What did the old plate show?"
+       "t": "Historical illustrations and missing characters"
       },
       {
        "id": "fungi/B07/2",
-       "t": "What holds a name in place?"
+       "t": "Nomenclatural types and the application of names"
       },
       {
        "id": "fungi/B07/3",
-       "t": "Could a drawing carry a name?"
+       "t": "Specimens and illustrations as types"
       },
       {
        "id": "fungi/B07/4",
-       "t": "Why are there two labels?"
+       "t": "Separate names for separate morphs"
       },
       {
        "id": "fungi/B07/5",
-       "t": "Whose code is it?"
+       "t": "Types compared with sequence-based species hypotheses"
       },
       {
        "id": "fungi/B07/6",
-       "t": "How do you preserve a disagreement?"
+       "t": "Preserving historical determinations and later interpretations"
       }
      ]
     },
@@ -2819,32 +2819,32 @@
      "kind": "bonus",
      "n": 8,
      "label": "Bonus 8",
-     "t": "A Year of Vanishing Acts",
+     "t": "Fruiting phenology and long-term survey design",
      "level": 2,
      "lessons": [
       {
        "id": "fungi/B08/1",
-       "t": "How long is your year?"
+       "t": "Fixed survey schedules for fruiting bodies"
       },
       {
        "id": "fungi/B08/2",
-       "t": "Did you look?"
+       "t": "Missed visits and completed zero counts"
       },
       {
        "id": "fungi/B08/3",
-       "t": "Which calendar did you combine?"
+       "t": "Seasonal peaks of separate ecological groups"
       },
       {
        "id": "fungi/B08/4",
-       "t": "Did the edges move?"
+       "t": "First and last fruiting dates and the fruiting season"
       },
       {
        "id": "fungi/B08/5",
-       "t": "Why add a second clock?"
+       "t": "Supplementary watches for brief fruiting pulses"
       },
       {
        "id": "fungi/B08/6",
-       "t": "What will you bring back to your patch?"
+       "t": "Mycelial persistence and a testable return plan"
       }
      ]
     }
@@ -2856,13 +2856,13 @@
     "lessons": 126
    },
    "walk": {
-    "title": "What would you leave in place?",
-    "seated": "The trunk and the litter"
+    "title": "Field investigation: choosing a fungal habitat to leave undisturbed",
+    "seated": "Seated investigation: a fallen trunk and a litter patch"
    },
    "bundle": {
     "src": "courses/fungi.js",
-    "bytes": 167355,
-    "sha256": "0249ce16a8108a14"
+    "bytes": 595252,
+    "sha256": "eda0f8cc3a08a80d"
    }
   },
   {

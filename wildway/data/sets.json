@@ -656,7 +656,7 @@
   {
    "id": "set:unit:fungi/C01",
    "kind": "unit",
-   "title": "Fungi, Unit 1: Not a Plant",
+   "title": "Fungi, Unit 1: Fungal biology and the mycelium",
    "cards": [
     "lesson:fungi/C01/1",
     "lesson:fungi/C01/2",
@@ -669,7 +669,7 @@
   {
    "id": "set:unit:fungi/C02",
    "kind": "unit",
-   "title": "Fungi, Unit 2: What It Grows On",
+   "title": "Fungi, Unit 2: Substrates, attachment and fungal nutrition",
    "cards": [
     "lesson:fungi/C02/1",
     "lesson:fungi/C02/2",
@@ -682,7 +682,7 @@
   {
    "id": "set:unit:fungi/C03",
    "kind": "unit",
-   "title": "Fungi, Unit 3: The Recyclers",
+   "title": "Fungi, Unit 3: Wood decay and the deadwood carbon budget",
    "cards": [
     "lesson:fungi/C03/1",
     "lesson:fungi/C03/2",
@@ -695,7 +695,7 @@
   {
    "id": "set:unit:fungi/C04",
    "kind": "unit",
-   "title": "Fungi, Unit 4: Partners",
+   "title": "Fungi, Unit 4: Mycorrhizal partnerships and resource exchange",
    "cards": [
     "lesson:fungi/C04/1",
     "lesson:fungi/C04/2",
@@ -708,7 +708,7 @@
   {
    "id": "set:unit:fungi/C05",
    "kind": "unit",
-   "title": "Fungi, Unit 5: Spores and Surfaces",
+   "title": "Fungi, Unit 5: Spore production and release in mushrooms",
    "cards": [
     "lesson:fungi/C05/1",
     "lesson:fungi/C05/2",
@@ -721,7 +721,7 @@
   {
    "id": "set:unit:fungi/C06",
    "kind": "unit",
-   "title": "Fungi, Unit 6: Why Identification Is Hard",
+   "title": "Fungi, Unit 6: Evidence and uncertainty in fungal identification",
    "cards": [
     "lesson:fungi/C06/1",
     "lesson:fungi/C06/2",
@@ -734,7 +734,7 @@
   {
    "id": "set:unit:fungi/C07",
    "kind": "unit",
-   "title": "Fungi, Unit 7: When to Appear",
+   "title": "Fungi, Unit 7: Fruiting phenology and survey effort",
    "cards": [
     "lesson:fungi/C07/1",
     "lesson:fungi/C07/2",
@@ -747,7 +747,7 @@
   {
    "id": "set:unit:fungi/C08",
    "kind": "unit",
-   "title": "Fungi, Unit 8: Where Does One End?",
+   "title": "Fungi, Unit 8: Fungal individuals, clones and their boundaries",
    "cards": [
     "lesson:fungi/C08/1",
     "lesson:fungi/C08/2",
@@ -760,7 +760,7 @@
   {
    "id": "set:unit:fungi/C09",
    "kind": "unit",
-   "title": "Fungi, Unit 9: More Than One Life Stage",
+   "title": "Fungi, Unit 9: Fungal life cycles and alternate hosts",
    "cards": [
     "lesson:fungi/C09/1",
     "lesson:fungi/C09/2",
@@ -773,7 +773,7 @@
   {
    "id": "set:unit:fungi/C10",
    "kind": "unit",
-   "title": "Fungi, Unit 10: When a Relationship Changes",
+   "title": "Fungi, Unit 10: Root disease and tree decline",
    "cards": [
     "lesson:fungi/C10/1",
     "lesson:fungi/C10/2",
@@ -786,7 +786,7 @@
   {
    "id": "set:unit:fungi/C11",
    "kind": "unit",
-   "title": "Fungi, Unit 11: People Who Figured It Out",
+   "title": "Fungi, Unit 11: Attribution in the history of mycology",
    "cards": [
     "lesson:fungi/C11/1",
     "lesson:fungi/C11/2",
@@ -799,7 +799,7 @@
   {
    "id": "set:unit:fungi/C12",
    "kind": "unit",
-   "title": "Fungi, Unit 12: Modern Tools",
+   "title": "Fungi, Unit 12: Microscopy, DNA barcodes and reference databases",
    "cards": [
     "lesson:fungi/C12/1",
     "lesson:fungi/C12/2",
@@ -812,7 +812,7 @@
   {
    "id": "set:unit:fungi/C13",
    "kind": "unit",
-   "title": "Fungi, Unit 13: Threats and Conservation",
+   "title": "Fungi, Unit 13: Conservation of fungal habitat",
    "cards": [
     "lesson:fungi/C13/1",
     "lesson:fungi/C13/2",
@@ -825,7 +825,7 @@
   {
    "id": "set:unit:fungi/B01",
    "kind": "unit",
-   "title": "Fungi, Bonus 1: A Closer Look at Lichens",
+   "title": "Fungi, Bonus 1: Lichen structure and carbon balance",
    "cards": [
     "lesson:fungi/B01/1",
     "lesson:fungi/B01/2",
@@ -838,7 +838,7 @@
   {
    "id": "set:unit:fungi/B02",
    "kind": "unit",
-   "title": "Fungi, Bonus 2: A Forest Below Ground",
+   "title": "Fungi, Bonus 2: Carbon transfer between trees",
    "cards": [
     "lesson:fungi/B02/1",
     "lesson:fungi/B02/2",
@@ -851,7 +851,7 @@
   {
    "id": "set:unit:fungi/B03",
    "kind": "unit",
-   "title": "Fungi, Bonus 3: Life as a Single Cell",
+   "title": "Fungi, Bonus 3: Budding patterns in yeast",
    "cards": [
     "lesson:fungi/B03/1",
     "lesson:fungi/B03/2",
@@ -864,7 +864,7 @@
   {
    "id": "set:unit:fungi/B04",
    "kind": "unit",
-   "title": "Fungi, Bonus 4: The Architecture of Decay",
+   "title": "Fungi, Bonus 4: Wood decay and structural change",
    "cards": [
     "lesson:fungi/B04/1",
     "lesson:fungi/B04/2",
@@ -877,7 +877,7 @@
   {
    "id": "set:unit:fungi/B05",
    "kind": "unit",
-   "title": "Fungi, Bonus 5: A Spore on the Move",
+   "title": "Fungi, Bonus 5: Ballistospore launch and wind transport of spores",
    "cards": [
     "lesson:fungi/B05/1",
     "lesson:fungi/B05/2",
@@ -890,7 +890,7 @@
   {
    "id": "set:unit:fungi/B06",
    "kind": "unit",
-   "title": "Fungi, Bonus 6: Fungi in Fresh Water",
+   "title": "Fungi, Bonus 6: Aquatic fungi and leaf breakdown in streams",
    "cards": [
     "lesson:fungi/B06/1",
     "lesson:fungi/B06/2",
@@ -903,7 +903,7 @@
   {
    "id": "set:unit:fungi/B07",
    "kind": "unit",
-   "title": "Fungi, Bonus 7: The Trouble with Old Names",
+   "title": "Fungi, Bonus 7: Nomenclatural types and historical fungus records",
    "cards": [
     "lesson:fungi/B07/1",
     "lesson:fungi/B07/2",
@@ -916,7 +916,7 @@
   {
    "id": "set:unit:fungi/B08",
    "kind": "unit",
-   "title": "Fungi, Bonus 8: A Year of Vanishing Acts",
+   "title": "Fungi, Bonus 8: Fruiting phenology and long-term survey design",
    "cards": [
     "lesson:fungi/B08/1",
     "lesson:fungi/B08/2",
