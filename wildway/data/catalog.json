@@ -3662,8 +3662,8 @@
   {
    "id": "mammals",
    "title": "Mammals",
-   "subtitle": "The missing middle",
-   "intro": "Three prints cross soft ground toward a clearing. At the far edge, one more print points the same way. Between them you can see every stone and no trace of a foot. Draw the line you think connects the prints. Then draw a second possibility. Save both for the final Walk. By then you will have to decide which strip of cover to keep during repairs.",
+   "subtitle": "Mammal form, function, behavior and conservation in the field",
+   "intro": "This course covers mammal biology and ecology at the level of AP Biology and AP Environmental Science: the defining traits of mammals, tracks and trails, foot posture and limbs, teeth and diet, heat balance, senses, reproduction and development, social groups, activity patterns and home ranges, the evolution of the jaw and middle ear, the history of field methods, camera traps and other modern tools, and threats and conservation. Bonus units extend the course to bat flight, aquatic mammals, torpor and hibernation, beavers, learning in chimpanzees, vigilance in herds, trackways and wildlife that shares space with people. Each lesson states its learning objectives and their AP and NGSS codes, presents evidence from published studies and reference texts, and works through an example before a check and a field task. Field tasks are designed for observation from paths, at a distance or from a window, and none calls for approaching, feeding, handling or following wild animals.",
    "author": {
     "kind": "wildway",
     "drafted": "ai",
@@ -3706,32 +3706,32 @@
      "kind": "core",
      "n": 1,
      "label": "Unit 1",
-     "t": "What Makes a Mammal?",
+     "t": "Defining traits of mammals",
      "level": 1,
      "lessons": [
       {
        "id": "mammals/C01/1",
-       "t": "Where is the coat?"
+       "t": "Hair as a defining mammal trait"
       },
       {
        "id": "mammals/C01/2",
-       "t": "What did the pup drink?"
+       "t": "Mammary glands and milk feeding"
       },
       {
        "id": "mammals/C01/3",
-       "t": "What holds up the wing?"
+       "t": "The bat wing as a modified hand"
       },
       {
        "id": "mammals/C01/4",
-       "t": "Where is the hinge?"
+       "t": "The dentary and the mammalian jaw joint"
       },
       {
        "id": "mammals/C01/5",
-       "t": "Why listen with jaw bones?"
+       "t": "Middle ear bones and their origin in the jaw"
       },
       {
        "id": "mammals/C01/6",
-       "t": "Could that bill be real?"
+       "t": "Monotremes and the classification of the platypus"
       }
      ]
     },
@@ -3741,32 +3741,32 @@
      "kind": "core",
      "n": 2,
      "label": "Unit 2",
-     "t": "A Trail Without a Name",
+     "t": "Track and trail measurement",
      "level": 1,
      "lessons": [
       {
        "id": "mammals/C02/1",
-       "t": "One mark or a journey?"
+       "t": "Prints, tracks and gait"
       },
       {
        "id": "mammals/C02/2",
-       "t": "Where did the fifth toe go?"
+       "t": "Toe counts in dog family prints"
       },
       {
        "id": "mammals/C02/3",
-       "t": "Cat or dog?"
+       "t": "Claw marks and the cat and dog families"
       },
       {
        "id": "mammals/C02/4",
-       "t": "Which distance is a stride?"
+       "t": "Stride and trail width"
       },
       {
        "id": "mammals/C02/5",
-       "t": "Two feet in one place?"
+       "t": "Direct register and overlapping prints"
       },
       {
        "id": "mammals/C02/6",
-       "t": "What erased the trail?"
+       "t": "Gaps in a trail and recording conditions"
       }
      ]
     },
@@ -3776,32 +3776,32 @@
      "kind": "core",
      "n": 3,
      "label": "Unit 3",
-     "t": "The Ground Beneath a Foot",
+     "t": "Foot posture and forelimb function",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/C03/1",
-       "t": "Where does the heel go?"
+       "t": "Plantigrade and digitigrade stance"
       },
       {
        "id": "mammals/C03/2",
-       "t": "A runner on tiptoe?"
+       "t": "Unguligrade stance and hooves"
       },
       {
        "id": "mammals/C03/3",
-       "t": "Which bone would you compare?"
+       "t": "Forelimb bones and locomotor groups"
       },
       {
        "id": "mammals/C03/4",
-       "t": "Why point the palms out?"
+       "t": "Digging forelimbs of the eastern mole"
       },
       {
        "id": "mammals/C03/5",
-       "t": "Which paddle steers?"
+       "t": "Propulsion and steering in the platypus"
       },
       {
        "id": "mammals/C03/6",
-       "t": "What becomes of the hand?"
+       "t": "Homologous forelimbs with different functions"
       }
      ]
     },
@@ -3811,32 +3811,32 @@
      "kind": "core",
      "n": 4,
      "label": "Unit 4",
-     "t": "What Teeth Can Tell You",
+     "t": "Mammal teeth and diet",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/C04/1",
-       "t": "Where does a bite begin?"
+       "t": "Incisors and canines at the front of the tooth row"
       },
       {
        "id": "mammals/C04/2",
-       "t": "What works at the back?"
+       "t": "Premolars, molars and the jaw as a lever"
       },
       {
        "id": "mammals/C04/3",
-       "t": "Where are the scissors?"
+       "t": "Carnassial teeth and shearing"
       },
       {
        "id": "mammals/C04/4",
-       "t": "Can a plant eater have canines?"
+       "t": "Elk canines and the limits of tooth names"
       },
       {
        "id": "mammals/C04/5",
-       "t": "How quickly can a surface change?"
+       "t": "Dental microwear and the baseline image"
       },
       {
        "id": "mammals/C04/6",
-       "t": "Could the last meal fool you?"
+       "t": "Wear rates, food properties and jaw movement"
       }
      ]
     },
@@ -3846,32 +3846,32 @@
      "kind": "core",
      "n": 5,
      "label": "Unit 5",
-     "t": "The Cost of Staying Warm",
+     "t": "Thermoregulation and heat budgets in marine mammals",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/C05/1",
-       "t": "Where does the warmth come from?"
+       "t": "Heat production and insulation in endotherms"
       },
       {
        "id": "mammals/C05/2",
-       "t": "A coat you can spend?"
+       "t": "Blubber as insulation and energy reserve"
       },
       {
        "id": "mammals/C05/3",
-       "t": "Is a still muscle idle?"
+       "t": "Leak respiration and heat from resting muscle"
       },
       {
        "id": "mammals/C05/4",
-       "t": "What did the researchers measure?"
+       "t": "Tissue capacity and whole-animal energy use"
       },
       {
        "id": "mammals/C05/5",
-       "t": "What does a quiet hour cost?"
+       "t": "Daily energy requirements and the cost of rest"
       },
       {
        "id": "mammals/C05/6",
-       "t": "Two swimmers, one thermometer?"
+       "t": "Constant body temperature with different heat budgets"
       }
      ]
     },
@@ -3881,32 +3881,32 @@
      "kind": "core",
      "n": 6,
      "label": "Unit 6",
-     "t": "A World of Sound and Scent",
+     "t": "Sensory ecology of echolocation, vision and smell",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/C06/1",
-       "t": "When does a call become a clue?"
+       "t": "Echolocation and the two-way echo path"
       },
       {
        "id": "mammals/C06/2",
-       "t": "Why does the rhythm tighten?"
+       "t": "Call intervals and the feeding buzz"
       },
       {
        "id": "mammals/C06/3",
-       "t": "What can a bat see?"
+       "t": "Visual learning of object shape in fruit bats"
       },
       {
        "id": "mammals/C06/4",
-       "t": "What changes near a wall?"
+       "t": "Task-dependent weighting of vision and echolocation"
       },
       {
        "id": "mammals/C06/5",
-       "t": "Why slow down near an empty target?"
+       "t": "Olfactory search and inspection flights"
       },
       {
        "id": "mammals/C06/6",
-       "t": "Who is close enough to recognize?"
+       "t": "Long-range calls and close-range senses"
       }
      ]
     },
@@ -3916,32 +3916,32 @@
      "kind": "core",
      "n": 7,
      "label": "Unit 7",
-     "t": "Before and After Birth",
+     "t": "Mammalian reproduction and early development",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/C07/1",
-       "t": "What comes before the first drink?"
+       "t": "Egg laying and incubation in monotremes"
       },
       {
        "id": "mammals/C07/2",
-       "t": "Where does the milk appear?"
+       "t": "Lactation and milk transfer in the platypus"
       },
       {
        "id": "mammals/C07/3",
-       "t": "A foot at the pouch opening?"
+       "t": "Pouch development and the timing of first detection"
       },
       {
        "id": "mammals/C07/4",
-       "t": "Ready for flight already?"
+       "t": "Neonatal size and the timing of flight in bats"
       },
       {
        "id": "mammals/C07/5",
-       "t": "Why is the pup alone?"
+       "t": "Maternal foraging trips and temporary separation"
       },
       {
        "id": "mammals/C07/6",
-       "t": "Does leaving mean growing up?"
+       "t": "Weaning, stored reserves and nutritional independence"
       }
      ]
     },
@@ -3951,32 +3951,32 @@
      "kind": "core",
      "n": 8,
      "label": "Unit 8",
-     "t": "Who Stays Together?",
+     "t": "Social structure and collective movement in mammals",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/C08/1",
-       "t": "Who keeps meeting?"
+       "t": "Association indices from sighting records"
       },
       {
        "id": "mammals/C08/2",
-       "t": "What survives a split?"
+       "t": "Kinship and group fission in elephants"
       },
       {
        "id": "mammals/C08/3",
-       "t": "Who comes back together?"
+       "t": "Matriarch relatedness and group fusion"
       },
       {
        "id": "mammals/C08/4",
-       "t": "Who takes the first step?"
+       "t": "Initiating movement and recruiting followers"
       },
       {
        "id": "mammals/C08/5",
-       "t": "What if two leaders disagree?"
+       "t": "Directional conflict and compromise in group travel"
       },
       {
        "id": "mammals/C08/6",
-       "t": "How many votes make a route?"
+       "t": "Shared decision making versus dominance"
       }
      ]
     },
@@ -3986,32 +3986,32 @@
      "kind": "core",
      "n": 9,
      "label": "Unit 9",
-     "t": "Time, Rest and Range",
+     "t": "Activity patterns and movement estimates",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/C09/1",
-       "t": "Does night activity rule out daylight?"
+       "t": "Activity patterns and absolute claims"
       },
       {
        "id": "mammals/C09/2",
-       "t": "What does a pause mean?"
+       "t": "Torpor, hibernation and inactivity"
       },
       {
        "id": "mammals/C09/3",
-       "t": "How far was the detour?"
+       "t": "Straight-line displacement and missed travel"
       },
       {
        "id": "mammals/C09/4",
-       "t": "Can more dots make it worse?"
+       "t": "Location error and apparent movement"
       },
       {
        "id": "mammals/C09/5",
-       "t": "A range or a route?"
+       "t": "Home range area and distance traveled"
       },
       {
        "id": "mammals/C09/6",
-       "t": "What makes a fair day?"
+       "t": "Matched time scales and active periods"
       }
      ]
     },
@@ -4021,32 +4021,32 @@
      "kind": "core",
      "n": 10,
      "label": "Unit 10",
-     "t": "A Family Tree in Fragments",
+     "t": "Evolution of the mammalian jaw and middle ear",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/C10/1",
-       "t": "Where did the jaw meet the skull?"
+       "t": "Jaw joint bones in mammals and their ancestors"
       },
       {
        "id": "mammals/C10/2",
-       "t": "Was the ear always separate?"
+       "t": "Middle ear bones and attachment to the jaw"
       },
       {
        "id": "mammals/C10/3",
-       "t": "What can a hatchling reveal?"
+       "t": "Developmental sequences in monotremes"
       },
       {
        "id": "mammals/C10/4",
-       "t": "How does a bridge disappear?"
+       "t": "Chondroclasts and the pattern of cartilage breakdown"
       },
       {
        "id": "mammals/C10/5",
-       "t": "What happens to the muscles?"
+       "t": "Muscle attachments as evidence of jaw support"
       },
       {
        "id": "mammals/C10/6",
-       "t": "Did the ear come free just once?"
+       "t": "Homoplasy and repeated separation of the ear"
       }
      ]
     },
@@ -4056,32 +4056,32 @@
      "kind": "core",
      "n": 11,
      "label": "Unit 11",
-     "t": "People Who Figured It Out",
+     "t": "Field records, provenance and research credit",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/C11/1",
-       "t": "Whose eyes made the map?"
+       "t": "Indigenous tracking and track-based density estimates"
       },
       {
        "id": "mammals/C11/2",
-       "t": "How much ground did they read?"
+       "t": "Survey effort and encounter rates"
       },
       {
        "id": "mammals/C11/3",
-       "t": "When does a count become a map?"
+       "t": "Environmental predictors and density maps"
       },
       {
        "id": "mammals/C11/4",
-       "t": "Who stood behind the display?"
+       "t": "Preparators, collectors and museum specimens"
       },
       {
        "id": "mammals/C11/5",
-       "t": "Who went into the cave?"
+       "t": "Oral histories and dated expedition records"
       },
       {
        "id": "mammals/C11/6",
-       "t": "Who kept the family history?"
+       "t": "Long-term observation and genetic relatedness"
       }
      ]
     },
@@ -4091,32 +4091,32 @@
      "kind": "core",
      "n": 12,
      "label": "Unit 12",
-     "t": "Modern Tools",
+     "t": "Camera traps and the integration of tracking data",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/C12/1",
-       "t": "Where did the camera first notice?"
+       "t": "Detection distance and angle in camera traps"
       },
       {
        "id": "mammals/C12/2",
-       "t": "Too close to see?"
+       "t": "Camera height and missed close passages"
       },
       {
        "id": "mammals/C12/3",
-       "t": "How wide is the working view?"
+       "t": "Assumed detection angles and estimate bias"
       },
       {
        "id": "mammals/C12/4",
-       "t": "Who else enters the frame?"
+       "t": "Privacy safeguards in camera trap design"
       },
       {
        "id": "mammals/C12/5",
-       "t": "Whose clock is right?"
+       "t": "Clock offsets and time alignment"
       },
       {
        "id": "mammals/C12/6",
-       "t": "Which estimate earns your trust?"
+       "t": "Validation of distance estimates against known routes"
       }
      ]
     },
@@ -4126,32 +4126,32 @@
      "kind": "core",
      "n": 13,
      "label": "Unit 13",
-     "t": "Threats and Conservation",
+     "t": "Road mitigation and human disturbance",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/C13/1",
-       "t": "What broke the route?"
+       "t": "Wildlife crossing structures and highway fencing"
       },
       {
        "id": "mammals/C13/2",
-       "t": "Which opening fits?"
+       "t": "Species differences in crossing structure use"
       },
       {
        "id": "mammals/C13/3",
-       "t": "How long would you wait?"
+       "t": "Time lags in the use of new structures"
       },
       {
        "id": "mammals/C13/4",
-       "t": "Which change earned the credit?"
+       "t": "Combined interventions and attribution of effects"
       },
       {
        "id": "mammals/C13/5",
-       "t": "What changes when people leave?"
+       "t": "Park closures as a natural experiment"
       },
       {
        "id": "mammals/C13/6",
-       "t": "Which strip would you keep?"
+       "t": "Corridor decisions under uncertain detection"
       }
      ]
     },
@@ -4161,32 +4161,32 @@
      "kind": "bonus",
      "n": 1,
      "label": "Bonus 1",
-     "t": "Flight After Dark",
+     "t": "Bat wing shape and turning flight",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/B01/1",
-       "t": "What shape is a wing?"
+       "t": "Wing structure and aspect ratio"
       },
       {
        "id": "mammals/B01/2",
-       "t": "How much does each patch carry?"
+       "t": "Wing loading as body mass per unit wing area"
       },
       {
        "id": "mammals/B01/3",
-       "t": "How tight is tight?"
+       "t": "Turn radius as a measure of turning performance"
       },
       {
        "id": "mammals/B01/4",
-       "t": "Can a slow turn be gentle?"
+       "t": "Combinations of speed and lateral acceleration"
       },
       {
        "id": "mammals/B01/5",
-       "t": "How far did the wings tilt?"
+       "t": "Bank angle and wingbeat timing"
       },
       {
        "id": "mammals/B01/6",
-       "t": "Does a narrow gap select a wing?"
+       "t": "Wing form, habitat clutter and flight predictions"
       }
      ]
     },
@@ -4196,32 +4196,32 @@
      "kind": "bonus",
      "n": 2,
      "label": "Bonus 2",
-     "t": "Back to Water",
+     "t": "Aquatic mammals: breathing, limbs and ancestry",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/B02/1",
-       "t": "Where did the plume come from?"
+       "t": "The whale blow as a record of breathing"
       },
       {
        "id": "mammals/B02/2",
-       "t": "What lifts before a dive?"
+       "t": "Fluking and the order of a surfacing sequence"
       },
       {
        "id": "mammals/B02/3",
-       "t": "Where are the fingers?"
+       "t": "Internal support of flukes and flippers"
       },
       {
        "id": "mammals/B02/4",
-       "t": "Who can bring the feet forward?"
+       "t": "Hind flipper posture in seals and sea lions"
       },
       {
        "id": "mammals/B02/5",
-       "t": "Do all swimmers steer alike?"
+       "t": "Thrust and steering in swimming mammals"
       },
       {
        "id": "mammals/B02/6",
-       "t": "What can a skull add?"
+       "t": "Skull evidence for whale evolution"
       }
      ]
     },
@@ -4231,32 +4231,32 @@
      "kind": "bonus",
      "n": 3,
      "label": "Bonus 3",
-     "t": "The Smallest Night Visitor",
+     "t": "Torpor, hibernation and bat energy budgets",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/B03/1",
-       "t": "Why leave a good shelter?"
+       "t": "Hibernation and migration as responses to winter"
       },
       {
        "id": "mammals/B03/2",
-       "t": "Can a cold spell fit inside one day?"
+       "t": "Daily torpor and its energy savings"
       },
       {
        "id": "mammals/B03/3",
-       "t": "How slow is the beat?"
+       "t": "Heart rate and breathing during hibernation"
       },
       {
        "id": "mammals/B03/4",
-       "t": "Did waking end the winter?"
+       "t": "Periodic arousal during hibernation"
       },
       {
        "id": "mammals/B03/5",
-       "t": "What does a quiet hour cost?"
+       "t": "Energy rates for intervals of equal length"
       },
       {
        "id": "mammals/B03/6",
-       "t": "Where did the visitor go?"
+       "t": "Departure, torpor or recording failure"
       }
      ]
     },
@@ -4266,32 +4266,32 @@
      "kind": "bonus",
      "n": 4,
      "label": "Bonus 4",
-     "t": "Builders and Their Neighbors",
+     "t": "Beaver dams, ponds and wetland neighbors",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/B04/1",
-       "t": "Which structure changed the flow?"
+       "t": "Beaver dams and lodges as distinct structures"
       },
       {
        "id": "mammals/B04/2",
-       "t": "Why put a door underwater?"
+       "t": "The underwater lodge entrance and protection"
       },
       {
        "id": "mammals/B04/3",
-       "t": "Was the builder present?"
+       "t": "Evidence of current beaver activity"
       },
       {
        "id": "mammals/B04/4",
-       "t": "Who gains a neighborhood?"
+       "t": "Beaver ponds as habitat for other species"
       },
       {
        "id": "mammals/B04/5",
-       "t": "Where did the soil go?"
+       "t": "Beaver dams, erosion and flooding"
       },
       {
        "id": "mammals/B04/6",
-       "t": "Did the pond change the count?"
+       "t": "Separating a pond effect from seasonal change"
       }
      ]
     },
@@ -4301,32 +4301,32 @@
      "kind": "bonus",
      "n": 5,
      "label": "Bonus 5",
-     "t": "A Long Childhood",
+     "t": "Social learning and teaching in chimpanzees",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/B05/1",
-       "t": "Where does a skill begin?"
+       "t": "Component skills in chimpanzee tool use"
       },
       {
        "id": "mammals/B05/2",
-       "t": "Who made the useful end?"
+       "t": "Tool manufacture as a separate skill"
       },
       {
        "id": "mammals/B05/3",
-       "t": "Who pays for a lesson?"
+       "t": "Costs of tool transfer to the donor"
       },
       {
        "id": "mammals/B05/4",
-       "t": "Is every handover teaching?"
+       "t": "Functional criteria for teaching"
       },
       {
        "id": "mammals/B05/5",
-       "t": "What about the refusals?"
+       "t": "Transfer rates and the probability of transfer on request"
       },
       {
        "id": "mammals/B05/6",
-       "t": "Can practice explain the improvement?"
+       "t": "Imitation, practice and persistent skill"
       }
      ]
     },
@@ -4336,32 +4336,32 @@
      "kind": "bonus",
      "n": 6,
      "label": "Bonus 6",
-     "t": "The Shape of a Herd",
+     "t": "Vigilance and group geometry in grazing mammals",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/B06/1",
-       "t": "Where is the edge?"
+       "t": "Vigilance and distance to cover"
       },
       {
        "id": "mammals/B06/2",
-       "t": "What counts as a scan?"
+       "t": "Scan frequency and scan duration"
       },
       {
        "id": "mammals/B06/3",
-       "t": "Does a bigger group relax everyone?"
+       "t": "Group-size effects within sex classes"
       },
       {
        "id": "mammals/B06/4",
-       "t": "Can the slope reverse?"
+       "t": "Context dependence in elk vigilance"
       },
       {
        "id": "mammals/B06/5",
-       "t": "What else was happening?"
+       "t": "Reproduction and the trade-offs of vigilance"
       },
       {
        "id": "mammals/B06/6",
-       "t": "Did fear close the gaps?"
+       "t": "Escape impediments and tight formations"
       }
      ]
     },
@@ -4371,32 +4371,32 @@
      "kind": "bonus",
      "n": 7,
      "label": "Bonus 7",
-     "t": "Reading a Trackway",
+     "t": "Trackway measurement and gait analysis",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/B07/1",
-       "t": "Which footprint belongs to whom?"
+       "t": "Front and hind track identification"
       },
       {
        "id": "mammals/B07/2",
-       "t": "How wide is the path?"
+       "t": "Trail width, stride and group length"
       },
       {
        "id": "mammals/B07/3",
-       "t": "Ahead or on top?"
+       "t": "Direct register and overstep"
       },
       {
        "id": "mammals/B07/4",
-       "t": "Why does every third mark vanish?"
+       "t": "Substrate effects on track visibility"
       },
       {
        "id": "mammals/B07/5",
-       "t": "Did the animal change gait?"
+       "t": "Gait identification from track patterns"
       },
       {
        "id": "mammals/B07/6",
-       "t": "How much of the journey survives?"
+       "t": "Measured intervals and reconstructed paths"
       }
      ]
     },
@@ -4406,32 +4406,32 @@
      "kind": "bonus",
      "n": 8,
      "label": "Bonus 8",
-     "t": "Sharing a Boundary",
+     "t": "Wildlife monitoring in spaces shared with people",
      "level": 2,
      "lessons": [
       {
        "id": "mammals/B08/1",
-       "t": "Who uses the opening?"
+       "t": "Spatial and temporal overlap of people and wildlife"
       },
       {
        "id": "mammals/B08/2",
-       "t": "What changed during a closure?"
+       "t": "Before, during and after comparisons of park closures"
       },
       {
        "id": "mammals/B08/3",
-       "t": "Could your count expose a person?"
+       "t": "Privacy in camera-based wildlife surveys"
       },
       {
        "id": "mammals/B08/4",
-       "t": "What disappeared below the frame?"
+       "t": "Camera angle and the detection zone"
       },
       {
        "id": "mammals/B08/5",
-       "t": "Who bears the cost?"
+       "t": "Displacement of use between crossings"
       },
       {
        "id": "mammals/B08/6",
-       "t": "When would you put it back?"
+       "t": "Adaptive management and reversal conditions"
       }
      ]
     }
@@ -4443,13 +4443,13 @@
     "lessons": 126
    },
    "walk": {
-    "title": "Who crosses the gap?",
-    "seated": "Two ways through"
+    "title": "Field investigation: which strip of cover to keep across a gap",
+    "seated": "Seated investigation: two routes from an invented record"
    },
    "bundle": {
     "src": "courses/mammals.js",
-    "bytes": 161224,
-    "sha256": "6c7824d9a2c995fc"
+    "bytes": 584952,
+    "sha256": "f323ae7b7d49cfcf"
    }
   },
   {

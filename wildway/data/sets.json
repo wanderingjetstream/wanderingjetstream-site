@@ -1258,7 +1258,7 @@
   {
    "id": "set:unit:mammals/C01",
    "kind": "unit",
-   "title": "Mammals, Unit 1: What Makes a Mammal?",
+   "title": "Mammals, Unit 1: Defining traits of mammals",
    "cards": [
     "lesson:mammals/C01/1",
     "lesson:mammals/C01/2",
@@ -1271,7 +1271,7 @@
   {
    "id": "set:unit:mammals/C02",
    "kind": "unit",
-   "title": "Mammals, Unit 2: A Trail Without a Name",
+   "title": "Mammals, Unit 2: Track and trail measurement",
    "cards": [
     "lesson:mammals/C02/1",
     "lesson:mammals/C02/2",
@@ -1284,7 +1284,7 @@
   {
    "id": "set:unit:mammals/C03",
    "kind": "unit",
-   "title": "Mammals, Unit 3: The Ground Beneath a Foot",
+   "title": "Mammals, Unit 3: Foot posture and forelimb function",
    "cards": [
     "lesson:mammals/C03/1",
     "lesson:mammals/C03/2",
@@ -1297,7 +1297,7 @@
   {
    "id": "set:unit:mammals/C04",
    "kind": "unit",
-   "title": "Mammals, Unit 4: What Teeth Can Tell You",
+   "title": "Mammals, Unit 4: Mammal teeth and diet",
    "cards": [
     "lesson:mammals/C04/1",
     "lesson:mammals/C04/2",
@@ -1310,7 +1310,7 @@
   {
    "id": "set:unit:mammals/C05",
    "kind": "unit",
-   "title": "Mammals, Unit 5: The Cost of Staying Warm",
+   "title": "Mammals, Unit 5: Thermoregulation and heat budgets in marine mammals",
    "cards": [
     "lesson:mammals/C05/1",
     "lesson:mammals/C05/2",
@@ -1323,7 +1323,7 @@
   {
    "id": "set:unit:mammals/C06",
    "kind": "unit",
-   "title": "Mammals, Unit 6: A World of Sound and Scent",
+   "title": "Mammals, Unit 6: Sensory ecology of echolocation, vision and smell",
    "cards": [
     "lesson:mammals/C06/1",
     "lesson:mammals/C06/2",
@@ -1336,7 +1336,7 @@
   {
    "id": "set:unit:mammals/C07",
    "kind": "unit",
-   "title": "Mammals, Unit 7: Before and After Birth",
+   "title": "Mammals, Unit 7: Mammalian reproduction and early development",
    "cards": [
     "lesson:mammals/C07/1",
     "lesson:mammals/C07/2",
@@ -1349,7 +1349,7 @@
   {
    "id": "set:unit:mammals/C08",
    "kind": "unit",
-   "title": "Mammals, Unit 8: Who Stays Together?",
+   "title": "Mammals, Unit 8: Social structure and collective movement in mammals",
    "cards": [
     "lesson:mammals/C08/1",
     "lesson:mammals/C08/2",
@@ -1362,7 +1362,7 @@
   {
    "id": "set:unit:mammals/C09",
    "kind": "unit",
-   "title": "Mammals, Unit 9: Time, Rest and Range",
+   "title": "Mammals, Unit 9: Activity patterns and movement estimates",
    "cards": [
     "lesson:mammals/C09/1",
     "lesson:mammals/C09/2",
@@ -1375,7 +1375,7 @@
   {
    "id": "set:unit:mammals/C10",
    "kind": "unit",
-   "title": "Mammals, Unit 10: A Family Tree in Fragments",
+   "title": "Mammals, Unit 10: Evolution of the mammalian jaw and middle ear",
    "cards": [
     "lesson:mammals/C10/1",
     "lesson:mammals/C10/2",
@@ -1388,7 +1388,7 @@
   {
    "id": "set:unit:mammals/C11",
    "kind": "unit",
-   "title": "Mammals, Unit 11: People Who Figured It Out",
+   "title": "Mammals, Unit 11: Field records, provenance and research credit",
    "cards": [
     "lesson:mammals/C11/1",
     "lesson:mammals/C11/2",
@@ -1401,7 +1401,7 @@
   {
    "id": "set:unit:mammals/C12",
    "kind": "unit",
-   "title": "Mammals, Unit 12: Modern Tools",
+   "title": "Mammals, Unit 12: Camera traps and the integration of tracking data",
    "cards": [
     "lesson:mammals/C12/1",
     "lesson:mammals/C12/2",
@@ -1414,7 +1414,7 @@
   {
    "id": "set:unit:mammals/C13",
    "kind": "unit",
-   "title": "Mammals, Unit 13: Threats and Conservation",
+   "title": "Mammals, Unit 13: Road mitigation and human disturbance",
    "cards": [
     "lesson:mammals/C13/1",
     "lesson:mammals/C13/2",
@@ -1427,7 +1427,7 @@
   {
    "id": "set:unit:mammals/B01",
    "kind": "unit",
-   "title": "Mammals, Bonus 1: Flight After Dark",
+   "title": "Mammals, Bonus 1: Bat wing shape and turning flight",
    "cards": [
     "lesson:mammals/B01/1",
     "lesson:mammals/B01/2",
@@ -1440,7 +1440,7 @@
   {
    "id": "set:unit:mammals/B02",
    "kind": "unit",
-   "title": "Mammals, Bonus 2: Back to Water",
+   "title": "Mammals, Bonus 2: Aquatic mammals: breathing, limbs and ancestry",
    "cards": [
     "lesson:mammals/B02/1",
     "lesson:mammals/B02/2",
@@ -1453,7 +1453,7 @@
   {
    "id": "set:unit:mammals/B03",
    "kind": "unit",
-   "title": "Mammals, Bonus 3: The Smallest Night Visitor",
+   "title": "Mammals, Bonus 3: Torpor, hibernation and bat energy budgets",
    "cards": [
     "lesson:mammals/B03/1",
     "lesson:mammals/B03/2",
@@ -1466,7 +1466,7 @@
   {
    "id": "set:unit:mammals/B04",
    "kind": "unit",
-   "title": "Mammals, Bonus 4: Builders and Their Neighbors",
+   "title": "Mammals, Bonus 4: Beaver dams, ponds and wetland neighbors",
    "cards": [
     "lesson:mammals/B04/1",
     "lesson:mammals/B04/2",
@@ -1479,7 +1479,7 @@
   {
    "id": "set:unit:mammals/B05",
    "kind": "unit",
-   "title": "Mammals, Bonus 5: A Long Childhood",
+   "title": "Mammals, Bonus 5: Social learning and teaching in chimpanzees",
    "cards": [
     "lesson:mammals/B05/1",
     "lesson:mammals/B05/2",
@@ -1492,7 +1492,7 @@
   {
    "id": "set:unit:mammals/B06",
    "kind": "unit",
-   "title": "Mammals, Bonus 6: The Shape of a Herd",
+   "title": "Mammals, Bonus 6: Vigilance and group geometry in grazing mammals",
    "cards": [
     "lesson:mammals/B06/1",
     "lesson:mammals/B06/2",
@@ -1505,7 +1505,7 @@
   {
    "id": "set:unit:mammals/B07",
    "kind": "unit",
-   "title": "Mammals, Bonus 7: Reading a Trackway",
+   "title": "Mammals, Bonus 7: Trackway measurement and gait analysis",
    "cards": [
     "lesson:mammals/B07/1",
     "lesson:mammals/B07/2",
@@ -1518,7 +1518,7 @@
   {
    "id": "set:unit:mammals/B08",
    "kind": "unit",
-   "title": "Mammals, Bonus 8: Sharing a Boundary",
+   "title": "Mammals, Bonus 8: Wildlife monitoring in spaces shared with people",
    "cards": [
     "lesson:mammals/B08/1",
     "lesson:mammals/B08/2",
