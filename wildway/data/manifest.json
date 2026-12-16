@@ -5,8 +5,8 @@
  "files": [
   {
    "path": "catalog.json",
-   "bytes": 165685,
-   "sha256": "76926d379f272fd445b8401ce0aa0da97afa72b4c9f0206ba788b7a836c5279e"
+   "bytes": 168755,
+   "sha256": "7a48fa0b358f67e2bca3eb5d443f1c687feec3b590e903d83d29ae7b61546f2f"
   },
   {
    "path": "concepts.json",
@@ -45,8 +45,8 @@
   },
   {
    "path": "courses/invertebrates.json",
-   "bytes": 229434,
-   "sha256": "59fb5c59af4064fa151799d9d77738acfebf3615e4ab9f0c360791c80eb3fb38"
+   "bytes": 702284,
+   "sha256": "7a3784bf95f3cb78bfb86b98445b599fc8928ee1c51b2161f41f65f1268352bf"
   },
   {
    "path": "courses/mammals.json",
@@ -85,8 +85,8 @@
   },
   {
    "path": "sets.json",
-   "bytes": 71814,
-   "sha256": "113f27f757c73a1abb6cc18f8c6d0be8995293dcdbb614735716fa6f3f2c6890"
+   "bytes": 72188,
+   "sha256": "0a1b4fd8abceee83deb959926b477181db335e8665a742d8f051119a0895a412"
   }
  ]
 }

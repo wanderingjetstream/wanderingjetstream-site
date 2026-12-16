@@ -957,7 +957,7 @@
   {
    "id": "set:unit:invertebrates/C01",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 1: Small Bodies, Useful Clues",
+   "title": "Insects and other invertebrates, Unit 1: Invertebrate body plans and identification",
    "cards": [
     "lesson:invertebrates/C01/1",
     "lesson:invertebrates/C01/2",
@@ -970,7 +970,7 @@
   {
    "id": "set:unit:invertebrates/C02",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 2: Support Without a Backbone",
+   "title": "Insects and other invertebrates, Unit 2: Invertebrate skeletons and locomotion",
    "cards": [
     "lesson:invertebrates/C02/1",
     "lesson:invertebrates/C02/2",
@@ -983,7 +983,7 @@
   {
    "id": "set:unit:invertebrates/C03",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 3: How Do You Outgrow a Skeleton?",
+   "title": "Insects and other invertebrates, Unit 3: Molting and arthropod growth",
    "cards": [
     "lesson:invertebrates/C03/1",
     "lesson:invertebrates/C03/2",
@@ -996,7 +996,7 @@
   {
    "id": "set:unit:invertebrates/C04",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 4: One Life, Several Shapes",
+   "title": "Insects and other invertebrates, Unit 4: Metamorphosis and insect life cycles",
    "cards": [
     "lesson:invertebrates/C04/1",
     "lesson:invertebrates/C04/2",
@@ -1009,7 +1009,7 @@
   {
    "id": "set:unit:invertebrates/C05",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 5: Walking, Gliding and Flying",
+   "title": "Insects and other invertebrates, Unit 5: Insect locomotion and directed movement",
    "cards": [
     "lesson:invertebrates/C05/1",
     "lesson:invertebrates/C05/2",
@@ -1022,7 +1022,7 @@
   {
    "id": "set:unit:invertebrates/C06",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 6: A Mouth for the Job",
+   "title": "Insects and other invertebrates, Unit 6: Mouthparts and feeding mechanisms",
    "cards": [
     "lesson:invertebrates/C06/1",
     "lesson:invertebrates/C06/2",
@@ -1035,7 +1035,7 @@
   {
    "id": "set:unit:invertebrates/C07",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 7: Messages in Motion",
+   "title": "Insects and other invertebrates, Unit 7: Vibrational and chemical communication",
    "cards": [
     "lesson:invertebrates/C07/1",
     "lesson:invertebrates/C07/2",
@@ -1048,7 +1048,7 @@
   {
    "id": "set:unit:invertebrates/C08",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 8: Alone or Together",
+   "title": "Insects and other invertebrates, Unit 8: Solitary and social nesting in bees",
    "cards": [
     "lesson:invertebrates/C08/1",
     "lesson:invertebrates/C08/2",
@@ -1061,7 +1061,7 @@
   {
    "id": "set:unit:invertebrates/C09",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 9: Reading the Traces",
+   "title": "Insects and other invertebrates, Unit 9: Leaf mines and other insect traces",
    "cards": [
     "lesson:invertebrates/C09/1",
     "lesson:invertebrates/C09/2",
@@ -1074,7 +1074,7 @@
   {
    "id": "set:unit:invertebrates/C10",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 10: A History of Body Plans",
+   "title": "Insects and other invertebrates, Unit 10: Body plans and animal phylogeny",
    "cards": [
     "lesson:invertebrates/C10/1",
     "lesson:invertebrates/C10/2",
@@ -1087,7 +1087,7 @@
   {
    "id": "set:unit:invertebrates/C11",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 11: People Who Figured It Out",
+   "title": "Insects and other invertebrates, Unit 11: Naturalists, evidence and scientific credit",
    "cards": [
     "lesson:invertebrates/C11/1",
     "lesson:invertebrates/C11/2",
@@ -1100,7 +1100,7 @@
   {
    "id": "set:unit:invertebrates/C12",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 12: Modern Tools",
+   "title": "Insects and other invertebrates, Unit 12: Automated monitoring and DNA identification",
    "cards": [
     "lesson:invertebrates/C12/1",
     "lesson:invertebrates/C12/2",
@@ -1113,7 +1113,7 @@
   {
    "id": "set:unit:invertebrates/C13",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 13: Threats and Conservation",
+   "title": "Insects and other invertebrates, Unit 13: Pollinator threats and habitat conservation",
    "cards": [
     "lesson:invertebrates/C13/1",
     "lesson:invertebrates/C13/2",
@@ -1126,7 +1126,7 @@
   {
    "id": "set:unit:invertebrates/B01",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 1: A Web as an Instrument",
+   "title": "Insects and other invertebrates, Bonus 1: Vibration transmission in orb webs",
    "cards": [
     "lesson:invertebrates/B01/1",
     "lesson:invertebrates/B01/2",
@@ -1139,7 +1139,7 @@
   {
    "id": "set:unit:invertebrates/B02",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 2: The Shape of a Shell",
+   "title": "Insects and other invertebrates, Bonus 2: Gastropod shell growth and form",
    "cards": [
     "lesson:invertebrates/B02/1",
     "lesson:invertebrates/B02/2",
@@ -1152,7 +1152,7 @@
   {
    "id": "set:unit:invertebrates/B03",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 3: A Worm in Motion",
+   "title": "Insects and other invertebrates, Bonus 3: Peristaltic locomotion in soft-bodied animals",
    "cards": [
     "lesson:invertebrates/B03/1",
     "lesson:invertebrates/B03/2",
@@ -1165,7 +1165,7 @@
   {
    "id": "set:unit:invertebrates/B04",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 4: Two Lives of a Dragonfly",
+   "title": "Insects and other invertebrates, Bonus 4: Dragonfly life stages and feeding structures",
    "cards": [
     "lesson:invertebrates/B04/1",
     "lesson:invertebrates/B04/2",
@@ -1178,7 +1178,7 @@
   {
    "id": "set:unit:invertebrates/B05",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 5: A Colony Decides",
+   "title": "Insects and other invertebrates, Bonus 5: Collective nest choice in house-hunting ants",
    "cards": [
     "lesson:invertebrates/B05/1",
     "lesson:invertebrates/B05/2",
@@ -1191,7 +1191,7 @@
   {
    "id": "set:unit:invertebrates/B06",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 6: Hidden in a Leaf",
+   "title": "Insects and other invertebrates, Bonus 6: Leaf mines as records of larval feeding",
    "cards": [
     "lesson:invertebrates/B06/1",
     "lesson:invertebrates/B06/2",
@@ -1204,7 +1204,7 @@
   {
    "id": "set:unit:invertebrates/B07",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 7: Visitors to One Flower",
+   "title": "Insects and other invertebrates, Bonus 7: Pollinator effectiveness and single-visit studies",
    "cards": [
     "lesson:invertebrates/B07/1",
     "lesson:invertebrates/B07/2",
@@ -1217,7 +1217,7 @@
   {
    "id": "set:unit:invertebrates/B08",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 8: The Night Shift",
+   "title": "Insects and other invertebrates, Bonus 8: Artificial light at night and moth populations",
    "cards": [
     "lesson:invertebrates/B08/1",
     "lesson:invertebrates/B08/2",
