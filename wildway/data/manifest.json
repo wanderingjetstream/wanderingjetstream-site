@@ -5,8 +5,8 @@
  "files": [
   {
    "path": "catalog.json",
-   "bytes": 178435,
-   "sha256": "42e222f3d27dea0fcf4e50084a86558fed3078e05ac33c796b7583f84cf6c534"
+   "bytes": 181990,
+   "sha256": "cb6dfe378bc6c5aa7067a34f239574ee561509c95ac53362fdcf0273f1279909"
   },
   {
    "path": "concepts.json",
@@ -55,8 +55,8 @@
   },
   {
    "path": "courses/marine.json",
-   "bytes": 200019,
-   "sha256": "96f68fd41aa9d9e821f8e0f817946b62aaaf0daa70785d125da6cb208c5ad49a"
+   "bytes": 669407,
+   "sha256": "3ecf32cecb55c54e039f072191a481f9f5a8d32f1d6d2640e991d89a87cfca7b"
   },
   {
    "path": "courses/plants.json",
@@ -85,8 +85,8 @@
   },
   {
    "path": "sets.json",
-   "bytes": 73453,
-   "sha256": "12d509da0add9fcb890e6bfd0ed42a79cb21559d336cfcc766e918681969d888"
+   "bytes": 73915,
+   "sha256": "8180eb45ef4be9be0559e2b0f64e5f278f04ddc36082a8364438dfc0c2e4f578"
   }
  ]
 }

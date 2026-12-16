@@ -1860,7 +1860,7 @@
   {
    "id": "set:unit:marine/C01",
    "kind": "unit",
-   "title": "Marine life, Unit 1: What Kind of Life Is That?",
+   "title": "Marine life, Unit 1: Classifying marine life by attachment and movement",
    "cards": [
     "lesson:marine/C01/1",
     "lesson:marine/C01/2",
@@ -1873,7 +1873,7 @@
   {
    "id": "set:unit:marine/C02",
    "kind": "unit",
-   "title": "Marine life, Unit 2: Seeing Through Water",
+   "title": "Marine life, Unit 2: Light, color and water clarity in underwater observation",
    "cards": [
     "lesson:marine/C02/1",
     "lesson:marine/C02/2",
@@ -1886,7 +1886,7 @@
   {
    "id": "set:unit:marine/C03",
    "kind": "unit",
-   "title": "Marine life, Unit 3: Layers in Motion",
+   "title": "Marine life, Unit 3: Ocean layering and vertical circulation",
    "cards": [
     "lesson:marine/C03/1",
     "lesson:marine/C03/2",
@@ -1899,7 +1899,7 @@
   {
    "id": "set:unit:marine/C04",
    "kind": "unit",
-   "title": "Marine life, Unit 4: The Rhythm of Exposure",
+   "title": "Marine life, Unit 4: Tides and the intertidal zone",
    "cards": [
     "lesson:marine/C04/1",
     "lesson:marine/C04/2",
@@ -1912,7 +1912,7 @@
   {
    "id": "set:unit:marine/C05",
    "kind": "unit",
-   "title": "Marine life, Unit 5: Going with the Flow",
+   "title": "Marine life, Unit 5: Plankton transport and vertical migration",
    "cards": [
     "lesson:marine/C05/1",
     "lesson:marine/C05/2",
@@ -1925,7 +1925,7 @@
   {
    "id": "set:unit:marine/C06",
    "kind": "unit",
-   "title": "Marine life, Unit 6: Where the Energy Begins",
+   "title": "Marine life, Unit 6: Primary production and deep-sea energy sources",
    "cards": [
     "lesson:marine/C06/1",
     "lesson:marine/C06/2",
@@ -1938,7 +1938,7 @@
   {
    "id": "set:unit:marine/C07",
    "kind": "unit",
-   "title": "Marine life, Unit 7: Living Architecture",
+   "title": "Marine life, Unit 7: Coral reef construction and bleaching",
    "cards": [
     "lesson:marine/C07/1",
     "lesson:marine/C07/2",
@@ -1951,7 +1951,7 @@
   {
    "id": "set:unit:marine/C08",
    "kind": "unit",
-   "title": "Marine life, Unit 8: Where the Young Settle",
+   "title": "Marine life, Unit 8: Coral reproduction, settlement and recruitment",
    "cards": [
     "lesson:marine/C08/1",
     "lesson:marine/C08/2",
@@ -1964,7 +1964,7 @@
   {
    "id": "set:unit:marine/C09",
    "kind": "unit",
-   "title": "Marine life, Unit 9: Life Beyond Daylight",
+   "title": "Marine life, Unit 9: Deep ocean light and food supply",
    "cards": [
     "lesson:marine/C09/1",
     "lesson:marine/C09/2",
@@ -1977,7 +1977,7 @@
   {
    "id": "set:unit:marine/C10",
    "kind": "unit",
-   "title": "Marine life, Unit 10: An Ocean Through Time",
+   "title": "Marine life, Unit 10: Reconstructing past sea levels from fossil reefs",
    "cards": [
     "lesson:marine/C10/1",
     "lesson:marine/C10/2",
@@ -1990,7 +1990,7 @@
   {
    "id": "set:unit:marine/C11",
    "kind": "unit",
-   "title": "Marine life, Unit 11: People Who Figured It Out",
+   "title": "Marine life, Unit 11: Ocean knowledge, evidence and scientific credit",
    "cards": [
     "lesson:marine/C11/1",
     "lesson:marine/C11/2",
@@ -2003,7 +2003,7 @@
   {
    "id": "set:unit:marine/C12",
    "kind": "unit",
-   "title": "Marine life, Unit 12: Modern Tools",
+   "title": "Marine life, Unit 12: Ocean observing instruments and sampling scale",
    "cards": [
     "lesson:marine/C12/1",
     "lesson:marine/C12/2",
@@ -2016,7 +2016,7 @@
   {
    "id": "set:unit:marine/C13",
    "kind": "unit",
-   "title": "Marine life, Unit 13: Threats and Conservation",
+   "title": "Marine life, Unit 13: Coral reef stressors and conservation responses",
    "cards": [
     "lesson:marine/C13/1",
     "lesson:marine/C13/2",
@@ -2029,7 +2029,7 @@
   {
    "id": "set:unit:marine/B01",
    "kind": "unit",
-   "title": "Marine life, Bonus 1: Inside a Coral Colony",
+   "title": "Marine life, Bonus 1: Coral polyp anatomy and colony growth",
    "cards": [
     "lesson:marine/B01/1",
     "lesson:marine/B01/2",
@@ -2042,7 +2042,7 @@
   {
    "id": "set:unit:marine/B02",
    "kind": "unit",
-   "title": "Marine life, Bonus 2: A Forest That Bends",
+   "title": "Marine life, Bonus 2: Kelp forest structure and drag on flexible seaweeds",
    "cards": [
     "lesson:marine/B02/1",
     "lesson:marine/B02/2",
@@ -2055,7 +2055,7 @@
   {
    "id": "set:unit:marine/B03",
    "kind": "unit",
-   "title": "Marine life, Bonus 3: Small Lives in a Drop",
+   "title": "Marine life, Bonus 3: Plankton motion and drift under the microscope",
    "cards": [
     "lesson:marine/B03/1",
     "lesson:marine/B03/2",
@@ -2068,7 +2068,7 @@
   {
    "id": "set:unit:marine/B04",
    "kind": "unit",
-   "title": "Marine life, Bonus 4: Signals Across Distance",
+   "title": "Marine life, Bonus 4: Sound and light transmission through seawater",
    "cards": [
     "lesson:marine/B04/1",
     "lesson:marine/B04/2",
@@ -2081,7 +2081,7 @@
   {
    "id": "set:unit:marine/B05",
    "kind": "unit",
-   "title": "Marine life, Bonus 5: The Ocean’s Daily Commute",
+   "title": "Marine life, Bonus 5: Diel vertical migration and light",
    "cards": [
     "lesson:marine/B05/1",
     "lesson:marine/B05/2",
@@ -2094,7 +2094,7 @@
   {
    "id": "set:unit:marine/B06",
    "kind": "unit",
-   "title": "Marine life, Bonus 6: An Island of Energy",
+   "title": "Marine life, Bonus 6: Whale falls and deep-sea succession",
    "cards": [
     "lesson:marine/B06/1",
     "lesson:marine/B06/2",
@@ -2107,7 +2107,7 @@
   {
    "id": "set:unit:marine/B07",
    "kind": "unit",
-   "title": "Marine life, Bonus 7: Following a Current",
+   "title": "Marine life, Bonus 7: Drifter tracking and forecast verification",
    "cards": [
     "lesson:marine/B07/1",
     "lesson:marine/B07/2",
@@ -2120,7 +2120,7 @@
   {
    "id": "set:unit:marine/B08",
    "kind": "unit",
-   "title": "Marine life, Bonus 8: A Survey from Inland",
+   "title": "Marine life, Bonus 8: Photographic reef monitoring and point sampling",
    "cards": [
     "lesson:marine/B08/1",
     "lesson:marine/B08/2",

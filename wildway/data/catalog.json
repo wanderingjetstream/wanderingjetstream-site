@@ -5248,8 +5248,8 @@
   {
    "id": "marine",
    "title": "Marine life",
-   "subtitle": "The reef that vanished",
-   "intro": "The reef was there yesterday. Today the camera shows a single orange fan where three stood in a row. The arch is still there. A small black square beside it has vanished too. Sketch two ways the picture could change without the reef changing. Keep the sketch. The last unit asks you to advise a team on whether to restrict access.",
+   "subtitle": "Marine organisms, ocean processes and reef ecology",
+   "intro": "This course covers marine biology and oceanography at the level of AP Biology and AP Environmental Science: the classification of marine organisms, light and water clarity, ocean layers and circulation, tides and the intertidal zone, plankton and their movement with currents, primary production and chemosynthesis, coral reefs and larval settlement, life in the deep sea, the history of sea level and of ocean science, modern observing tools, and threats to marine ecosystems and their conservation. Bonus units extend the course to coral polyp anatomy, kelp forests and drag, plankton motion under the microscope, sound and light in seawater, daily vertical migration, whale falls, drifters and current forecasts, and reef surveys read from images. Each lesson states its learning objectives and their AP and NGSS codes, presents evidence from published studies and reference texts, and works through an example before a check and a field task. Field tasks are carried out from windows, inland paths and boardwalks or above the high tide line, with no entry into the water and no handling of marine animals.",
    "author": {
     "kind": "wildway",
     "drafted": "ai",
@@ -5289,32 +5289,32 @@
      "kind": "core",
      "n": 1,
      "label": "Unit 1",
-     "t": "What Kind of Life Is That?",
+     "t": "Classifying marine life by attachment and movement",
      "level": 1,
      "lessons": [
       {
        "id": "marine/C01/1",
-       "t": "Is the rock moving?"
+       "t": "Attachment and the movement of body parts"
       },
       {
        "id": "marine/C01/2",
-       "t": "A garden of animals?"
+       "t": "Sponges and the limits of outline in identification"
       },
       {
        "id": "marine/C01/3",
-       "t": "Can a drifter swim?"
+       "t": "Plankton and the strength of currents"
       },
       {
        "id": "marine/C01/4",
-       "t": "How can a fish stay up?"
+       "t": "Swim bladders and holding depth"
       },
       {
        "id": "marine/C01/5",
-       "t": "A fan in the current"
+       "t": "Flexible and rigid skeletal support"
       },
       {
        "id": "marine/C01/6",
-       "t": "Who came back?"
+       "t": "Attachment, drift and the interval of observation"
       }
      ]
     },
@@ -5324,32 +5324,32 @@
      "kind": "core",
      "n": 2,
      "label": "Unit 2",
-     "t": "Seeing Through Water",
+     "t": "Light, color and water clarity in underwater observation",
      "level": 1,
      "lessons": [
       {
        "id": "marine/C02/1",
-       "t": "Where does day end?"
+       "t": "Light penetration and the euphotic zone"
       },
       {
        "id": "marine/C02/2",
-       "t": "Where did the red go?"
+       "t": "Selective absorption of light and animal color at depth"
       },
       {
        "id": "marine/C02/3",
-       "t": "What clouds the view?"
+       "t": "Turbidity and the detection of targets"
       },
       {
        "id": "marine/C02/4",
-       "t": "A disk fades away"
+       "t": "Secchi disk measurement of water clarity"
       },
       {
        "id": "marine/C02/5",
-       "t": "Would a lamp settle it?"
+       "t": "Separating the effects of light color and turbidity"
       },
       {
        "id": "marine/C02/6",
-       "t": "Can you count what you cannot see?"
+       "t": "Sonar as an independent test of visual counts"
       }
      ]
     },
@@ -5359,32 +5359,32 @@
      "kind": "core",
      "n": 3,
      "label": "Unit 3",
-     "t": "Layers in Motion",
+     "t": "Ocean layering and vertical circulation",
      "level": 2,
      "lessons": [
       {
        "id": "marine/C03/1",
-       "t": "Read the water sideways"
+       "t": "Vertical temperature profiles"
       },
       {
        "id": "marine/C03/2",
-       "t": "Where is the steepest step?"
+       "t": "The thermocline and rates of temperature change"
       },
       {
        "id": "marine/C03/3",
-       "t": "Which water sinks?"
+       "t": "Seawater density, temperature and salinity"
       },
       {
        "id": "marine/C03/4",
-       "t": "Why is the middle short of oxygen?"
+       "t": "Oxygen minimum zones"
       },
       {
        "id": "marine/C03/5",
-       "t": "One ocean on paper"
+       "t": "The global ocean conveyor belt"
       },
       {
        "id": "marine/C03/6",
-       "t": "Where did the replacement come from?"
+       "t": "Upwelling and nutrient supply"
       }
      ]
     },
@@ -5394,32 +5394,32 @@
      "kind": "core",
      "n": 4,
      "label": "Unit 4",
-     "t": "The Rhythm of Exposure",
+     "t": "Tides and the intertidal zone",
      "level": 2,
      "lessons": [
       {
        "id": "marine/C04/1",
-       "t": "Where is the shore for an hour?"
+       "t": "The intertidal zone and its divisions"
       },
       {
        "id": "marine/C04/2",
-       "t": "One high or two?"
+       "t": "Diurnal and semidiurnal tidal patterns"
       },
       {
        "id": "marine/C04/3",
-       "t": "When the second high falls short"
+       "t": "Mixed semidiurnal tides and immersion time"
       },
       {
        "id": "marine/C04/4",
-       "t": "Does spring mean a season?"
+       "t": "Spring tides, neap tides and tidal range"
       },
       {
        "id": "marine/C04/5",
-       "t": "What keeps moisture in?"
+       "t": "Desiccation and the responses of intertidal residents"
       },
       {
        "id": "marine/C04/6",
-       "t": "Two ledges, one height"
+       "t": "Vertical zonation beyond tide height"
       }
      ]
     },
@@ -5429,32 +5429,32 @@
      "kind": "core",
      "n": 5,
      "label": "Unit 5",
-     "t": "Going with the Flow",
+     "t": "Plankton transport and vertical migration",
      "level": 2,
      "lessons": [
       {
        "id": "marine/C05/1",
-       "t": "How far can a swimmer drift?"
+       "t": "Drift and swimming in plankton"
       },
       {
        "id": "marine/C05/2",
-       "t": "How long does a label last?"
+       "t": "Meroplankton and holoplankton"
       },
       {
        "id": "marine/C05/3",
-       "t": "Where did the night crowd come from?"
+       "t": "Diel vertical migration and surface sampling"
       },
       {
        "id": "marine/C05/4",
-       "t": "Did the bottom rise?"
+       "t": "The deep scattering layer and sonar echoes"
       },
       {
        "id": "marine/C05/5",
-       "t": "What time is it without sunrise?"
+       "t": "Lunar vertical migration in the polar night"
       },
       {
        "id": "marine/C05/6",
-       "t": "Why risk the climb?"
+       "t": "Separating cues and benefits of migration"
       }
      ]
     },
@@ -5464,32 +5464,32 @@
      "kind": "core",
      "n": 6,
      "label": "Unit 6",
-     "t": "Where the Energy Begins",
+     "t": "Primary production and deep-sea energy sources",
      "level": 2,
      "lessons": [
       {
        "id": "marine/C06/1",
-       "t": "What catches sunlight?"
+       "t": "Photosynthesis in phytoplankton"
       },
       {
        "id": "marine/C06/2",
-       "t": "Why did the patch turn green?"
+       "t": "Nutrient supply, upwelling and blooms"
       },
       {
        "id": "marine/C06/3",
-       "t": "How can snow fall without ice?"
+       "t": "Marine snow and the export of organic matter"
       },
       {
        "id": "marine/C06/4",
-       "t": "What surprised the expedition?"
+       "t": "The 1977 discovery of vent communities"
       },
       {
        "id": "marine/C06/5",
-       "t": "A meal made in darkness?"
+       "t": "Chemosynthesis at hydrothermal vents"
       },
       {
        "id": "marine/C06/6",
-       "t": "Which route reaches dinner?"
+       "t": "Exported and local energy in deep food webs"
       }
      ]
     },
@@ -5499,32 +5499,32 @@
      "kind": "core",
      "n": 7,
      "label": "Unit 7",
-     "t": "Living Architecture",
+     "t": "Coral reef construction and bleaching",
      "level": 2,
      "lessons": [
       {
        "id": "marine/C07/1",
-       "t": "How big is the builder?"
+       "t": "Stony coral polyps and calcium carbonate skeletons"
       },
       {
        "id": "marine/C07/2",
-       "t": "Whose work is underneath?"
+       "t": "Reef accretion over generations of colonies"
       },
       {
        "id": "marine/C07/3",
-       "t": "Is every coral a mason?"
+       "t": "Rigid and flexible coral skeletons"
       },
       {
        "id": "marine/C07/4",
-       "t": "Where did the color go?"
+       "t": "Zooxanthellae and coral bleaching"
       },
       {
        "id": "marine/C07/5",
-       "t": "Is white a verdict?"
+       "t": "Bleaching, survival and mortality"
       },
       {
        "id": "marine/C07/6",
-       "t": "Who uses the branches?"
+       "t": "Deep-sea corals as habitat"
       }
      ]
     },
@@ -5534,32 +5534,32 @@
      "kind": "core",
      "n": 8,
      "label": "Unit 8",
-     "t": "Where the Young Settle",
+     "t": "Coral reproduction, settlement and recruitment",
      "level": 2,
      "lessons": [
       {
        "id": "marine/C08/1",
-       "t": "Where does the journey begin?"
+       "t": "Brooding and broadcast spawning"
       },
       {
        "id": "marine/C08/2",
-       "t": "What changes with a fringe?"
+       "t": "Planula larvae and ciliary swimming"
       },
       {
        "id": "marine/C08/3",
-       "t": "A welcome written in chemistry"
+       "t": "Chemical cues for larval settlement"
       },
       {
        "id": "marine/C08/4",
-       "t": "Can a reef be heard before it is seen?"
+       "t": "Reef sound and settlement rates"
       },
       {
        "id": "marine/C08/5",
-       "t": "What changed outside the cup?"
+       "t": "Enclosure effects in field experiments"
       },
       {
        "id": "marine/C08/6",
-       "t": "Where did the missing young go?"
+       "t": "Settlement, metamorphosis and recruitment"
       }
      ]
     },
@@ -5569,32 +5569,32 @@
      "kind": "core",
      "n": 9,
      "label": "Unit 9",
-     "t": "Life Beyond Daylight",
+     "t": "Deep ocean light and food supply",
      "level": 2,
      "lessons": [
       {
        "id": "marine/C09/1",
-       "t": "Dark but supplied?"
+       "t": "Marine snow and food below the photic zone"
       },
       {
        "id": "marine/C09/2",
-       "t": "Did the light need a lamp?"
+       "t": "Bioluminescence and fluorescence"
       },
       {
        "id": "marine/C09/3",
-       "t": "A glow after dark"
+       "t": "Phosphorescence and the persistence of light"
       },
       {
        "id": "marine/C09/4",
-       "t": "Who was the audience?"
+       "t": "Functions and receivers of bioluminescent signals"
       },
       {
        "id": "marine/C09/5",
-       "t": "A forest without leaves?"
+       "t": "Deep-sea coral groves as habitat"
       },
       {
        "id": "marine/C09/6",
-       "t": "What makes a refuge usable?"
+       "t": "Oxygen minimum zones and habitat suitability"
       }
      ]
     },
@@ -5604,32 +5604,32 @@
      "kind": "core",
      "n": 10,
      "label": "Unit 10",
-     "t": "An Ocean Through Time",
+     "t": "Reconstructing past sea levels from fossil reefs",
      "level": 2,
      "lessons": [
       {
        "id": "marine/C10/1",
-       "t": "How high was the water?"
+       "t": "Fossil reefs as indicators of former sea level"
       },
       {
        "id": "marine/C10/2",
-       "t": "Why only a lower bound?"
+       "t": "Minimum growth depth and lower bounds"
       },
       {
        "id": "marine/C10/3",
-       "t": "Whose clock is in the rock?"
+       "t": "Dating reef material with uranium series and radiocarbon"
       },
       {
        "id": "marine/C10/4",
-       "t": "Can a reef drown?"
+       "t": "Reef drowning and the rate of sea-level rise"
       },
       {
        "id": "marine/C10/5",
-       "t": "The younger crust"
+       "t": "Coral and coralline algal records of reef growth"
       },
       {
        "id": "marine/C10/6",
-       "t": "A boundary or a blank page?"
+       "t": "Timing, causation and gaps in the record"
       }
      ]
     },
@@ -5639,32 +5639,32 @@
      "kind": "core",
      "n": 11,
      "label": "Unit 11",
-     "t": "People Who Figured It Out",
+     "t": "Ocean knowledge, evidence and scientific credit",
      "level": 2,
      "lessons": [
       {
        "id": "marine/C11/1",
-       "t": "Where is the island in a wave?"
+       "t": "Wave piloting in Marshallese navigation"
       },
       {
        "id": "marine/C11/2",
-       "t": "What does a curved stick mean?"
+       "t": "Stick charts as models and maps"
       },
       {
        "id": "marine/C11/3",
-       "t": "Whose key opens the chart?"
+       "t": "Interpreting artifacts and the maker's knowledge"
       },
       {
        "id": "marine/C11/4",
-       "t": "What did the log settle?"
+       "t": "Prediction, observation and explanation at hydrothermal vents"
       },
       {
        "id": "marine/C11/5",
-       "t": "Notches in a line"
+       "t": "Marie Tharp and the rift valley in the Mid-Atlantic Ridge"
       },
       {
        "id": "marine/C11/6",
-       "t": "Who made the discovery?"
+       "t": "Crediting observation, recording and interpretation"
       }
      ]
     },
@@ -5674,32 +5674,32 @@
      "kind": "core",
      "n": 12,
      "label": "Unit 12",
-     "t": "Modern Tools",
+     "t": "Ocean observing instruments and sampling scale",
      "level": 2,
      "lessons": [
       {
        "id": "marine/C12/1",
-       "t": "How does a bloom change the view?"
+       "t": "Ocean color and the spatial resolution of satellite images"
       },
       {
        "id": "marine/C12/2",
-       "t": "Which blue belongs to a bloom?"
+       "t": "Bloom color, pigment and organism identity"
       },
       {
        "id": "marine/C12/3",
-       "t": "A float with two depths"
+       "t": "The Argo float profiling cycle"
       },
       {
        "id": "marine/C12/4",
-       "t": "Did it measure everything at noon?"
+       "t": "Time within a vertical profile"
       },
       {
        "id": "marine/C12/5",
-       "t": "What lies inside the pixel?"
+       "t": "Matching satellite and float records"
       },
       {
        "id": "marine/C12/6",
-       "t": "A ribbon across the bottom"
+       "t": "Photo-quadrat surveys and percent cover"
       }
      ]
     },
@@ -5709,32 +5709,32 @@
      "kind": "core",
      "n": 13,
      "label": "Unit 13",
-     "t": "Threats and Conservation",
+     "t": "Coral reef stressors and conservation responses",
      "level": 2,
      "lessons": [
       {
        "id": "marine/C13/1",
-       "t": "Where did the pressure begin?"
+       "t": "Land-based pollution pathways to coral reefs"
       },
       {
        "id": "marine/C13/2",
-       "t": "A cloud or a blanket?"
+       "t": "Turbidity and sedimentation on reefs"
       },
       {
        "id": "marine/C13/3",
-       "t": "When extra nutrients cost space"
+       "t": "Nutrient enrichment and competition for reef space"
       },
       {
        "id": "marine/C13/4",
-       "t": "Which stress came first?"
+       "t": "Coral bleaching and the attribution of multiple stressors"
       },
       {
        "id": "marine/C13/5",
-       "t": "Would a temporary change help?"
+       "t": "Targeting conservation responses to stress pathways"
       },
       {
        "id": "marine/C13/6",
-       "t": "Which patch will you return to?"
+       "t": "Repeat surveys, effort and coral condition"
       }
      ]
     },
@@ -5744,32 +5744,32 @@
      "kind": "bonus",
      "n": 1,
      "label": "Bonus 1",
-     "t": "Inside a Coral Colony",
+     "t": "Coral polyp anatomy and colony growth",
      "level": 2,
      "lessons": [
       {
        "id": "marine/B01/1",
-       "t": "Who sits in the cup?"
+       "t": "The corallite and calyx of a stony coral"
       },
       {
        "id": "marine/B01/2",
-       "t": "One opening, two directions?"
+       "t": "Feeding and waste removal through the coral mouth"
       },
       {
        "id": "marine/B01/3",
-       "t": "A new mouth next door"
+       "t": "Budding as colony growth in stony corals"
       },
       {
        "id": "marine/B01/4",
-       "t": "What joins the cups?"
+       "t": "The coenosteum and the aragonite skeleton of reef corals"
       },
       {
        "id": "marine/B01/5",
-       "t": "A pale edge"
+       "t": "Coral bleaching and color change within a colony"
       },
       {
        "id": "marine/B01/6",
-       "t": "One colony or many?"
+       "t": "Counting units in coral reef image surveys"
       }
      ]
     },
@@ -5779,32 +5779,32 @@
      "kind": "bonus",
      "n": 2,
      "label": "Bonus 2",
-     "t": "A Forest That Bends",
+     "t": "Kelp forest structure and drag on flexible seaweeds",
      "level": 2,
      "lessons": [
       {
        "id": "marine/B02/1",
-       "t": "Where is the trunk?"
+       "t": "Holdfast, stipe and blade in kelp"
       },
       {
        "id": "marine/B02/2",
-       "t": "What keeps the roof up?"
+       "t": "Pneumatocysts and the floating kelp canopy"
       },
       {
        "id": "marine/B02/3",
-       "t": "A smaller target for moving water"
+       "t": "Reconfiguration and drag reduction in flexible seaweeds"
       },
       {
        "id": "marine/B02/4",
-       "t": "Can a gentle flow predict a surge?"
+       "t": "Extrapolating seaweed drag from slow flow to breaking waves"
       },
       {
        "id": "marine/B02/5",
-       "t": "Has the canopy shrunk?"
+       "t": "Distinguishing bending from loss in a kelp canopy"
       },
       {
        "id": "marine/B02/6",
-       "t": "Who lives behind the curtain?"
+       "t": "Detection windows behind a moving kelp canopy"
       }
      ]
     },
@@ -5814,32 +5814,32 @@
      "kind": "bonus",
      "n": 3,
      "label": "Bonus 3",
-     "t": "Small Lives in a Drop",
+     "t": "Plankton motion and drift under the microscope",
      "level": 2,
      "lessons": [
       {
        "id": "marine/B03/1",
-       "t": "A tiny glass puzzle"
+       "t": "Diatoms and dinoflagellates as phytoplankton"
       },
       {
        "id": "marine/B03/2",
-       "t": "Did the slide move?"
+       "t": "Correcting cell displacement for motion of the slide"
       },
       {
        "id": "marine/B03/3",
-       "t": "Which way did the water go?"
+       "t": "Relative displacement and swimming against the flow"
       },
       {
        "id": "marine/B03/4",
-       "t": "A different current next door?"
+       "t": "Local flow gradients and flow sensing by plankton"
       },
       {
        "id": "marine/B03/5",
-       "t": "Can a swimmer beat its own speed?"
+       "t": "Turbulence and net vertical speed in model swimmers"
       },
       {
        "id": "marine/B03/6",
-       "t": "A model or a witness?"
+       "t": "Testing a simulated navigation strategy with observations"
       }
      ]
     },
@@ -5849,32 +5849,32 @@
      "kind": "bonus",
      "n": 4,
      "label": "Bonus 4",
-     "t": "Signals Across Distance",
+     "t": "Sound and light transmission through seawater",
      "level": 2,
      "lessons": [
       {
        "id": "marine/B04/1",
-       "t": "What does a delay measure?"
+       "t": "Travel time and the speed of sound in seawater"
       },
       {
        "id": "marine/B04/2",
-       "t": "Why does the path bend?"
+       "t": "Refraction of sound across the thermocline"
       },
       {
        "id": "marine/B04/3",
-       "t": "Where would you listen?"
+       "t": "The ocean sound channel and hydrophone placement"
       },
       {
        "id": "marine/B04/4",
-       "t": "What becomes of a red flash?"
+       "t": "Loss of red light and apparent color at depth"
       },
       {
        "id": "marine/B04/5",
-       "t": "Who could receive it?"
+       "t": "Bioluminescent signals and the responses of receivers"
       },
       {
        "id": "marine/B04/6",
-       "t": "A race between signals"
+       "t": "Detection thresholds and range comparisons for light and sound"
       }
      ]
     },
@@ -5884,32 +5884,32 @@
      "kind": "bonus",
      "n": 5,
      "label": "Bonus 5",
-     "t": "The Ocean’s Daily Commute",
+     "t": "Diel vertical migration and light",
      "level": 2,
      "lessons": [
       {
        "id": "marine/B05/1",
-       "t": "What rose in the trace?"
+       "t": "Acoustic scattering layers and echograms"
       },
       {
        "id": "marine/B05/2",
-       "t": "Why leave a rich layer?"
+       "t": "Predation risk and the timing of descent"
       },
       {
        "id": "marine/B05/3",
-       "t": "Can a passing cloud move a crowd?"
+       "t": "Light-driven shifts in layer depth"
       },
       {
        "id": "marine/B05/4",
-       "t": "Follow the brightness"
+       "t": "Isolumes and the distance cost of tracking light"
       },
       {
        "id": "marine/B05/5",
-       "t": "A month in one page"
+       "t": "Lunar rhythms in polar migration"
       },
       {
        "id": "marine/B05/6",
-       "t": "What would disprove your clock?"
+       "t": "Light response and advection as competing hypotheses"
       }
      ]
     },
@@ -5919,32 +5919,32 @@
      "kind": "bonus",
      "n": 6,
      "label": "Bonus 6",
-     "t": "An Island of Energy",
+     "t": "Whale falls and deep-sea succession",
      "level": 2,
      "lessons": [
       {
        "id": "marine/B06/1",
-       "t": "A feast in one place"
+       "t": "Pulsed and continuous food supply to the deep sea"
       },
       {
        "id": "marine/B06/2",
-       "t": "Who arrives for soft tissue?"
+       "t": "Ecological succession at a whale fall"
       },
       {
        "id": "marine/B06/3",
-       "t": "A bone has two jobs"
+       "t": "Bone as substrate and chemical energy source"
       },
       {
        "id": "marine/B06/4",
-       "t": "Who tunneled inside?"
+       "t": "Osedax borings and three-dimensional imaging"
       },
       {
        "id": "marine/B06/5",
-       "t": "What did the worm encounter?"
+       "t": "Bone structure as a confounding variable in boring patterns"
       },
       {
        "id": "marine/B06/6",
-       "t": "Does the last visitor eat whale?"
+       "t": "Chemosynthesis and indirect energy pathways"
       }
      ]
     },
@@ -5954,32 +5954,32 @@
      "kind": "bonus",
      "n": 7,
      "label": "Bonus 7",
-     "t": "Following a Current",
+     "t": "Drifter tracking and forecast verification",
      "level": 2,
      "lessons": [
       {
        "id": "marine/B07/1",
-       "t": "Whose path is this?"
+       "t": "Drogue depth and the meaning of a drifter track"
       },
       {
        "id": "marine/B07/2",
-       "t": "One line or many journeys?"
+       "t": "Profiling floats and surface drifters compared"
       },
       {
        "id": "marine/B07/3",
-       "t": "What fits between fixes?"
+       "t": "Position fixes and minimum average speed"
       },
       {
        "id": "marine/B07/4",
-       "t": "When did the forecast fail?"
+       "t": "Forecast error and tolerance"
       },
       {
        "id": "marine/B07/5",
-       "t": "Can you follow a rising parcel?"
+       "t": "Upwelling and vertical motion beneath a horizontal track"
       },
       {
        "id": "marine/B07/6",
-       "t": "Which forecast deserves another try?"
+       "t": "Controlled comparisons for revising a forecast"
       }
      ]
     },
@@ -5989,32 +5989,32 @@
      "kind": "bonus",
      "n": 8,
      "label": "Bonus 8",
-     "t": "A Survey from Inland",
+     "t": "Photographic reef monitoring and point sampling",
      "level": 2,
      "lessons": [
       {
        "id": "marine/B08/1",
-       "t": "Can you return without traveling?"
+       "t": "Fixed transects and repeatable photo stations"
       },
       {
        "id": "marine/B08/2",
-       "t": "What is under the dot?"
+       "t": "Point sampling estimates of percent cover"
       },
       {
        "id": "marine/B08/3",
-       "t": "The unreadable corner"
+       "t": "Obscured points and bounded cover estimates"
       },
       {
        "id": "marine/B08/4",
-       "t": "Two readers, one picture"
+       "t": "Point-level agreement between observers"
       },
       {
        "id": "marine/B08/5",
-       "t": "What counts as recovery?"
+       "t": "Coral condition, cover and partial mortality"
       },
       {
        "id": "marine/B08/6",
-       "t": "Your patch, one season later"
+       "t": "Matched repeat surveys and recorded gaps"
       }
      ]
     }
@@ -6026,13 +6026,13 @@
     "lessons": 126
    },
    "walk": {
-    "title": "What changed on the ledge?",
-    "seated": "Three views of one ledge"
+    "title": "Field investigation: advising a team on access to a reef ledge",
+    "seated": "Seated investigation: three camera views of one reef ledge"
    },
    "bundle": {
     "src": "courses/marine.js",
-    "bytes": 153299,
-    "sha256": "b939ee320c4cd0ae"
+    "bytes": 574666,
+    "sha256": "3550198f3db33e32"
    }
   },
   {
