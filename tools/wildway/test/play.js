@@ -8,7 +8,7 @@ H.click('level', { i: 0 }); H.click('ob-next'); H.click('ob-next'); H.click('map
 H.click('ob-start', { id: 'plants' });
 ok(/Lessons/.test(H.html), 'plants unit opens');
 H.click('clesson', { c: 'plants', u: 'C01', i: 0 });
-for (let i = 0; i < 8 && H.find('c-next'); i++) H.click('c-next');
+for (let i = 0; i < 12 && (H.find('c-next') || H.find('c-ans', { i: 0 })); i++) { if (H.find('c-ans', { i: 0 })) H.click('c-ans', { i: 0 }); else H.click('c-next'); }
 ok(/Lesson complete/.test(H.html), 'lesson completes');
 ok(/Near you/.test(H.html), 'Near you shows after a lesson');
 let S = H.state();
@@ -58,9 +58,9 @@ S = H.state(); ok(S.seen['taxon:quercus-alba'] && S.decks[0].cards.includes('tax
 // Near me
 H.tab('near');
 ok(/Example/.test(H.html) && /Walks and events/.test(H.html) && /Store/.test(H.html), 'Near me lists examples for the region');
-ok(!/Telling oaks apart/.test(H.html), 'ecoregion-only lesson hidden before a landscape is picked');
+ok(!/Winter identification of white and red oaks/.test(H.html), 'ecoregion-only lesson hidden before a landscape is picked');
 H.click('p-edit'); H.click('p-sub', { id: 'sub:US-DC' }); H.click('p-eco', { id: 'eco:us-l3-64' }); H.click('p-done');
-ok(/Telling oaks apart/.test(H.html), 'Piedmont shows the oak lesson');
+ok(/Winter identification of white and red oaks/.test(H.html), 'Piedmont shows the oak lesson');
 H.click('local', { id: 'local:mid-atlantic/creek-morning-walk' });
 ok(/Restrooms/.test(H.html) && /made up/.test(H.html), 'walk page shows access facts and the example note');
 // Garden
@@ -71,7 +71,7 @@ H.click('g-ans', { q: 'moisture', id: 'average' }); H.click('g-next');
 ['songbirds', 'monarchs', 'hummingbirds', 'bees'].forEach(g => H.click('g-ans', { q: 'goals', id: g })); H.click('g-next');
 H.click('g-ans', { q: 'limits', id: 'deer' }); H.click('g-next');
 ok(/plants for/.test(H.html) && /Milkweed/i.test(H.html), 'plan lists plants and a milkweed for monarchs');
-ok(/In bloom, month by month/.test(H.html) && /How to look after it/.test(H.html), 'plan has bloom calendar and practices');
+ok(/In bloom, month by month/.test(H.html) && /Care practices/.test(H.html), 'plan has bloom calendar and practices');
 H.click('pick', { id: 'set:plan' }); H.click('pick-new', { id: 'set:plan' });
 S = H.state(); ok(S.decks[S.decks.length - 1].name === 'My garden plan' && S.decks[S.decks.length - 1].cards.length > 10, 'plan becomes a deck');
 // a region with no data

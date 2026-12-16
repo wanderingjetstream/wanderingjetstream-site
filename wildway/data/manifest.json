@@ -5,13 +5,13 @@
  "files": [
   {
    "path": "catalog.json",
-   "bytes": 157382,
-   "sha256": "59847d53e07d18418483df4cfd74051f5a785b4535efb6f23648c1ecb2db6b22"
+   "bytes": 181990,
+   "sha256": "cb6dfe378bc6c5aa7067a34f239574ee561509c95ac53362fdcf0273f1279909"
   },
   {
    "path": "concepts.json",
-   "bytes": 33704,
-   "sha256": "555d0ae3cec3c838bb69c0843d5d829396c2c2e4a402c58630cf4602092ea55e"
+   "bytes": 37364,
+   "sha256": "00966095987d66b6e1f0fa2477115e94b42b17b7ebf819899f4e15fe85394081"
   },
   {
    "path": "courses/birds.json",
@@ -25,58 +25,58 @@
   },
   {
    "path": "courses/fish.json",
-   "bytes": 215268,
-   "sha256": "0f5731800e946e8a790eebaa47dcc9977f226f71db614770d6588019e22a225e"
+   "bytes": 676231,
+   "sha256": "1e424230f7d29cf7a93061d0df68b9c8b7733c7e031bfbeae0a2ba1480ffaa7a"
   },
   {
    "path": "courses/fungi.json",
-   "bytes": 216170,
-   "sha256": "2a8edcc070d15d0508def2ad2b97dabd2ac75dba4cc67dd2ad438a59eb8d286d"
+   "bytes": 690655,
+   "sha256": "39bb57ed710680ccc04d3dd0ae199d26c69e87e41ed82c5cf011a43f07ba1932"
   },
   {
    "path": "courses/geology.json",
-   "bytes": 176900,
-   "sha256": "15a5dfebc4510946aebec10376dde5dd98f6c600cbe773c73b7948bb724a234a"
+   "bytes": 654558,
+   "sha256": "f580f13a5fc7406b44ef0ae3a2f3f26ebecd0a21f96ca26c55706c9e9f042da2"
   },
   {
    "path": "courses/herps.json",
-   "bytes": 212025,
-   "sha256": "f1502672c6ca4f0176d9eecb7e92f4f7e640a818201e22a34146822f537e01c7"
+   "bytes": 667314,
+   "sha256": "c2518d4c820dacc9158f54b46f65ccce313c6e950a677cd335b28ff5546da458"
   },
   {
    "path": "courses/invertebrates.json",
-   "bytes": 229434,
-   "sha256": "59fb5c59af4064fa151799d9d77738acfebf3615e4ab9f0c360791c80eb3fb38"
+   "bytes": 702284,
+   "sha256": "7a3784bf95f3cb78bfb86b98445b599fc8928ee1c51b2161f41f65f1268352bf"
   },
   {
    "path": "courses/mammals.json",
-   "bytes": 216564,
-   "sha256": "e1ba51cb127fbae1e3b9c1b368aee8436b747c760446783bc88010f063242549"
+   "bytes": 685484,
+   "sha256": "af2343a74134eb6675bd0928eef5fe91b9dd280e4c3f5fb10cffad36804fad88"
   },
   {
    "path": "courses/marine.json",
-   "bytes": 200019,
-   "sha256": "96f68fd41aa9d9e821f8e0f817946b62aaaf0daa70785d125da6cb208c5ad49a"
+   "bytes": 669407,
+   "sha256": "3ecf32cecb55c54e039f072191a481f9f5a8d32f1d6d2640e991d89a87cfca7b"
   },
   {
    "path": "courses/plants.json",
-   "bytes": 225479,
-   "sha256": "e869600eb378e8583abdc7cad563e64b806990401ebdc032dffe67d412330bc4"
+   "bytes": 682874,
+   "sha256": "8b5e0045834e78f43cbc3d6cb302894bc373a61bfa69f97178d8233096f3e164"
   },
   {
    "path": "garden/flow.json",
-   "bytes": 4644,
-   "sha256": "89a91038ab9bff7608e9f334c525cf41bf83575b1439cb9330fbce2ea021e40c"
+   "bytes": 4743,
+   "sha256": "e5b90b022801220e22185dc596fc358022eb2b87180c88a9acfe05639a9b2719"
   },
   {
    "path": "garden/mid-atlantic.json",
-   "bytes": 116154,
-   "sha256": "9b9dbe4f2df60471fdbcc1c5d904992d618fe18a0e458b1c35ca90941f814b57"
+   "bytes": 116299,
+   "sha256": "fb1e7ff2e4be95198cf0a2c7e4f2770da5a6a8ba207a9d54f1909ee228902376"
   },
   {
    "path": "local.json",
-   "bytes": 8477,
-   "sha256": "5abebe495d71f458b06b1f1bbf4a97f60347ffd0c307e1ab99afb95134745f93"
+   "bytes": 8664,
+   "sha256": "21fbaf0781c6da28dca5760af20f598a5678a39bfb2f496de10adf172de438e5"
   },
   {
    "path": "places.json",
@@ -85,8 +85,8 @@
   },
   {
    "path": "sets.json",
-   "bytes": 70540,
-   "sha256": "2dffe646a8c73f89d86b734b5fae3f5b1ca0d345d86aa7ea3bbb3bb01bb1e607"
+   "bytes": 73915,
+   "sha256": "8180eb45ef4be9be0559e2b0f64e5f278f04ddc36082a8364438dfc0c2e4f578"
   }
  ]
 }

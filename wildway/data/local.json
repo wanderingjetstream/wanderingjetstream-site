@@ -4,8 +4,8 @@
   {
    "id": "local:mid-atlantic/oak-in-winter",
    "kind": "lesson",
-   "title": "Telling oaks apart in winter",
-   "summary": "With the leaves down, buds, bark and the acorns on the ground still separate white oaks from red oaks. Twenty minutes, on a street with old trees.",
+   "title": "Winter identification of white and red oaks",
+   "summary": "After leaf fall, buds, bark and the acorns on the ground still distinguish white oaks from red oaks. The lesson takes twenty minutes on a street with old trees.",
    "where": [
     "eco:us-l3-64",
     "eco:us-l3-45"
@@ -29,8 +29,8 @@
   {
    "id": "local:mid-atlantic/log-in-the-woods",
    "kind": "lesson",
-   "title": "What is eating this log",
-   "summary": "Most rot in a fallen oak is done by fungi you can only see as stains and threads. How to read the stages from the path, without touching.",
+   "title": "Decay stages in a fallen oak",
+   "summary": "Most of the rot in a fallen oak is caused by fungi that are visible only as stains and threads. The lesson shows how to recognize the stages of decay from the path, without touching the wood.",
    "where": [
     "region:mid-atlantic"
    ],
@@ -48,8 +48,8 @@
   {
    "id": "local:mid-atlantic/march-frogs",
    "kind": "lesson",
-   "title": "Which frogs call first",
-   "summary": "Spring peepers and wood frogs are among the first frogs to call at the end of winter. How to tell the two by ear, from the edge of a pond.",
+   "title": "Early spring frog calls",
+   "summary": "Spring peepers and wood frogs are among the first frogs to call at the end of winter. The lesson covers how to tell the two apart by ear from the edge of a pond.",
    "where": [
     "sub:US-MD",
     "sub:US-VA",
@@ -69,8 +69,8 @@
   {
    "id": "local:mid-atlantic/bees-in-the-path",
    "kind": "lesson",
-   "title": "The bees nesting in your path",
-   "summary": "Small holes with a ring of soil around them in a sunny path are often ground-nesting bees. What to look for in April, and why to leave the spot alone.",
+   "title": "Ground-nesting bees in paths",
+   "summary": "Small holes ringed with soil in a sunny path are often the nests of ground-nesting bees. The lesson covers what to look for in April and why the nesting area should be left undisturbed.",
    "where": [
     "region:mid-atlantic"
    ],
@@ -89,8 +89,8 @@
   {
    "id": "local:mid-atlantic/fall-line",
    "kind": "lesson",
-   "title": "Where the rocks change at the fall line",
-   "summary": "East of the fall line the ground is sand and gravel. West of it is hard rock. You can see the change in creek beds and old stone walls.",
+   "title": "Rock types at the fall line",
+   "summary": "East of the fall line the ground is sand and gravel, and west of it is hard rock. The change is visible in creek beds and old stone walls.",
    "where": [
     "eco:us-l3-64",
     "eco:us-l3-63",
@@ -112,7 +112,7 @@
    "id": "local:mid-atlantic/creek-morning-walk",
    "kind": "walk",
    "title": "Creek valley morning walk",
-   "summary": "A slow walk along a stream valley, looking at birds, trees and whatever turns up.",
+   "summary": "A slow walk along a stream valley to observe birds, trees and whatever else is present.",
    "where": [
     "eco:us-l3-64",
     "sub:US-DC"
@@ -180,7 +180,7 @@
    "id": "local:mid-atlantic/moth-night",
    "kind": "event",
    "title": "Moth night at the nature center",
-   "summary": "A white sheet and a light after dark. Moths land on it and you can look as long as you like. Children welcome.",
+   "summary": "After dark, a light shines on a white sheet, and moths that land on it can be observed for as long as you like. Children are welcome.",
    "where": [
     "region:mid-atlantic"
    ],
@@ -204,7 +204,7 @@
     "terrain": "Lawn beside the parking lot",
     "seating": "Chairs provided",
     "restrooms": "In the building",
-    "pace": "You stay in one place",
+    "pace": "Stationary, at one site",
     "cost_note": "No fee listed"
    },
    "example": true
@@ -212,8 +212,8 @@
   {
    "id": "local:mid-atlantic/leaf-litter-count",
    "kind": "event",
-   "title": "Leaf litter count",
-   "summary": "Volunteers sift a square of leaf litter and count what lives in it. The counts go to the park.",
+   "title": "Leaf litter survey",
+   "summary": "Volunteers sift a square of leaf litter and count the organisms in it. The counts are submitted to the park.",
    "where": [
     "sub:US-MD",
     "sub:US-DC",
@@ -240,7 +240,7 @@
     "terrain": "Woodland floor, uneven",
     "seating": "Tables at the work site",
     "restrooms": "Portable toilet at the parking lot",
-    "pace": "You stay in one place",
+    "pace": "Stationary, at one site",
     "cost_note": "No fee listed"
    },
    "example": true
@@ -268,7 +268,7 @@
    "id": "local:mid-atlantic/garden-design",
    "kind": "listing",
    "title": "Native plant garden design",
-   "summary": "Plans and plants beds of local species for birds and pollinators.",
+   "summary": "Designs and plants beds of local species for birds and pollinators.",
    "where": [
     "region:mid-atlantic"
    ],
@@ -289,7 +289,7 @@
    "id": "local:mid-atlantic/lawn-to-meadow",
    "kind": "listing",
    "title": "Lawn to meadow",
-   "summary": "Turns part of a lawn into native grasses and wildflowers.",
+   "summary": "Converts part of a lawn to native grasses and wildflowers.",
    "where": [
     "region:mid-atlantic"
    ],
@@ -310,7 +310,7 @@
    "id": "local:mid-atlantic/tree-planting",
    "kind": "listing",
    "title": "Tree planting and care",
-   "summary": "Plants native trees and checks on them for the first two years.",
+   "summary": "Plants native trees and monitors them for the first two years.",
    "where": [
     "region:mid-atlantic"
    ],

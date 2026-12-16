@@ -47,9 +47,7 @@ ID = re.compile(r"^[a-z]+(/[A-Z]\d{2}(/\d+)?)?$")
 
 
 # A sourced claim may use a banned word in its technical sense. Each exception is listed with its reason.
-ALLOW = {
-    ("curated", "fungi:6.5c"): "a curated collection is the taxonomic term for checked reference material",
-}
+ALLOW = {}
 
 
 def text_ok(where, t, claim=""):

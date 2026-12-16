@@ -54,7 +54,7 @@
   {
    "id": "set:unit:plants/C01",
    "kind": "unit",
-   "title": "Plants, Unit 1: Looking at Plants",
+   "title": "Plants, Unit 1: Shoot structure and vegetative organs",
    "cards": [
     "lesson:plants/C01/1",
     "lesson:plants/C01/2",
@@ -67,7 +67,7 @@
   {
    "id": "set:unit:plants/C02",
    "kind": "unit",
-   "title": "Plants, Unit 2: The Language of Leaves",
+   "title": "Plants, Unit 2: Leaf morphology and arrangement",
    "cards": [
     "lesson:plants/C02/1",
     "lesson:plants/C02/2",
@@ -80,7 +80,7 @@
   {
    "id": "set:unit:plants/C03",
    "kind": "unit",
-   "title": "Plants, Unit 3: Disturbance: Why Cities Have These Plants",
+   "title": "Plants, Unit 3: Disturbance and urban plant communities",
    "cards": [
     "lesson:plants/C03/1",
     "lesson:plants/C03/2",
@@ -93,7 +93,7 @@
   {
    "id": "set:unit:plants/C04",
    "kind": "unit",
-   "title": "Plants, Unit 4: Weeds, Lawns and Human Choices",
+   "title": "Plants, Unit 4: Lawn management and pollinator communities",
    "cards": [
     "lesson:plants/C04/1",
     "lesson:plants/C04/2",
@@ -106,7 +106,7 @@
   {
    "id": "set:unit:plants/C05",
    "kind": "unit",
-   "title": "Plants, Unit 5: Flowers and Who They're For",
+   "title": "Plants, Unit 5: Pollination biology and pollinator effectiveness",
    "cards": [
     "lesson:plants/C05/1",
     "lesson:plants/C05/2",
@@ -119,7 +119,7 @@
   {
    "id": "set:unit:plants/C06",
    "kind": "unit",
-   "title": "Plants, Unit 6: Seeds and How They Travel",
+   "title": "Plants, Unit 6: Seed dispersal and seedling establishment",
    "cards": [
     "lesson:plants/C06/1",
     "lesson:plants/C06/2",
@@ -132,7 +132,7 @@
   {
    "id": "set:unit:plants/C07",
    "kind": "unit",
-   "title": "Plants, Unit 7: Water, and Plants That Live In It",
+   "title": "Plants, Unit 7: Water transport and wetland plant adaptations",
    "cards": [
     "lesson:plants/C07/1",
     "lesson:plants/C07/2",
@@ -145,7 +145,7 @@
   {
    "id": "set:unit:plants/C08",
    "kind": "unit",
-   "title": "Plants, Unit 8: Growing Tall: Wood, Bark and Climbing",
+   "title": "Plants, Unit 8: Stem growth, wood formation and climbing plants",
    "cards": [
     "lesson:plants/C08/1",
     "lesson:plants/C08/2",
@@ -158,7 +158,7 @@
   {
    "id": "set:unit:plants/C09",
    "kind": "unit",
-   "title": "Plants, Unit 9: Light and Shade",
+   "title": "Plants, Unit 9: Photosynthesis and the carbon budget of a plant",
    "cards": [
     "lesson:plants/C09/1",
     "lesson:plants/C09/2",
@@ -171,7 +171,7 @@
   {
    "id": "set:unit:plants/C10",
    "kind": "unit",
-   "title": "Plants, Unit 10: Season, Loss and Return",
+   "title": "Plants, Unit 10: Seasonal leaf loss, dormancy and bud break",
    "cards": [
     "lesson:plants/C10/1",
     "lesson:plants/C10/2",
@@ -184,7 +184,7 @@
   {
    "id": "set:unit:plants/C11",
    "kind": "unit",
-   "title": "Plants, Unit 11: People Who Figured It Out",
+   "title": "Plants, Unit 11: Scientific credit and the history of botanical evidence",
    "cards": [
     "lesson:plants/C11/1",
     "lesson:plants/C11/2",
@@ -197,7 +197,7 @@
   {
    "id": "set:unit:plants/C12",
    "kind": "unit",
-   "title": "Plants, Unit 12: Modern Tools",
+   "title": "Plants, Unit 12: Plant identification tools and their limits",
    "cards": [
     "lesson:plants/C12/1",
     "lesson:plants/C12/2",
@@ -210,7 +210,7 @@
   {
    "id": "set:unit:plants/C13",
    "kind": "unit",
-   "title": "Plants, Unit 13: Threats and Conservation",
+   "title": "Plants, Unit 13: Pollinator conservation and habitat management",
    "cards": [
     "lesson:plants/C13/1",
     "lesson:plants/C13/2",
@@ -223,7 +223,7 @@
   {
    "id": "set:unit:plants/B01",
    "kind": "unit",
-   "title": "Plants, Bonus 1: Before the Seed",
+   "title": "Plants, Bonus 1: Alternation of generations in mosses and ferns",
    "cards": [
     "lesson:plants/B01/1",
     "lesson:plants/B01/2",
@@ -236,7 +236,7 @@
   {
    "id": "set:unit:plants/B02",
    "kind": "unit",
-   "title": "Plants, Bonus 2: What Counts as One Plant?",
+   "title": "Plants, Bonus 2: Clonal growth and genetic individuals",
    "cards": [
     "lesson:plants/B02/1",
     "lesson:plants/B02/2",
@@ -249,7 +249,7 @@
   {
    "id": "set:unit:plants/B03",
    "kind": "unit",
-   "title": "Plants, Bonus 3: Roots Beyond Sight",
+   "title": "Plants, Bonus 3: Root systems and soil conditions",
    "cards": [
     "lesson:plants/B03/1",
     "lesson:plants/B03/2",
@@ -262,7 +262,7 @@
   {
    "id": "set:unit:plants/B04",
    "kind": "unit",
-   "title": "Plants, Bonus 4: The Record in Wood",
+   "title": "Plants, Bonus 4: Tree rings and dendrochronology",
    "cards": [
     "lesson:plants/B04/1",
     "lesson:plants/B04/2",
@@ -275,7 +275,7 @@
   {
    "id": "set:unit:plants/B05",
    "kind": "unit",
-   "title": "Plants, Bonus 5: A Flower’s Family Tree",
+   "title": "Plants, Bonus 5: Phylogenetic trees and convergent flower color",
    "cards": [
     "lesson:plants/B05/1",
     "lesson:plants/B05/2",
@@ -288,7 +288,7 @@
   {
    "id": "set:unit:plants/B06",
    "kind": "unit",
-   "title": "Plants, Bonus 6: How a Bud Opens",
+   "title": "Plants, Bonus 6: Budburst phenology and its environmental cues",
    "cards": [
     "lesson:plants/B06/1",
     "lesson:plants/B06/2",
@@ -301,7 +301,7 @@
   {
    "id": "set:unit:plants/B07",
    "kind": "unit",
-   "title": "Plants, Bonus 7: A Flora in Your Hands",
+   "title": "Plants, Bonus 7: Dichotomous keys and the documentation of identifications",
    "cards": [
     "lesson:plants/B07/1",
     "lesson:plants/B07/2",
@@ -314,7 +314,7 @@
   {
    "id": "set:unit:plants/B08",
    "kind": "unit",
-   "title": "Plants, Bonus 8: A Calendar for One Branch",
+   "title": "Plants, Bonus 8: Phenological monitoring and the dating of change",
    "cards": [
     "lesson:plants/B08/1",
     "lesson:plants/B08/2",
@@ -355,7 +355,7 @@
   {
    "id": "set:unit:fish/C01",
    "kind": "unit",
-   "title": "Fish, Unit 1: What Makes a Fish",
+   "title": "Fish, Unit 1: Fish body plans and classification",
    "cards": [
     "lesson:fish/C01/1",
     "lesson:fish/C01/2",
@@ -368,7 +368,7 @@
   {
    "id": "set:unit:fish/C02",
    "kind": "unit",
-   "title": "Fish, Unit 2: Shape Tells You Where It Lives",
+   "title": "Fish, Unit 2: Swimming form and function",
    "cards": [
     "lesson:fish/C02/1",
     "lesson:fish/C02/2",
@@ -381,7 +381,7 @@
   {
    "id": "set:unit:fish/C03",
    "kind": "unit",
-   "title": "Fish, Unit 3: Mouths and Meals",
+   "title": "Fish, Unit 3: Feeding mechanics in fishes",
    "cards": [
     "lesson:fish/C03/1",
     "lesson:fish/C03/2",
@@ -394,7 +394,7 @@
   {
    "id": "set:unit:fish/C04",
    "kind": "unit",
-   "title": "Fish, Unit 4: Fresh, Salt and In Between",
+   "title": "Fish, Unit 4: Osmoregulation across salinity gradients",
    "cards": [
     "lesson:fish/C04/1",
     "lesson:fish/C04/2",
@@ -407,7 +407,7 @@
   {
    "id": "set:unit:fish/C05",
    "kind": "unit",
-   "title": "Fish, Unit 5: Journeys",
+   "title": "Fish, Unit 5: Fish migration and life history routes",
    "cards": [
     "lesson:fish/C05/1",
     "lesson:fish/C05/2",
@@ -420,7 +420,7 @@
   {
    "id": "set:unit:fish/C06",
    "kind": "unit",
-   "title": "Fish, Unit 6: Out of Sight",
+   "title": "Fish, Unit 6: Detection probability and observation bias",
    "cards": [
     "lesson:fish/C06/1",
     "lesson:fish/C06/2",
@@ -433,7 +433,7 @@
   {
    "id": "set:unit:fish/C07",
    "kind": "unit",
-   "title": "Fish, Unit 7: A Breath Underwater",
+   "title": "Fish, Unit 7: Gill structure and ventilation",
    "cards": [
     "lesson:fish/C07/1",
     "lesson:fish/C07/2",
@@ -446,7 +446,7 @@
   {
    "id": "set:unit:fish/C08",
    "kind": "unit",
-   "title": "Fish, Unit 8: Reading a Moving World",
+   "title": "Fish, Unit 8: Sensory guidance of fish movement",
    "cards": [
     "lesson:fish/C08/1",
     "lesson:fish/C08/2",
@@ -459,7 +459,7 @@
   {
    "id": "set:unit:fish/C09",
    "kind": "unit",
-   "title": "Fish, Unit 9: The Next Generation",
+   "title": "Fish, Unit 9: Fish reproduction and early survival",
    "cards": [
     "lesson:fish/C09/1",
     "lesson:fish/C09/2",
@@ -472,7 +472,7 @@
   {
    "id": "set:unit:fish/C10",
    "kind": "unit",
-   "title": "Fish, Unit 10: When a School Turns",
+   "title": "Fish, Unit 10: Collective motion in fish schools",
    "cards": [
     "lesson:fish/C10/1",
     "lesson:fish/C10/2",
@@ -485,7 +485,7 @@
   {
    "id": "set:unit:fish/C11",
    "kind": "unit",
-   "title": "Fish, Unit 11: People Who Figured It Out",
+   "title": "Fish, Unit 11: Evidence and credit in the history of fish biology",
    "cards": [
     "lesson:fish/C11/1",
     "lesson:fish/C11/2",
@@ -498,7 +498,7 @@
   {
    "id": "set:unit:fish/C12",
    "kind": "unit",
-   "title": "Fish, Unit 12: Modern Tools",
+   "title": "Fish, Unit 12: Instruments for tracking and monitoring fish",
    "cards": [
     "lesson:fish/C12/1",
     "lesson:fish/C12/2",
@@ -511,7 +511,7 @@
   {
    "id": "set:unit:fish/C13",
    "kind": "unit",
-   "title": "Fish, Unit 13: Threats and Conservation",
+   "title": "Fish, Unit 13: Habitat threats and conservation of migratory fish",
    "cards": [
     "lesson:fish/C13/1",
     "lesson:fish/C13/2",
@@ -524,7 +524,7 @@
   {
    "id": "set:unit:fish/B01",
    "kind": "unit",
-   "title": "Fish, Bonus 1: A Skeleton of Cartilage",
+   "title": "Fish, Bonus 1: Shark and ray body plans and fin function",
    "cards": [
     "lesson:fish/B01/1",
     "lesson:fish/B01/2",
@@ -537,7 +537,7 @@
   {
    "id": "set:unit:fish/B02",
    "kind": "unit",
-   "title": "Fish, Bonus 2: Built for the Bottom",
+   "title": "Fish, Bonus 2: Flattened body plans in flatfishes and skates",
    "cards": [
     "lesson:fish/B02/1",
     "lesson:fish/B02/2",
@@ -550,7 +550,7 @@
   {
    "id": "set:unit:fish/B03",
    "kind": "unit",
-   "title": "Fish, Bonus 3: Life in a Current",
+   "title": "Fish, Bonus 3: Flow refuging and swimming in vortex wakes",
    "cards": [
     "lesson:fish/B03/1",
     "lesson:fish/B03/2",
@@ -563,7 +563,7 @@
   {
    "id": "set:unit:fish/B04",
    "kind": "unit",
-   "title": "Fish, Bonus 4: The Cost of Buoyancy",
+   "title": "Fish, Bonus 4: Swim bladder gas and buoyancy at depth",
    "cards": [
     "lesson:fish/B04/1",
     "lesson:fish/B04/2",
@@ -576,7 +576,7 @@
   {
    "id": "set:unit:fish/B05",
    "kind": "unit",
-   "title": "Fish, Bonus 5: Light in the Dark",
+   "title": "Fish, Bonus 5: Bioluminescence and light organ behavior",
    "cards": [
     "lesson:fish/B05/1",
     "lesson:fish/B05/2",
@@ -589,7 +589,7 @@
   {
    "id": "set:unit:fish/B06",
    "kind": "unit",
-   "title": "Fish, Bonus 6: A Nursery in Motion",
+   "title": "Fish, Bonus 6: Larval dispersal and orientation",
    "cards": [
     "lesson:fish/B06/1",
     "lesson:fish/B06/2",
@@ -602,7 +602,7 @@
   {
    "id": "set:unit:fish/B07",
    "kind": "unit",
-   "title": "Fish, Bonus 7: Signals in the Water",
+   "title": "Fish, Bonus 7: Electrolocation and electric communication",
    "cards": [
     "lesson:fish/B07/1",
     "lesson:fish/B07/2",
@@ -615,7 +615,7 @@
   {
    "id": "set:unit:fish/B08",
    "kind": "unit",
-   "title": "Fish, Bonus 8: Families Across Oceans",
+   "title": "Fish, Bonus 8: Species identification and range records in sharks",
    "cards": [
     "lesson:fish/B08/1",
     "lesson:fish/B08/2",
@@ -656,7 +656,7 @@
   {
    "id": "set:unit:fungi/C01",
    "kind": "unit",
-   "title": "Fungi, Unit 1: Not a Plant",
+   "title": "Fungi, Unit 1: Fungal biology and the mycelium",
    "cards": [
     "lesson:fungi/C01/1",
     "lesson:fungi/C01/2",
@@ -669,7 +669,7 @@
   {
    "id": "set:unit:fungi/C02",
    "kind": "unit",
-   "title": "Fungi, Unit 2: What It Grows On",
+   "title": "Fungi, Unit 2: Substrates, attachment and fungal nutrition",
    "cards": [
     "lesson:fungi/C02/1",
     "lesson:fungi/C02/2",
@@ -682,7 +682,7 @@
   {
    "id": "set:unit:fungi/C03",
    "kind": "unit",
-   "title": "Fungi, Unit 3: The Recyclers",
+   "title": "Fungi, Unit 3: Wood decay and the deadwood carbon budget",
    "cards": [
     "lesson:fungi/C03/1",
     "lesson:fungi/C03/2",
@@ -695,7 +695,7 @@
   {
    "id": "set:unit:fungi/C04",
    "kind": "unit",
-   "title": "Fungi, Unit 4: Partners",
+   "title": "Fungi, Unit 4: Mycorrhizal partnerships and resource exchange",
    "cards": [
     "lesson:fungi/C04/1",
     "lesson:fungi/C04/2",
@@ -708,7 +708,7 @@
   {
    "id": "set:unit:fungi/C05",
    "kind": "unit",
-   "title": "Fungi, Unit 5: Spores and Surfaces",
+   "title": "Fungi, Unit 5: Spore production and release in mushrooms",
    "cards": [
     "lesson:fungi/C05/1",
     "lesson:fungi/C05/2",
@@ -721,7 +721,7 @@
   {
    "id": "set:unit:fungi/C06",
    "kind": "unit",
-   "title": "Fungi, Unit 6: Why Identification Is Hard",
+   "title": "Fungi, Unit 6: Evidence and uncertainty in fungal identification",
    "cards": [
     "lesson:fungi/C06/1",
     "lesson:fungi/C06/2",
@@ -734,7 +734,7 @@
   {
    "id": "set:unit:fungi/C07",
    "kind": "unit",
-   "title": "Fungi, Unit 7: When to Appear",
+   "title": "Fungi, Unit 7: Fruiting phenology and survey effort",
    "cards": [
     "lesson:fungi/C07/1",
     "lesson:fungi/C07/2",
@@ -747,7 +747,7 @@
   {
    "id": "set:unit:fungi/C08",
    "kind": "unit",
-   "title": "Fungi, Unit 8: Where Does One End?",
+   "title": "Fungi, Unit 8: Fungal individuals, clones and their boundaries",
    "cards": [
     "lesson:fungi/C08/1",
     "lesson:fungi/C08/2",
@@ -760,7 +760,7 @@
   {
    "id": "set:unit:fungi/C09",
    "kind": "unit",
-   "title": "Fungi, Unit 9: More Than One Life Stage",
+   "title": "Fungi, Unit 9: Fungal life cycles and alternate hosts",
    "cards": [
     "lesson:fungi/C09/1",
     "lesson:fungi/C09/2",
@@ -773,7 +773,7 @@
   {
    "id": "set:unit:fungi/C10",
    "kind": "unit",
-   "title": "Fungi, Unit 10: When a Relationship Changes",
+   "title": "Fungi, Unit 10: Root disease and tree decline",
    "cards": [
     "lesson:fungi/C10/1",
     "lesson:fungi/C10/2",
@@ -786,7 +786,7 @@
   {
    "id": "set:unit:fungi/C11",
    "kind": "unit",
-   "title": "Fungi, Unit 11: People Who Figured It Out",
+   "title": "Fungi, Unit 11: Attribution in the history of mycology",
    "cards": [
     "lesson:fungi/C11/1",
     "lesson:fungi/C11/2",
@@ -799,7 +799,7 @@
   {
    "id": "set:unit:fungi/C12",
    "kind": "unit",
-   "title": "Fungi, Unit 12: Modern Tools",
+   "title": "Fungi, Unit 12: Microscopy, DNA barcodes and reference databases",
    "cards": [
     "lesson:fungi/C12/1",
     "lesson:fungi/C12/2",
@@ -812,7 +812,7 @@
   {
    "id": "set:unit:fungi/C13",
    "kind": "unit",
-   "title": "Fungi, Unit 13: Threats and Conservation",
+   "title": "Fungi, Unit 13: Conservation of fungal habitat",
    "cards": [
     "lesson:fungi/C13/1",
     "lesson:fungi/C13/2",
@@ -825,7 +825,7 @@
   {
    "id": "set:unit:fungi/B01",
    "kind": "unit",
-   "title": "Fungi, Bonus 1: A Closer Look at Lichens",
+   "title": "Fungi, Bonus 1: Lichen structure and carbon balance",
    "cards": [
     "lesson:fungi/B01/1",
     "lesson:fungi/B01/2",
@@ -838,7 +838,7 @@
   {
    "id": "set:unit:fungi/B02",
    "kind": "unit",
-   "title": "Fungi, Bonus 2: A Forest Below Ground",
+   "title": "Fungi, Bonus 2: Carbon transfer between trees",
    "cards": [
     "lesson:fungi/B02/1",
     "lesson:fungi/B02/2",
@@ -851,7 +851,7 @@
   {
    "id": "set:unit:fungi/B03",
    "kind": "unit",
-   "title": "Fungi, Bonus 3: Life as a Single Cell",
+   "title": "Fungi, Bonus 3: Budding patterns in yeast",
    "cards": [
     "lesson:fungi/B03/1",
     "lesson:fungi/B03/2",
@@ -864,7 +864,7 @@
   {
    "id": "set:unit:fungi/B04",
    "kind": "unit",
-   "title": "Fungi, Bonus 4: The Architecture of Decay",
+   "title": "Fungi, Bonus 4: Wood decay and structural change",
    "cards": [
     "lesson:fungi/B04/1",
     "lesson:fungi/B04/2",
@@ -877,7 +877,7 @@
   {
    "id": "set:unit:fungi/B05",
    "kind": "unit",
-   "title": "Fungi, Bonus 5: A Spore on the Move",
+   "title": "Fungi, Bonus 5: Ballistospore launch and wind transport of spores",
    "cards": [
     "lesson:fungi/B05/1",
     "lesson:fungi/B05/2",
@@ -890,7 +890,7 @@
   {
    "id": "set:unit:fungi/B06",
    "kind": "unit",
-   "title": "Fungi, Bonus 6: Fungi in Fresh Water",
+   "title": "Fungi, Bonus 6: Aquatic fungi and leaf breakdown in streams",
    "cards": [
     "lesson:fungi/B06/1",
     "lesson:fungi/B06/2",
@@ -903,7 +903,7 @@
   {
    "id": "set:unit:fungi/B07",
    "kind": "unit",
-   "title": "Fungi, Bonus 7: The Trouble with Old Names",
+   "title": "Fungi, Bonus 7: Nomenclatural types and historical fungus records",
    "cards": [
     "lesson:fungi/B07/1",
     "lesson:fungi/B07/2",
@@ -916,7 +916,7 @@
   {
    "id": "set:unit:fungi/B08",
    "kind": "unit",
-   "title": "Fungi, Bonus 8: A Year of Vanishing Acts",
+   "title": "Fungi, Bonus 8: Fruiting phenology and long-term survey design",
    "cards": [
     "lesson:fungi/B08/1",
     "lesson:fungi/B08/2",
@@ -957,7 +957,7 @@
   {
    "id": "set:unit:invertebrates/C01",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 1: Small Bodies, Useful Clues",
+   "title": "Insects and other invertebrates, Unit 1: Invertebrate body plans and identification",
    "cards": [
     "lesson:invertebrates/C01/1",
     "lesson:invertebrates/C01/2",
@@ -970,7 +970,7 @@
   {
    "id": "set:unit:invertebrates/C02",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 2: Support Without a Backbone",
+   "title": "Insects and other invertebrates, Unit 2: Invertebrate skeletons and locomotion",
    "cards": [
     "lesson:invertebrates/C02/1",
     "lesson:invertebrates/C02/2",
@@ -983,7 +983,7 @@
   {
    "id": "set:unit:invertebrates/C03",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 3: How Do You Outgrow a Skeleton?",
+   "title": "Insects and other invertebrates, Unit 3: Molting and arthropod growth",
    "cards": [
     "lesson:invertebrates/C03/1",
     "lesson:invertebrates/C03/2",
@@ -996,7 +996,7 @@
   {
    "id": "set:unit:invertebrates/C04",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 4: One Life, Several Shapes",
+   "title": "Insects and other invertebrates, Unit 4: Metamorphosis and insect life cycles",
    "cards": [
     "lesson:invertebrates/C04/1",
     "lesson:invertebrates/C04/2",
@@ -1009,7 +1009,7 @@
   {
    "id": "set:unit:invertebrates/C05",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 5: Walking, Gliding and Flying",
+   "title": "Insects and other invertebrates, Unit 5: Insect locomotion and directed movement",
    "cards": [
     "lesson:invertebrates/C05/1",
     "lesson:invertebrates/C05/2",
@@ -1022,7 +1022,7 @@
   {
    "id": "set:unit:invertebrates/C06",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 6: A Mouth for the Job",
+   "title": "Insects and other invertebrates, Unit 6: Mouthparts and feeding mechanisms",
    "cards": [
     "lesson:invertebrates/C06/1",
     "lesson:invertebrates/C06/2",
@@ -1035,7 +1035,7 @@
   {
    "id": "set:unit:invertebrates/C07",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 7: Messages in Motion",
+   "title": "Insects and other invertebrates, Unit 7: Vibrational and chemical communication",
    "cards": [
     "lesson:invertebrates/C07/1",
     "lesson:invertebrates/C07/2",
@@ -1048,7 +1048,7 @@
   {
    "id": "set:unit:invertebrates/C08",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 8: Alone or Together",
+   "title": "Insects and other invertebrates, Unit 8: Solitary and social nesting in bees",
    "cards": [
     "lesson:invertebrates/C08/1",
     "lesson:invertebrates/C08/2",
@@ -1061,7 +1061,7 @@
   {
    "id": "set:unit:invertebrates/C09",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 9: Reading the Traces",
+   "title": "Insects and other invertebrates, Unit 9: Leaf mines and other insect traces",
    "cards": [
     "lesson:invertebrates/C09/1",
     "lesson:invertebrates/C09/2",
@@ -1074,7 +1074,7 @@
   {
    "id": "set:unit:invertebrates/C10",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 10: A History of Body Plans",
+   "title": "Insects and other invertebrates, Unit 10: Body plans and animal phylogeny",
    "cards": [
     "lesson:invertebrates/C10/1",
     "lesson:invertebrates/C10/2",
@@ -1087,7 +1087,7 @@
   {
    "id": "set:unit:invertebrates/C11",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 11: People Who Figured It Out",
+   "title": "Insects and other invertebrates, Unit 11: Naturalists, evidence and scientific credit",
    "cards": [
     "lesson:invertebrates/C11/1",
     "lesson:invertebrates/C11/2",
@@ -1100,7 +1100,7 @@
   {
    "id": "set:unit:invertebrates/C12",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 12: Modern Tools",
+   "title": "Insects and other invertebrates, Unit 12: Automated monitoring and DNA identification",
    "cards": [
     "lesson:invertebrates/C12/1",
     "lesson:invertebrates/C12/2",
@@ -1113,7 +1113,7 @@
   {
    "id": "set:unit:invertebrates/C13",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Unit 13: Threats and Conservation",
+   "title": "Insects and other invertebrates, Unit 13: Pollinator threats and habitat conservation",
    "cards": [
     "lesson:invertebrates/C13/1",
     "lesson:invertebrates/C13/2",
@@ -1126,7 +1126,7 @@
   {
    "id": "set:unit:invertebrates/B01",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 1: A Web as an Instrument",
+   "title": "Insects and other invertebrates, Bonus 1: Vibration transmission in orb webs",
    "cards": [
     "lesson:invertebrates/B01/1",
     "lesson:invertebrates/B01/2",
@@ -1139,7 +1139,7 @@
   {
    "id": "set:unit:invertebrates/B02",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 2: The Shape of a Shell",
+   "title": "Insects and other invertebrates, Bonus 2: Gastropod shell growth and form",
    "cards": [
     "lesson:invertebrates/B02/1",
     "lesson:invertebrates/B02/2",
@@ -1152,7 +1152,7 @@
   {
    "id": "set:unit:invertebrates/B03",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 3: A Worm in Motion",
+   "title": "Insects and other invertebrates, Bonus 3: Peristaltic locomotion in soft-bodied animals",
    "cards": [
     "lesson:invertebrates/B03/1",
     "lesson:invertebrates/B03/2",
@@ -1165,7 +1165,7 @@
   {
    "id": "set:unit:invertebrates/B04",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 4: Two Lives of a Dragonfly",
+   "title": "Insects and other invertebrates, Bonus 4: Dragonfly life stages and feeding structures",
    "cards": [
     "lesson:invertebrates/B04/1",
     "lesson:invertebrates/B04/2",
@@ -1178,7 +1178,7 @@
   {
    "id": "set:unit:invertebrates/B05",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 5: A Colony Decides",
+   "title": "Insects and other invertebrates, Bonus 5: Collective nest choice in house-hunting ants",
    "cards": [
     "lesson:invertebrates/B05/1",
     "lesson:invertebrates/B05/2",
@@ -1191,7 +1191,7 @@
   {
    "id": "set:unit:invertebrates/B06",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 6: Hidden in a Leaf",
+   "title": "Insects and other invertebrates, Bonus 6: Leaf mines as records of larval feeding",
    "cards": [
     "lesson:invertebrates/B06/1",
     "lesson:invertebrates/B06/2",
@@ -1204,7 +1204,7 @@
   {
    "id": "set:unit:invertebrates/B07",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 7: Visitors to One Flower",
+   "title": "Insects and other invertebrates, Bonus 7: Pollinator effectiveness and single-visit studies",
    "cards": [
     "lesson:invertebrates/B07/1",
     "lesson:invertebrates/B07/2",
@@ -1217,7 +1217,7 @@
   {
    "id": "set:unit:invertebrates/B08",
    "kind": "unit",
-   "title": "Insects and other invertebrates, Bonus 8: The Night Shift",
+   "title": "Insects and other invertebrates, Bonus 8: Artificial light at night and moth populations",
    "cards": [
     "lesson:invertebrates/B08/1",
     "lesson:invertebrates/B08/2",
@@ -1258,7 +1258,7 @@
   {
    "id": "set:unit:mammals/C01",
    "kind": "unit",
-   "title": "Mammals, Unit 1: What Makes a Mammal?",
+   "title": "Mammals, Unit 1: Defining traits of mammals",
    "cards": [
     "lesson:mammals/C01/1",
     "lesson:mammals/C01/2",
@@ -1271,7 +1271,7 @@
   {
    "id": "set:unit:mammals/C02",
    "kind": "unit",
-   "title": "Mammals, Unit 2: A Trail Without a Name",
+   "title": "Mammals, Unit 2: Track and trail measurement",
    "cards": [
     "lesson:mammals/C02/1",
     "lesson:mammals/C02/2",
@@ -1284,7 +1284,7 @@
   {
    "id": "set:unit:mammals/C03",
    "kind": "unit",
-   "title": "Mammals, Unit 3: The Ground Beneath a Foot",
+   "title": "Mammals, Unit 3: Foot posture and forelimb function",
    "cards": [
     "lesson:mammals/C03/1",
     "lesson:mammals/C03/2",
@@ -1297,7 +1297,7 @@
   {
    "id": "set:unit:mammals/C04",
    "kind": "unit",
-   "title": "Mammals, Unit 4: What Teeth Can Tell You",
+   "title": "Mammals, Unit 4: Mammal teeth and diet",
    "cards": [
     "lesson:mammals/C04/1",
     "lesson:mammals/C04/2",
@@ -1310,7 +1310,7 @@
   {
    "id": "set:unit:mammals/C05",
    "kind": "unit",
-   "title": "Mammals, Unit 5: The Cost of Staying Warm",
+   "title": "Mammals, Unit 5: Thermoregulation and heat budgets in marine mammals",
    "cards": [
     "lesson:mammals/C05/1",
     "lesson:mammals/C05/2",
@@ -1323,7 +1323,7 @@
   {
    "id": "set:unit:mammals/C06",
    "kind": "unit",
-   "title": "Mammals, Unit 6: A World of Sound and Scent",
+   "title": "Mammals, Unit 6: Sensory ecology of echolocation, vision and smell",
    "cards": [
     "lesson:mammals/C06/1",
     "lesson:mammals/C06/2",
@@ -1336,7 +1336,7 @@
   {
    "id": "set:unit:mammals/C07",
    "kind": "unit",
-   "title": "Mammals, Unit 7: Before and After Birth",
+   "title": "Mammals, Unit 7: Mammalian reproduction and early development",
    "cards": [
     "lesson:mammals/C07/1",
     "lesson:mammals/C07/2",
@@ -1349,7 +1349,7 @@
   {
    "id": "set:unit:mammals/C08",
    "kind": "unit",
-   "title": "Mammals, Unit 8: Who Stays Together?",
+   "title": "Mammals, Unit 8: Social structure and collective movement in mammals",
    "cards": [
     "lesson:mammals/C08/1",
     "lesson:mammals/C08/2",
@@ -1362,7 +1362,7 @@
   {
    "id": "set:unit:mammals/C09",
    "kind": "unit",
-   "title": "Mammals, Unit 9: Time, Rest and Range",
+   "title": "Mammals, Unit 9: Activity patterns and movement estimates",
    "cards": [
     "lesson:mammals/C09/1",
     "lesson:mammals/C09/2",
@@ -1375,7 +1375,7 @@
   {
    "id": "set:unit:mammals/C10",
    "kind": "unit",
-   "title": "Mammals, Unit 10: A Family Tree in Fragments",
+   "title": "Mammals, Unit 10: Evolution of the mammalian jaw and middle ear",
    "cards": [
     "lesson:mammals/C10/1",
     "lesson:mammals/C10/2",
@@ -1388,7 +1388,7 @@
   {
    "id": "set:unit:mammals/C11",
    "kind": "unit",
-   "title": "Mammals, Unit 11: People Who Figured It Out",
+   "title": "Mammals, Unit 11: Field records, provenance and research credit",
    "cards": [
     "lesson:mammals/C11/1",
     "lesson:mammals/C11/2",
@@ -1401,7 +1401,7 @@
   {
    "id": "set:unit:mammals/C12",
    "kind": "unit",
-   "title": "Mammals, Unit 12: Modern Tools",
+   "title": "Mammals, Unit 12: Camera traps and the integration of tracking data",
    "cards": [
     "lesson:mammals/C12/1",
     "lesson:mammals/C12/2",
@@ -1414,7 +1414,7 @@
   {
    "id": "set:unit:mammals/C13",
    "kind": "unit",
-   "title": "Mammals, Unit 13: Threats and Conservation",
+   "title": "Mammals, Unit 13: Road mitigation and human disturbance",
    "cards": [
     "lesson:mammals/C13/1",
     "lesson:mammals/C13/2",
@@ -1427,7 +1427,7 @@
   {
    "id": "set:unit:mammals/B01",
    "kind": "unit",
-   "title": "Mammals, Bonus 1: Flight After Dark",
+   "title": "Mammals, Bonus 1: Bat wing shape and turning flight",
    "cards": [
     "lesson:mammals/B01/1",
     "lesson:mammals/B01/2",
@@ -1440,7 +1440,7 @@
   {
    "id": "set:unit:mammals/B02",
    "kind": "unit",
-   "title": "Mammals, Bonus 2: Back to Water",
+   "title": "Mammals, Bonus 2: Aquatic mammals: breathing, limbs and ancestry",
    "cards": [
     "lesson:mammals/B02/1",
     "lesson:mammals/B02/2",
@@ -1453,7 +1453,7 @@
   {
    "id": "set:unit:mammals/B03",
    "kind": "unit",
-   "title": "Mammals, Bonus 3: The Smallest Night Visitor",
+   "title": "Mammals, Bonus 3: Torpor, hibernation and bat energy budgets",
    "cards": [
     "lesson:mammals/B03/1",
     "lesson:mammals/B03/2",
@@ -1466,7 +1466,7 @@
   {
    "id": "set:unit:mammals/B04",
    "kind": "unit",
-   "title": "Mammals, Bonus 4: Builders and Their Neighbors",
+   "title": "Mammals, Bonus 4: Beaver dams, ponds and wetland neighbors",
    "cards": [
     "lesson:mammals/B04/1",
     "lesson:mammals/B04/2",
@@ -1479,7 +1479,7 @@
   {
    "id": "set:unit:mammals/B05",
    "kind": "unit",
-   "title": "Mammals, Bonus 5: A Long Childhood",
+   "title": "Mammals, Bonus 5: Social learning and teaching in chimpanzees",
    "cards": [
     "lesson:mammals/B05/1",
     "lesson:mammals/B05/2",
@@ -1492,7 +1492,7 @@
   {
    "id": "set:unit:mammals/B06",
    "kind": "unit",
-   "title": "Mammals, Bonus 6: The Shape of a Herd",
+   "title": "Mammals, Bonus 6: Vigilance and group geometry in grazing mammals",
    "cards": [
     "lesson:mammals/B06/1",
     "lesson:mammals/B06/2",
@@ -1505,7 +1505,7 @@
   {
    "id": "set:unit:mammals/B07",
    "kind": "unit",
-   "title": "Mammals, Bonus 7: Reading a Trackway",
+   "title": "Mammals, Bonus 7: Trackway measurement and gait analysis",
    "cards": [
     "lesson:mammals/B07/1",
     "lesson:mammals/B07/2",
@@ -1518,7 +1518,7 @@
   {
    "id": "set:unit:mammals/B08",
    "kind": "unit",
-   "title": "Mammals, Bonus 8: Sharing a Boundary",
+   "title": "Mammals, Bonus 8: Wildlife monitoring in spaces shared with people",
    "cards": [
     "lesson:mammals/B08/1",
     "lesson:mammals/B08/2",
@@ -1559,7 +1559,7 @@
   {
    "id": "set:unit:herps/C01",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 1: A Second Look at Shape",
+   "title": "Reptiles and amphibians, Unit 1: External anatomy of salamanders, lizards and frogs",
    "cards": [
     "lesson:herps/C01/1",
     "lesson:herps/C01/2",
@@ -1572,7 +1572,7 @@
   {
    "id": "set:unit:herps/C02",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 2: The Boundary of the Body",
+   "title": "Reptiles and amphibians, Unit 2: Skin, water balance and gas exchange",
    "cards": [
     "lesson:herps/C02/1",
     "lesson:herps/C02/2",
@@ -1585,7 +1585,7 @@
   {
    "id": "set:unit:herps/C03",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 3: Choosing a Temperature",
+   "title": "Reptiles and amphibians, Unit 3: Behavioral thermoregulation in reptiles",
    "cards": [
     "lesson:herps/C03/1",
     "lesson:herps/C03/2",
@@ -1598,7 +1598,7 @@
   {
    "id": "set:unit:herps/C04",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 4: Moving Without the Usual Legs",
+   "title": "Reptiles and amphibians, Unit 4: Legless lizards and snake locomotion",
    "cards": [
     "lesson:herps/C04/1",
     "lesson:herps/C04/2",
@@ -1611,7 +1611,7 @@
   {
    "id": "set:unit:herps/C05",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 5: How Life Begins",
+   "title": "Reptiles and amphibians, Unit 5: Amphibian and reptile development and life histories",
    "cards": [
     "lesson:herps/C05/1",
     "lesson:herps/C05/2",
@@ -1624,7 +1624,7 @@
   {
    "id": "set:unit:herps/C06",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 6: What Was That Call For?",
+   "title": "Reptiles and amphibians, Unit 6: Frog vocal communication and call function",
    "cards": [
     "lesson:herps/C06/1",
     "lesson:herps/C06/2",
@@ -1637,7 +1637,7 @@
   {
    "id": "set:unit:herps/C07",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 7: Seen or Overlooked",
+   "title": "Reptiles and amphibians, Unit 7: Coloration, camouflage and detection in frogs",
    "cards": [
     "lesson:herps/C07/1",
     "lesson:herps/C07/2",
@@ -1650,7 +1650,7 @@
   {
    "id": "set:unit:herps/C08",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 8: What Counts as Care?",
+   "title": "Reptiles and amphibians, Unit 8: Parental care and hatching timing in glassfrogs",
    "cards": [
     "lesson:herps/C08/1",
     "lesson:herps/C08/2",
@@ -1663,7 +1663,7 @@
   {
    "id": "set:unit:herps/C09",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 9: When the Chorus Stops",
+   "title": "Reptiles and amphibians, Unit 9: Acoustic surveys and detection probability",
    "cards": [
     "lesson:herps/C09/1",
     "lesson:herps/C09/2",
@@ -1676,7 +1676,7 @@
   {
    "id": "set:unit:herps/C10",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 10: Branches Through Time",
+   "title": "Reptiles and amphibians, Unit 10: Phylogenetics and the origin of turtles",
    "cards": [
     "lesson:herps/C10/1",
     "lesson:herps/C10/2",
@@ -1689,7 +1689,7 @@
   {
    "id": "set:unit:herps/C11",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 11: People Who Figured It Out",
+   "title": "Reptiles and amphibians, Unit 11: Attribution and the research record in herpetology",
    "cards": [
     "lesson:herps/C11/1",
     "lesson:herps/C11/2",
@@ -1702,7 +1702,7 @@
   {
    "id": "set:unit:herps/C12",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 12: Modern Tools",
+   "title": "Reptiles and amphibians, Unit 12: Survey technology and the integration of records",
    "cards": [
     "lesson:herps/C12/1",
     "lesson:herps/C12/2",
@@ -1715,7 +1715,7 @@
   {
    "id": "set:unit:herps/C13",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 13: Threats and Conservation",
+   "title": "Reptiles and amphibians, Unit 13: Conservation threats and the evaluation of interventions",
    "cards": [
     "lesson:herps/C13/1",
     "lesson:herps/C13/2",
@@ -1728,7 +1728,7 @@
   {
    "id": "set:unit:herps/B01",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 1: A Shell in Motion",
+   "title": "Reptiles and amphibians, Bonus 1: Breathing and locomotion in turtles",
    "cards": [
     "lesson:herps/B01/1",
     "lesson:herps/B01/2",
@@ -1741,7 +1741,7 @@
   {
    "id": "set:unit:herps/B02",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 2: The Mechanics of a Strike",
+   "title": "Reptiles and amphibians, Bonus 2: Strike kinematics and swallowing in snakes",
    "cards": [
     "lesson:herps/B02/1",
     "lesson:herps/B02/2",
@@ -1754,7 +1754,7 @@
   {
    "id": "set:unit:herps/B03",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 3: A Tail Lost and Regained",
+   "title": "Reptiles and amphibians, Bonus 3: Tail autotomy and regeneration in lizards",
    "cards": [
     "lesson:herps/B03/1",
     "lesson:herps/B03/2",
@@ -1767,7 +1767,7 @@
   {
    "id": "set:unit:herps/B04",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 4: The Many Ways to Be a Salamander",
+   "title": "Reptiles and amphibians, Bonus 4: Respiration and development in salamanders",
    "cards": [
     "lesson:herps/B04/1",
     "lesson:herps/B04/2",
@@ -1780,7 +1780,7 @@
   {
    "id": "set:unit:herps/B05",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 5: Hidden Limbs and Burrowing",
+   "title": "Reptiles and amphibians, Bonus 5: Limb loss and limbless locomotion",
    "cards": [
     "lesson:herps/B05/1",
     "lesson:herps/B05/2",
@@ -1793,7 +1793,7 @@
   {
    "id": "set:unit:herps/B06",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 6: A Chorus by Ear",
+   "title": "Reptiles and amphibians, Bonus 6: Auditory scene analysis in frog choruses",
    "cards": [
     "lesson:herps/B06/1",
     "lesson:herps/B06/2",
@@ -1806,7 +1806,7 @@
   {
    "id": "set:unit:herps/B07",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 7: Parents on the Move",
+   "title": "Reptiles and amphibians, Bonus 7: Parental transport and spatial memory in poison frogs",
    "cards": [
     "lesson:herps/B07/1",
     "lesson:herps/B07/2",
@@ -1819,7 +1819,7 @@
   {
    "id": "set:unit:herps/B08",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 8: A Crossing Through Time",
+   "title": "Reptiles and amphibians, Bonus 8: Monitoring amphibian road crossings",
    "cards": [
     "lesson:herps/B08/1",
     "lesson:herps/B08/2",
@@ -1860,7 +1860,7 @@
   {
    "id": "set:unit:marine/C01",
    "kind": "unit",
-   "title": "Marine life, Unit 1: What Kind of Life Is That?",
+   "title": "Marine life, Unit 1: Classifying marine life by attachment and movement",
    "cards": [
     "lesson:marine/C01/1",
     "lesson:marine/C01/2",
@@ -1873,7 +1873,7 @@
   {
    "id": "set:unit:marine/C02",
    "kind": "unit",
-   "title": "Marine life, Unit 2: Seeing Through Water",
+   "title": "Marine life, Unit 2: Light, color and water clarity in underwater observation",
    "cards": [
     "lesson:marine/C02/1",
     "lesson:marine/C02/2",
@@ -1886,7 +1886,7 @@
   {
    "id": "set:unit:marine/C03",
    "kind": "unit",
-   "title": "Marine life, Unit 3: Layers in Motion",
+   "title": "Marine life, Unit 3: Ocean layering and vertical circulation",
    "cards": [
     "lesson:marine/C03/1",
     "lesson:marine/C03/2",
@@ -1899,7 +1899,7 @@
   {
    "id": "set:unit:marine/C04",
    "kind": "unit",
-   "title": "Marine life, Unit 4: The Rhythm of Exposure",
+   "title": "Marine life, Unit 4: Tides and the intertidal zone",
    "cards": [
     "lesson:marine/C04/1",
     "lesson:marine/C04/2",
@@ -1912,7 +1912,7 @@
   {
    "id": "set:unit:marine/C05",
    "kind": "unit",
-   "title": "Marine life, Unit 5: Going with the Flow",
+   "title": "Marine life, Unit 5: Plankton transport and vertical migration",
    "cards": [
     "lesson:marine/C05/1",
     "lesson:marine/C05/2",
@@ -1925,7 +1925,7 @@
   {
    "id": "set:unit:marine/C06",
    "kind": "unit",
-   "title": "Marine life, Unit 6: Where the Energy Begins",
+   "title": "Marine life, Unit 6: Primary production and deep-sea energy sources",
    "cards": [
     "lesson:marine/C06/1",
     "lesson:marine/C06/2",
@@ -1938,7 +1938,7 @@
   {
    "id": "set:unit:marine/C07",
    "kind": "unit",
-   "title": "Marine life, Unit 7: Living Architecture",
+   "title": "Marine life, Unit 7: Coral reef construction and bleaching",
    "cards": [
     "lesson:marine/C07/1",
     "lesson:marine/C07/2",
@@ -1951,7 +1951,7 @@
   {
    "id": "set:unit:marine/C08",
    "kind": "unit",
-   "title": "Marine life, Unit 8: Where the Young Settle",
+   "title": "Marine life, Unit 8: Coral reproduction, settlement and recruitment",
    "cards": [
     "lesson:marine/C08/1",
     "lesson:marine/C08/2",
@@ -1964,7 +1964,7 @@
   {
    "id": "set:unit:marine/C09",
    "kind": "unit",
-   "title": "Marine life, Unit 9: Life Beyond Daylight",
+   "title": "Marine life, Unit 9: Deep ocean light and food supply",
    "cards": [
     "lesson:marine/C09/1",
     "lesson:marine/C09/2",
@@ -1977,7 +1977,7 @@
   {
    "id": "set:unit:marine/C10",
    "kind": "unit",
-   "title": "Marine life, Unit 10: An Ocean Through Time",
+   "title": "Marine life, Unit 10: Reconstructing past sea levels from fossil reefs",
    "cards": [
     "lesson:marine/C10/1",
     "lesson:marine/C10/2",
@@ -1990,7 +1990,7 @@
   {
    "id": "set:unit:marine/C11",
    "kind": "unit",
-   "title": "Marine life, Unit 11: People Who Figured It Out",
+   "title": "Marine life, Unit 11: Ocean knowledge, evidence and scientific credit",
    "cards": [
     "lesson:marine/C11/1",
     "lesson:marine/C11/2",
@@ -2003,7 +2003,7 @@
   {
    "id": "set:unit:marine/C12",
    "kind": "unit",
-   "title": "Marine life, Unit 12: Modern Tools",
+   "title": "Marine life, Unit 12: Ocean observing instruments and sampling scale",
    "cards": [
     "lesson:marine/C12/1",
     "lesson:marine/C12/2",
@@ -2016,7 +2016,7 @@
   {
    "id": "set:unit:marine/C13",
    "kind": "unit",
-   "title": "Marine life, Unit 13: Threats and Conservation",
+   "title": "Marine life, Unit 13: Coral reef stressors and conservation responses",
    "cards": [
     "lesson:marine/C13/1",
     "lesson:marine/C13/2",
@@ -2029,7 +2029,7 @@
   {
    "id": "set:unit:marine/B01",
    "kind": "unit",
-   "title": "Marine life, Bonus 1: Inside a Coral Colony",
+   "title": "Marine life, Bonus 1: Coral polyp anatomy and colony growth",
    "cards": [
     "lesson:marine/B01/1",
     "lesson:marine/B01/2",
@@ -2042,7 +2042,7 @@
   {
    "id": "set:unit:marine/B02",
    "kind": "unit",
-   "title": "Marine life, Bonus 2: A Forest That Bends",
+   "title": "Marine life, Bonus 2: Kelp forest structure and drag on flexible seaweeds",
    "cards": [
     "lesson:marine/B02/1",
     "lesson:marine/B02/2",
@@ -2055,7 +2055,7 @@
   {
    "id": "set:unit:marine/B03",
    "kind": "unit",
-   "title": "Marine life, Bonus 3: Small Lives in a Drop",
+   "title": "Marine life, Bonus 3: Plankton motion and drift under the microscope",
    "cards": [
     "lesson:marine/B03/1",
     "lesson:marine/B03/2",
@@ -2068,7 +2068,7 @@
   {
    "id": "set:unit:marine/B04",
    "kind": "unit",
-   "title": "Marine life, Bonus 4: Signals Across Distance",
+   "title": "Marine life, Bonus 4: Sound and light transmission through seawater",
    "cards": [
     "lesson:marine/B04/1",
     "lesson:marine/B04/2",
@@ -2081,7 +2081,7 @@
   {
    "id": "set:unit:marine/B05",
    "kind": "unit",
-   "title": "Marine life, Bonus 5: The Ocean’s Daily Commute",
+   "title": "Marine life, Bonus 5: Diel vertical migration and light",
    "cards": [
     "lesson:marine/B05/1",
     "lesson:marine/B05/2",
@@ -2094,7 +2094,7 @@
   {
    "id": "set:unit:marine/B06",
    "kind": "unit",
-   "title": "Marine life, Bonus 6: An Island of Energy",
+   "title": "Marine life, Bonus 6: Whale falls and deep-sea succession",
    "cards": [
     "lesson:marine/B06/1",
     "lesson:marine/B06/2",
@@ -2107,7 +2107,7 @@
   {
    "id": "set:unit:marine/B07",
    "kind": "unit",
-   "title": "Marine life, Bonus 7: Following a Current",
+   "title": "Marine life, Bonus 7: Drifter tracking and forecast verification",
    "cards": [
     "lesson:marine/B07/1",
     "lesson:marine/B07/2",
@@ -2120,7 +2120,7 @@
   {
    "id": "set:unit:marine/B08",
    "kind": "unit",
-   "title": "Marine life, Bonus 8: A Survey from Inland",
+   "title": "Marine life, Bonus 8: Photographic reef monitoring and point sampling",
    "cards": [
     "lesson:marine/B08/1",
     "lesson:marine/B08/2",
@@ -2161,7 +2161,7 @@
   {
    "id": "set:unit:geology/C01",
    "kind": "unit",
-   "title": "Geology, Unit 1: Seeing the Pieces",
+   "title": "Geology, Unit 1: Minerals, rocks and the scale of observation",
    "cards": [
     "lesson:geology/C01/1",
     "lesson:geology/C01/2",
@@ -2174,7 +2174,7 @@
   {
    "id": "set:unit:geology/C02",
    "kind": "unit",
-   "title": "Geology, Unit 2: Beyond Color",
+   "title": "Geology, Unit 2: Physical properties for mineral identification",
    "cards": [
     "lesson:geology/C02/1",
     "lesson:geology/C02/2",
@@ -2187,7 +2187,7 @@
   {
    "id": "set:unit:geology/C03",
    "kind": "unit",
-   "title": "Geology, Unit 3: From Grains to Layers",
+   "title": "Geology, Unit 3: Sediment transport, sorting and lithification",
    "cards": [
     "lesson:geology/C03/1",
     "lesson:geology/C03/2",
@@ -2200,7 +2200,7 @@
   {
    "id": "set:unit:geology/C04",
    "kind": "unit",
-   "title": "Geology, Unit 4: Cooling into Rock",
+   "title": "Geology, Unit 4: Igneous rock formation and texture",
    "cards": [
     "lesson:geology/C04/1",
     "lesson:geology/C04/2",
@@ -2213,7 +2213,7 @@
   {
    "id": "set:unit:geology/C05",
    "kind": "unit",
-   "title": "Geology, Unit 5: Change Under Pressure",
+   "title": "Geology, Unit 5: Metamorphic rocks and metamorphism",
    "cards": [
     "lesson:geology/C05/1",
     "lesson:geology/C05/2",
@@ -2226,7 +2226,7 @@
   {
    "id": "set:unit:geology/C06",
    "kind": "unit",
-   "title": "Geology, Unit 6: Many Routes Through Rock",
+   "title": "Geology, Unit 6: The rock cycle and the recycling of rock material",
    "cards": [
     "lesson:geology/C06/1",
     "lesson:geology/C06/2",
@@ -2239,7 +2239,7 @@
   {
    "id": "set:unit:geology/C07",
    "kind": "unit",
-   "title": "Geology, Unit 7: Which Came First?",
+   "title": "Geology, Unit 7: Relative and numerical dating of rock sequences",
    "cards": [
     "lesson:geology/C07/1",
     "lesson:geology/C07/2",
@@ -2252,7 +2252,7 @@
   {
    "id": "set:unit:geology/C08",
    "kind": "unit",
-   "title": "Geology, Unit 8: A Moving Crust",
+   "title": "Geology, Unit 8: Plate tectonics and plate boundaries",
    "cards": [
     "lesson:geology/C08/1",
     "lesson:geology/C08/2",
@@ -2265,7 +2265,7 @@
   {
    "id": "set:unit:geology/C09",
    "kind": "unit",
-   "title": "Geology, Unit 9: What Shaped This Surface?",
+   "title": "Geology, Unit 9: Landforms shaped by weathering, erosion and deposition",
    "cards": [
     "lesson:geology/C09/1",
     "lesson:geology/C09/2",
@@ -2278,7 +2278,7 @@
   {
    "id": "set:unit:geology/C10",
    "kind": "unit",
-   "title": "Geology, Unit 10: The Time That Is Missing",
+   "title": "Geology, Unit 10: Unconformities and gaps in the rock record",
    "cards": [
     "lesson:geology/C10/1",
     "lesson:geology/C10/2",
@@ -2291,7 +2291,7 @@
   {
    "id": "set:unit:geology/C11",
    "kind": "unit",
-   "title": "Geology, Unit 11: People Who Figured It Out",
+   "title": "Geology, Unit 11: Discovery, credit and evidence in the history of geology",
    "cards": [
     "lesson:geology/C11/1",
     "lesson:geology/C11/2",
@@ -2304,7 +2304,7 @@
   {
    "id": "set:unit:geology/C12",
    "kind": "unit",
-   "title": "Geology, Unit 12: Modern Tools",
+   "title": "Geology, Unit 12: Geologic maps, lidar and spatial uncertainty",
    "cards": [
     "lesson:geology/C12/1",
     "lesson:geology/C12/2",
@@ -2317,7 +2317,7 @@
   {
    "id": "set:unit:geology/C13",
    "kind": "unit",
-   "title": "Geology, Unit 13: Threats and Conservation",
+   "title": "Geology, Unit 13: Threats to fossil sites and geologic conservation",
    "cards": [
     "lesson:geology/C13/1",
     "lesson:geology/C13/2",
@@ -2330,7 +2330,7 @@
   {
    "id": "set:unit:geology/B01",
    "kind": "unit",
-   "title": "Geology, Bonus 1: A Fossil Out of Place",
+   "title": "Geology, Bonus 1: Biostratigraphy and displaced fossils",
    "cards": [
     "lesson:geology/B01/1",
     "lesson:geology/B01/2",
@@ -2343,7 +2343,7 @@
   {
    "id": "set:unit:geology/B02",
    "kind": "unit",
-   "title": "Geology, Bonus 2: Reading a Thin Section",
+   "title": "Geology, Bonus 2: Optical mineralogy in thin section",
    "cards": [
     "lesson:geology/B02/1",
     "lesson:geology/B02/2",
@@ -2356,7 +2356,7 @@
   {
    "id": "set:unit:geology/B03",
    "kind": "unit",
-   "title": "Geology, Bonus 3: A River Changes Course",
+   "title": "Geology, Bonus 3: Meandering rivers and channel change",
    "cards": [
     "lesson:geology/B03/1",
     "lesson:geology/B03/2",
@@ -2369,7 +2369,7 @@
   {
    "id": "set:unit:geology/B04",
    "kind": "unit",
-   "title": "Geology, Bonus 4: Ice Leaves a Record",
+   "title": "Geology, Bonus 4: Glacial erosion and deposition",
    "cards": [
     "lesson:geology/B04/1",
     "lesson:geology/B04/2",
@@ -2382,7 +2382,7 @@
   {
    "id": "set:unit:geology/B05",
    "kind": "unit",
-   "title": "Geology, Bonus 5: The Ground Beneath a Spring",
+   "title": "Geology, Bonus 5: Springs and groundwater flow through rock",
    "cards": [
     "lesson:geology/B05/1",
     "lesson:geology/B05/2",
@@ -2395,7 +2395,7 @@
   {
    "id": "set:unit:geology/B06",
    "kind": "unit",
-   "title": "Geology, Bonus 6: Ash as a Clock",
+   "title": "Geology, Bonus 6: Tephrochronology and volcanic ash correlation",
    "cards": [
     "lesson:geology/B06/1",
     "lesson:geology/B06/2",
@@ -2408,7 +2408,7 @@
   {
    "id": "set:unit:geology/B07",
    "kind": "unit",
-   "title": "Geology, Bonus 7: The Story in Building Stone",
+   "title": "Geology, Bonus 7: Weathering of building stone",
    "cards": [
     "lesson:geology/B07/1",
     "lesson:geology/B07/2",
@@ -2421,7 +2421,7 @@
   {
    "id": "set:unit:geology/B08",
    "kind": "unit",
-   "title": "Geology, Bonus 8: Drawing Below the Surface",
+   "title": "Geology, Bonus 8: Geologic cross sections and subsurface interpretation",
    "cards": [
     "lesson:geology/B08/1",
     "lesson:geology/B08/2",

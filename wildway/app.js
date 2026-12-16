@@ -1,4 +1,4 @@
-/* Wildway walkthrough — a clickable mock of the iPhone app's five tabs.
+/* Wildway walkthrough: a clickable mock of the iPhone app's five tabs.
    Everything runs in this page. Progress is kept in this browser only (localStorage) and can be reset from You.
    No network requests, no analytics. */
 (function () {
@@ -13,28 +13,28 @@
     { id: 'plants', name: 'Plants', plate: 76, live: true },
     { id: 'fish', name: 'Fish', plate: 73, live: true },
     { id: 'fungi', name: 'Fungi', plate: 75, safety: true,
-      intro: 'Most of a fungus lives out of sight, as a web of fine threads called mycelium inside wood or soil. The mushrooms and shelves you see are its fruiting bodies.',
-      mission: { title: 'A closer look at a log', time: 10, where: 'A wooded path', steps: ['Find fallen wood you can see from the path.', 'Compare two shapes growing on it, without touching them.', 'Note where each one meets the wood.'], alt: 'Use the fungi plate above and do the same from home.', prompt: 'What could someone else find from your description?' } },
+      intro: 'Most of a fungus lies out of sight as mycelium, a network of fine threads that grows through wood or soil. Mushrooms and shelf fungi are its fruiting bodies.',
+      mission: { title: 'Fungi on fallen wood', time: 10, where: 'A wooded path', steps: ['Find a fallen log or branch that is visible from the path.', 'Compare two different growth forms on it without touching either one.', 'Record where and how each one attaches to the wood.'], alt: 'From home, make the same comparison using a photograph of fungi on wood.', prompt: 'Describe one growth form precisely enough that another observer could find it.' } },
     { id: 'invertebrates', name: 'Invertebrates', plate: 77,
       intro: 'Insects have six legs and three body parts: head, thorax and abdomen. Spiders have eight legs, so they are not insects.',
-      mission: { title: 'Watch a flower visitor', time: 5, where: 'A garden, park bed or window box', steps: ['Pick one flower in sun.', 'Watch it for five minutes.', 'Note who lands, for how long, and which part of the flower they visit.'], alt: 'A potted plant by an open window works too.', prompt: 'Which visitor stayed longest?' } },
+      mission: { title: 'Flower visitor observation', time: 5, where: 'A garden, park bed or window box', steps: ['Choose one flower in full sun.', 'Watch it for five minutes.', 'Record each visitor that lands, how long it stays and which part of the flower it visits.'], alt: 'A flowering potted plant by an open window can be used instead.', prompt: 'Which visitor stayed longest, and which part of the flower did it visit?' } },
     { id: 'mammals', name: 'Mammals', plate: 62,
       intro: 'Many mammals are most active at dawn, dusk or night, so their tracks, trails and chew marks are often easier to find than the animals themselves.',
-      mission: { title: 'Look for tracks and traces', time: 10, where: 'Mud, snow, sand or a dusty path', steps: ['Walk slowly along an edge: path, fence or water.', 'Look down for prints, and at plants for nibbled tips.', 'Sketch one sign. Leave it as you found it.'], alt: 'From a window, look for worn paths across a lawn or along a fence.', prompt: 'What made the sign you found, as far as you can tell?' } },
+      mission: { title: 'Tracks and other signs', time: 10, where: 'Mud, snow, sand or a dusty path', steps: ['Walk slowly along an edge, such as a path, fence line or shoreline.', 'Look on the ground for prints and on plants for chewed tips.', 'Sketch one sign and leave it as you found it.'], alt: 'From a window, look for worn paths across a lawn or along a fence.', prompt: 'Which animal most likely made the sign, and what evidence supports that identification?' } },
     { id: 'herps', name: 'Reptiles & amphibians', plate: 64,
       intro: 'Frogs and salamanders are amphibians, with thin, moist skin. Snakes, lizards and turtles are reptiles, with dry, scaly skin.',
-      mission: { title: 'Compare shelter sites', time: 10, where: 'A park edge or garden', steps: ['Find a sunny rock and a shady patch of leaf litter.', 'Feel the air above each with your hand. Look only: never lift, handle or wade.', 'Note which would warm up first in the morning.'], alt: 'Compare the sunny and shady side of a wall or balcony.', prompt: 'Which spot would you choose to warm up, and which to stay damp?' } },
+      mission: { title: 'Shelter site comparison', time: 10, where: 'A park edge or garden', steps: ['Find a sunny rock and a shady patch of leaf litter.', 'Hold a hand above each to compare the air temperature. Observe only: do not lift, handle or wade.', 'Record which site would warm first in the morning.'], alt: 'Compare the sunny and shady sides of a wall or balcony.', prompt: 'Which site would warm first, and which would stay damp longer?' } },
     { id: 'marine', name: 'Marine life', plate: 67,
       intro: 'Tide pools are rock basins that keep seawater when the tide goes out. Animals in them cope with changing temperature and saltiness until the sea returns.',
-      mission: { title: 'Read a tide pool', time: 20, where: 'A rocky shore at low tide, from above the tide line', steps: ['Check the tide times first. Never turn your back on the waves.', 'Stay on dry rock above the water and look down into one pool.', 'Count the different shapes you can see without touching.'], alt: 'Use the marine plate above: count the shapes from home.', prompt: 'Which shape moved, and which stayed put?' } },
+      mission: { title: 'Tide pool survey', time: 20, where: 'A rocky shore at low tide, from above the tide line', steps: ['Check the tide table before you go, and keep the waves in view at all times.', 'Stay on dry rock above the water and look down into one pool.', 'Count the distinct body forms you can see without touching anything.'], alt: 'From home, count the distinct body forms in a photograph of a tide pool.', prompt: 'Which organisms moved during your observation, and which stayed attached?' } },
     { id: 'geology', name: 'Geology', plate: 66,
       intro: 'Many rocks form in layers. In undisturbed layers, the ones lower down are generally older than the ones above.',
-      mission: { title: 'Read the exposed layers', time: 10, where: 'A road cut seen from the sidewalk, or a stone wall', steps: ['Stand somewhere safe, back from traffic or edges.', 'Count the bands you can see.', 'Note which is thickest and which is a different color.'], alt: 'Building stone and countertops often show layers too.', prompt: 'Which layer would you guess is oldest?' } },
+      mission: { title: 'Layers in exposed rock', time: 10, where: 'A road cut seen from the sidewalk, or a stone wall', steps: ['Stand somewhere safe, back from traffic or edges.', 'Count the distinct layers you can see.', 'Record which layer is thickest and which differs most in color.'], alt: 'Building stone and countertops often show layers too.', prompt: 'Which layer is probably the oldest, and what is your reasoning?' } },
     { id: 'ecology', name: 'Ecology', plate: 65,
       intro: 'A microhabitat is a small patch with its own conditions. The shady side of a wall can be cooler and damper than the sunny side a step away.',
-      mission: { title: 'Compare two microhabitats', time: 10, where: 'Any wall, tree or fence with a sunny and a shady side', steps: ['Stand on the sunny side, then the shady side.', 'Compare warmth, dampness and what is growing.', 'Write one difference you could test again next week.'], alt: 'Two windowsills, one sunny and one shady, work too.', prompt: 'What grew on one side and not the other?' } }
+      mission: { title: 'Microhabitat comparison', time: 10, where: 'Any wall, tree or fence with a sunny and a shady side', steps: ['Stand on the sunny side, then the shady side.', 'Compare warmth, dampness and what is growing.', 'Record one difference that you could measure again next week.'], alt: 'Two windowsills, one sunny and one shady, can be used instead.', prompt: 'Which organisms grew on one side but not on the other?' } }
   ];
-  var BIRD_MISSION = { title: 'Listen in layers', time: 10, where: 'A woodland edge, courtyard or park', steps: ['Stand or sit a few meters from trees or shrubs.', 'Listen for one phrase that repeats, then for a different call.', 'Count the phrases. Leave any sound you can\'t place unnamed.'], alt: 'Open a window for ten minutes and do the same.', prompt: 'How did the sound change when you listened a second time?' };
+  var BIRD_MISSION = { title: 'Repeated phrases in bird song', time: 10, where: 'A woodland edge, courtyard or park', steps: ['Stand or sit a few meters from trees or shrubs.', 'Listen for one phrase that repeats, then for a different call.', 'Count the phrases. Leave any sound you cannot identify unnamed.'], alt: 'Open a window for ten minutes and do the same.', prompt: 'Which sounds did you notice on the second listen that you missed on the first?' };
   var SPECIES = [
     { id: 'blja', name: 'Blue Jay', sci: 'Cyanocitta cristata', pic: { n: 83 }, marks: ['Crest', 'Black necklace', 'Barred blue wings', 'White wing patches'], look: 'Northern Cardinal. It also has a crest, but it is red, with a thick orange-red bill and no necklace.' },
     { id: 'noca', name: 'Northern Cardinal', sci: 'Cardinalis cardinalis', pic: { n: 85, crop: 'card' }, marks: ['Crest', 'Thick orange-red bill', 'Black face (male)'], look: 'Summer Tanager. Males are also red, but they have no crest and no black face.' },
@@ -48,24 +48,24 @@
   function course(id) { return CAT.courses.filter(function (c) { return c.id === id && c.format === 'lessons'; })[0]; }
   SUBJECTS.forEach(function (s) { if (course(s.id)) s.live = true; });
   ['plants', 'fish'].forEach(function (k) { (C[k] || []).forEach(function (u) { u.stops.forEach(function (st) { st.lessons.forEach(function (l) { l.id = k + ':' + l.id; }); }); }); });
-  var KIND = { arrive: 'Arrive', listen: 'Listen', look: 'Look', discover: 'Think first', rule: 'How it works', story: 'How we know', pin: 'Your turn' };
+  var KIND = { arrive: 'Setting', listen: 'Listen', look: 'Look', discover: 'Prediction', rule: 'Mechanism', story: 'Evidence', pin: 'Field task' };
   var RANKS = [['Backyard Listener', [1]], ['Field Listener', [2, 3]], ['Hawk Watcher', [4]], ['Song Student', [5]], ['Nest Finder', [6]], ['Migration Tracker', [7]], ['Shore Naturalist', [8]], ['Field Naturalist', [9, 10]]];
   var START = [1, 1, 5, 7];
-  var START_WHY = ['The course starts in the backyard, with listening.', 'Start in the backyard, or skip ahead whenever you like.', 'You can skip the basics. Song School is where the course turns from naming birds to how they work.', 'Every unit is open and every fact shows its source. Migration is a good place to judge the depth.'];
+  var START_WHY = ['Unit 1 begins at a backyard feeder, with listening.', 'Unit 1 begins at a backyard feeder. The units can be taken in any order.', 'Experienced birders can skip the basics. Song School is where the course moves from naming birds to how birds work.', 'Every unit is open, and every fact cites its source. Unit 7, Migration, shows the depth of the course.'];
   var ART = { 'L-1B-2': 59, 'L-1C-1': 59, 'L-5B-1': 74, 'L-7B-2': 58, 'L-10B-2': 57 };
   var BANNER = { birds: 59, plants: 56, fish: 58 };
   /* Plant and ecology art added 2026-12: plate number to alt text. */
   var ART_ALT = { 87: 'Painted oak tree in open grassland', 88: 'Painted maple leaf with paired winged fruits', 89: 'Painted maple leaf beside a twig with buds', 90: 'Painted purple coneflower with a monarch butterfly', 91: 'Painted purple coneflower with a bumblebee', 92: 'Painted coneflower, black-eyed Susan and aster with a monarch', 93: 'Painted sunflower with a honeybee', 94: 'Painted dandelion seed head releasing seeds', 95: 'Painted dandelion, maple fruit and acorn', 96: 'Painted seedling with its roots in soil', 97: 'Painted bean seedling growing from its seed', 98: 'Painted white trillium on a woodland floor', 99: 'Painted woodland floor with ferns, trillium and fungi on a log', 100: 'Painted oak leaves turning red and orange', 101: 'Painted pea plant with tendrils, flowers and a pod' };
-  var START_WHY_C = ['Unit 1 starts with the basics.', 'Start at Unit 1, or skip ahead whenever you like.', 'You can skip the first two units. Unit 3 is where Level 2 begins.', 'Every unit is open and every fact shows its source. Unit 3 is a fair test of the depth.'];
+  var START_WHY_C = ['Unit 1 introduces the foundations of the subject.', 'Unit 1 introduces the foundations. The units can be taken in any order.', 'Experienced learners can skip the first two units. Level 2 begins at Unit 3.', 'Every unit is open, and every fact cites its source. Unit 3 is a representative sample of the course.'];
   var WALK = { title: 'The bird walk', time: '45 to 90 minutes', where: 'Any park, street or shoreline path', items: [
-    ['Hear one bird make two different sounds.', 'From an open window.', 1],
-    ['Find one bird on a trunk and one in the canopy.', 'From a window: one bird low, one high.', 2],
-    ['Watch a bird feed at water. Does it dabble, dive or stab?', 'Watch any bird feed, and name how.', 3],
-    ['Compare two wing shapes overhead.', 'Sky from a window or bench counts.', 4],
-    ['Pick one song. Count how many times it repeats in a minute.', 'Same, from a doorway.', 5],
-    ['Spot a nest, or a bird carrying material. Keep your distance.', 'A ledge, gutter or hedge you can see from home.', 6],
-    ['Name one bird here that leaves for part of the year.', 'Use the Field Guide\'s range notes.', 7],
-    ['Watch a flock turn, or birds share a perch.', 'Pigeons and sparrows count.', 9]] };
+    ['Hear one bird make two different sounds.', 'Listen from an open window.', 1],
+    ['Find one bird on a trunk and one in the canopy.', 'From a window, find one bird low and one high.', 2],
+    ['Watch a bird feed at water and record whether it dabbles, dives or stabs.', 'Watch any bird feed and describe its method.', 3],
+    ['Compare two wing shapes overhead.', 'Watch the sky from a window or bench.', 4],
+    ['Choose one song and count how many times it repeats in one minute.', 'Do the same from a doorway.', 5],
+    ['Find a nest, or a bird carrying nest material, and watch from a distance.', 'Check a ledge, gutter or hedge visible from home.', 6],
+    ['Identify one bird here that leaves for part of the year.', 'Use the range notes in the Field Guide.', 7],
+    ['Watch a flock turn, or birds share a perch.', 'Pigeons and sparrows qualify.', 9]] };
 
   /* ---------- state ---------- */
   var S;
@@ -126,7 +126,7 @@
     }
     var h = '<div class="map"><div class="in"' + t + '><img src="img/map-na-800.webp" alt="Painted map of North America. Regions with courses are in color; the rest is gray."><svg viewBox="0 0 ' + RG.w + ' ' + RG.h + '" data-act="map-miss">';
     RG.regions.forEach(function (x) { h += '<path class="rg' + (x.id === sel ? ' on' : '') + '" d="' + x.d + '" data-act="map-pick" data-id="' + x.id + '" role="button" tabindex="0" aria-label="' + esc(x.name) + '" aria-pressed="' + (x.id === sel) + '"><title>' + esc(x.name) + '</title></path>'; });
-    return h + '</svg></div>' + (r ? '<button class="map-out" data-act="map-clear">Whole map</button>' : '') + '</div>';
+    return h + '</svg></div>' + (r ? '<button class="map-out" data-act="map-clear">Show the whole map</button>' : '') + '</div>';
   }
   function regionCard(r) {
     var h = '<div class="card region"><img src="' + r.cover + '-800.webp" alt="Painted landscape of the ' + esc(r.name) + '"><div class="pad2"><div class="p-h" style="margin:0">' + esc(r.name) + '</div><p class="p-sm">' + esc(r.about) + '</p>';
@@ -135,8 +135,8 @@
       if (n) h += '<button class="card row" data-act="subject" data-id="' + j[0] + '"><img src="' + thumb(subj(j[0]).plate) + '" alt=""><div><b>' + subj(j[0]).name + '</b><span>' + (n === t ? 'All ' + t : n + ' of ' + t) + ' places in the ' + j[1] + ' course have their species here</span></div></button>';
     });
     var any = CAT.courses.filter(function (c) { return c.format === 'lessons' && (c.tags.regions.indexOf(r.id) > -1 || c.tags.regions.indexOf('anywhere') > -1); });
-    if (any.length) h += '<p class="p-sm" style="margin:10px 0 4px">These ' + any.length + ' courses work here and anywhere else:</p><div class="chips">' + any.map(function (c) { return '<button class="chip" data-act="subject" data-id="' + c.id + '">' + esc(subj(c.id) ? subj(c.id).name : c.title) + '</button>'; }).join('') + '</div>';
-    h += S.region === r.id ? '<p class="p-sm"><b>This is your region.</b> Near me and Garden use it.</p>' : '<button class="btn ghost" data-act="my-region" data-id="' + r.id + '">Make this my region</button>';
+    if (any.length) h += '<p class="p-sm" style="margin:10px 0 4px">These ' + any.length + ' courses apply in this region and in every other:</p><div class="chips">' + any.map(function (c) { return '<button class="chip" data-act="subject" data-id="' + c.id + '">' + esc(subj(c.id) ? subj(c.id).name : c.title) + '</button>'; }).join('') + '</div>';
+    h += S.region === r.id ? '<p class="p-sm">This is your region. Near me and Garden use it.</p>' : '<button class="btn ghost" data-act="my-region" data-id="' + r.id + '">Make this my region</button>';
     return h + '</div></div>';
   }
 
@@ -145,63 +145,63 @@
   V.onboard = function () {
     var n = S.onboard, h = '<div class="pad"><div class="progress"><i style="width:' + (n * 20) + '%"></i></div>';
     if (n === 1) {
-      h += '<div class="p-h">What do you want to learn?</div><p class="p-sm">Pick one or more. You start with the first one you pick.</p><div class="grid2">';
+      h += '<div class="p-h">Subjects</div><p class="p-sm">Choose one or more subjects. The course for the first one you choose opens first.</p><div class="grid2">';
       SUBJECTS.forEach(function (s) {
         var on = S.interests.indexOf(s.id) > -1;
         h += '<button class="sub-tile" data-act="interest" data-id="' + s.id + '" aria-pressed="' + on + '" style="' + (on ? 'outline:3px solid var(--forest)' : '') + '"><img src="' + thumb(s.plate) + '" alt=""><span>' + s.name + (S.interests[0] === s.id ? ' <i class="tag live">First</i>' : '') + (s.live ? '' : ' <i class="tag">Preview</i>') + '</span></button>';
       });
-      h += '</div>' + (S.interests.length ? '<button class="btn" data-act="ob-next">Next: your experience</button>' : '<button class="btn" disabled>Pick at least one</button>') + '<button class="btn ghost" data-act="ob-skip">Skip setup</button>';
+      h += '</div>' + (S.interests.length ? '<button class="btn" data-act="ob-next">Next: Experience level</button>' : '<button class="btn" disabled>Choose at least one subject</button>') + '<button class="btn ghost" data-act="ob-skip">Skip setup</button>';
     } else if (n === 2) {
-      h += '<div class="p-h">How much do you know already?</div>';
-      ['Complete beginner', 'Casual nature enthusiast', 'Experienced naturalist', 'Professional or educator'].forEach(function (l, i) {
+      h += '<div class="p-h">Experience level</div>';
+      ['Beginner', 'Casual observer', 'Experienced naturalist', 'Professional or educator'].forEach(function (l, i) {
         h += '<button class="choice" data-act="level" data-i="' + i + '" aria-pressed="' + (S.level === i) + '">' + l + '</button>';
       });
-      h += '<button class="btn" data-act="ob-next">Next: time and access</button>';
+      h += '<button class="btn" data-act="ob-next">Next: Session length and access</button>';
     } else if (n === 3) {
-      h += '<div class="p-h">Time and access</div><p class="p-sm">How long is a good session?</p>';
+      h += '<div class="p-h">Session length and access</div><p class="p-sm">Choose a typical session length.</p>';
       [5, 10, 20].forEach(function (m) { h += '<button class="choice" data-act="minutes" data-m="' + m + '" aria-pressed="' + (S.minutes === m) + '">' + m + ' minutes</button>'; });
-      h += '<label class="switch">I\'ll mostly do missions from home or seated<input type="checkbox" data-act="home"' + (S.home ? ' checked' : '') + '></label><button class="btn" data-act="ob-next">Next: your region</button>';
+      h += '<label class="switch">I will do most field missions from home or seated<input type="checkbox" data-act="home"' + (S.home ? ' checked' : '') + '></label><button class="btn" data-act="ob-next">Next: Region</button>';
     } else if (n === 4) {
       var rr = reg(S.region);
-      h += '<div class="p-h">Where are you, roughly?</div><p class="p-sm">Tap your region on the map. You choose it yourself, and Wildway never reads your location. Near me and Garden use it.</p>' + mapHtml(S.region);
-      h += '<p class="p-sm">' + (rr ? '<b>' + esc(rr.name) + '.</b> Near me and Garden will use it.' : 'Colored regions have a regional bird course. Every course works anywhere, so you can skip this.') + '</p>';
-      h += '<button class="btn" data-act="ob-next">' + (rr ? 'Next: your first unit' : 'Skip the region for now') + '</button>';
+      h += '<div class="p-h">Region</div><p class="p-sm">Select your region on the map. Wildway never reads your location; the region is set only by your choice. Near me and Garden use it.</p>' + mapHtml(S.region);
+      h += '<p class="p-sm">' + (rr ? esc(rr.name) + ' is selected. Near me and Garden will use it.' : 'The colored regions have a regional bird course. Every course can be taken in any region, so this step is optional.') + '</p>';
+      h += '<button class="btn" data-act="ob-next">' + (rr ? 'Next: First unit' : 'Skip the region for now') + '</button>';
     } else {
       var first = picks()[0] || 'birds', rest = picks().slice(1), fc = course(first);
       if (fc) {
         var sc = cunitMeta(first, startCode(fc)), core = fc.units.filter(function (u) { return u.kind === 'core'; });
-        h += '<div class="p-h">Your course</div><p class="p-sm">' + esc(fc.title) + ' has ' + core.length + ' units, ' + (fc.units.length - core.length) + ' optional bonus units and a closing walk. You can take the units in any order.</p><div class="card">';
+        h += '<div class="p-h">Your course</div><p class="p-sm">' + esc(fc.title) + ' has ' + core.length + ' units, ' + (fc.units.length - core.length) + ' optional bonus units and a closing walk. The units can be taken in any order.</p><div class="card">';
         core.forEach(function (u) { h += '<div class="list-row' + (u.code === sc.code ? ' pick' : '') + '"><span>' + u.n + '. ' + esc(u.t) + '</span>' + (u.code === sc.code ? '<b class="tag live">First unit</b>' : '') + '</div>'; });
-        h += '</div><p><b>Suggested start: Unit ' + sc.n + ', ' + esc(sc.t) + '.</b> ' + START_WHY_C[S.level] + '</p>';
+        h += '</div><p>The suggested first unit is Unit ' + sc.n + ', ' + esc(sc.t) + '. ' + START_WHY_C[S.level] + '</p>';
         h += '<button class="btn" data-act="ob-start" data-id="' + first + '" data-u="' + sc.code + '">Open Unit ' + sc.n + '</button>';
       } else {
         var su = units('birds')[START[S.level] - 1];
-        h += '<div class="p-h">Your course</div><p class="p-sm">The bird course has ten units. It starts in the backyard and ends with conservation, and you can take it in any order.</p><div class="card">';
+        h += '<div class="p-h">Your course</div><p class="p-sm">The bird course has ten units. It begins at a backyard feeder and ends with conservation, and the units can be taken in any order.</p><div class="card">';
         units('birds').forEach(function (u) { h += '<div class="list-row' + (u.n === su.n ? ' pick' : '') + '"><span>' + u.n + '. ' + esc(u.t) + '</span>' + (u.n === su.n ? '<b class="tag live">First unit</b>' : '') + '</div>'; });
-        h += '</div><p><b>Suggested start: Unit ' + su.n + ', ' + esc(su.t) + '.</b> ' + START_WHY[S.level] + '</p><button class="btn" data-act="ob-start" data-id="birds">Open Unit ' + su.n + '</button>';
+        h += '</div><p>The suggested first unit is Unit ' + su.n + ', ' + esc(su.t) + '. ' + START_WHY[S.level] + '</p><button class="btn" data-act="ob-start" data-id="birds">Open Unit ' + su.n + '</button>';
       }
-      h += '<button class="btn ghost" data-act="ob-done" data-id="' + first + '">See the whole course</button>';
-      if (rest.length) h += '<p class="p-sm">You also picked ' + rest.map(function (id) { return subj(id).name.toLowerCase(); }).join(' and ') + '. Each has its own row in Right Now.</p>';
+      h += '<button class="btn ghost" data-act="ob-done" data-id="' + first + '">View the course outline</button>';
+      if (rest.length) h += '<p class="p-sm">You also chose ' + rest.map(function (id) { return subj(id).name.toLowerCase(); }).join(' and ') + '. Each one has its own row in Right Now.</p>';
     }
     return h + '</div>';
   };
   V.welcome = function () {
-    return '<div class="pad"><div class="full"><img src="' + img(78) + '" alt="A painted trail toward a mountain valley"></div><div class="p-h">Wildway</div><p>Get back out into the real world. Learn what lives around you, then go and find it.</p><button class="btn" data-act="ob-next">Set up your courses</button><p class="p-sm" style="text-align:center">No account. Works offline.</p></div>';
+    return '<div class="pad"><div class="full"><img src="' + img(78) + '" alt="A painted trail toward a mountain valley"></div><div class="p-h">Wildway</div><p>Get back out into the real world. Short lessons on the organisms, rocks and ecosystems around you, each followed by a field task outdoors or at a window.</p><button class="btn" data-act="ob-next">Set up your courses</button><p class="p-sm" style="text-align:center">No account is required, and the app works offline.</p></div>';
   };
 
   V.learn = function () {
     var s = subj(S.subject), us = s ? units(s.id) : [], start = START[S.level], h = '<div class="pad"><div class="seg" style="grid-template-columns:1fr 1fr 1fr" role="group" aria-label="Learn view"><button data-act="view" data-v="map" aria-pressed="' + (S.view === 'map') + '">Map</button><button data-act="view" data-v="now" aria-pressed="' + (S.view === 'now') + '">Right Now</button><button data-act="view" data-v="trail" aria-pressed="' + (S.view === 'trail') + '">Trail</button></div>';
     if (S.view === 'map') {
       var sel = S.mapSel || S.region;
-      h += '<div class="p-h" style="margin-top:0">Where to learn</div>' + mapHtml(sel);
+      h += '<div class="p-h" style="margin-top:0">Course map</div>' + mapHtml(sel);
       if (reg(sel)) h += regionCard(reg(sel));
-      else h += '<p>Tap a region to see what you can learn there. The colored regions have courses. The gray ones don\'t have any yet.</p><p class="p-sm">Every course also works from anywhere, and each field mission has a version you can do at home.</p>';
+      else h += '<p>Select a region to see the courses available there. Colored regions have courses; gray regions have none yet.</p><p class="p-sm">Every course can also be taken from any location, and each field mission has a version that can be done at home.</p>';
       return h + '</div>';
     }
     if (S.view === 'now') {
       var pk = picks();
-      h += '<div class="p-h">Right now</div><div class="p-h2" style="margin-top:0">' + (S.pts ? 'Pick up where you left off' : 'Suggested first unit') + '</div>';
-      if (!pk.length) h += '<div class="card"><p style="margin-top:0">You haven\'t picked a course yet.</p><button class="btn" data-act="sheet">Choose a course</button></div>';
+      h += '<div class="p-h">Right Now</div><div class="p-h2" style="margin-top:0">' + (S.pts ? 'Units in progress' : 'Suggested first unit') + '</div>';
+      if (!pk.length) h += '<div class="card"><p style="margin-top:0">No course is selected yet.</p><button class="btn" data-act="sheet">Choose a course</button></div>';
       pk.forEach(function (id) {
         var x = subj(id), cx = course(id);
         if (cx) {
@@ -214,32 +214,32 @@
           h += '<button class="card row" data-act="subject" data-id="' + id + '"><img src="' + thumb(x.plate) + '" alt=""><div><b>' + esc(x.name) + '</b><span>Preview · one field mission</span></div></button>';
         }
       });
-      if (picked('birds')) h += '<div class="p-h2">Out there now' + (reg(S.region) ? ' in the ' + esc(reg(S.region).name) : '') + '</div><button class="card row" data-act="lesson" data-id="L-1B-2"><img src="' + thumb(83) + '" alt=""><div><b>Red and blue</b><span>Garden hedge and lawn · Blue Jays are around all year in much of eastern North America.</span></div></button>';
+      if (picked('birds')) h += '<div class="p-h2">In season' + (reg(S.region) ? ' in the ' + esc(reg(S.region).name) : '') + '</div><button class="card row" data-act="lesson" data-id="L-1B-2"><img src="' + thumb(83) + '" alt=""><div><b>Red and blue</b><span>Garden hedge and lawn · Blue Jays are present all year in much of eastern North America.</span></div></button>';
       var due = dueIds('').length;
-      h += '<div class="p-h2">Today\'s review</div><button class="card row" data-act="tab" data-t="review"><img src="' + thumb(74) + '" alt=""><div><b>' + (due ? due + ' cards due' : 'Nothing due yet') + '</b><span>' + (due ? 'From ' + decks().length + (decks().length === 1 ? ' deck' : ' decks') : 'Finish a lesson and its question shows up here') + '</span></div></button>';
-      if (S.mission === 'deferred') h += '<div class="p-h2">Finish what you started</div><button class="card row" data-act="open-mission" data-id="birds"><img src="' + thumb(59) + '" alt=""><div><b>' + BIRD_MISSION.title + '</b><span>Field mission · ' + mins(BIRD_MISSION.time) + '</span></div></button>';
+      h += '<div class="p-h2">Today\'s review</div><button class="card row" data-act="tab" data-t="review"><img src="' + thumb(74) + '" alt=""><div><b>' + (due ? due + ' cards due' : 'Nothing due yet') + '</b><span>' + (due ? 'From ' + decks().length + (decks().length === 1 ? ' deck' : ' decks') : 'Each finished lesson adds its check question here') + '</span></div></button>';
+      if (S.mission === 'deferred') h += '<div class="p-h2">Saved field mission</div><button class="card row" data-act="open-mission" data-id="birds"><img src="' + thumb(59) + '" alt=""><div><b>' + BIRD_MISSION.title + '</b><span>Field mission · ' + mins(BIRD_MISSION.time) + '</span></div></button>';
       return h + '</div>';
     }
     if (!s) {
-      h += '<div class="p-h" style="margin-top:0">Pick a course</div><p class="p-sm">Every course works anywhere. Birds is also set in ten regions of North America.</p>';
+      h += '<div class="p-h" style="margin-top:0">Courses</div><p class="p-sm">Every course can be taken in any region. The bird course is also set in ten regions of North America.</p>';
     } else if (s.id !== 'birds' && course(s.id)) {
       h = learnCatalog(s, course(s.id), h);
     } else {
     var nl = 0; us.forEach(function (u) { nl += lessonsOf(u).length; });
-    h += '<div class="banner"><img src="' + img(BANNER[s.id]) + '" alt=""><div class="cap"><span class="p-sm">The whole course</span><b>' + esc(s.name) + '</b><span class="p-sm">' + us.length + ' units · ' + us.length * 3 + ' places · ' + nl + ' lessons</span></div></div>';
+    h += '<div class="banner"><img src="' + img(BANNER[s.id]) + '" alt=""><div class="cap"><span class="p-sm">Course overview</span><b>' + esc(s.name) + '</b><span class="p-sm">' + us.length + ' units · ' + us.length * 3 + ' places · ' + nl + ' lessons</span></div></div>';
     if (s.id === 'birds') h += ptsStrip();
     h += '<button class="pillbtn" data-act="sheet">Change subject ▾</button>';
     var lv = 0;
     h += '<div class="trail">';
     us.forEach(function (u) {
       var L = levelOf(u.n), locked = L === 2 && !S.unlocked, d = doneCount(u), tot = lessonsOf(u).length, fin = unitDone(u);
-      if (L !== lv) { lv = L; h += '<div class="lvl"><b>Level ' + L + ' · ' + (L === 1 ? 'Foundation' : 'Course') + '</b><span>' + (L === 1 ? 'Open to everyone' : locked ? 'Tap any unit to unlock it' : 'Unlocked') + '</span></div>'; }
+      if (L !== lv) { lv = L; h += '<div class="lvl"><b>Level ' + L + ' · ' + (L === 1 ? 'Foundation' : 'Course') + '</b><span>' + (L === 1 ? 'Open to everyone' : locked ? 'Select any unit to unlock this level' : 'Unlocked') + '</span></div>'; }
       var isStart = s.id === 'birds' && u.n === start && !S.pts;
-      h += '<button class="tstop unit' + (fin ? ' done' : '') + (locked ? ' later' : '') + '" data-act="unit" data-s="' + s.id + '" data-n="' + u.n + '"><span class="mark">' + (fin ? '✓' : locked ? '🔒' : u.n) + '</span><div>' + (isStart ? '<span class="tag live">Suggested start</span>' : '') + '<b>' + esc(u.t) + '</b><span class="p-sm">' + u.stops.map(function (x) { return esc(x.t); }).join(' · ') + '</span><span class="p-sm">' + d + ' of ' + tot + ' lessons' + (s.id === 'birds' && playable(u).length ? ' · ' + playable(u).length + ' playable here' : '') + '</span></div><span class="chev">›</span></button>';
+      h += '<button class="tstop unit' + (fin ? ' done' : '') + (locked ? ' later' : '') + '" data-act="unit" data-s="' + s.id + '" data-n="' + u.n + '"><span class="mark">' + (fin ? '✓' : locked ? '🔒' : u.n) + '</span><div>' + (isStart ? '<span class="tag live">Suggested first unit</span>' : '') + '<b>' + esc(u.t) + '</b><span class="p-sm">' + u.stops.map(function (x) { return esc(x.t); }).join(' · ') + '</span><span class="p-sm">' + d + ' of ' + tot + ' lessons' + (s.id === 'birds' && playable(u).length ? ' · ' + playable(u).length + ' available in this demo' : '') + '</span></div><span class="chev">›</span></button>';
     });
-    h += '<div class="lvl"><b>Level 3 · Walk</b><span>The course ends outside</span></div>';
-    h += '<button class="tstop unit' + (S.walkDone ? ' done' : '') + '" data-act="' + (s.id === 'birds' ? 'walk' : 'toast') + '" data-msg="Each course ends with its own walk. The demo plays the bird walk."><span class="mark">' + (S.walkDone && s.id === 'birds' ? '✓' : '★') + '</span><div><b>' + (s.id === 'birds' ? WALK.title : 'The ' + s.name.toLowerCase() + ' walk') + '</b><span class="p-sm">Self-guided · 45–90 minutes · at-home option for every step</span></div><span class="chev">›</span></button>';
-    h += '</div><p class="p-sm">You can take the units in order or jump to whichever one interests you. Points only keep score.</p>';
+    h += '<div class="lvl"><b>Level 3 · Walk</b><span>A closing field walk</span></div>';
+    h += '<button class="tstop unit' + (S.walkDone ? ' done' : '') + '" data-act="' + (s.id === 'birds' ? 'walk' : 'toast') + '" data-msg="Each course ends with its own walk. The demo plays the bird walk."><span class="mark">' + (S.walkDone && s.id === 'birds' ? '✓' : '★') + '</span><div><b>' + (s.id === 'birds' ? WALK.title : 'The ' + s.name.toLowerCase() + ' walk') + '</b><span class="p-sm">Self-guided · 45 to 90 minutes · every step has an at-home version</span></div><span class="chev">›</span></button>';
+    h += '</div><p class="p-sm">The units can be taken in order or in any sequence. Points record progress and lock nothing.</p>';
     }
     h += '<div class="p-h2">All subjects</div>';
     SUBJECTS.forEach(function (x) {
@@ -268,7 +268,7 @@
   V.unlock = function (r) {
     var cm = r.c && cunitMeta(r.c, r.u), u = cm ? { t: cm.t } : units(r.s)[r.n - 1], tot = cm ? course(r.c).counts.core : units(r.s).length;
     var go2 = cm ? 'data-c="' + r.c + '" data-u="' + r.u + '"' : 'data-s="' + r.s + '" data-n="' + r.n + '"';
-    return V.learn() + '<div class="sheet" data-act="close-sheet"><div role="dialog" aria-label="Unlock the course" data-stop="1"><span class="tag beta">Demo</span><div class="p-h" style="margin-top:8px">Level 2 · The full course</div><p>Units 3 to ' + tot + (cm ? ', the bonus units' : '') + ', every field mission, and the walk that ends the course. You were opening <b>' + esc(u.t) + '</b>.</p><p class="note">If a course ever costs money, this is where you would be asked. In this demo the unlock costs nothing.</p><button class="btn" data-act="do-unlock" ' + go2 + '>Unlock Level 2 at no cost</button><button class="btn ghost" data-act="close-sheet">Not now</button></div></div>';
+    return V.learn() + '<div class="sheet" data-act="close-sheet"><div role="dialog" aria-label="Unlock the course" data-stop="1"><span class="tag beta">Demo</span><div class="p-h" style="margin-top:8px">Level 2 · The full course</div><p>Level 2 contains Units 3 to ' + tot + (cm ? ', the bonus units' : '') + ', every field mission and the closing walk. The unit you selected is <b>' + esc(u.t) + '</b>.</p><p class="note">If a course is ever sold, payment would be requested on this screen. In this demo the unlock is free.</p><button class="btn" data-act="do-unlock" ' + go2 + '>Unlock Level 2 at no cost</button><button class="btn ghost" data-act="close-sheet">Not now</button></div></div>';
   };
   V.lesson = function (r) {
     var L = C.play[r.id], n = L.cards.length, tot = n + L.qs.length + 1, h = '<div class="pad">' + backBtn('Unit ' + L.unit) + '<div class="progress"><i style="width:' + Math.round(((S.li + S.lq + 1) / tot) * 100) + '%"></i></div>';
@@ -280,7 +280,7 @@
       if (r.id === 'L-1B-2' && S.li === 5) h += '<div class="two">' + pic({ n: 85, crop: 'jay' }, 'Painted Blue Jay') + pic({ n: 85, crop: 'card' }, 'Painted Northern Cardinal') + '</div>';
       if (c.k === 'listen') { var bars = ''; for (var i = 0; i < 48; i++) bars += '<i style="height:' + (18 + Math.round(70 * Math.abs(Math.sin((i + S.li * 7) * 0.7) * Math.cos(i * 0.23)))) + '%"></i>'; h += '<div class="wave" aria-hidden="true">' + bars + '</div>'; }
       h += '<p class="ctext' + (c.k === 'discover' ? ' q' : '') + '">' + esc(c.x) + '</p>';
-      if (c.cap) h += '<p class="p-sm"><b>What you\'d hear:</b> ' + esc(c.cap) + ' The app plays a real, credited recording; this page has no audio.</p>';
+      if (c.cap) h += '<p class="kind">Sound</p><p class="p-sm" style="margin-top:0">' + esc(c.cap) + ' The app plays a real, credited recording; this page has no audio.</p>';
       if (c.s.length) h += '<p class="src">Source: ' + c.s.map(esc).join(', ') + '</p>';
       return h + '<button class="btn" data-act="l-next">' + (c.k === 'arrive' ? 'Begin the lesson' : 'Next card') + '</button></div>';
     }
@@ -292,16 +292,16 @@
       return h + '</div>';
     }
     var rk = rank();
-    return h + '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Lesson complete</div><p>+10 field points.' + (L.birds.length ? ' ' + L.birds.map(esc).join(' and ') + (L.birds.length > 1 ? ' are' : ' is') + ' now in the Field Guide.' : '') + '</p>' + (rk ? '<p><b>Rank: ' + rk + '</b><br><span class="p-sm">In the app a rank takes the whole unit. This demo counts the lessons you can play here.</span></p>' : '') + '</div>' + nearBox('birds/U' + (L.unit < 10 ? '0' : '') + L.unit, 'birds') + '<button class="btn" data-act="open-mission" data-id="birds">Do the field mission</button><button class="btn ghost" data-act="l-exit">Back to Unit ' + L.unit + '</button></div>';
+    return h + '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Lesson complete</div><p>+10 field points.' + (L.birds.length ? ' ' + L.birds.map(esc).join(' and ') + (L.birds.length > 1 ? ' are' : ' is') + ' now in the Field Guide.' : '') + '</p>' + (rk ? '<p><b>Rank: ' + rk + '</b><br><span class="p-sm">In the app, a rank requires every lesson in the unit. This demo counts only the lessons available here.</span></p>' : '') + '</div>' + nearBox('birds/U' + (L.unit < 10 ? '0' : '') + L.unit, 'birds') + '<button class="btn" data-act="open-mission" data-id="birds">Open the field mission</button><button class="btn ghost" data-act="l-exit">Back to Unit ' + L.unit + '</button></div>';
   };
   V.walk = function () {
-    var n = 0, h = '<div class="pad">' + backBtn('Birds course') + '<p class="kind">Level 3 · Walk</p><div class="p-h">' + WALK.title + '</div><p class="p-sm" style="margin-top:0">' + WALK.time + ' · ' + WALK.where + ' · self-guided, offline</p><p>There are eight things to find, one from each part of the course, and you can do them in any order. Each has a version for home or a seat.</p>';
+    var n = 0, h = '<div class="pad">' + backBtn('Birds course') + '<p class="kind">Level 3 · Walk</p><div class="p-h">' + WALK.title + '</div><p class="p-sm" style="margin-top:0">' + WALK.time + ' · ' + WALK.where + ' · self-guided, offline</p><p>The walk lists eight observations, each drawn from a different unit, to complete in any order. Each has a version that can be done at home or seated.</p>';
     WALK.items.forEach(function (it, i) {
       var on = !!S.walk[i]; if (on) n++;
       h += '<button class="card row check" data-act="walk-tick" data-i="' + i + '" aria-pressed="' + on + '"><span class="mark' + (on ? ' gold' : ' dim') + '">' + (on ? '✓' : i + 1) + '</span><div><b>' + it[0] + '</b><span>Unit ' + it[2] + ' · At home: ' + it[1] + '</span></div></button>';
     });
-    h += '<p class="p-sm">Stay on paths, keep back from nests and water edges, and leave anything you can\'t identify unnamed.</p>';
-    h += S.walkDone ? '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Course complete</div><p>+25 field points. Your walk is in the journal.</p></div>' : '<button class="btn" data-act="walk-done"' + (n < 5 ? ' disabled' : '') + '>' + (n < 5 ? 'Tick at least five (' + n + ' so far)' : 'Finish the walk') + '</button>';
+    h += '<p class="p-sm">Stay on paths, keep back from nests and water edges, and leave anything you cannot identify unnamed.</p>';
+    h += S.walkDone ? '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Course complete</div><p>+25 field points. The walk is recorded in your journal.</p></div>' : '<button class="btn" data-act="walk-done"' + (n < 5 ? ' disabled' : '') + '>' + (n < 5 ? 'Check off at least five (' + n + ' so far)' : 'Finish the walk') + '</button>';
     return h + '</div>';
   };
   V.sheet = function () {
@@ -314,17 +314,17 @@
   V.preview = function (id) {
     var s = subj(id), h = '';
     if (s.safety && !S['safe_' + id]) {
-      return '<div class="pad">' + backBtn() + '<div class="safety"><h3>Look, don\'t touch or taste</h3><p>Wildway teaches how fungi live and grow. It never tells you whether a fungus is safe to eat, and no picture can.</p><button class="btn" data-act="safe" data-id="' + id + '">I understand</button></div></div>';
+      return '<div class="pad">' + backBtn() + '<div class="safety"><h3>Fungi are for observation only</h3><p>The fungi course covers how fungi live and grow. It never states whether a fungus is safe to eat, and no picture can establish that.</p><button class="btn" data-act="safe" data-id="' + id + '">I understand</button></div></div>';
     }
     h += '<div class="pad">' + backBtn() + '<img src="' + img(s.plate) + '" alt="Painted ' + esc(s.name.toLowerCase()) + ' plate" style="border-radius:14px;width:100%"><div class="p-h">' + s.name + ' <span class="tag">Preview</span></div><p>' + s.intro + '</p>';
     h += '<button class="card row" data-act="open-mission" data-id="' + id + '"><img src="' + thumb(s.plate) + '" alt=""><div><b>' + s.mission.title + '</b><span>Field mission · ' + mins(s.mission.time) + '</span></div></button>';
-    return h + '<p class="p-sm">A preview has one mission and a journal prompt. </p></div>';
+    return h + '<p class="p-sm">A preview contains one field mission and a journal prompt.</p></div>';
   };
 
   function missionCard(m, id) {
-    var h = '<div class="p-h2" style="margin-top:0">Field mission</div><div class="card"><div class="p-h" style="font-size:21px">' + m.title + '</div><p class="p-sm" style="margin-top:0">' + mins(m.time) + ' · ' + m.where + '</p><ol>' + m.steps.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ol><p style="background:var(--sage);border-radius:10px;padding:8px 10px;font-size:15px"><b>At home or seated:</b> ' + m.alt + '</p></div>';
-    h += '<button class="btn" data-act="mission-done" data-id="' + id + '">I did it</button><button class="btn ghost" data-act="mission-defer" data-id="' + id + '">Do it later</button>';
-    return h + '<p class="p-sm">You keep the lesson either way. Nothing is uploaded.</p>';
+    var h = '<div class="p-h2" style="margin-top:0">Field mission</div><div class="card"><div class="p-h" style="font-size:21px">' + m.title + '</div><p class="p-sm" style="margin-top:0">' + mins(m.time) + ' · ' + m.where + '</p><ol>' + m.steps.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ol><div style="background:var(--sage);border-radius:10px;padding:8px 10px;font-size:15px"><p class="kind" style="margin:0">At home or seated</p><p style="margin:2px 0 0">' + m.alt + '</p></div></div>';
+    h += '<button class="btn" data-act="mission-done" data-id="' + id + '">Mark the mission done</button><button class="btn ghost" data-act="mission-defer" data-id="' + id + '">Save the mission for later</button>';
+    return h + '<p class="p-sm">The lesson stays complete either way. Nothing is uploaded.</p>';
   }
   V.mission = function (id) {
     var m = id === 'birds' ? BIRD_MISSION : subj(id).mission;
@@ -332,14 +332,14 @@
   };
   V.reflect = function (id) {
     var m = id === 'birds' ? BIRD_MISSION : subj(id).mission;
-    return '<div class="pad"><div class="p-h">Mission done</div><p>' + m.prompt + '</p><textarea id="jr" rows="3" maxlength="200" aria-label="One line for your journal" placeholder="One line is enough"></textarea><button class="btn" data-act="journal-save" data-id="' + id + '">Save to journal</button><button class="btn ghost" data-act="journal-skip">Skip the journal</button></div>';
+    return '<div class="pad"><div class="p-h">Mission complete</div><p>' + m.prompt + '</p><textarea id="jr" rows="3" maxlength="200" aria-label="One line for your journal" placeholder="One line"></textarea><button class="btn" data-act="journal-save" data-id="' + id + '">Save to the journal</button><button class="btn ghost" data-act="journal-skip">Skip the journal</button></div>';
   };
 
   var GUIDES = {
-    walks: ['Walks and field trips', 'Nature centers, park systems, bird clubs and native plant societies run walks. A listing usually gives the distance, terrain, pace and any fee. If it doesn\'t say whether the walk suits beginners or has restrooms on the route, ask the organizer.'],
-    classes: ['Classes', 'Many US states run Master Naturalist programs through university extension: a set of classes plus volunteer hours. Nature centers, botanic gardens and community colleges run shorter courses.'],
-    stays: ['Stays and reserves', 'Field stations, reserves and research projects sometimes host volunteers. Ask what the work is, what is provided, who pays for travel, and what a typical day looks like.'],
-    gear: ['Gear basics', 'Binoculars are labeled like 8×42: 8 times magnification, 42 mm front lenses. An 8× pair is steadier in the hand and shows a wider view than 10×. Divide the second number by the first for the exit pupil (42 ÷ 8 ≈ 5 mm): bigger looks brighter in dim light. If you want butterflies and dragonflies, check the close-focus distance. A first pair doesn\'t need to be expensive.']
+    walks: ['Walks and field trips', 'Nature centers, park systems, bird clubs and native plant societies lead guided walks. A listing usually states the distance, terrain, pace and any fee. If it does not say whether the walk suits beginners or has restrooms on the route, ask the organizer.'],
+    classes: ['Classes', 'Many US states run Master Naturalist programs through university extension services. Each program combines a series of classes with volunteer hours. Nature centers, botanic gardens and community colleges offer shorter courses.'],
+    stays: ['Stays and reserves', 'Field stations, reserves and research projects sometimes host volunteers. Before committing, ask what the work involves, what is provided, who pays for travel and what a typical day includes.'],
+    gear: ['Binoculars', 'Binoculars are specified by two numbers, such as 8×42: a magnification of 8 times and front lenses 42 mm across. An 8× pair is steadier in the hand and gives a wider field of view than a 10× pair. The exit pupil is the second number divided by the first (42 ÷ 8 ≈ 5 mm), and a larger exit pupil gives a brighter image in dim light. For butterflies and dragonflies, check the close-focus distance. A first pair does not need to be expensive.']
   };
   V.guidepage = function (id) {
     var g = GUIDES[id];
@@ -353,11 +353,11 @@
       RANKS.forEach(function (k, i) { var got = k[1].every(function (n) { return unitDone(units('birds')[n - 1]); }); h += '<div class="list-row"' + (i === RANKS.length - 1 ? ' style="border:0"' : '') + '><span>' + (got ? '★ ' : '') + k[0] + '</span><b class="p-sm">Unit' + (k[1].length > 1 ? 's ' : ' ') + k[1].join(' and ') + '</b></div>'; });
       h += '</div>';
     }
-    h += '<p class="p-sm">A lesson earns 10 points, a review card earns 5 and a walk earns 25. Points and ranks only keep score. They never lock anything.</p>';
+    h += '<p class="p-sm">A lesson earns 10 points, a review card rated Good or Easy earns 5 and a walk earns 25. Points and ranks record progress only and never lock content.</p>';
     h += '<div class="p-h2">Journal</div>';
-    if (!S.journal.length) h += '<p class="p-sm">Lines you write after a field mission or walk land here. They never leave the phone.</p>';
+    if (!S.journal.length) h += '<p class="p-sm">Journal entries written after a field mission or walk appear here. They are stored only on this device.</p>';
     S.journal.slice().reverse().forEach(function (j) { h += '<div class="card"><b>' + esc(j.t) + '</b><p class="p-sm" style="margin:4px 0 0">' + esc(j.m) + ' · ' + esc(j.d) + '</p></div>'; });
-    return h + '<button class="btn ghost" data-act="replay">Replay setup</button><button class="btn ghost" data-act="reset">Reset this demo</button><p class="p-sm">Resetting also locks Level 2 again, so the unlock can be shown from the start. Wildway is a provisional proof of concept. Its facts carry sources and are checked by automated review, not by a named expert. The illustrations are AI illustrations.</p></div>';
+    return h + '<button class="btn ghost" data-act="replay">Run setup again</button><button class="btn ghost" data-act="reset">Reset this demo</button><p class="p-sm">A reset also locks Level 2 again, so that the unlock screen can be shown from the beginning. Wildway is a provisional proof of concept. Its facts carry sources and are checked by automated review, not by a named expert. The illustrations are AI illustrations.</p></div>';
   };
 
   /* ---------- catalog courses (generated by tools/wildway/build_catalog.py) ----------
@@ -380,7 +380,7 @@
     return null;
   }
   function waiting(cid) {
-    return '<div class="pad">' + backBtn() + '<p class="p-sm">' + (FAILED[cid] ? 'This course didn\'t load. Check your connection, then go back and open it again.' : 'Opening the course.') + '</p></div>';
+    return '<div class="pad">' + backBtn() + '<p class="p-sm">' + (FAILED[cid] ? 'This course did not load. Check your connection, then go back and open it again.' : 'Opening the course.') + '</p></div>';
   }
   function cunits(cid) { var c = course(cid); return c ? c.units : []; }
   function cunitMeta(cid, code) { return cunits(cid).filter(function (u) { return u.code === code; })[0]; }
@@ -404,31 +404,31 @@
   function reveal(key, label, text) {
     return S.cshow[key] ? '<div class="note reveal"><p class="kind">' + label + '</p><p style="margin:0">' + esc(text) + '</p></div>' : '<button class="btn ghost" data-act="cshow" data-key="' + esc(key) + '">Show ' + label.toLowerCase() + '</button>';
   }
-  var FIGURE = '<p class="p-sm">This exercise comes with a practice drawing that isn\'t on the website yet. Sketch your own from the description.</p>';
+  var FIGURE = '<p class="p-sm">This exercise uses a practice drawing that is not on the website yet. Sketch your own from the description.</p>';
   var HAB = { garden: 'Gardens', park: 'Parks', street: 'Streets', woodland: 'Woodland', meadow: 'Meadows', wetland: 'Wetlands', freshwater: 'Rivers and lakes', coast: 'Coasts', ocean: 'Open sea', rock: 'Rock and stone' };
   function placeLine(c) {
-    var r = c.tags.regions.indexOf('anywhere') > -1 ? 'Works anywhere' : 'Ten regions of North America';
+    var r = c.tags.regions.indexOf('anywhere') > -1 ? 'Any region' : 'Ten regions of North America';
     return r + ' · ' + c.tags.habitat.map(function (h) { return HAB[h] || h; }).join(', ');
   }
 
   function learnCatalog(s, c, h) {
     var core = c.units.filter(function (u) { return u.kind === 'core'; }).length, bonus = c.units.length - core;
     bundle(c.id);
-    h += '<div class="banner"><img src="' + img(c.banner || c.plate) + '" alt=""><div class="cap"><span class="p-sm">The whole course</span><b>' + esc(c.title) + '</b><span class="p-sm">' + esc(c.subtitle) + '</span><span class="p-sm">' + core + ' units · ' + bonus + ' bonus units · ' + c.counts.lessons + ' lessons</span></div></div>';
+    h += '<div class="banner"><img src="' + img(c.banner || c.plate) + '" alt=""><div class="cap"><span class="p-sm">Course overview</span><b>' + esc(c.title) + '</b><span class="p-sm">' + esc(c.subtitle) + '</span><span class="p-sm">' + core + ' units · ' + bonus + ' bonus units · ' + c.counts.lessons + ' lessons</span></div></div>';
     h += '<p class="p-sm" style="margin-top:0">' + (c.access.tier === 'paid' ? '<span class="tag beta">Paid</span> ' : '') + esc(placeLine(c)) + '</p>';
     h += '<button class="pillbtn" data-act="sheet">Change subject ▾</button>';
     var lv = 0, bonusShown = false;
     h += '<div class="trail">';
     c.units.forEach(function (u) {
       var locked = clocked(u), d = cdone(u), fin = d === u.lessons.length && S.done[u.id + '/boss'];
-      if (u.kind === 'core' && u.level !== lv) { lv = u.level; h += '<div class="lvl"><b>Level ' + lv + ' · ' + (lv === 1 ? 'Foundation' : 'Course') + '</b><span>' + (lv === 1 ? 'Open to everyone' : locked ? 'Tap any unit to unlock it' : 'Unlocked') + '</span></div>'; }
+      if (u.kind === 'core' && u.level !== lv) { lv = u.level; h += '<div class="lvl"><b>Level ' + lv + ' · ' + (lv === 1 ? 'Foundation' : 'Course') + '</b><span>' + (lv === 1 ? 'Open to everyone' : locked ? 'Select any unit to unlock this level' : 'Unlocked') + '</span></div>'; }
       if (u.kind === 'bonus' && !bonusShown) { bonusShown = true; h += '<div class="lvl"><b>Bonus units</b><span>Optional, in any order</span></div>'; }
       h += '<button class="tstop unit' + (fin ? ' done' : '') + (locked ? ' later' : '') + '" data-act="cunit" data-c="' + c.id + '" data-u="' + u.code + '"><span class="mark">' + (fin ? '✓' : locked ? '🔒' : cmark(u)) + '</span><div><b>' + esc(u.t) + '</b><span class="p-sm">' + u.label + ' · ' + d + ' of ' + u.lessons.length + ' lessons</span></div><span class="chev">›</span></button>';
     });
     var wd = S.cwalk[c.id];
-    h += '<div class="lvl"><b>Level 3 · Walk</b><span>The course ends outside</span></div>';
+    h += '<div class="lvl"><b>Level 3 · Walk</b><span>A closing field walk</span></div>';
     h += '<button class="tstop unit' + (wd ? ' done' : '') + '" data-act="cwalk" data-c="' + c.id + '"><span class="mark">' + (wd ? '✓' : '★') + '</span><div><b>' + esc(c.walk.title) + '</b><span class="p-sm">Self-guided · 45 to 90 minutes · or seated: ' + esc(c.walk.seated) + '</span></div><span class="chev">›</span></button>';
-    h += '</div><p class="p-sm">Every fact in this course shows its source. A few are marked as disputed or as a popular account, so you can see where the record is less settled. The course was drafted with AI and checked by automated review, not by a named expert.</p><button class="btn ghost" data-act="pick" data-id="set:course:' + c.id + '">Add the whole course to a deck</button><button class="btn ghost" data-act="csources" data-c="' + c.id + '">All sources for this course</button>';
+    h += '</div><p class="p-sm">Every fact in this course cites its source. Claims that are disputed, or that rest on a popular account, are labeled as such, so the less settled parts of the record are visible. The course was drafted with AI and checked by automated review, not by a named expert.</p><button class="btn ghost" data-act="pick" data-id="set:course:' + c.id + '">Add the whole course to a deck</button><button class="btn ghost" data-act="csources" data-c="' + c.id + '">View all sources for this course</button>';
     return h;
   }
 
@@ -438,19 +438,19 @@
     var f = u.flags || {}, all = cunits(r.c), i = all.indexOf(m), core = all.filter(function (x) { return x.kind === 'core'; }).length;
     var h = '<div class="pad">' + backBtn(c.title + ' course') + (m.art ? '<img class="uart" src="' + img(m.art) + '" alt="' + esc(ART_ALT[m.art] || '') + '"><p class="p-sm" style="margin:4px 0 0">AI illustration</p>' : '') + '<p class="p-sm" style="margin:6px 0 0">' + esc(c.title) + ' · ' + (m.kind === 'bonus' ? m.label + ', optional' : 'Level ' + m.level + ' · Unit ' + m.n + ' of ' + core) + '</p><div class="p-h">' + esc(u.title) + '</div>';
     h += /\?\s*$/.test(u.prompt) ? '<p class="kind">Before the lessons</p><p class="ctext q">' + esc(u.prompt) + '</p>' : '<p class="kind">Unit focus</p><p class="ctext">' + esc(u.prompt) + '</p>';
-    if (f.before_guess) h += '<p class="note">Write one guess in pencil and leave room beside it for the observation that could change your mind. You come back to it after the boss question.</p>';
+    if (f.before_guess) h += '<p class="note">Write one prediction in pencil, with space beside it for the observation that could change it. The unit returns to this prediction after the boss question.</p>';
     if (u.notebook || u.notebook_table) {
-      h += '<div class="p-h2">Your notebook</div><div class="card">' + (u.notebook_invented || f.invented ? '<p class="kind">Invented record for practice</p>' : '');
+      h += '<div class="p-h2">Notebook exercise</div><div class="card">' + (u.notebook_invented || f.invented ? '<p class="kind">Invented records for practice</p>' : '');
       if (u.notebook) h += '<p style="margin-top:0">' + esc(u.notebook) + '</p>';
       if (u.notebook_figure) h += FIGURE;
       h += table(u.notebook_table);
-      if (f.table_prediction) h += '<p class="p-sm">Write your prediction before the lessons and leave room for a second record. You come back to this table in the case study.</p>';
+      if (f.table_prediction) h += '<p class="p-sm">Write your prediction before the lessons and leave room for a second record. The case study returns to this table.</p>';
       h += '</div>';
       if (u.notebook_answer) h += reveal(u.id + '/nb', 'Notebook answer', u.notebook_answer);
     }
     if (u.opening_answer) h += reveal(u.id + '/open', 'Model answer', u.opening_answer);
     if ((u.clue && u.clue.length) || u.clue_task) {
-      h += '<div class="p-h2">A clue</div>' + claims(r.c, u.clue, 'p-body');
+      h += '<div class="p-h2">Clue</div>' + claims(r.c, u.clue, 'p-body');
       if (u.clue_task) h += '<p>' + esc(u.clue_task) + '</p>';
       if (u.clue_task_figure) h += FIGURE;
     }
@@ -460,7 +460,7 @@
       h += '<button class="card row" data-act="clesson" data-c="' + r.c + '" data-u="' + r.u + '" data-i="' + j + '"><span class="mark' + (dn ? ' gold' : '') + '">' + (dn ? '✓' : j + 1) + '</span><div><b>' + esc(l.title) + '</b><span>' + (dn ? 'Done · +10' : 'Lesson ' + (j + 1) + ' of ' + u.lessons.length + (l.objectives ? ' · about ten minutes' : ' · about five minutes')) + '</span></div></button>';
     });
     h += '<button class="btn small ghost" data-act="pick" data-id="set:unit:' + m.id + '">Add this unit\'s ' + u.lessons.length + ' cards to a deck</button>';
-    h += '<div class="p-h2">Put it together</div>';
+    h += '<div class="p-h2">Synthesis</div>';
     h += '<button class="card row" data-act="ccase" data-c="' + r.c + '" data-u="' + r.u + '"><span class="mark' + (S.done[u.id + '/case'] ? ' gold' : ' dim') + '">' + (S.done[u.id + '/case'] ? '✓' : '?') + '</span><div><b>' + esc(u.case.title) + '</b><span>Case study</span></div></button>';
     h += '<button class="card row" data-act="cboss" data-c="' + r.c + '" data-u="' + r.u + '"><span class="mark' + (S.done[u.id + '/boss'] ? ' gold' : ' dim') + '">' + (S.done[u.id + '/boss'] ? '✓' : '★') + '</span><div><b>Boss question</b><span>One question that draws on the whole unit</span></div></button>';
     var p = all[i - 1], n = all[i + 1];
@@ -474,7 +474,7 @@
     if (l.objectives) { var b = ['concept']; if (l.points && l.points.length) b.push('points'); if (l.example) b.push('example'); b.push('check', 'task'); if (l.flashback) b.push('flashback'); b.push('big'); return b; }
     var a = ['hook', 'points', 'task', 'check']; if (l.flashback) a.push('flashback'); a.push('big'); return a;
   }
-  var STEP_OLD = { hook: 'Opening question', points: 'What we know', task: 'Your turn', check: 'Quick check', flashback: 'Looking back', big: 'The big idea' };
+  var STEP_OLD = { hook: 'Opening question', points: 'Evidence', task: 'Field task', check: 'Check question', flashback: 'Connection to an earlier unit', big: 'Key idea' };
   var STEP_NEW = { concept: 'Concept', points: 'Evidence', example: 'Worked example', check: 'Check your understanding', task: 'Field task', flashback: 'Connection to an earlier unit', big: 'Key idea' };
   function cmcq(l) {
     var a = (S.cpick || {})[l.id], h = '<p class="ctext q">' + esc(l.check) + '</p>';
@@ -492,7 +492,7 @@
     h += '<div class="progress"><i style="width:' + Math.round(Math.min(S.cs + 1, st.length) / st.length * 100) + '%"></i></div>';
     if (S.cs >= st.length) {
       var nx = u.lessons[r.i + 1];
-      return h + '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Lesson complete</div><p>+10 field points. Its quick check is now in your From lessons deck in Review.</p></div>' + nearBox(r.c + '/' + r.u, r.c) + (nx ? '<button class="btn" data-act="clesson" data-c="' + r.c + '" data-u="' + r.u + '" data-i="' + (r.i + 1) + '">Next: ' + esc(nx.title) + '</button>' : '<button class="btn" data-act="ccase" data-c="' + r.c + '" data-u="' + r.u + '">Go to the case study</button>') + '<button class="btn ghost" data-act="back">Back to ' + cunitMeta(r.c, r.u).label + '</button></div>';
+      return h + '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Lesson complete</div><p>+10 field points. The lesson\'s check question is now in the From lessons deck in Review.</p></div>' + nearBox(r.c + '/' + r.u, r.c) + (nx ? '<button class="btn" data-act="clesson" data-c="' + r.c + '" data-u="' + r.u + '" data-i="' + (r.i + 1) + '">Next: ' + esc(nx.title) + '</button>' : '<button class="btn" data-act="ccase" data-c="' + r.c + '" data-u="' + r.u + '">Open the case study</button>') + '<button class="btn ghost" data-act="back">Back to ' + cunitMeta(r.c, r.u).label + '</button></div>';
     }
     var NAMES = l.objectives ? STEP_NEW : STEP_OLD, label = NAMES[k];
     h += '<p class="kind">' + label + ' · Lesson ' + (r.i + 1) + ' of ' + u.lessons.length + '</p>';
@@ -504,7 +504,7 @@
       } else if (k === 'points') h += claims(r.c, l.points);
       else if (k === 'example') h += '<p class="ctext">' + esc(l.example) + '</p>';
       else if (k === 'check') h += cmcq(l);
-      else if (k === 'task') h += '<p class="ctext">' + esc(l.task) + '</p><p class="p-sm">Paper and pencil are enough. Nothing you write leaves this page.</p>';
+      else if (k === 'task') h += '<p class="ctext">' + esc(l.task) + '</p><p class="p-sm">Paper and pencil are sufficient. Nothing you write leaves this page.</p>';
       else if (k === 'flashback') h += '<p class="ctext q">' + esc(l.flashback) + '</p>' + reveal(l.id + '/fb', 'Answer', l.flashback_answer);
       else h += claims(r.c, l.big, 'ctext q');
       if (k === 'check' && (S.cpick || {})[l.id] === undefined) return h + '</div>';
@@ -512,10 +512,10 @@
     }
     if (k === 'hook') {
       h += '<div class="p-h">' + esc(l.title) + '</div>' + (l.hook.length ? claims(r.c, l.hook) : '<p class="ctext">' + esc(l.hook_text || '') + '</p>');
-      h += '<p class="note">Pause here and predict what comes next before you go on.</p>';
+      h += '<p class="note">Write a prediction before moving to the next step.</p>';
     } else if (k === 'points') h += claims(r.c, l.points);
-    else if (k === 'task') h += '<p class="ctext">' + esc(l.task) + '</p><p class="p-sm">Paper and pencil are enough. Nothing you write leaves this page.</p>';
-    else if (k === 'check') h += '<p class="ctext q">' + esc(l.check) + '</p><p class="p-sm">Answer in your head or on paper first.</p>' + reveal(l.id + '/check', 'Answer', l.answer);
+    else if (k === 'task') h += '<p class="ctext">' + esc(l.task) + '</p><p class="p-sm">Paper and pencil are sufficient. Nothing you write leaves this page.</p>';
+    else if (k === 'check') h += '<p class="ctext q">' + esc(l.check) + '</p><p class="p-sm">Write an answer on paper before you reveal the model answer.</p>' + reveal(l.id + '/check', 'Answer', l.answer);
     else if (k === 'flashback') h += '<p class="ctext q">' + esc(l.flashback) + '</p>' + reveal(l.id + '/fb', 'Answer', l.flashback_answer);
     else h += claims(r.c, l.big, 'ctext q');
     return h + '<button class="btn" data-act="c-next">' + (S.cs + 1 >= st.length ? 'Finish the lesson' : 'Next: ' + NAMES[st[S.cs + 1]].toLowerCase()) + '</button></div>';
@@ -529,9 +529,9 @@
     if ((u.flags || {}).invented) h += '<p class="p-sm" style="margin-top:0">The records in this case are invented for practice.</p>';
     h += '<p class="ctext">' + esc(u.case.text) + '</p>' + claims(r.c, u.case.claims) + table(u.case.table);
     var rc = (u.recap || []).map(function (id) { return bigIdea(u, id); }).filter(Boolean);
-    if (rc.length) h += '<div class="p-h2">What this unit gave you</div><div class="card"><ul class="recap">' + rc.map(function (c) { return '<li>' + esc(c.text) + '</li>'; }).join('') + '</ul></div>';
+    if (rc.length) h += '<div class="p-h2">Key ideas from this unit</div><div class="card"><ul class="recap">' + rc.map(function (c) { return '<li>' + esc(c.text) + '</li>'; }).join('') + '</ul></div>';
     h += '<p class="p-sm">Write your answer before you open the model answer.</p>' + reveal(u.id + '/case', 'Model answer', u.case_answer);
-    return h + '<button class="btn" data-act="c-mark" data-key="' + u.id + '/case">' + (S.done[u.id + '/case'] ? 'Back to the unit' : 'Mark the case done') + '</button></div>';
+    return h + '<button class="btn" data-act="c-mark" data-key="' + u.id + '/case">' + (S.done[u.id + '/case'] ? 'Back to the unit' : 'Mark the case study done') + '</button></div>';
   };
   V.cboss = function (r) {
     var u = cunitBody(r.c, r.u);
@@ -539,10 +539,10 @@
     var f = u.flags || {}, h = '<div class="pad">' + backBtn(cunitMeta(r.c, r.u).label) + '<p class="kind">Boss question</p><p class="ctext q">' + esc(u.boss) + '</p>';
     if (f.boss_two_answers) h += '<p class="note">Write your first answer, then defend a different one. Underline the observation that would help you choose between them.</p>';
     h += reveal(u.id + '/boss', 'Model answer', u.boss_answer);
-    if (f.return_to_guess) h += '<p class="p-sm">Now go back to the guess you wrote at the start of the unit. What would you keep from it, and which detail would you look for next time?</p>';
+    if (f.return_to_guess) h += '<p class="p-sm">Return to the prediction you wrote at the start of the unit. Decide what to keep from it and which detail to look for next time.</p>';
     if (u.unit_flashback) {
       var m = /^(Unit \d+|Bonus \d+) (.*)$/.exec(u.unit_flashback);
-      h += '<div class="p-h2">Looking back' + (m ? ' to ' + m[1] : '') + '</div><p>' + esc(m ? m[2] : u.unit_flashback) + '</p>' + reveal(u.id + '/ufb', 'Answer', u.unit_flashback_answer);
+      h += '<div class="p-h2">Connection' + (m ? ' to ' + m[1] : ' to an earlier unit') + '</div><p>' + esc(m ? m[2] : u.unit_flashback) + '</p>' + reveal(u.id + '/ufb', 'Answer', u.unit_flashback_answer);
     }
     return h + '<button class="btn" data-act="c-mark" data-key="' + u.id + '/boss">' + (S.done[u.id + '/boss'] ? 'Back to the unit' : 'Finish the unit') + '</button></div>';
   };
@@ -552,17 +552,17 @@
     var mode = S.walkMode === 'seated' ? 'seated' : 'field', w = b.walk[mode], h = '<div class="pad">' + backBtn(c.title + ' course') + '<p class="kind">Level 3 · Walk</p>';
     h += '<div class="seg" role="group" aria-label="Walk version"><button data-act="walk-mode" data-m="field" aria-pressed="' + (mode === 'field') + '">Outside</button><button data-act="walk-mode" data-m="seated" aria-pressed="' + (mode === 'seated') + '">Seated</button></div>';
     h += '<div class="p-h">' + esc(w.title) + '</div>' + (w.intro ? '<p>' + esc(w.intro) + '</p>' : '');
-    if (mode === 'seated') h += '<p class="p-sm" style="margin-top:0">The seated version uses invented records, so you can do it at a table.</p>';
+    if (mode === 'seated') h += '<p class="p-sm" style="margin-top:0">The seated version uses invented records, so it can be done at a table.</p>';
     w.parts.forEach(function (p, i) {
       h += '<div class="card"><p class="kind" style="margin:0 0 4px">' + (i + 1) + '. ' + esc(p.sub || '') + '</p><b class="walk-t">' + esc(p.t) + '</b><p style="margin-bottom:0">' + esc(p.x) + '</p>' + table(p.table) + '</div>';
     });
-    h += S.cwalk[r.c] ? '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Course complete</div><p>+25 field points. Your walk is in the journal.</p></div>' : '<button class="btn" data-act="cwalk-done" data-c="' + r.c + '">I finished the walk</button>';
+    h += S.cwalk[r.c] ? '<div class="gold"><div class="medal">★</div><div class="p-h" style="margin:0">Course complete</div><p>+25 field points. The walk is recorded in your journal.</p></div>' : '<button class="btn" data-act="cwalk-done" data-c="' + r.c + '">Mark the walk complete</button>';
     return h + '</div>';
   };
   V.csources = function (r) {
     var c = course(r.c), b = bundle(r.c);
     if (!b) return waiting(r.c);
-    var h = '<div class="pad">' + backBtn(c.title + ' course') + '<div class="p-h">Sources</div><p class="p-sm" style="margin-top:0">Every fact in ' + esc(c.title.toLowerCase()) + ' points to one of these. Links open the original page.</p><div class="card">';
+    var h = '<div class="pad">' + backBtn(c.title + ' course') + '<div class="p-h">Sources</div><p class="p-sm" style="margin-top:0">Every fact in the ' + esc(c.title.toLowerCase()) + ' course cites one of these sources. Each link opens the original page.</p><div class="card">';
     Object.keys(b.sources).forEach(function (k, i, a) {
       var s = b.sources[k];
       h += '<div class="list-row"' + (i === a.length - 1 ? ' style="border:0"' : '') + '><span>' + (s.url ? '<a href="' + esc(s.url) + '" rel="noopener noreferrer">' + esc(s.text.replace(/ • /g, ', ')) + '</a>' : esc(s.text)) + '</span></div>';
@@ -570,7 +570,7 @@
     return h + '</div></div>';
   };
   V.safety = function (id) {
-    return '<div class="pad">' + backBtn() + '<div class="safety"><h3>Look, don\'t touch or taste</h3><p>Wildway teaches how fungi live and grow. It never tells you whether a fungus is safe to eat, and no picture can.</p><button class="btn" data-act="safe" data-id="' + id + '">I understand</button></div></div>';
+    return '<div class="pad">' + backBtn() + '<div class="safety"><h3>Fungi are for observation only</h3><p>The fungi course covers how fungi live and grow. It never states whether a fungus is safe to eat, and no picture can establish that.</p><button class="btn" data-act="safe" data-id="' + id + '">I understand</button></div></div>';
   };
 
   /* ---------- cards, decks and review ----------
@@ -650,7 +650,7 @@
       var pl = plant(id);
       if (!pl) return Object.keys(APP.garden.regions).some(function (r) { return !GFAILED[r]; }) ? { id: id, wait: 'garden' } : null;
       var sup = (v(pl.supports) || []).map(function (x) { return SUP[x]; });
-      return { id: id, front: pl.common + ': what kind of plant is it, and what does it feed?', back: pl.sci + '. ' + LAYER1[pl.layer] + (v(pl.bloom) ? ', in bloom ' + months(v(pl.bloom)) : '') + '. ' + (sup.length ? 'Feeds ' + andList(sup) + '.' : ''), from: 'Field Guide' };
+      return { id: id, front: pl.common + ': state its growth form and the wildlife it feeds.', back: pl.sci + '. ' + LAYER1[pl.layer] + (v(pl.bloom) ? ', in bloom ' + months(v(pl.bloom)) : '') + '. ' + (sup.length ? 'Feeds ' + andList(sup) + '.' : ''), from: 'Field Guide' };
     }
     return null;
   }
@@ -739,11 +739,11 @@
     var n = nearAfter(unit, cid), h = '';
     if (n.lesson) h += localRow(n.lesson);
     if (n.walk) h += localRow(n.walk);
-    if (n.find) h += '<button class="card row" data-act="taxon" data-id="' + n.find.id + '"><span class="mark dim">⌕</span><div><b>Find ' + esc(n.find.common.toLowerCase()) + '</b><span>' + (v(n.find.bloom) && v(n.find.bloom).indexOf(MON[new Date().getMonth()]) > -1 ? 'In bloom this month' : 'Easy to spot all year') + ' · ' + esc(n.find.sci) + '</span></div></button>';
+    if (n.find) h += '<button class="card row" data-act="taxon" data-id="' + n.find.id + '"><span class="mark dim">⌕</span><div><b>Find ' + esc(n.find.common.toLowerCase()) + '</b><span>' + (v(n.find.bloom) && v(n.find.bloom).indexOf(MON[new Date().getMonth()]) > -1 ? 'In bloom this month' : 'Recognizable all year') + ' · ' + esc(n.find.sci) + '</span></div></button>';
     if (!h) {
       var m = subj(cid) && subj(cid).mission || (cid === 'birds' ? BIRD_MISSION : null);
-      if (m) h = '<button class="card row" data-act="open-mission" data-id="' + cid + '"><span class="mark dim">★</span><div><b>' + esc(m.title) + '</b><span>Field mission · ' + mins(m.time) + ' · works anywhere</span></div></button>';
-      if (h) h = '<p class="p-sm" style="margin-top:0">' + (placeRegion() ? 'Nothing local is listed for ' + esc(placeName()) + ' yet. This works anywhere:' : 'Set your place in Near me to see local lessons and walks. This works anywhere:') + '</p>' + h;
+      if (m) h = '<button class="card row" data-act="open-mission" data-id="' + cid + '"><span class="mark dim">★</span><div><b>' + esc(m.title) + '</b><span>Field mission · ' + mins(m.time) + ' · any location</span></div></button>';
+      if (h) h = '<p class="p-sm" style="margin-top:0">' + (placeRegion() ? 'Nothing local is listed for ' + esc(placeName()) + ' yet. This field mission works in any location.' : 'Set your place in Near me to see local lessons and walks. This field mission works in any location.') + '</p>' + h;
     }
     return h ? '<div class="p-h2">Near you</div>' + h : '';
   }
@@ -809,10 +809,10 @@
     var dk = S.rdeck && deckBy(S.rdeck), ids = dueIds(dk ? dk.id : ''), c = null, waitFor = '';
     for (var i = 0; i < ids.length && !c; i++) { var x = card(ids[i]); if (x && x.wait) waitFor = waitFor || x.wait; else if (x) c = x; }
     if (dk) h += '<p class="p-sm" style="margin-top:0">Reviewing ' + esc(dk.name) + ' only. <button class="link" data-act="rdeck" data-id="">Review every deck</button></p>';
-    if (!c && waitFor) return h + '<p class="p-sm">Opening your cards.</p></div>';
+    if (!c && waitFor) return h + '<p class="p-sm">Loading your cards.</p></div>';
     if (!c) {
-      if (!deckCards().length) return h + '<div class="card"><p style="margin-top:0"><b>No cards yet.</b></p><p class="p-sm">Finish a lesson and its question comes back here. You can also add a whole unit, a course or a set of plants from Decks.</p><button class="btn" data-act="rv" data-v="decks">Open Decks</button></div></div>';
-      return h + '<div class="card flip"><div class="p-h" style="font-size:22px">Nothing due</div><p class="p-sm">Each card comes back after a gap that grows every time you get it right. A card counts as learned once that gap reaches ' + Math.round(LEARNED / DAYM) + ' days.</p></div></div>';
+      if (!deckCards().length) return h + '<div class="card"><p style="margin-top:0"><b>No cards yet.</b></p><p class="p-sm">Each finished lesson adds its check question here. Whole units, courses and plant sets can also be added from Decks.</p><button class="btn" data-act="rv" data-v="decks">Open Decks</button></div></div>';
+      return h + '<div class="card flip"><div class="p-h" style="font-size:22px">Nothing due</div><p class="p-sm">Each card returns after an interval that lengthens with every correct answer. A card counts as learned once that interval reaches ' + Math.round(LEARNED / DAYM) + ' days.</p></div></div>';
     }
     h += '<p class="p-sm">' + ids.length + ' due · from ' + esc(c.from) + '</p><div class="card flip"><p><b>' + esc(c.front) + '</b></p>' + (S.flipped ? '<p class="ans">' + esc(c.back) + '</p>' : '<button class="btn small" data-act="flip">Show answer</button>') + '</div>';
     if (S.flipped) {
@@ -822,18 +822,18 @@
     return h + '</div>';
   };
   function decksHtml() {
-    var h = '<div class="p-h2" style="margin-top:0">Your decks</div>';
+    var h = '<div class="p-h2" style="margin-top:0">Decks</div>';
     decks().forEach(function (d) {
-      h += '<button class="card row" data-act="deck" data-id="' + esc(d.id) + '"><span class="mark dim">' + d.cards.length + '</span><div><b>' + esc(d.name) + '</b><span>' + d.cards.length + ' cards · ' + dueIds(d.id).length + ' due' + (d.auto ? ' · lessons you finish land here' : '') + '</span></div></button>';
+      h += '<button class="card row" data-act="deck" data-id="' + esc(d.id) + '"><span class="mark dim">' + d.cards.length + '</span><div><b>' + esc(d.name) + '</b><span>' + d.cards.length + ' cards · ' + dueIds(d.id).length + ' due' + (d.auto ? ' · finished lessons are added here' : '') + '</span></div></button>';
     });
     h += '<button class="btn ghost" data-act="new-deck">New empty deck</button>';
-    h += '<div class="p-h2">Ready-made sets</div><p class="p-sm" style="margin-top:0">Add a whole course or a set of plants in one tap. A card can sit in as many decks as you like, and its progress is shared.</p>';
+    h += '<div class="p-h2">Ready-made sets</div><p class="p-sm" style="margin-top:0">A whole course or plant set can be added in one step. A card can belong to any number of decks, and its review progress is shared across all of them.</p>';
     var list = [];
     picks().forEach(function (id) { var s = setBy('set:course:' + id); if (s) list.push(s); });
     gardens().forEach(function (g) { (g.sets || []).forEach(function (s) { list.push(s); }); });
     if (!list.length) CAT.courses.slice(0, 3).forEach(function (c) { var s = setBy('set:course:' + c.id); if (s) list.push(s); });
     list.forEach(function (s) { h += setRow(s); });
-    h += '<p class="p-sm">Each unit has its own set too, on the unit page.</p>';
+    h += '<p class="p-sm">Each unit also has its own set, on the unit page.</p>';
     return h;
   }
   function setRow(s) {
@@ -849,7 +849,7 @@
       var c = card(cid); if (!c) return; shown++;
       h += '<div class="card row" style="cursor:default"><div style="flex:1"><b>' + esc(c.wait ? 'Loading' : c.front.length > 90 ? c.front.slice(0, 88) + '…' : c.front) + '</b><span>' + esc(c.from || '') + ' · ' + cardState(cid) + '</span></div><button class="btn small ghost" data-act="deck-rm" data-d="' + esc(d.id) + '" data-id="' + esc(cid) + '" aria-label="Remove from this deck">Remove</button></div>';
     });
-    if (d.cards.length > 40) h += '<p class="p-sm">And ' + (d.cards.length - 40) + ' more.</p>';
+    if (d.cards.length > 40) h += '<p class="p-sm">' + (d.cards.length - 40) + ' more cards are not shown.</p>';
     if (!d.cards.length) h += '<p class="p-sm">This deck is empty. Add cards from a lesson, a unit page, the Field Guide or a garden plan.</p>';
     if (!d.auto) h += '<button class="btn ghost" data-act="deck-del" data-id="' + esc(d.id) + '">Delete this deck</button><p class="p-sm">Deleting a deck keeps each card\'s progress.</p>';
     return h + '</div>';
@@ -861,7 +861,7 @@
       var have = ids.filter(function (x) { return d.cards.indexOf(x) > -1; }).length;
       h += '<button class="card row" data-act="pick-deck" data-d="' + esc(d.id) + '" data-id="' + esc(id) + '"' + (have === ids.length ? ' disabled' : '') + '><span class="mark dim">' + d.cards.length + '</span><div><b>' + esc(d.name) + '</b><span>' + (have === ids.length ? 'Already has ' + (ids.length === 1 ? 'it' : 'all of them') : have ? 'Has ' + have + ' already' : d.cards.length + ' cards') + '</span></div></button>';
     });
-    return h + '<button class="btn ghost" data-act="pick-new" data-id="' + esc(id) + '">New deck' + (s ? ' called ' + esc(s.title) : '') + '</button></div>';
+    return h + '<button class="btn ghost" data-act="pick-new" data-id="' + esc(id) + '">Create a new deck' + (s ? ' called ' + esc(s.title) : '') + '</button></div>';
   };
   function guideHtml() {
     var f = S.gf || 'all', h = '<div class="seg" style="grid-template-columns:1fr 1fr 1fr" role="group" aria-label="Field Guide filter">' + [['all', 'All'], ['birds', 'Birds'], ['plants', 'Plants']].map(function (x) { return '<button data-act="gf" data-v="' + x[0] + '" aria-pressed="' + (f === x[0]) + '">' + x[1] + '</button>'; }).join('') + '</div>';
@@ -869,9 +869,9 @@
     if (f !== 'birds') {
       var rs = Object.keys(APP.garden.regions), g = rs.length && garden(rs[0]);
       if (g) g.plants.forEach(function (p) { h += taxonRow(p.id, p.common, p.sci, '<span class="mark dim">' + LAYER1[p.layer].charAt(0) + '</span>'); });
-      else if (rs.length) h += '<p class="p-sm">Opening the plant list.</p>';
+      else if (rs.length) h += '<p class="p-sm">Loading the plant list.</p>';
     }
-    return h + '<p class="p-sm">Not studied, Studied and Learned follow your review cards. Seen is yours to mark, when you find one outside.</p>';
+    return h + '<p class="p-sm">Not studied, Studied and Learned reflect your review history. Mark a species as Seen after you observe it outside.</p>';
   }
   function taxonRow(id, name, sci, art) {
     var st = cardState(id), seen = S.seen[id];
@@ -880,19 +880,19 @@
   V.taxon = function (id) {
     var s = birdOf(id), h = '<div class="pad">' + backBtn(), seen = !!S.seen[id], st = cardState(id);
     if (s) {
-      h += pic(s.pic, 'Painted ' + s.name) + '<div class="p-h" style="margin-top:12px">' + s.name + '</div><p style="margin-top:0"><i>' + s.sci + '</i> · ' + st + (seen ? ' · Seen' : '') + '</p><div class="p-h2">Field marks</div><div class="chips">' + s.marks.map(function (m) { return '<span class="chip">' + m + '</span>'; }).join('') + '</div><div class="p-h2">Look-alike</div><p>' + s.look + '</p><p class="src">Source: Cornell Lab of Ornithology, All About Birds. AI illustration.</p>';
+      h += pic(s.pic, 'Painted ' + s.name) + '<div class="p-h" style="margin-top:12px">' + s.name + '</div><p style="margin-top:0"><i>' + s.sci + '</i> · ' + st + (seen ? ' · Seen' : '') + '</p><div class="p-h2">Field marks</div><div class="chips">' + s.marks.map(function (m) { return '<span class="chip">' + m + '</span>'; }).join('') + '</div><div class="p-h2">Similar species</div><p>' + s.look + '</p><p class="src">Source: Cornell Lab of Ornithology, All About Birds. AI illustration.</p>';
     } else {
       var p = plant(id), g = gardens()[0];
-      if (!p) return h + '<p class="p-sm">Opening the plant list.</p></div>';
+      if (!p) return h + '<p class="p-sm">Loading the plant list.</p></div>';
       var src = function (o) { return o && o.src ? '<p class="src">Source: ' + o.src.map(function (k) { return esc(g.sources[k] ? g.sources[k].text.replace(/ • /g, ', ') : k); }).join('; ') + '</p>' : ''; };
       var sup = (v(p.supports) || []).map(function (x) { return SUP[x]; });
       h += '<p class="kind">' + LAYER1[p.layer] + ' · ' + esc(p.family) + '</p><div class="p-h">' + esc(p.common) + '</div><p style="margin-top:0"><i>' + esc(p.sci) + '</i> · ' + st + (seen ? ' · Seen' : '') + '</p><div class="card">';
       var rows = [['Native', v(p.native) ? (p.native.note || 'Yes') : 'Not native here', p.native], ['Sun', (v(p.sun) || []).map(function (x) { return { full: 'Full sun', part: 'Part sun', shade: 'Shade' }[x]; }).join(', ') || 'No data', p.sun], ['Soil', (v(p.moisture) || []).join(', ') || 'No data', p.moisture], ['Height', v(p.height) ? (v(p.height)[0] ? v(p.height)[0] + ' to ' : 'Up to ') + v(p.height)[1] + ' feet' : 'No data', p.height], ['In bloom', months(v(p.bloom)) || 'No data', p.bloom], ['Feeds', sup.length ? andList(sup) : 'No data', p.supports], ['Deer', v(p.deer) ? { rarely: 'Rarely damaged', seldom: 'Seldom badly damaged', occasionally: 'Sometimes badly damaged', frequently: 'Often badly damaged' }[v(p.deer)] : 'No rating', p.deer]];
-      if (v(p.keystone)) rows.push(['Keystone', 'Yes. It hosts more caterpillars than most plants', p.keystone]);
+      if (v(p.keystone)) rows.push(['Keystone', 'Yes; it hosts more caterpillar species than most plants', p.keystone]);
       rows.forEach(function (r, i) { h += '<div class="list-row"' + (i === rows.length - 1 ? ' style="border:0;display:block"' : ' style="display:block"') + '><span>' + r[0] + '</span> <b>' + esc(r[1]) + '</b>' + src(r[2]) + '</div>'; });
       h += '</div>' + claims2(p.notes, g);
     }
-    h += '<button class="btn' + (seen ? ' ghost' : '') + '" data-act="seen" data-id="' + id + '">' + (seen ? 'Seen. Tap to undo' : 'I saw one outside') + '</button>';
+    h += '<button class="btn' + (seen ? ' ghost' : '') + '" data-act="seen" data-id="' + id + '">' + (seen ? 'Seen; select to undo' : 'Mark as seen outside') + '</button>';
     return h + '<button class="btn ghost" data-act="pick" data-id="' + id + '">Add to a deck</button></div>';
   };
   function claims2(list, g) {
@@ -901,44 +901,44 @@
 
   /* ---------- Near me ---------- */
   function placePicker() {
-    var r = placeRegion(), h = '<div class="card"><p class="p-sm" style="margin-top:0">Pick your region. Wildway never reads your location.</p><div class="chips">' + APP.places.regions.map(function (x) { return '<button class="chip" data-act="p-region" data-id="' + x.id + '" aria-pressed="' + (x.id === S.region) + '">' + esc(reg(x.id).name) + '</button>'; }).join('') + '</div>';
+    var r = placeRegion(), h = '<div class="card"><p class="p-sm" style="margin-top:0">Choose your region. Wildway never reads your location.</p><div class="chips">' + APP.places.regions.map(function (x) { return '<button class="chip" data-act="p-region" data-id="' + x.id + '" aria-pressed="' + (x.id === S.region) + '">' + esc(reg(x.id).name) + '</button>'; }).join('') + '</div>';
     if (r) {
-      h += '<p class="p-sm">State or province, if you like:</p><div class="chips">' + r.subs.map(function (x) { return '<button class="chip" data-act="p-sub" data-id="' + x.key + '" aria-pressed="' + (x.key === S.psub) + '">' + esc(x.name) + '</button>'; }).join('') + '</div>';
-      if (r.ecoregions.length) h += '<p class="p-sm">Landscape, if you know it. This narrows the list further.</p><div class="chips">' + r.ecoregions.map(function (x) { return '<button class="chip" data-act="p-eco" data-id="' + x.key + '" aria-pressed="' + (x.key === S.peco) + '">' + esc(x.name) + '</button>'; }).join('') + '</div>';
+      h += '<p class="p-sm">State or province (optional):</p><div class="chips">' + r.subs.map(function (x) { return '<button class="chip" data-act="p-sub" data-id="' + x.key + '" aria-pressed="' + (x.key === S.psub) + '">' + esc(x.name) + '</button>'; }).join('') + '</div>';
+      if (r.ecoregions.length) h += '<p class="p-sm">Ecoregion (optional). Choosing one narrows the list further.</p><div class="chips">' + r.ecoregions.map(function (x) { return '<button class="chip" data-act="p-eco" data-id="' + x.key + '" aria-pressed="' + (x.key === S.peco) + '">' + esc(x.name) + '</button>'; }).join('') + '</div>';
     }
     return h + '<button class="btn small" data-act="p-done">Save this place</button></div>';
   }
   V.near = function () {
     var h = '<div class="pad"><div class="p-h">Near me</div>';
     if (!placeRegion() || S.pedit) h += placePicker();
-    else h += '<p class="p-sm" style="margin-top:0">' + esc(placeName()) + ' · <button class="link" data-act="p-edit">Change</button></p>';
+    else h += '<p class="p-sm" style="margin-top:0">' + esc(placeName()) + ' · <button class="link" data-act="p-edit">Change place</button></p>';
     var L = localFor(['lesson']), W = bySoonest(localFor(['walk', 'event'])), G = localFor(['group']), B = localFor(['listing']);
     if (placeRegion() && (L.length || W.length || G.length || B.length)) {
-      h += '<p class="note">Everything below is a made-up example. It shows how local naturalists, groups and businesses could list lessons, walks and offers. None of it is real.</p>';
+      h += '<p class="note">Every item below is a made-up example showing how local naturalists, groups and businesses could list lessons, walks and offers. None of it is real.</p>';
       if (L.length) { h += '<div class="p-h2">Lessons by local naturalists' + exTag() + '</div>'; L.forEach(function (x) { h += localRow(x); }); }
       if (W.length) { h += '<div class="p-h2">Walks and events' + exTag() + '</div>'; W.forEach(function (x) { h += localRow(x); }); }
       if (G.length) { h += '<div class="p-h2">Groups' + exTag() + '</div>'; G.forEach(function (x) { h += localRow(x); }); }
       if (B.length) { h += '<div class="p-h2">Store' + exTag() + '</div><p class="p-sm" style="margin-top:0">Local businesses with an offer for Wildway users. Wildway has no business partners yet.</p>'; B.forEach(function (x) { h += localRow(x); }); }
     } else if (placeRegion()) {
-      h += '<div class="card"><p style="margin-top:0"><b>Nothing local is listed for ' + esc(placeName()) + ' yet.</b></p><p class="p-sm" style="margin-bottom:0">Local lessons, walks and listings are added area by area. Everything below works anywhere.</p></div>';
+      h += '<div class="card"><p style="margin-top:0"><b>Nothing local is listed for ' + esc(placeName()) + ' yet.</b></p><p class="p-sm" style="margin-bottom:0">Local lessons, walks and listings are added one area at a time. Everything below works in any location.</p></div>';
     }
-    h += '<div class="p-h2">Anywhere</div>';
+    h += '<div class="p-h2">Any location</div>';
     var ms = [['birds', BIRD_MISSION, 59]].concat(SUBJECTS.filter(function (s) { return s.mission; }).map(function (s) { return [s.id, s.mission, s.plate]; }));
     ms.filter(function (m) { return !picks().length || picked(m[0]); }).forEach(function (m) {
       h += '<button class="card row" data-act="open-mission" data-id="' + m[0] + '"><img src="' + thumb(m[2]) + '" alt=""><div><b>' + m[1].title + '</b><span>Field mission · ' + mins(m[1].time) + (m[0] === 'birds' && S.mission === 'deferred' ? ' · saved for later' : '') + '</span></div></button>';
     });
-    picks().forEach(function (id) { var c = course(id); if (c) h += '<button class="card row" data-act="cwalk" data-c="' + id + '"><img src="' + thumb(c.plate) + '" alt=""><div><b>' + esc(c.walk.title) + '</b><span>The walk that ends the ' + esc(c.title.toLowerCase()) + ' course</span></div></button>'; });
+    picks().forEach(function (id) { var c = course(id); if (c) h += '<button class="card row" data-act="cwalk" data-c="' + id + '"><img src="' + thumb(c.plate) + '" alt=""><div><b>' + esc(c.walk.title) + '</b><span>Closing walk of the ' + esc(c.title.toLowerCase()) + ' course</span></div></button>'; });
     h += '<div class="p-h2">Guides</div>';
     [['walks', 19], ['classes', 42], ['stays', 12], ['gear', 18]].forEach(function (g) {
-      h += '<button class="card row" data-act="guide" data-id="' + g[0] + '"><img src="' + thumb(g[1]) + '" alt=""><div><b>' + GUIDES[g[0]][0] + '</b><span>Written guide</span></div></button>';
+      h += '<button class="card row" data-act="guide" data-id="' + g[0] + '"><img src="' + thumb(g[1]) + '" alt=""><div><b>' + GUIDES[g[0]][0] + '</b><span>Guide</span></div></button>';
     });
-    return h + '<p class="p-sm">Courses by working naturalists, the walks they lead, and local listings are planned for the app. How these are funded, and whether some cost money, isn\'t decided yet.</p></div>';
+    return h + '<p class="p-sm">Courses by working naturalists, the walks they lead and local listings are planned for the app. How these are funded, and whether some will cost money, is not decided yet.</p></div>';
   };
   V.local = function (id) {
     var x = APP.local.filter(function (y) { return y.id === id; })[0];
-    if (!x) return '<div class="pad">' + backBtn() + '<p>This listing is gone.</p></div>';
+    if (!x) return '<div class="pad">' + backBtn() + '<p>This listing is no longer available.</p></div>';
     var h = '<div class="pad">' + backBtn() + '<p class="kind">' + { lesson: 'Local lesson', walk: 'Walk', event: 'Event', group: 'Group', listing: 'Store', place: 'Place' }[x.kind] + exTag() + '</p><div class="p-h">' + esc(x.title) + '</div><p class="p-sm" style="margin-top:0">' + esc(x.author.name) + '</p><p>' + esc(x.summary) + '</p>';
-    if (x.when) h += '<div class="card"><div class="list-row"><span>Next</span><b>' + esc(when(x)) + '</b></div><div class="list-row"' + (x.walk ? '' : ' style="border:0"') + '><span>Repeats</span><b>' + esc(x.when.repeat) + '</b></div>' + (x.walk ? [['Distance', x.walk.distance_km ? x.walk.distance_km + ' km (' + (Math.round(x.walk.distance_km * 6.2137) / 10) + ' miles)' : 'No walking'], ['Ground', x.walk.terrain], ['Seats', x.walk.seating], ['Restrooms', x.walk.restrooms], ['Pace', x.walk.pace], ['Cost', x.walk.cost_note]].map(function (r, i, a) { return '<div class="list-row"' + (i === a.length - 1 ? ' style="border:0"' : '') + '><span>' + r[0] + '</span><b>' + esc(r[1]) + '</b></div>'; }).join('') : '') + '</div>';
+    if (x.when) h += '<div class="card"><div class="list-row"><span>Next</span><b>' + esc(when(x)) + '</b></div><div class="list-row"' + (x.walk ? '' : ' style="border:0"') + '><span>Repeats</span><b>' + esc(x.when.repeat) + '</b></div>' + (x.walk ? [['Distance', x.walk.distance_km ? x.walk.distance_km + ' km (' + (Math.round(x.walk.distance_km * 6.2137) / 10) + ' miles)' : 'No walking required'], ['Terrain', x.walk.terrain], ['Seating', x.walk.seating], ['Restrooms', x.walk.restrooms], ['Pace', x.walk.pace], ['Cost', x.walk.cost_note]].map(function (r, i, a) { return '<div class="list-row"' + (i === a.length - 1 ? ' style="border:0"' : '') + '><span>' + r[0] + '</span><b>' + esc(r[1]) + '</b></div>'; }).join('') : '') + '</div>';
     if (x.listing) h += '<div class="card"><div class="list-row" style="border:0"><span>Offer</span><b>' + esc(x.listing.offer) + '</b></div></div>';
     (x.taxa || []).forEach(function (t) { var p = plant(t); if (p) h += '<button class="card row" data-act="taxon" data-id="' + t + '"><span class="mark dim">⌕</span><div><b>' + esc(p.common) + '</b><span>In the Field Guide</span></div></button>'; });
     if (x.taxa) gardens();
@@ -949,14 +949,14 @@
   /* ---------- Garden ---------- */
   V.garden = function () {
     var F = APP.garden.flow, h = '<div class="pad"><div class="p-h">Garden</div>';
-    if (!placeRegion() || S.pedit) return h + '<p class="p-sm" style="margin-top:0">A few questions about your yard, balcony or window box, then a planting plan for birds, bees and butterflies. First, where is it?</p>' + placePicker() + '</div>';
+    if (!placeRegion() || S.pedit) return h + '<p class="p-sm" style="margin-top:0">Garden asks a short series of questions about a yard, balcony or window box, then builds a native planting plan for birds, bees and butterflies. The first step is to set the location.</p>' + placePicker() + '</div>';
     var hasData = !!APP.garden.regions[S.region], G = hasData && garden(S.region);
     if (!hasData) {
-      h += '<p class="p-sm" style="margin-top:0">' + esc(placeName()) + ' · <button class="link" data-act="p-edit">Change</button></p><div class="card"><p style="margin-top:0"><b>' + esc(F.fallback.split('. ')[0]) + '.</b></p><p class="p-sm" style="margin-bottom:0">' + esc(F.fallback.split('. ').slice(1).join('. ')) + '</p></div><div class="p-h2">What works almost anywhere</div>';
+      h += '<p class="p-sm" style="margin-top:0">' + esc(placeName()) + ' · <button class="link" data-act="p-edit">Change</button></p><div class="card"><p style="margin-top:0"><b>' + esc(F.fallback.split('. ')[0]) + '.</b></p><p class="p-sm" style="margin-bottom:0">' + esc(F.fallback.split('. ').slice(1).join('. ')) + '</p></div><div class="p-h2">Practices that apply in most regions</div>';
       APP.garden.principles.forEach(function (p) { h += principle(p, null); });
       return h + '</div>';
     }
-    if (!G) return h + '<p class="p-sm">' + (GFAILED[S.region] ? 'The plant list didn\'t load. Check your connection and open Garden again.' : 'Opening the plant list.') + '</p></div>';
+    if (!G) return h + '<p class="p-sm">' + (GFAILED[S.region] ? 'The plant list did not load. Check your connection and open Garden again.' : 'Loading the plant list.') + '</p></div>';
     var qs = F.questions.filter(function (q) { return !q.skip_if || !Object.keys(q.skip_if).some(function (k) { return q.skip_if[k].indexOf(S.gq[k]) > -1; }); });
     if (S.gs >= qs.length) return h + planHtml(G) + '</div>';
     var q = qs[S.gs], a = S.gq[q.id];
@@ -966,21 +966,21 @@
       h += '<button class="choice" data-act="g-ans" data-q="' + q.id + '" data-id="' + o.id + '" aria-pressed="' + on + '">' + esc(o.label) + (o.hint ? '<br><span class="p-sm">' + esc(o.hint) + '</span>' : '') + '</button>';
     });
     if (q.type === 'many') h += '<button class="btn" data-act="g-next"' + (!q.optional && !(a && a.length) ? ' disabled' : '') + '>' + (q.optional && !(a && a.length) ? 'None of these' : 'Next question') + '</button>';
-    if (S.gs > 0) h += '<button class="btn ghost" data-act="g-back">Back</button>';
+    if (S.gs > 0) h += '<button class="btn ghost" data-act="g-back">Previous question</button>';
     return h + '</div>';
   };
   function principle(p, G) {
     var h = '<div class="card"><b>' + esc(p.title) + '</b><p class="p-sm" style="margin:4px 0 0">' + esc(p.summary) + '</p>';
     if (G) h += claims2(p.claims, G);
     var ls = p.lessons.map(function (u) { var c = u.split('/')[0], m = cunitMeta(c, u.split('/')[1]); return m ? '<button class="chip" data-act="cunit" data-c="' + c + '" data-u="' + m.code + '">' + esc(course(c).title + ': ' + m.t) + '</button>' : ''; }).join('');
-    return h + (ls ? '<p class="p-sm" style="margin:8px 0 4px">The lesson behind it:</p><div class="chips">' + ls + '</div>' : '') + '</div>';
+    return h + (ls ? '<p class="p-sm" style="margin:8px 0 4px">Related lessons:</p><div class="chips">' + ls + '</div>' : '') + '</div>';
   }
   function planHtml(G) {
-    var P = gardenPlan(S.gq, G), h = '<p class="kind">Your plan · ' + esc(placeName()) + '</p>';
+    var P = gardenPlan(S.gq, G), h = '<p class="kind">Planting plan · ' + esc(placeName()) + '</p>';
     S.gplan = P.picks.map(function (x) { return x.p.id; });
-    if (!P.picks.length) return h + '<div class="card"><p style="margin-top:0"><b>No plants on the list fit those answers.</b></p><p class="p-sm">Try adding another sun or soil choice.</p></div><button class="btn" data-act="g-restart">Change my answers</button>';
+    if (!P.picks.length) return h + '<div class="card"><p style="margin-top:0"><b>No plants on the list fit those answers.</b></p><p class="p-sm">Adding another sun or soil option may produce a plan.</p></div><button class="btn" data-act="g-restart">Change the answers</button>';
     h += '<div class="p-h">' + P.picks.length + ' plants for ' + esc(andList(P.goals.map(function (g) { return { songbirds: 'songbirds', 'seed-birds': 'seed eaters', hummingbirds: 'hummingbirds', butterflies: 'butterflies and moths', monarchs: 'monarchs', bees: 'native bees' }[g]; }))) + '</div>';
-    h += '<p class="p-sm" style="margin-top:0">All are native to the region. Keystone plants come first because they feed the most caterpillars, which most songbirds feed their young.</p>';
+    h += '<p class="p-sm" style="margin-top:0">All are native to the region. Keystone plants are listed first because they host the most caterpillar species, and most songbirds feed caterpillars to their young.</p>';
     Object.keys(LAYER).forEach(function (ly) {
       var ps = P.picks.filter(function (x) { return x.p.layer === ly; }); if (!ps.length) return;
       h += '<div class="p-h2">' + LAYER[ly] + '</div>';
@@ -988,18 +988,18 @@
         h += '<button class="card row" data-act="taxon" data-id="' + x.p.id + '"><span class="mark' + (v(x.p.keystone) ? ' gold' : ' dim') + '">' + (v(x.p.keystone) ? 'K' : LAYER1[ly].charAt(0)) + '</span><div><b>' + esc(x.p.common) + '</b><span>' + (x.why.length ? 'Feeds ' + esc(andList(x.why)) : esc(x.p.sci)) + (v(x.p.bloom) ? ' · blooms ' + months(v(x.p.bloom)) : '') + '</span></div></button>';
       });
     });
-    var MISS = { monarchs: 'Monarch caterpillars eat only milkweed, and no milkweed on the list fits your sun, soil and space. Butterfly weed and common milkweed need full sun. Swamp milkweed takes part sun but wants damp soil and room to grow about 5 ft tall.', hummingbirds: 'No plant on the list that hummingbirds feed from fits your sun, soil and space.' };
+    var MISS = { monarchs: 'Monarch caterpillars eat only milkweed, and no milkweed on the list fits your sun, soil and space. Butterfly weed and common milkweed need full sun. Swamp milkweed tolerates part sun but needs damp soil and room to grow about 5 ft tall.', hummingbirds: 'No hummingbird nectar plant on the list fits your sun, soil and space.' };
     (P.missing || []).forEach(function (g) { h += '<div class="card"><p class="p-sm" style="margin:0">' + MISS[g] + '</p></div>'; });
     h += '<div class="p-h2">In bloom, month by month</div><div class="bloom">' + Object.keys(P.cover).map(function (m) { var n = P.cover[m]; return '<span class="' + (n ? 'on' : 'gap') + '" style="--n:' + Math.min(n, 6) + '"><b>' + MONN[MON.indexOf(m)] + '</b>' + n + '</span>'; }).join('') + '</div>';
     var gaps = Object.keys(P.cover).filter(function (m) { return !P.cover[m]; });
     if (gaps.length) h += '<p class="p-sm">Nothing on the list fits your answers and blooms in ' + andList(gaps.map(function (m) { return MONN[MON.indexOf(m)]; })) + '.</p>';
     h += '<button class="btn" data-act="pick" data-id="set:plan">Add these plants to a deck</button>';
-    h += '<div class="p-h2">How to look after it</div>';
+    h += '<div class="p-h2">Care practices</div>';
     P.practices.forEach(function (p) { h += principle(p, G); });
-    h += '<div class="p-h2">Before you buy</div><div class="card"><p class="p-sm" style="margin:0">Ask the nursery for the straight species, not a named variety, and whether the plants were treated with neonicotinoids. Each plant\'s page shows where its sun and soil needs come from.' + (P.skipped ? ' ' + P.skipped + ' plants on the list were left out because a source gave no sun or soil range for them.' : '') + '</p></div>';
+    h += '<div class="p-h2">Buying plants</div><div class="card"><p class="p-sm" style="margin:0">Ask the nursery for the straight species rather than a named cultivar, and ask whether the plants were treated with neonicotinoids. Each plant\'s page cites the sources for its sun and soil requirements.' + (P.skipped ? ' ' + P.skipped + ' plants on the list were left out because a source gave no sun or soil range for them.' : '') + '</p></div>';
     var B = localFor(['listing']);
     if (B.length) { h += '<div class="p-h2">Local help' + exTag() + '</div><p class="p-sm" style="margin-top:0">Made-up examples of how local businesses could list an offer here.</p>'; B.forEach(function (x) { h += localRow(x); }); }
-    return h + '<button class="btn ghost" data-act="g-restart">Change my answers</button><p class="p-sm">Every fact in this plan shows its source. The plant list covers the Mid-Atlantic and was compiled with AI from the sources shown, then checked by automated review, not by a named expert.</p>';
+    return h + '<button class="btn ghost" data-act="g-restart">Change the answers</button><p class="p-sm">Every fact in this plan cites its source. The plant list covers the Mid-Atlantic and was compiled with AI from the sources shown, then checked by automated review, not by a named expert.</p>';
   }
 
   /* Reference for the iOS app and the tests: the same scheduler and garden plan the demo uses. */
@@ -1057,9 +1057,9 @@
       case 'level': S.level = +d.i; keep = true; break;
       case 'minutes': S.minutes = +d.m; keep = true; break;
       case 'map-pick': if (S.onboard < 6) S.region = d.id; else S.mapSel = d.id; break;
-      case 'map-miss': toast('No course here yet. Tap one of the colored regions.'); return;
+      case 'map-miss': toast('This region has no course yet. Select one of the colored regions.'); return;
       case 'map-clear': S.mapSel = ''; if (S.onboard < 6) S.region = ''; else if (S.region) S.mapSel = '-'; break;
-      case 'my-region': S.region = d.id; S.psub = ''; S.peco = ''; toast('Saved. Near me and Garden use this region.'); break;
+      case 'my-region': S.region = d.id; S.psub = ''; S.peco = ''; toast('Region saved. Near me and Garden now use it.'); break;
       case 'tab': S.tab = d.t; S.route = []; break;
       case 'view': S.view = d.v; break;
       case 'sheet': go({ k: 'sheet' }); break;
@@ -1088,7 +1088,7 @@
       case 'hab': S.hab = d.h; keep = true; break;
       case 'unit': openUnit(d.s, +d.n); break;
       case 'unit-nav': back(); go({ k: 'unit', s: d.s, n: +d.n }); break;
-      case 'do-unlock': S.unlocked = true; S.route = [d.c ? { k: 'cunit', c: d.c, u: d.u } : { k: 'unit', s: d.s, n: +d.n }]; toast('Level 2 unlocked. No charge, no account.'); break;
+      case 'do-unlock': S.unlocked = true; S.route = [d.c ? { k: 'cunit', c: d.c, u: d.u } : { k: 'unit', s: d.s, n: +d.n }]; toast('Level 2 is unlocked, with no charge and no account.'); break;
       case 'lesson': var L = C.play[d.id]; S.tab = 'learn'; S.subject = 'birds'; if (!top() || top().k !== 'unit') S.route = [{ k: 'unit', s: 'birds', n: L.unit }];
         go({ k: 'lesson', id: d.id }); S.li = 0; S.lq = 0; S.lans = {}; break;
       case 'l-next': S.li++; if (S.li >= C.play[top().id].cards.length && !C.play[top().id].qs.length) finishLesson(top().id); break;
@@ -1099,13 +1099,13 @@
       case 'walk-tick': S.walk[d.i] = !S.walk[d.i]; keep = true; break;
       case 'walk-done': S.walkDone = true; S.pts += 25; S.journal.push({ t: 'Finished the bird walk.', m: WALK.title, d: new Date().toLocaleDateString() }); keep = true; break;
       case 'open-mission': go({ k: 'mission', id: d.id }); break;
-      case 'mission-defer': if (d.id === 'birds') S.mission = 'deferred'; back(); toast('Saved for later. You keep the lesson.'); break;
+      case 'mission-defer': if (d.id === 'birds') S.mission = 'deferred'; back(); toast('Mission saved for later. The lesson stays complete.'); break;
       case 'mission-done': if (d.id === 'birds') S.mission = 'done'; back(); go({ k: 'reflect', id: d.id }); break;
       case 'journal-save':
         var v = (document.getElementById('jr').value || '').trim().slice(0, 200);
         var m = d.id === 'birds' ? BIRD_MISSION : subj(d.id).mission;
         if (v) S.journal.push({ t: v, m: m.title, d: new Date().toLocaleDateString() });
-        back(); toast(v ? 'Saved to your journal (in You).' : 'Nothing to save.'); break;
+        back(); toast(v ? 'Saved to the journal in You.' : 'Nothing to save.'); break;
       case 'journal-skip': back(); break;
       case 'flip': S.flipped = true; keep = true; break;
       case 'rate': var now = Date.now(); S.sched[d.id] = rateCard(S.sched[d.id], +d.i, now); S.log.push([d.id, +d.i, now]); if (S.log.length > 500) S.log.shift(); if (+d.i > 1) S.pts += 5; S.flipped = false; break;
@@ -1139,7 +1139,7 @@
       case 'toast': toast(d.msg); return;
       case 'back': back(); break;
       case 'replay': S.onboard = 1; S.route = []; break;
-      case 'reset': S = fresh(); toast('Demo reset.'); break;
+      case 'reset': S = fresh(); toast('The demo has been reset.'); break;
     }
     render(); if (!keep) scrollTop();
   });
