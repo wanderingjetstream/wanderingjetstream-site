@@ -178,7 +178,7 @@
   {
    "unit": "plants/C01",
    "concept": "plants:looking-at-plants",
-   "label": "Looking at Plants",
+   "label": "Shoot structure and vegetative organs",
    "themes": [
     "identify",
     "body"
@@ -187,7 +187,7 @@
   {
    "unit": "plants/C02",
    "concept": "plants:the-language-of-leaves",
-   "label": "The Language of Leaves",
+   "label": "Leaf morphology and arrangement",
    "themes": [
     "identify",
     "body"
@@ -196,7 +196,7 @@
   {
    "unit": "plants/C03",
    "concept": "plants:disturbance-why-cities-have-these-plants",
-   "label": "Disturbance: Why Cities Have These Plants",
+   "label": "Disturbance and urban plant communities",
    "themes": [
     "disturbance",
     "city"
@@ -205,7 +205,7 @@
   {
    "unit": "plants/C04",
    "concept": "plants:weeds-lawns-and-human-choices",
-   "label": "Weeds, Lawns and Human Choices",
+   "label": "Lawn management and pollinator communities",
    "themes": [
     "city",
     "gardens",
@@ -215,7 +215,7 @@
   {
    "unit": "plants/C05",
    "concept": "plants:flowers-and-who-theyre-for",
-   "label": "Flowers and Who They're For",
+   "label": "Pollination biology and pollinator effectiveness",
    "themes": [
     "pollination",
     "partners"
@@ -224,7 +224,7 @@
   {
    "unit": "plants/C06",
    "concept": "plants:seeds-and-how-they-travel",
-   "label": "Seeds and How They Travel",
+   "label": "Seed dispersal and seedling establishment",
    "themes": [
     "breeding",
     "movement"
@@ -233,7 +233,7 @@
   {
    "unit": "plants/C07",
    "concept": "plants:water-and-plants-that-live-in-it",
-   "label": "Water, and Plants That Live In It",
+   "label": "Water transport and wetland plant adaptations",
    "themes": [
     "water",
     "habitat"
@@ -242,7 +242,7 @@
   {
    "unit": "plants/C08",
    "concept": "plants:growing-tall-wood-bark-and-climbing",
-   "label": "Growing Tall: Wood, Bark and Climbing",
+   "label": "Stem growth, wood formation and climbing plants",
    "themes": [
     "body",
     "life-cycle"
@@ -251,7 +251,7 @@
   {
    "unit": "plants/C09",
    "concept": "plants:light-and-shade",
-   "label": "Light and Shade",
+   "label": "Photosynthesis and the carbon budget of a plant",
    "themes": [
     "food",
     "body"
@@ -260,7 +260,7 @@
   {
    "unit": "plants/C10",
    "concept": "plants:season-loss-and-return",
-   "label": "Season, Loss and Return",
+   "label": "Seasonal leaf loss, dormancy and bud break",
    "themes": [
     "seasons",
     "life-cycle"
@@ -269,7 +269,7 @@
   {
    "unit": "plants/C11",
    "concept": "plants:people-who-figured-it-out",
-   "label": "People Who Figured It Out",
+   "label": "Scientific credit and the history of botanical evidence",
    "themes": [
     "people"
    ]
@@ -277,7 +277,7 @@
   {
    "unit": "plants/C12",
    "concept": "plants:modern-tools",
-   "label": "Modern Tools",
+   "label": "Plant identification tools and their limits",
    "themes": [
     "methods"
    ]
@@ -285,7 +285,7 @@
   {
    "unit": "plants/C13",
    "concept": "plants:threats-and-conservation",
-   "label": "Threats and Conservation",
+   "label": "Pollinator conservation and habitat management",
    "themes": [
     "conservation"
    ]
@@ -293,7 +293,7 @@
   {
    "unit": "plants/B01",
    "concept": "plants:before-the-seed",
-   "label": "Before the Seed",
+   "label": "Alternation of generations in mosses and ferns",
    "themes": [
     "breeding",
     "life-cycle"
@@ -302,7 +302,7 @@
   {
    "unit": "plants/B02",
    "concept": "plants:what-counts-as-one-plant",
-   "label": "What Counts as One Plant?",
+   "label": "Clonal growth and genetic individuals",
    "themes": [
     "identify",
     "body"
@@ -311,7 +311,7 @@
   {
    "unit": "plants/B03",
    "concept": "plants:roots-beyond-sight",
-   "label": "Roots Beyond Sight",
+   "label": "Root systems and soil conditions",
    "themes": [
     "body",
     "partners"
@@ -320,7 +320,7 @@
   {
    "unit": "plants/B04",
    "concept": "plants:the-record-in-wood",
-   "label": "The Record in Wood",
+   "label": "Tree rings and dendrochronology",
    "themes": [
     "deep-time",
     "methods"
@@ -329,7 +329,7 @@
   {
    "unit": "plants/B05",
    "concept": "plants:a-flowers-family-tree",
-   "label": "A Flower’s Family Tree",
+   "label": "Phylogenetic trees and convergent flower color",
    "themes": [
     "pollination",
     "deep-time"
@@ -338,7 +338,7 @@
   {
    "unit": "plants/B06",
    "concept": "plants:how-a-bud-opens",
-   "label": "How a Bud Opens",
+   "label": "Budburst phenology and its environmental cues",
    "themes": [
     "life-cycle",
     "seasons"
@@ -347,7 +347,7 @@
   {
    "unit": "plants/B07",
    "concept": "plants:a-flora-in-your-hands",
-   "label": "A Flora in Your Hands",
+   "label": "Dichotomous keys and the documentation of identifications",
    "themes": [
     "identify",
     "methods"
@@ -356,7 +356,7 @@
   {
    "unit": "plants/B08",
    "concept": "plants:a-calendar-for-one-branch",
-   "label": "A Calendar for One Branch",
+   "label": "Phenological monitoring and the dating of change",
    "themes": [
     "seasons",
     "methods"
@@ -365,7 +365,7 @@
   {
    "unit": "fish/C01",
    "concept": "fish:what-makes-a-fish",
-   "label": "What Makes a Fish",
+   "label": "Fish body plans and classification",
    "themes": [
     "identify",
     "body"
@@ -374,7 +374,7 @@
   {
    "unit": "fish/C02",
    "concept": "fish:shape-tells-you-where-it-lives",
-   "label": "Shape Tells You Where It Lives",
+   "label": "Swimming form and function",
    "themes": [
     "body",
     "habitat"
@@ -383,7 +383,7 @@
   {
    "unit": "fish/C03",
    "concept": "fish:mouths-and-meals",
-   "label": "Mouths and Meals",
+   "label": "Feeding mechanics in fishes",
    "themes": [
     "food",
     "body"
@@ -392,7 +392,7 @@
   {
    "unit": "fish/C04",
    "concept": "fish:fresh-salt-and-in-between",
-   "label": "Fresh, Salt and In Between",
+   "label": "Osmoregulation across salinity gradients",
    "themes": [
     "water",
     "habitat"
@@ -401,7 +401,7 @@
   {
    "unit": "fish/C05",
    "concept": "fish:journeys",
-   "label": "Journeys",
+   "label": "Fish migration and life history routes",
    "themes": [
     "movement"
    ]
@@ -409,7 +409,7 @@
   {
    "unit": "fish/C06",
    "concept": "fish:out-of-sight",
-   "label": "Out of Sight",
+   "label": "Detection probability and observation bias",
    "themes": [
     "identify",
     "methods"
@@ -418,7 +418,7 @@
   {
    "unit": "fish/C07",
    "concept": "fish:a-breath-underwater",
-   "label": "A Breath Underwater",
+   "label": "Gill structure and ventilation",
    "themes": [
     "body",
     "water"
@@ -427,7 +427,7 @@
   {
    "unit": "fish/C08",
    "concept": "fish:reading-a-moving-world",
-   "label": "Reading a Moving World",
+   "label": "Sensory guidance of fish movement",
    "themes": [
     "behavior",
     "body"
@@ -436,7 +436,7 @@
   {
    "unit": "fish/C09",
    "concept": "fish:the-next-generation",
-   "label": "The Next Generation",
+   "label": "Fish reproduction and early survival",
    "themes": [
     "breeding",
     "life-cycle"
@@ -445,7 +445,7 @@
   {
    "unit": "fish/C10",
    "concept": "fish:when-a-school-turns",
-   "label": "When a School Turns",
+   "label": "Collective motion in fish schools",
    "themes": [
     "behavior"
    ]
@@ -453,7 +453,7 @@
   {
    "unit": "fish/C11",
    "concept": "fish:people-who-figured-it-out",
-   "label": "People Who Figured It Out",
+   "label": "Evidence and credit in the history of fish biology",
    "themes": [
     "people"
    ]
@@ -461,7 +461,7 @@
   {
    "unit": "fish/C12",
    "concept": "fish:modern-tools",
-   "label": "Modern Tools",
+   "label": "Instruments for tracking and monitoring fish",
    "themes": [
     "methods"
    ]
@@ -469,7 +469,7 @@
   {
    "unit": "fish/C13",
    "concept": "fish:threats-and-conservation",
-   "label": "Threats and Conservation",
+   "label": "Habitat threats and conservation of migratory fish",
    "themes": [
     "conservation"
    ]
@@ -477,7 +477,7 @@
   {
    "unit": "fish/B01",
    "concept": "fish:a-skeleton-of-cartilage",
-   "label": "A Skeleton of Cartilage",
+   "label": "Shark and ray body plans and fin function",
    "themes": [
     "body",
     "deep-time"
@@ -486,7 +486,7 @@
   {
    "unit": "fish/B02",
    "concept": "fish:built-for-the-bottom",
-   "label": "Built for the Bottom",
+   "label": "Flattened body plans in flatfishes and skates",
    "themes": [
     "body",
     "habitat"
@@ -495,7 +495,7 @@
   {
    "unit": "fish/B03",
    "concept": "fish:life-in-a-current",
-   "label": "Life in a Current",
+   "label": "Flow refuging and swimming in vortex wakes",
    "themes": [
     "water",
     "body"
@@ -504,7 +504,7 @@
   {
    "unit": "fish/B04",
    "concept": "fish:the-cost-of-buoyancy",
-   "label": "The Cost of Buoyancy",
+   "label": "Swim bladder gas and buoyancy at depth",
    "themes": [
     "body"
    ]
@@ -512,7 +512,7 @@
   {
    "unit": "fish/B05",
    "concept": "fish:light-in-the-dark",
-   "label": "Light in the Dark",
+   "label": "Bioluminescence and light organ behavior",
    "themes": [
     "behavior",
     "body"
@@ -521,7 +521,7 @@
   {
    "unit": "fish/B06",
    "concept": "fish:a-nursery-in-motion",
-   "label": "A Nursery in Motion",
+   "label": "Larval dispersal and orientation",
    "themes": [
     "breeding",
     "movement"
@@ -530,7 +530,7 @@
   {
    "unit": "fish/B07",
    "concept": "fish:signals-in-the-water",
-   "label": "Signals in the Water",
+   "label": "Electrolocation and electric communication",
    "themes": [
     "behavior"
    ]
@@ -538,7 +538,7 @@
   {
    "unit": "fish/B08",
    "concept": "fish:families-across-oceans",
-   "label": "Families Across Oceans",
+   "label": "Species identification and range records in sharks",
    "themes": [
     "deep-time",
     "identify"
@@ -547,7 +547,7 @@
   {
    "unit": "fungi/C01",
    "concept": "fungi:not-a-plant",
-   "label": "Not a Plant",
+   "label": "Fungal biology and the mycelium",
    "themes": [
     "identify",
     "body"
@@ -556,7 +556,7 @@
   {
    "unit": "fungi/C02",
    "concept": "fungi:what-it-grows-on",
-   "label": "What It Grows On",
+   "label": "Substrates, attachment and fungal nutrition",
    "themes": [
     "habitat",
     "decay"
@@ -565,7 +565,7 @@
   {
    "unit": "fungi/C03",
    "concept": "fungi:the-recyclers",
-   "label": "The Recyclers",
+   "label": "Wood decay and the deadwood carbon budget",
    "themes": [
     "decay",
     "food"
@@ -574,7 +574,7 @@
   {
    "unit": "fungi/C04",
    "concept": "fungi:partners",
-   "label": "Partners",
+   "label": "Mycorrhizal partnerships and resource exchange",
    "themes": [
     "partners"
    ]
@@ -582,7 +582,7 @@
   {
    "unit": "fungi/C05",
    "concept": "fungi:spores-and-surfaces",
-   "label": "Spores and Surfaces",
+   "label": "Spore production and release in mushrooms",
    "themes": [
     "breeding",
     "movement"
@@ -591,7 +591,7 @@
   {
    "unit": "fungi/C06",
    "concept": "fungi:why-identification-is-hard",
-   "label": "Why Identification Is Hard",
+   "label": "Evidence and uncertainty in fungal identification",
    "themes": [
     "identify"
    ]
@@ -599,7 +599,7 @@
   {
    "unit": "fungi/C07",
    "concept": "fungi:when-to-appear",
-   "label": "When to Appear",
+   "label": "Fruiting phenology and survey effort",
    "themes": [
     "seasons"
    ]
@@ -607,7 +607,7 @@
   {
    "unit": "fungi/C08",
    "concept": "fungi:where-does-one-end",
-   "label": "Where Does One End?",
+   "label": "Fungal individuals, clones and their boundaries",
    "themes": [
     "body"
    ]
@@ -615,7 +615,7 @@
   {
    "unit": "fungi/C09",
    "concept": "fungi:more-than-one-life-stage",
-   "label": "More Than One Life Stage",
+   "label": "Fungal life cycles and alternate hosts",
    "themes": [
     "life-cycle"
    ]
@@ -623,7 +623,7 @@
   {
    "unit": "fungi/C10",
    "concept": "fungi:when-a-relationship-changes",
-   "label": "When a Relationship Changes",
+   "label": "Root disease and tree decline",
    "themes": [
     "partners",
     "disturbance"
@@ -632,7 +632,7 @@
   {
    "unit": "fungi/C11",
    "concept": "fungi:people-who-figured-it-out",
-   "label": "People Who Figured It Out",
+   "label": "Attribution in the history of mycology",
    "themes": [
     "people"
    ]
@@ -640,7 +640,7 @@
   {
    "unit": "fungi/C12",
    "concept": "fungi:modern-tools",
-   "label": "Modern Tools",
+   "label": "Microscopy, DNA barcodes and reference databases",
    "themes": [
     "methods"
    ]
@@ -648,7 +648,7 @@
   {
    "unit": "fungi/C13",
    "concept": "fungi:threats-and-conservation",
-   "label": "Threats and Conservation",
+   "label": "Conservation of fungal habitat",
    "themes": [
     "conservation"
    ]
@@ -656,7 +656,7 @@
   {
    "unit": "fungi/B01",
    "concept": "fungi:a-closer-look-at-lichens",
-   "label": "A Closer Look at Lichens",
+   "label": "Lichen structure and carbon balance",
    "themes": [
     "partners",
     "identify"
@@ -665,7 +665,7 @@
   {
    "unit": "fungi/B02",
    "concept": "fungi:a-forest-below-ground",
-   "label": "A Forest Below Ground",
+   "label": "Carbon transfer between trees",
    "themes": [
     "partners",
     "habitat"
@@ -674,7 +674,7 @@
   {
    "unit": "fungi/B03",
    "concept": "fungi:life-as-a-single-cell",
-   "label": "Life as a Single Cell",
+   "label": "Budding patterns in yeast",
    "themes": [
     "body"
    ]
@@ -682,7 +682,7 @@
   {
    "unit": "fungi/B04",
    "concept": "fungi:the-architecture-of-decay",
-   "label": "The Architecture of Decay",
+   "label": "Wood decay and structural change",
    "themes": [
     "decay"
    ]
@@ -690,7 +690,7 @@
   {
    "unit": "fungi/B05",
    "concept": "fungi:a-spore-on-the-move",
-   "label": "A Spore on the Move",
+   "label": "Ballistospore launch and wind transport of spores",
    "themes": [
     "movement",
     "breeding"
@@ -699,7 +699,7 @@
   {
    "unit": "fungi/B06",
    "concept": "fungi:fungi-in-fresh-water",
-   "label": "Fungi in Fresh Water",
+   "label": "Aquatic fungi and leaf breakdown in streams",
    "themes": [
     "water",
     "habitat"
@@ -708,7 +708,7 @@
   {
    "unit": "fungi/B07",
    "concept": "fungi:the-trouble-with-old-names",
-   "label": "The Trouble with Old Names",
+   "label": "Nomenclatural types and historical fungus records",
    "themes": [
     "identify",
     "people"
@@ -717,7 +717,7 @@
   {
    "unit": "fungi/B08",
    "concept": "fungi:a-year-of-vanishing-acts",
-   "label": "A Year of Vanishing Acts",
+   "label": "Fruiting phenology and long-term survey design",
    "themes": [
     "seasons",
     "methods"
@@ -726,7 +726,7 @@
   {
    "unit": "invertebrates/C01",
    "concept": "invertebrates:small-bodies-useful-clues",
-   "label": "Small Bodies, Useful Clues",
+   "label": "Invertebrate body plans and identification",
    "themes": [
     "identify",
     "body"
@@ -735,7 +735,7 @@
   {
    "unit": "invertebrates/C02",
    "concept": "invertebrates:support-without-a-backbone",
-   "label": "Support Without a Backbone",
+   "label": "Invertebrate skeletons and locomotion",
    "themes": [
     "body"
    ]
@@ -743,7 +743,7 @@
   {
    "unit": "invertebrates/C03",
    "concept": "invertebrates:how-do-you-outgrow-a-skeleton",
-   "label": "How Do You Outgrow a Skeleton?",
+   "label": "Molting and arthropod growth",
    "themes": [
     "life-cycle",
     "body"
@@ -752,7 +752,7 @@
   {
    "unit": "invertebrates/C04",
    "concept": "invertebrates:one-life-several-shapes",
-   "label": "One Life, Several Shapes",
+   "label": "Metamorphosis and insect life cycles",
    "themes": [
     "life-cycle",
     "gardens"
@@ -761,7 +761,7 @@
   {
    "unit": "invertebrates/C05",
    "concept": "invertebrates:walking-gliding-and-flying",
-   "label": "Walking, Gliding and Flying",
+   "label": "Insect locomotion and directed movement",
    "themes": [
     "movement",
     "body"
@@ -770,7 +770,7 @@
   {
    "unit": "invertebrates/C06",
    "concept": "invertebrates:a-mouth-for-the-job",
-   "label": "A Mouth for the Job",
+   "label": "Mouthparts and feeding mechanisms",
    "themes": [
     "food",
     "body",
@@ -780,7 +780,7 @@
   {
    "unit": "invertebrates/C07",
    "concept": "invertebrates:messages-in-motion",
-   "label": "Messages in Motion",
+   "label": "Vibrational and chemical communication",
    "themes": [
     "behavior"
    ]
@@ -788,7 +788,7 @@
   {
    "unit": "invertebrates/C08",
    "concept": "invertebrates:alone-or-together",
-   "label": "Alone or Together",
+   "label": "Solitary and social nesting in bees",
    "themes": [
     "behavior"
    ]
@@ -796,7 +796,7 @@
   {
    "unit": "invertebrates/C09",
    "concept": "invertebrates:reading-the-traces",
-   "label": "Reading the Traces",
+   "label": "Leaf mines and other insect traces",
    "themes": [
     "identify",
     "methods"
@@ -805,7 +805,7 @@
   {
    "unit": "invertebrates/C10",
    "concept": "invertebrates:a-history-of-body-plans",
-   "label": "A History of Body Plans",
+   "label": "Body plans and animal phylogeny",
    "themes": [
     "deep-time"
    ]
@@ -813,7 +813,7 @@
   {
    "unit": "invertebrates/C11",
    "concept": "invertebrates:people-who-figured-it-out",
-   "label": "People Who Figured It Out",
+   "label": "Naturalists, evidence and scientific credit",
    "themes": [
     "people"
    ]
@@ -821,7 +821,7 @@
   {
    "unit": "invertebrates/C12",
    "concept": "invertebrates:modern-tools",
-   "label": "Modern Tools",
+   "label": "Automated monitoring and DNA identification",
    "themes": [
     "methods"
    ]
@@ -829,7 +829,7 @@
   {
    "unit": "invertebrates/C13",
    "concept": "invertebrates:threats-and-conservation",
-   "label": "Threats and Conservation",
+   "label": "Pollinator threats and habitat conservation",
    "themes": [
     "conservation"
    ]
@@ -837,7 +837,7 @@
   {
    "unit": "invertebrates/B01",
    "concept": "invertebrates:a-web-as-an-instrument",
-   "label": "A Web as an Instrument",
+   "label": "Vibration transmission in orb webs",
    "themes": [
     "food",
     "behavior"
@@ -846,7 +846,7 @@
   {
    "unit": "invertebrates/B02",
    "concept": "invertebrates:the-shape-of-a-shell",
-   "label": "The Shape of a Shell",
+   "label": "Gastropod shell growth and form",
    "themes": [
     "body"
    ]
@@ -854,7 +854,7 @@
   {
    "unit": "invertebrates/B03",
    "concept": "invertebrates:a-worm-in-motion",
-   "label": "A Worm in Motion",
+   "label": "Peristaltic locomotion in soft-bodied animals",
    "themes": [
     "movement",
     "decay"
@@ -863,7 +863,7 @@
   {
    "unit": "invertebrates/B04",
    "concept": "invertebrates:two-lives-of-a-dragonfly",
-   "label": "Two Lives of a Dragonfly",
+   "label": "Dragonfly life stages and feeding structures",
    "themes": [
     "life-cycle",
     "water"
@@ -872,7 +872,7 @@
   {
    "unit": "invertebrates/B05",
    "concept": "invertebrates:a-colony-decides",
-   "label": "A Colony Decides",
+   "label": "Collective nest choice in house-hunting ants",
    "themes": [
     "behavior"
    ]
@@ -880,7 +880,7 @@
   {
    "unit": "invertebrates/B06",
    "concept": "invertebrates:hidden-in-a-leaf",
-   "label": "Hidden in a Leaf",
+   "label": "Leaf mines as records of larval feeding",
    "themes": [
     "food",
     "life-cycle",
@@ -890,7 +890,7 @@
   {
    "unit": "invertebrates/B07",
    "concept": "invertebrates:visitors-to-one-flower",
-   "label": "Visitors to One Flower",
+   "label": "Pollinator effectiveness and single-visit studies",
    "themes": [
     "pollination",
     "gardens"
@@ -899,7 +899,7 @@
   {
    "unit": "invertebrates/B08",
    "concept": "invertebrates:the-night-shift",
-   "label": "The Night Shift",
+   "label": "Artificial light at night and moth populations",
    "themes": [
     "conservation",
     "seasons"
@@ -908,7 +908,7 @@
   {
    "unit": "mammals/C01",
    "concept": "mammals:what-makes-a-mammal",
-   "label": "What Makes a Mammal?",
+   "label": "Defining traits of mammals",
    "themes": [
     "identify",
     "body"
@@ -917,7 +917,7 @@
   {
    "unit": "mammals/C02",
    "concept": "mammals:a-trail-without-a-name",
-   "label": "A Trail Without a Name",
+   "label": "Track and trail measurement",
    "themes": [
     "identify",
     "methods"
@@ -926,7 +926,7 @@
   {
    "unit": "mammals/C03",
    "concept": "mammals:the-ground-beneath-a-foot",
-   "label": "The Ground Beneath a Foot",
+   "label": "Foot posture and forelimb function",
    "themes": [
     "identify",
     "movement"
@@ -935,7 +935,7 @@
   {
    "unit": "mammals/C04",
    "concept": "mammals:what-teeth-can-tell-you",
-   "label": "What Teeth Can Tell You",
+   "label": "Mammal teeth and diet",
    "themes": [
     "food",
     "body"
@@ -944,7 +944,7 @@
   {
    "unit": "mammals/C05",
    "concept": "mammals:the-cost-of-staying-warm",
-   "label": "The Cost of Staying Warm",
+   "label": "Thermoregulation and heat budgets in marine mammals",
    "themes": [
     "body",
     "seasons"
@@ -953,7 +953,7 @@
   {
    "unit": "mammals/C06",
    "concept": "mammals:a-world-of-sound-and-scent",
-   "label": "A World of Sound and Scent",
+   "label": "Sensory ecology of echolocation, vision and smell",
    "themes": [
     "behavior"
    ]
@@ -961,7 +961,7 @@
   {
    "unit": "mammals/C07",
    "concept": "mammals:before-and-after-birth",
-   "label": "Before and After Birth",
+   "label": "Mammalian reproduction and early development",
    "themes": [
     "breeding"
    ]
@@ -969,7 +969,7 @@
   {
    "unit": "mammals/C08",
    "concept": "mammals:who-stays-together",
-   "label": "Who Stays Together?",
+   "label": "Social structure and collective movement in mammals",
    "themes": [
     "behavior"
    ]
@@ -977,7 +977,7 @@
   {
    "unit": "mammals/C09",
    "concept": "mammals:time-rest-and-range",
-   "label": "Time, Rest and Range",
+   "label": "Activity patterns and movement estimates",
    "themes": [
     "seasons",
     "movement"
@@ -986,7 +986,7 @@
   {
    "unit": "mammals/C10",
    "concept": "mammals:a-family-tree-in-fragments",
-   "label": "A Family Tree in Fragments",
+   "label": "Evolution of the mammalian jaw and middle ear",
    "themes": [
     "deep-time"
    ]
@@ -994,7 +994,7 @@
   {
    "unit": "mammals/C11",
    "concept": "mammals:people-who-figured-it-out",
-   "label": "People Who Figured It Out",
+   "label": "Field records, provenance and research credit",
    "themes": [
     "people"
    ]
@@ -1002,7 +1002,7 @@
   {
    "unit": "mammals/C12",
    "concept": "mammals:modern-tools",
-   "label": "Modern Tools",
+   "label": "Camera traps and the integration of tracking data",
    "themes": [
     "methods"
    ]
@@ -1010,7 +1010,7 @@
   {
    "unit": "mammals/C13",
    "concept": "mammals:threats-and-conservation",
-   "label": "Threats and Conservation",
+   "label": "Road mitigation and human disturbance",
    "themes": [
     "conservation"
    ]
@@ -1018,7 +1018,7 @@
   {
    "unit": "mammals/B01",
    "concept": "mammals:flight-after-dark",
-   "label": "Flight After Dark",
+   "label": "Bat wing shape and turning flight",
    "themes": [
     "movement",
     "behavior"
@@ -1027,7 +1027,7 @@
   {
    "unit": "mammals/B02",
    "concept": "mammals:back-to-water",
-   "label": "Back to Water",
+   "label": "Aquatic mammals: breathing, limbs and ancestry",
    "themes": [
     "water",
     "deep-time"
@@ -1036,7 +1036,7 @@
   {
    "unit": "mammals/B03",
    "concept": "mammals:the-smallest-night-visitor",
-   "label": "The Smallest Night Visitor",
+   "label": "Torpor, hibernation and bat energy budgets",
    "themes": [
     "behavior",
     "gardens"
@@ -1045,7 +1045,7 @@
   {
    "unit": "mammals/B04",
    "concept": "mammals:builders-and-their-neighbors",
-   "label": "Builders and Their Neighbors",
+   "label": "Beaver dams, ponds and wetland neighbors",
    "themes": [
     "habitat",
     "water"
@@ -1054,7 +1054,7 @@
   {
    "unit": "mammals/B05",
    "concept": "mammals:a-long-childhood",
-   "label": "A Long Childhood",
+   "label": "Social learning and teaching in chimpanzees",
    "themes": [
     "breeding"
    ]
@@ -1062,7 +1062,7 @@
   {
    "unit": "mammals/B06",
    "concept": "mammals:the-shape-of-a-herd",
-   "label": "The Shape of a Herd",
+   "label": "Vigilance and group geometry in grazing mammals",
    "themes": [
     "behavior"
    ]
@@ -1070,7 +1070,7 @@
   {
    "unit": "mammals/B07",
    "concept": "mammals:reading-a-trackway",
-   "label": "Reading a Trackway",
+   "label": "Trackway measurement and gait analysis",
    "themes": [
     "identify",
     "methods"
@@ -1079,7 +1079,7 @@
   {
    "unit": "mammals/B08",
    "concept": "mammals:sharing-a-boundary",
-   "label": "Sharing a Boundary",
+   "label": "Wildlife monitoring in spaces shared with people",
    "themes": [
     "behavior",
     "city"
@@ -1088,7 +1088,7 @@
   {
    "unit": "herps/C01",
    "concept": "herps:a-second-look-at-shape",
-   "label": "A Second Look at Shape",
+   "label": "External anatomy of salamanders, lizards and frogs",
    "themes": [
     "identify",
     "body"
@@ -1097,7 +1097,7 @@
   {
    "unit": "herps/C02",
    "concept": "herps:the-boundary-of-the-body",
-   "label": "The Boundary of the Body",
+   "label": "Skin, water balance and gas exchange",
    "themes": [
     "body",
     "water"
@@ -1106,7 +1106,7 @@
   {
    "unit": "herps/C03",
    "concept": "herps:choosing-a-temperature",
-   "label": "Choosing a Temperature",
+   "label": "Behavioral thermoregulation in reptiles",
    "themes": [
     "behavior",
     "body"
@@ -1115,7 +1115,7 @@
   {
    "unit": "herps/C04",
    "concept": "herps:moving-without-the-usual-legs",
-   "label": "Moving Without the Usual Legs",
+   "label": "Legless lizards and snake locomotion",
    "themes": [
     "movement",
     "body"
@@ -1124,7 +1124,7 @@
   {
    "unit": "herps/C05",
    "concept": "herps:how-life-begins",
-   "label": "How Life Begins",
+   "label": "Amphibian and reptile development and life histories",
    "themes": [
     "breeding",
     "life-cycle"
@@ -1133,7 +1133,7 @@
   {
    "unit": "herps/C06",
    "concept": "herps:what-was-that-call-for",
-   "label": "What Was That Call For?",
+   "label": "Frog vocal communication and call function",
    "themes": [
     "behavior",
     "breeding"
@@ -1142,7 +1142,7 @@
   {
    "unit": "herps/C07",
    "concept": "herps:seen-or-overlooked",
-   "label": "Seen or Overlooked",
+   "label": "Coloration, camouflage and detection in frogs",
    "themes": [
     "identify",
     "behavior"
@@ -1151,7 +1151,7 @@
   {
    "unit": "herps/C08",
    "concept": "herps:what-counts-as-care",
-   "label": "What Counts as Care?",
+   "label": "Parental care and hatching timing in glassfrogs",
    "themes": [
     "breeding",
     "behavior"
@@ -1160,7 +1160,7 @@
   {
    "unit": "herps/C09",
    "concept": "herps:when-the-chorus-stops",
-   "label": "When the Chorus Stops",
+   "label": "Acoustic surveys and detection probability",
    "themes": [
     "seasons",
     "conservation"
@@ -1169,7 +1169,7 @@
   {
    "unit": "herps/C10",
    "concept": "herps:branches-through-time",
-   "label": "Branches Through Time",
+   "label": "Phylogenetics and the origin of turtles",
    "themes": [
     "deep-time"
    ]
@@ -1177,7 +1177,7 @@
   {
    "unit": "herps/C11",
    "concept": "herps:people-who-figured-it-out",
-   "label": "People Who Figured It Out",
+   "label": "Attribution and the research record in herpetology",
    "themes": [
     "people"
    ]
@@ -1185,7 +1185,7 @@
   {
    "unit": "herps/C12",
    "concept": "herps:modern-tools",
-   "label": "Modern Tools",
+   "label": "Survey technology and the integration of records",
    "themes": [
     "methods"
    ]
@@ -1193,7 +1193,7 @@
   {
    "unit": "herps/C13",
    "concept": "herps:threats-and-conservation",
-   "label": "Threats and Conservation",
+   "label": "Conservation threats and the evaluation of interventions",
    "themes": [
     "conservation"
    ]
@@ -1201,7 +1201,7 @@
   {
    "unit": "herps/B01",
    "concept": "herps:a-shell-in-motion",
-   "label": "A Shell in Motion",
+   "label": "Breathing and locomotion in turtles",
    "themes": [
     "body",
     "movement"
@@ -1210,7 +1210,7 @@
   {
    "unit": "herps/B02",
    "concept": "herps:the-mechanics-of-a-strike",
-   "label": "The Mechanics of a Strike",
+   "label": "Strike kinematics and swallowing in snakes",
    "themes": [
     "food",
     "body"
@@ -1219,7 +1219,7 @@
   {
    "unit": "herps/B03",
    "concept": "herps:a-tail-lost-and-regained",
-   "label": "A Tail Lost and Regained",
+   "label": "Tail autotomy and regeneration in lizards",
    "themes": [
     "body"
    ]
@@ -1227,7 +1227,7 @@
   {
    "unit": "herps/B04",
    "concept": "herps:the-many-ways-to-be-a-salamander",
-   "label": "The Many Ways to Be a Salamander",
+   "label": "Respiration and development in salamanders",
    "themes": [
     "identify",
     "life-cycle"
@@ -1236,7 +1236,7 @@
   {
    "unit": "herps/B05",
    "concept": "herps:hidden-limbs-and-burrowing",
-   "label": "Hidden Limbs and Burrowing",
+   "label": "Limb loss and limbless locomotion",
    "themes": [
     "body",
     "habitat"
@@ -1245,7 +1245,7 @@
   {
    "unit": "herps/B06",
    "concept": "herps:a-chorus-by-ear",
-   "label": "A Chorus by Ear",
+   "label": "Auditory scene analysis in frog choruses",
    "themes": [
     "behavior",
     "identify"
@@ -1254,7 +1254,7 @@
   {
    "unit": "herps/B07",
    "concept": "herps:parents-on-the-move",
-   "label": "Parents on the Move",
+   "label": "Parental transport and spatial memory in poison frogs",
    "themes": [
     "breeding",
     "movement"
@@ -1263,7 +1263,7 @@
   {
    "unit": "herps/B08",
    "concept": "herps:a-crossing-through-time",
-   "label": "A Crossing Through Time",
+   "label": "Monitoring amphibian road crossings",
    "themes": [
     "movement",
     "conservation"
@@ -1272,7 +1272,7 @@
   {
    "unit": "marine/C01",
    "concept": "marine:what-kind-of-life-is-that",
-   "label": "What Kind of Life Is That?",
+   "label": "Classifying marine life by attachment and movement",
    "themes": [
     "identify"
    ]
@@ -1280,7 +1280,7 @@
   {
    "unit": "marine/C02",
    "concept": "marine:seeing-through-water",
-   "label": "Seeing Through Water",
+   "label": "Light, color and water clarity in underwater observation",
    "themes": [
     "water",
     "methods"
@@ -1289,7 +1289,7 @@
   {
    "unit": "marine/C03",
    "concept": "marine:layers-in-motion",
-   "label": "Layers in Motion",
+   "label": "Ocean layering and vertical circulation",
    "themes": [
     "water",
     "habitat"
@@ -1298,7 +1298,7 @@
   {
    "unit": "marine/C04",
    "concept": "marine:the-rhythm-of-exposure",
-   "label": "The Rhythm of Exposure",
+   "label": "Tides and the intertidal zone",
    "themes": [
     "water",
     "seasons"
@@ -1307,7 +1307,7 @@
   {
    "unit": "marine/C05",
    "concept": "marine:going-with-the-flow",
-   "label": "Going with the Flow",
+   "label": "Plankton transport and vertical migration",
    "themes": [
     "water",
     "movement"
@@ -1316,7 +1316,7 @@
   {
    "unit": "marine/C06",
    "concept": "marine:where-the-energy-begins",
-   "label": "Where the Energy Begins",
+   "label": "Primary production and deep-sea energy sources",
    "themes": [
     "food"
    ]
@@ -1324,7 +1324,7 @@
   {
    "unit": "marine/C07",
    "concept": "marine:living-architecture",
-   "label": "Living Architecture",
+   "label": "Coral reef construction and bleaching",
    "themes": [
     "habitat",
     "body"
@@ -1333,7 +1333,7 @@
   {
    "unit": "marine/C08",
    "concept": "marine:where-the-young-settle",
-   "label": "Where the Young Settle",
+   "label": "Coral reproduction, settlement and recruitment",
    "themes": [
     "breeding",
     "life-cycle"
@@ -1342,7 +1342,7 @@
   {
    "unit": "marine/C09",
    "concept": "marine:life-beyond-daylight",
-   "label": "Life Beyond Daylight",
+   "label": "Deep ocean light and food supply",
    "themes": [
     "habitat"
    ]
@@ -1350,7 +1350,7 @@
   {
    "unit": "marine/C10",
    "concept": "marine:an-ocean-through-time",
-   "label": "An Ocean Through Time",
+   "label": "Reconstructing past sea levels from fossil reefs",
    "themes": [
     "deep-time"
    ]
@@ -1358,7 +1358,7 @@
   {
    "unit": "marine/C11",
    "concept": "marine:people-who-figured-it-out",
-   "label": "People Who Figured It Out",
+   "label": "Ocean knowledge, evidence and scientific credit",
    "themes": [
     "people"
    ]
@@ -1366,7 +1366,7 @@
   {
    "unit": "marine/C12",
    "concept": "marine:modern-tools",
-   "label": "Modern Tools",
+   "label": "Ocean observing instruments and sampling scale",
    "themes": [
     "methods"
    ]
@@ -1374,7 +1374,7 @@
   {
    "unit": "marine/C13",
    "concept": "marine:threats-and-conservation",
-   "label": "Threats and Conservation",
+   "label": "Coral reef stressors and conservation responses",
    "themes": [
     "conservation"
    ]
@@ -1382,7 +1382,7 @@
   {
    "unit": "marine/B01",
    "concept": "marine:inside-a-coral-colony",
-   "label": "Inside a Coral Colony",
+   "label": "Coral polyp anatomy and colony growth",
    "themes": [
     "partners",
     "body"
@@ -1391,7 +1391,7 @@
   {
    "unit": "marine/B02",
    "concept": "marine:a-forest-that-bends",
-   "label": "A Forest That Bends",
+   "label": "Kelp forest structure and drag on flexible seaweeds",
    "themes": [
     "habitat",
     "water"
@@ -1400,7 +1400,7 @@
   {
    "unit": "marine/B03",
    "concept": "marine:small-lives-in-a-drop",
-   "label": "Small Lives in a Drop",
+   "label": "Plankton motion and drift under the microscope",
    "themes": [
     "identify",
     "methods"
@@ -1409,7 +1409,7 @@
   {
    "unit": "marine/B04",
    "concept": "marine:signals-across-distance",
-   "label": "Signals Across Distance",
+   "label": "Sound and light transmission through seawater",
    "themes": [
     "behavior"
    ]
@@ -1417,7 +1417,7 @@
   {
    "unit": "marine/B05",
    "concept": "marine:the-oceans-daily-commute",
-   "label": "The Ocean’s Daily Commute",
+   "label": "Diel vertical migration and light",
    "themes": [
     "movement"
    ]
@@ -1425,7 +1425,7 @@
   {
    "unit": "marine/B06",
    "concept": "marine:an-island-of-energy",
-   "label": "An Island of Energy",
+   "label": "Whale falls and deep-sea succession",
    "themes": [
     "food",
     "habitat"
@@ -1434,7 +1434,7 @@
   {
    "unit": "marine/B07",
    "concept": "marine:following-a-current",
-   "label": "Following a Current",
+   "label": "Drifter tracking and forecast verification",
    "themes": [
     "movement",
     "water"
@@ -1443,7 +1443,7 @@
   {
    "unit": "marine/B08",
    "concept": "marine:a-survey-from-inland",
-   "label": "A Survey from Inland",
+   "label": "Photographic reef monitoring and point sampling",
    "themes": [
     "methods"
    ]
@@ -1451,7 +1451,7 @@
   {
    "unit": "geology/C01",
    "concept": "geology:seeing-the-pieces",
-   "label": "Seeing the Pieces",
+   "label": "Minerals, rocks and the scale of observation",
    "themes": [
     "identify"
    ]
@@ -1459,7 +1459,7 @@
   {
    "unit": "geology/C02",
    "concept": "geology:beyond-color",
-   "label": "Beyond Color",
+   "label": "Physical properties for mineral identification",
    "themes": [
     "identify"
    ]
@@ -1467,7 +1467,7 @@
   {
    "unit": "geology/C03",
    "concept": "geology:from-grains-to-layers",
-   "label": "From Grains to Layers",
+   "label": "Sediment transport, sorting and lithification",
    "themes": [
     "deep-time"
    ]
@@ -1475,7 +1475,7 @@
   {
    "unit": "geology/C04",
    "concept": "geology:cooling-into-rock",
-   "label": "Cooling into Rock",
+   "label": "Igneous rock formation and texture",
    "themes": [
     "deep-time"
    ]
@@ -1483,7 +1483,7 @@
   {
    "unit": "geology/C05",
    "concept": "geology:change-under-pressure",
-   "label": "Change Under Pressure",
+   "label": "Metamorphic rocks and metamorphism",
    "themes": [
     "deep-time"
    ]
@@ -1491,7 +1491,7 @@
   {
    "unit": "geology/C06",
    "concept": "geology:many-routes-through-rock",
-   "label": "Many Routes Through Rock",
+   "label": "The rock cycle and the recycling of rock material",
    "themes": [
     "deep-time",
     "disturbance"
@@ -1500,7 +1500,7 @@
   {
    "unit": "geology/C07",
    "concept": "geology:which-came-first",
-   "label": "Which Came First?",
+   "label": "Relative and numerical dating of rock sequences",
    "themes": [
     "deep-time",
     "methods"
@@ -1509,7 +1509,7 @@
   {
    "unit": "geology/C08",
    "concept": "geology:a-moving-crust",
-   "label": "A Moving Crust",
+   "label": "Plate tectonics and plate boundaries",
    "themes": [
     "deep-time",
     "disturbance"
@@ -1518,7 +1518,7 @@
   {
    "unit": "geology/C09",
    "concept": "geology:what-shaped-this-surface",
-   "label": "What Shaped This Surface?",
+   "label": "Landforms shaped by weathering, erosion and deposition",
    "themes": [
     "disturbance",
     "water"
@@ -1527,7 +1527,7 @@
   {
    "unit": "geology/C10",
    "concept": "geology:the-time-that-is-missing",
-   "label": "The Time That Is Missing",
+   "label": "Unconformities and gaps in the rock record",
    "themes": [
     "deep-time"
    ]
@@ -1535,7 +1535,7 @@
   {
    "unit": "geology/C11",
    "concept": "geology:people-who-figured-it-out",
-   "label": "People Who Figured It Out",
+   "label": "Discovery, credit and evidence in the history of geology",
    "themes": [
     "people"
    ]
@@ -1543,7 +1543,7 @@
   {
    "unit": "geology/C12",
    "concept": "geology:modern-tools",
-   "label": "Modern Tools",
+   "label": "Geologic maps, lidar and spatial uncertainty",
    "themes": [
     "methods"
    ]
@@ -1551,7 +1551,7 @@
   {
    "unit": "geology/C13",
    "concept": "geology:threats-and-conservation",
-   "label": "Threats and Conservation",
+   "label": "Threats to fossil sites and geologic conservation",
    "themes": [
     "conservation"
    ]
@@ -1559,7 +1559,7 @@
   {
    "unit": "geology/B01",
    "concept": "geology:a-fossil-out-of-place",
-   "label": "A Fossil Out of Place",
+   "label": "Biostratigraphy and displaced fossils",
    "themes": [
     "deep-time"
    ]
@@ -1567,7 +1567,7 @@
   {
    "unit": "geology/B02",
    "concept": "geology:reading-a-thin-section",
-   "label": "Reading a Thin Section",
+   "label": "Optical mineralogy in thin section",
    "themes": [
     "methods",
     "identify"
@@ -1576,7 +1576,7 @@
   {
    "unit": "geology/B03",
    "concept": "geology:a-river-changes-course",
-   "label": "A River Changes Course",
+   "label": "Meandering rivers and channel change",
    "themes": [
     "water",
     "disturbance"
@@ -1585,7 +1585,7 @@
   {
    "unit": "geology/B04",
    "concept": "geology:ice-leaves-a-record",
-   "label": "Ice Leaves a Record",
+   "label": "Glacial erosion and deposition",
    "themes": [
     "deep-time",
     "disturbance"
@@ -1594,7 +1594,7 @@
   {
    "unit": "geology/B05",
    "concept": "geology:the-ground-beneath-a-spring",
-   "label": "The Ground Beneath a Spring",
+   "label": "Springs and groundwater flow through rock",
    "themes": [
     "water"
    ]
@@ -1602,7 +1602,7 @@
   {
    "unit": "geology/B06",
    "concept": "geology:ash-as-a-clock",
-   "label": "Ash as a Clock",
+   "label": "Tephrochronology and volcanic ash correlation",
    "themes": [
     "deep-time",
     "methods"
@@ -1611,7 +1611,7 @@
   {
    "unit": "geology/B07",
    "concept": "geology:the-story-in-building-stone",
-   "label": "The Story in Building Stone",
+   "label": "Weathering of building stone",
    "themes": [
     "city",
     "deep-time"
@@ -1620,7 +1620,7 @@
   {
    "unit": "geology/B08",
    "concept": "geology:drawing-below-the-surface",
-   "label": "Drawing Below the Surface",
+   "label": "Geologic cross sections and subsurface interpretation",
    "themes": [
     "methods"
    ]
