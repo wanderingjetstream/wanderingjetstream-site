@@ -5,8 +5,8 @@
  "files": [
   {
    "path": "catalog.json",
-   "bytes": 174848,
-   "sha256": "824e3804d826d058b0f3551c98e128a00ba7df171b5312bc2fd6ec4b02fc3ffc"
+   "bytes": 178435,
+   "sha256": "42e222f3d27dea0fcf4e50084a86558fed3078e05ac33c796b7583f84cf6c534"
   },
   {
    "path": "concepts.json",
@@ -40,8 +40,8 @@
   },
   {
    "path": "courses/herps.json",
-   "bytes": 212025,
-   "sha256": "f1502672c6ca4f0176d9eecb7e92f4f7e640a818201e22a34146822f537e01c7"
+   "bytes": 667314,
+   "sha256": "c2518d4c820dacc9158f54b46f65ccce313c6e950a677cd335b28ff5546da458"
   },
   {
    "path": "courses/invertebrates.json",
@@ -85,8 +85,8 @@
   },
   {
    "path": "sets.json",
-   "bytes": 73007,
-   "sha256": "251bbb38a140a7545d4b09484d25307866bbed9d69971f704985d716dede47c3"
+   "bytes": 73453,
+   "sha256": "12d509da0add9fcb890e6bfd0ed42a79cb21559d336cfcc766e918681969d888"
   }
  ]
 }

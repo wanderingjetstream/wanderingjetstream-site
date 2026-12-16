@@ -1559,7 +1559,7 @@
   {
    "id": "set:unit:herps/C01",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 1: A Second Look at Shape",
+   "title": "Reptiles and amphibians, Unit 1: External anatomy of salamanders, lizards and frogs",
    "cards": [
     "lesson:herps/C01/1",
     "lesson:herps/C01/2",
@@ -1572,7 +1572,7 @@
   {
    "id": "set:unit:herps/C02",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 2: The Boundary of the Body",
+   "title": "Reptiles and amphibians, Unit 2: Skin, water balance and gas exchange",
    "cards": [
     "lesson:herps/C02/1",
     "lesson:herps/C02/2",
@@ -1585,7 +1585,7 @@
   {
    "id": "set:unit:herps/C03",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 3: Choosing a Temperature",
+   "title": "Reptiles and amphibians, Unit 3: Behavioral thermoregulation in reptiles",
    "cards": [
     "lesson:herps/C03/1",
     "lesson:herps/C03/2",
@@ -1598,7 +1598,7 @@
   {
    "id": "set:unit:herps/C04",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 4: Moving Without the Usual Legs",
+   "title": "Reptiles and amphibians, Unit 4: Legless lizards and snake locomotion",
    "cards": [
     "lesson:herps/C04/1",
     "lesson:herps/C04/2",
@@ -1611,7 +1611,7 @@
   {
    "id": "set:unit:herps/C05",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 5: How Life Begins",
+   "title": "Reptiles and amphibians, Unit 5: Amphibian and reptile development and life histories",
    "cards": [
     "lesson:herps/C05/1",
     "lesson:herps/C05/2",
@@ -1624,7 +1624,7 @@
   {
    "id": "set:unit:herps/C06",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 6: What Was That Call For?",
+   "title": "Reptiles and amphibians, Unit 6: Frog vocal communication and call function",
    "cards": [
     "lesson:herps/C06/1",
     "lesson:herps/C06/2",
@@ -1637,7 +1637,7 @@
   {
    "id": "set:unit:herps/C07",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 7: Seen or Overlooked",
+   "title": "Reptiles and amphibians, Unit 7: Coloration, camouflage and detection in frogs",
    "cards": [
     "lesson:herps/C07/1",
     "lesson:herps/C07/2",
@@ -1650,7 +1650,7 @@
   {
    "id": "set:unit:herps/C08",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 8: What Counts as Care?",
+   "title": "Reptiles and amphibians, Unit 8: Parental care and hatching timing in glassfrogs",
    "cards": [
     "lesson:herps/C08/1",
     "lesson:herps/C08/2",
@@ -1663,7 +1663,7 @@
   {
    "id": "set:unit:herps/C09",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 9: When the Chorus Stops",
+   "title": "Reptiles and amphibians, Unit 9: Acoustic surveys and detection probability",
    "cards": [
     "lesson:herps/C09/1",
     "lesson:herps/C09/2",
@@ -1676,7 +1676,7 @@
   {
    "id": "set:unit:herps/C10",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 10: Branches Through Time",
+   "title": "Reptiles and amphibians, Unit 10: Phylogenetics and the origin of turtles",
    "cards": [
     "lesson:herps/C10/1",
     "lesson:herps/C10/2",
@@ -1689,7 +1689,7 @@
   {
    "id": "set:unit:herps/C11",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 11: People Who Figured It Out",
+   "title": "Reptiles and amphibians, Unit 11: Attribution and the research record in herpetology",
    "cards": [
     "lesson:herps/C11/1",
     "lesson:herps/C11/2",
@@ -1702,7 +1702,7 @@
   {
    "id": "set:unit:herps/C12",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 12: Modern Tools",
+   "title": "Reptiles and amphibians, Unit 12: Survey technology and the integration of records",
    "cards": [
     "lesson:herps/C12/1",
     "lesson:herps/C12/2",
@@ -1715,7 +1715,7 @@
   {
    "id": "set:unit:herps/C13",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Unit 13: Threats and Conservation",
+   "title": "Reptiles and amphibians, Unit 13: Conservation threats and the evaluation of interventions",
    "cards": [
     "lesson:herps/C13/1",
     "lesson:herps/C13/2",
@@ -1728,7 +1728,7 @@
   {
    "id": "set:unit:herps/B01",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 1: A Shell in Motion",
+   "title": "Reptiles and amphibians, Bonus 1: Breathing and locomotion in turtles",
    "cards": [
     "lesson:herps/B01/1",
     "lesson:herps/B01/2",
@@ -1741,7 +1741,7 @@
   {
    "id": "set:unit:herps/B02",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 2: The Mechanics of a Strike",
+   "title": "Reptiles and amphibians, Bonus 2: Strike kinematics and swallowing in snakes",
    "cards": [
     "lesson:herps/B02/1",
     "lesson:herps/B02/2",
@@ -1754,7 +1754,7 @@
   {
    "id": "set:unit:herps/B03",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 3: A Tail Lost and Regained",
+   "title": "Reptiles and amphibians, Bonus 3: Tail autotomy and regeneration in lizards",
    "cards": [
     "lesson:herps/B03/1",
     "lesson:herps/B03/2",
@@ -1767,7 +1767,7 @@
   {
    "id": "set:unit:herps/B04",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 4: The Many Ways to Be a Salamander",
+   "title": "Reptiles and amphibians, Bonus 4: Respiration and development in salamanders",
    "cards": [
     "lesson:herps/B04/1",
     "lesson:herps/B04/2",
@@ -1780,7 +1780,7 @@
   {
    "id": "set:unit:herps/B05",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 5: Hidden Limbs and Burrowing",
+   "title": "Reptiles and amphibians, Bonus 5: Limb loss and limbless locomotion",
    "cards": [
     "lesson:herps/B05/1",
     "lesson:herps/B05/2",
@@ -1793,7 +1793,7 @@
   {
    "id": "set:unit:herps/B06",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 6: A Chorus by Ear",
+   "title": "Reptiles and amphibians, Bonus 6: Auditory scene analysis in frog choruses",
    "cards": [
     "lesson:herps/B06/1",
     "lesson:herps/B06/2",
@@ -1806,7 +1806,7 @@
   {
    "id": "set:unit:herps/B07",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 7: Parents on the Move",
+   "title": "Reptiles and amphibians, Bonus 7: Parental transport and spatial memory in poison frogs",
    "cards": [
     "lesson:herps/B07/1",
     "lesson:herps/B07/2",
@@ -1819,7 +1819,7 @@
   {
    "id": "set:unit:herps/B08",
    "kind": "unit",
-   "title": "Reptiles and amphibians, Bonus 8: A Crossing Through Time",
+   "title": "Reptiles and amphibians, Bonus 8: Monitoring amphibian road crossings",
    "cards": [
     "lesson:herps/B08/1",
     "lesson:herps/B08/2",

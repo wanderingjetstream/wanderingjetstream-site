@@ -4455,8 +4455,8 @@
   {
    "id": "herps",
    "title": "Reptiles and amphibians",
-   "subtitle": "The moving patch of sun",
-   "intro": "A patch of sun slips across a clearing. A small animal lifts its chest, stays for a minute and vanishes into the edge of the shade. The air feels just as cool as before. Draw where you first saw the animal and where you lost sight of it. Add one detail that might explain the move. Keep the drawing for the final Walk.",
+   "subtitle": "Reptile and amphibian form, physiology, behavior and conservation",
+   "intro": "This course covers the biology and ecology of reptiles and amphibians at the level of AP Biology and AP Environmental Science: identification by body form, skin and water balance, temperature regulation, movement without legs, reproduction and development, calls and coloration, parental care, chorus surveys, evolutionary relationships and fossils, the history of herpetology, modern survey tools, and threats and conservation. Bonus units extend the course to breathing in turtles, snake strikes and swallowing, tail loss in lizards, salamander respiration and development, burrowing, hearing in frog choruses, tadpole transport and road crossings. Each lesson states its learning objectives and their AP and NGSS codes, presents evidence from published studies and reference texts, and works through an example before a check and a field task. Field tasks are designed for observation from paths, at a distance or from a window, and none calls for catching, handling or approaching reptiles or amphibians, turning logs or stones, or entering water.",
    "author": {
     "kind": "wildway",
     "drafted": "ai",
@@ -4499,32 +4499,32 @@
      "kind": "core",
      "n": 1,
      "label": "Unit 1",
-     "t": "A Second Look at Shape",
+     "t": "External anatomy of salamanders, lizards and frogs",
      "level": 1,
      "lessons": [
       {
        "id": "herps/C01/1",
-       "t": "A lizard in the leaves?"
+       "t": "Body outline and the amphibian and reptile classes"
       },
       {
        "id": "herps/C01/2",
-       "t": "What catches the light?"
+       "t": "Scaled skin and moist skin"
       },
       {
        "id": "herps/C01/3",
-       "t": "Which foot did you count?"
+       "t": "Digit counts on front and hind feet"
       },
       {
        "id": "herps/C01/4",
-       "t": "Which end does the jumping?"
+       "t": "Limb proportions of jumping frogs"
       },
       {
        "id": "herps/C01/5",
-       "t": "How does a foot hold on?"
+       "t": "Toe pads and limb reach in tree frogs"
       },
       {
        "id": "herps/C01/6",
-       "t": "What happens when the wall tilts?"
+       "t": "Posture changes on tilted surfaces"
       }
      ]
     },
@@ -4534,32 +4534,32 @@
      "kind": "core",
      "n": 2,
      "label": "Unit 2",
-     "t": "The Boundary of the Body",
+     "t": "Skin, water balance and gas exchange",
      "level": 1,
      "lessons": [
       {
        "id": "herps/C02/1",
-       "t": "What does a scale keep in?"
+       "t": "Reptile scales as a barrier to water loss"
       },
       {
        "id": "herps/C02/2",
-       "t": "Can a back breathe?"
+       "t": "Cutaneous gas exchange in amphibians"
       },
       {
        "id": "herps/C02/3",
-       "t": "Where are the lungs?"
+       "t": "Respiration in lungless salamanders"
       },
       {
        "id": "herps/C02/4",
-       "t": "Where does a toad take in water?"
+       "t": "Water uptake through the pelvic patch"
       },
       {
        "id": "herps/C02/5",
-       "t": "Why spread the knees?"
+       "t": "Observation and interpretation in hydration behavior"
       },
       {
        "id": "herps/C02/6",
-       "t": "How far from a pond?"
+       "t": "Moisture dependence in terrestrial amphibians"
       }
      ]
     },
@@ -4569,32 +4569,32 @@
      "kind": "core",
      "n": 3,
      "label": "Unit 3",
-     "t": "Choosing a Temperature",
+     "t": "Behavioral thermoregulation in reptiles",
      "level": 2,
      "lessons": [
       {
        "id": "herps/C03/1",
-       "t": "Is cold blood always cold?"
+       "t": "Ectothermy and external heat sources"
       },
       {
        "id": "herps/C03/2",
-       "t": "What matters at a burrow door?"
+       "t": "Matching behavior records to body temperature"
       },
       {
        "id": "herps/C03/3",
-       "t": "Which way faces the sun?"
+       "t": "Basking orientation and heating rate"
       },
       {
        "id": "herps/C03/4",
-       "t": "Why lift the chest?"
+       "t": "Posture in thermoregulation and social display"
       },
       {
        "id": "herps/C03/5",
-       "t": "How wide is the target?"
+       "t": "Target body temperature and time in range"
       },
       {
        "id": "herps/C03/6",
-       "t": "Where will the shadow be?"
+       "t": "Predicting movement between sun and shade"
       }
      ]
     },
@@ -4604,32 +4604,32 @@
      "kind": "core",
      "n": 4,
      "label": "Unit 4",
-     "t": "Moving Without the Usual Legs",
+     "t": "Legless lizards and snake locomotion",
      "level": 2,
      "lessons": [
       {
        "id": "herps/C04/1",
-       "t": "A snake that blinks?"
+       "t": "Eyelids and ear openings in legless lizards"
       },
       {
        "id": "herps/C04/2",
-       "t": "Where does the tail begin?"
+       "t": "Tail proportion and tail regeneration in glass lizards"
       },
       {
        "id": "herps/C04/3",
-       "t": "What does a bend push against?"
+       "t": "Lateral undulation"
       },
       {
        "id": "herps/C04/4",
-       "t": "How do you move in a narrow gap?"
+       "t": "Concertina locomotion"
       },
       {
        "id": "herps/C04/5",
-       "t": "Which parts leave the ground?"
+       "t": "Sidewinding on slippery surfaces"
       },
       {
        "id": "herps/C04/6",
-       "t": "Can a snake go straight?"
+       "t": "Rectilinear locomotion"
       }
      ]
     },
@@ -4639,32 +4639,32 @@
      "kind": "core",
      "n": 5,
      "label": "Unit 5",
-     "t": "How Life Begins",
+     "t": "Amphibian and reptile development and life histories",
      "level": 2,
      "lessons": [
       {
        "id": "herps/C05/1",
-       "t": "What surrounds the embryo?"
+       "t": "Egg coverings in amphibians and reptiles"
       },
       {
        "id": "herps/C05/2",
-       "t": "Which end changes first in your film?"
+       "t": "Frog metamorphosis from tadpole to adult"
       },
       {
        "id": "herps/C05/3",
-       "t": "Is every tailed swimmer a tadpole?"
+       "t": "Frog tadpoles and salamander larvae compared"
       },
       {
        "id": "herps/C05/4",
-       "t": "Where did the swimming stage go?"
+       "t": "Direct development in the eastern red-backed salamander"
       },
       {
        "id": "herps/C05/5",
-       "t": "How many eggs belong together?"
+       "t": "Clutch size and incubation in the eastern ratsnake"
       },
       {
        "id": "herps/C05/6",
-       "t": "What if there is no shell to find?"
+       "t": "Egg laying and live birth in snakes"
       }
      ]
     },
@@ -4674,32 +4674,32 @@
      "kind": "core",
      "n": 6,
      "label": "Unit 6",
-     "t": "What Was That Call For?",
+     "t": "Frog vocal communication and call function",
      "level": 2,
      "lessons": [
       {
        "id": "herps/C06/1",
-       "t": "Where does the sound start?"
+       "t": "Sound production and the vocal sac in frogs"
       },
       {
        "id": "herps/C06/2",
-       "t": "Who is listening?"
+       "t": "Advertisement calls and their receivers"
       },
       {
        "id": "herps/C06/3",
-       "t": "How close is too close?"
+       "t": "Aggressive thresholds and encounter calls"
       },
       {
        "id": "herps/C06/4",
-       "t": "Why did the argument end?"
+       "t": "Accommodation and plasticity in aggressive calling"
       },
       {
        "id": "herps/C06/5",
-       "t": "Which speaker won?"
+       "t": "Female choice in a two-speaker phonotaxis test"
       },
       {
        "id": "herps/C06/6",
-       "t": "Let go or come closer?"
+       "t": "Release calls and distress calls"
       }
      ]
     },
@@ -4709,32 +4709,32 @@
      "kind": "core",
      "n": 7,
      "label": "Unit 7",
-     "t": "Seen or Overlooked",
+     "t": "Coloration, camouflage and detection in frogs",
      "level": 2,
      "lessons": [
       {
        "id": "herps/C07/1",
-       "t": "Which gray is gray?"
+       "t": "Variable color and stable markings in the gray treefrog"
       },
       {
        "id": "herps/C07/2",
-       "t": "What did the folded leg hide?"
+       "t": "Concealed thigh markings and viewing angle"
       },
       {
        "id": "herps/C07/3",
-       "t": "Can bright colors conceal?"
+       "t": "Spatial resolution and distance-dependent visibility"
       },
       {
        "id": "herps/C07/4",
-       "t": "Warning or disguise?"
+       "t": "Aposematism and camouflage at different viewing distances"
       },
       {
        "id": "herps/C07/5",
-       "t": "Does the background matter?"
+       "t": "Factorial design for background and resolution effects"
       },
       {
        "id": "herps/C07/6",
-       "t": "What disappeared from the count?"
+       "t": "Imperfect detection and the inference of absence"
       }
      ]
     },
@@ -4744,32 +4744,32 @@
      "kind": "core",
      "n": 8,
      "label": "Unit 8",
-     "t": "What Counts as Care?",
+     "t": "Parental care and hatching timing in glassfrogs",
      "level": 2,
      "lessons": [
       {
        "id": "herps/C08/1",
-       "t": "Who stayed behind?"
+       "t": "Maternal and paternal care across the glassfrog family"
       },
       {
        "id": "herps/C08/2",
-       "t": "How long is enough?"
+       "t": "Measuring the benefit of brief maternal attendance"
       },
       {
        "id": "herps/C08/3",
-       "t": "What did the visitor do?"
+       "t": "Shelter and attendance as confounded variables"
       },
       {
        "id": "herps/C08/4",
-       "t": "Who sets the birthday?"
+       "t": "Hatching plasticity and developmental rate"
       },
       {
        "id": "herps/C08/5",
-       "t": "What would happen without him?"
+       "t": "Control groups in parental removal experiments"
       },
       {
        "id": "herps/C08/6",
-       "t": "Can you catch a short visit?"
+       "t": "Sampling schedules and the detection of brief events"
       }
      ]
     },
@@ -4779,32 +4779,32 @@
      "kind": "core",
      "n": 9,
      "label": "Unit 9",
-     "t": "When the Chorus Stops",
+     "t": "Acoustic surveys and detection probability",
      "level": 2,
      "lessons": [
       {
        "id": "herps/C09/1",
-       "t": "Which hour went missing?"
+       "t": "Daily calling cycles and survey timing"
       },
       {
        "id": "herps/C09/2",
-       "t": "Is warmer always louder?"
+       "t": "Temperature and nonlinear detection curves"
       },
       {
        "id": "herps/C09/3",
-       "t": "What else was moving?"
+       "t": "Confounded weather variables in field surveys"
       },
       {
        "id": "herps/C09/4",
-       "t": "Whose season is it?"
+       "t": "Breeding phenology and multispecies surveys"
       },
       {
        "id": "herps/C09/5",
-       "t": "What does zero mean?"
+       "t": "Occupancy and imperfect detection"
       },
       {
        "id": "herps/C09/6",
-       "t": "The missing minute"
+       "t": "Survey windows and agreement between methods"
       }
      ]
     },
@@ -4814,32 +4814,32 @@
      "kind": "core",
      "n": 10,
      "label": "Unit 10",
-     "t": "Branches Through Time",
+     "t": "Phylogenetics and the origin of turtles",
      "level": 2,
      "lessons": [
       {
        "id": "herps/C10/1",
-       "t": "Where does a turtle branch?"
+       "t": "Sister groups and the reading of phylogenetic trees"
       },
       {
        "id": "herps/C10/2",
-       "t": "How many witnesses?"
+       "t": "Genomic evidence and the placement of turtles"
       },
       {
        "id": "herps/C10/3",
-       "t": "Can the same evidence change sides?"
+       "t": "Character coding and revised molecular analyses"
       },
       {
        "id": "herps/C10/4",
-       "t": "What came before the shell?"
+       "t": "Transitional fossils and the evolution of the shell"
       },
       {
        "id": "herps/C10/5",
-       "t": "A puzzle under the belly"
+       "t": "Gastralia and the origin of the plastron"
       },
       {
        "id": "herps/C10/6",
-       "t": "A cousin or a grandparent?"
+       "t": "Stem groups, ancestry and missing data"
       }
      ]
     },
@@ -4849,32 +4849,32 @@
      "kind": "core",
      "n": 11,
      "label": "Unit 11",
-     "t": "People Who Figured It Out",
+     "t": "Attribution and the research record in herpetology",
      "level": 2,
      "lessons": [
       {
        "id": "herps/C11/1",
-       "t": "Where did the water go?"
+       "t": "Competing hypotheses for water uptake through skin"
       },
       {
        "id": "herps/C11/2",
-       "t": "Who drew the toes?"
+       "t": "Scientific illustration as research evidence"
       },
       {
        "id": "herps/C11/3",
-       "t": "Whose name is on the drawer?"
+       "t": "Provenance and the attribution of unsigned work"
       },
       {
        "id": "herps/C11/4",
-       "t": "What moved under the skin?"
+       "t": "Hypothesis and test in snake locomotion"
       },
       {
        "id": "herps/C11/5",
-       "t": "Who saw the first minutes?"
+       "t": "Field observation and the evolution of parental care"
       },
       {
        "id": "herps/C11/6",
-       "t": "What did the team measure?"
+       "t": "Authorship, methods and credit for measurements"
       }
      ]
     },
@@ -4884,32 +4884,32 @@
      "kind": "core",
      "n": 12,
      "label": "Unit 12",
-     "t": "Modern Tools",
+     "t": "Survey technology and the integration of records",
      "level": 2,
      "lessons": [
       {
        "id": "herps/C12/1",
-       "t": "A name without a face?"
+       "t": "Environmental DNA and visual encounter surveys"
       },
       {
        "id": "herps/C12/2",
-       "t": "Who supplied the names?"
+       "t": "Reference databases and DNA identification"
       },
       {
        "id": "herps/C12/3",
-       "t": "Why is the frame empty?"
+       "t": "Camera traps and the detection of small animals"
       },
       {
        "id": "herps/C12/4",
-       "t": "A night in six clips"
+       "t": "Sampling effort in acoustic recordings"
       },
       {
        "id": "herps/C12/5",
-       "t": "A line between dots?"
+       "t": "Telemetry and the inference of movement paths"
       },
       {
        "id": "herps/C12/6",
-       "t": "Three clocks, one label?"
+       "t": "Integrating records from several survey methods"
       }
      ]
     },
@@ -4919,32 +4919,32 @@
      "kind": "core",
      "n": 13,
      "label": "Unit 13",
-     "t": "Threats and Conservation",
+     "t": "Conservation threats and the evaluation of interventions",
      "level": 2,
      "lessons": [
       {
        "id": "herps/C13/1",
-       "t": "Which pressure matters here?"
+       "t": "Spatial scale in global threat assessments"
       },
       {
        "id": "herps/C13/2",
-       "t": "Two maps that line up"
+       "t": "Associated threats and local tests"
       },
       {
        "id": "herps/C13/3",
-       "t": "A wave across populations"
+       "t": "Spatial spread of an emerging pathogen"
       },
       {
        "id": "herps/C13/4",
-       "t": "How many or how much?"
+       "t": "Prevalence and intensity of infection"
       },
       {
        "id": "herps/C13/5",
-       "t": "Past the last fence post"
+       "t": "Evaluating road mitigation beyond its edges"
       },
       {
        "id": "herps/C13/6",
-       "t": "Which part of your patch would you keep?"
+       "t": "Designing a testable conservation recommendation"
       }
      ]
     },
@@ -4954,32 +4954,32 @@
      "kind": "bonus",
      "n": 1,
      "label": "Bonus 1",
-     "t": "A Shell in Motion",
+     "t": "Breathing and locomotion in turtles",
      "level": 2,
      "lessons": [
       {
        "id": "herps/B01/1",
-       "t": "Where can a breath fit?"
+       "t": "The shell as shared housing for lungs and limb girdles"
       },
       {
        "id": "herps/B01/2",
-       "t": "One step, one breath?"
+       "t": "Breath timing within the stride cycle"
       },
       {
        "id": "herps/B01/3",
-       "t": "Which wall moves?"
+       "t": "Abdominal muscles in turtle ventilation"
       },
       {
        "id": "herps/B01/4",
-       "t": "A smaller breath"
+       "t": "Tidal volume, breathing frequency and minute ventilation"
       },
       {
        "id": "herps/B01/5",
-       "t": "Does every shell impose the same limit?"
+       "t": "Breathing during terrestrial locomotion across turtle species"
       },
       {
        "id": "herps/B01/6",
-       "t": "A film with no sound"
+       "t": "Sample size and the scope of a physiological claim"
       }
      ]
     },
@@ -4989,32 +4989,32 @@
      "kind": "bonus",
      "n": 2,
      "label": "Bonus 2",
-     "t": "The Mechanics of a Strike",
+     "t": "Strike kinematics and swallowing in snakes",
      "level": 2,
      "lessons": [
       {
        "id": "herps/B02/1",
-       "t": "What started the motion?"
+       "t": "Defensive and predatory strikes"
       },
       {
        "id": "herps/B02/2",
-       "t": "Who holds the record?"
+       "t": "Counterexamples and the ranking of strike performance"
       },
       {
        "id": "herps/B02/3",
-       "t": "How long is a frame?"
+       "t": "Frame rate and elapsed time in high-speed video"
       },
       {
        "id": "herps/B02/4",
-       "t": "Fast or speeding up?"
+       "t": "Average speed and acceleration in a strike"
       },
       {
        "id": "herps/B02/5",
-       "t": "Which side advances?"
+       "t": "Unilateral jaw advance during swallowing"
       },
       {
        "id": "herps/B02/6",
-       "t": "When does pulling become pushing?"
+       "t": "Concertina and undulatory phases of swallowing"
       }
      ]
     },
@@ -5024,32 +5024,32 @@
      "kind": "bonus",
      "n": 3,
      "label": "Bonus 3",
-     "t": "A Tail Lost and Regained",
+     "t": "Tail autotomy and regeneration in lizards",
      "level": 2,
      "lessons": [
       {
        "id": "herps/B03/1",
-       "t": "What leaves with a tail?"
+       "t": "Tail autotomy and the center of mass"
       },
       {
        "id": "herps/B03/2",
-       "t": "Lower to the ground?"
+       "t": "Hind limb posture after tail loss"
       },
       {
        "id": "herps/B03/3",
-       "t": "Same speed, different push"
+       "t": "Ground reaction forces and propulsion"
       },
       {
        "id": "herps/B03/4",
-       "t": "What fills the new tail?"
+       "t": "Tissue structure of a regenerated tail"
       },
       {
        "id": "herps/B03/5",
-       "t": "Which part recovered?"
+       "t": "Partial and complete recovery after regeneration"
       },
       {
        "id": "herps/B03/6",
-       "t": "What was the cost of escape?"
+       "t": "Immediate effects and long-term regrowth"
       }
      ]
     },
@@ -5059,32 +5059,32 @@
      "kind": "bonus",
      "n": 4,
      "label": "Bonus 4",
-     "t": "The Many Ways to Be a Salamander",
+     "t": "Respiration and development in salamanders",
      "level": 2,
      "lessons": [
       {
        "id": "herps/B04/1",
-       "t": "Where does the air meet blood?"
+       "t": "Cutaneous and buccal gas exchange in lungless salamanders"
       },
       {
        "id": "herps/B04/2",
-       "t": "Gone before hatching?"
+       "t": "Transient lung development in lungless salamanders"
       },
       {
        "id": "herps/B04/3",
-       "t": "A message in the tissue"
+       "t": "Marker genes and the identity of developing tissue"
       },
       {
        "id": "herps/B04/4",
-       "t": "Too old to be a larva?"
+       "t": "Paedomorphosis and overwintering larvae in newts"
       },
       {
        "id": "herps/B04/5",
-       "t": "The larger youngster"
+       "t": "Body size as an indicator of maturity"
       },
       {
        "id": "herps/B04/6",
-       "t": "Gills and lungs together?"
+       "t": "Gill and lung ventilation in axolotls"
       }
      ]
     },
@@ -5094,32 +5094,32 @@
      "kind": "bonus",
      "n": 5,
      "label": "Bonus 5",
-     "t": "Hidden Limbs and Burrowing",
+     "t": "Limb loss and limbless locomotion",
      "level": 2,
      "lessons": [
       {
        "id": "herps/B05/1",
-       "t": "A snake with hips?"
+       "t": "Hindlimbs in early snakes"
       },
       {
        "id": "herps/B05/2",
-       "t": "What does a scan add?"
+       "t": "Computed tomography of fossil skulls"
       },
       {
        "id": "herps/B05/3",
-       "t": "Another long body"
+       "t": "X-ray video of caecilian locomotion"
       },
       {
        "id": "herps/B05/4",
-       "t": "Room to fold?"
+       "t": "Concertina locomotion in tunnels"
       },
       {
        "id": "herps/B05/5",
-       "t": "Does the skin follow?"
+       "t": "Skin and backbone independence"
       },
       {
        "id": "herps/B05/6",
-       "t": "What pushed the soil?"
+       "t": "Combined mechanisms in burrowing"
       }
      ]
     },
@@ -5129,32 +5129,32 @@
      "kind": "bonus",
      "n": 6,
      "label": "Bonus 6",
-     "t": "A Chorus by Ear",
+     "t": "Auditory scene analysis in frog choruses",
      "level": 2,
      "lessons": [
       {
        "id": "herps/B06/1",
-       "t": "Can you find one voice?"
+       "t": "Masking and signal recognition thresholds"
       },
       {
        "id": "herps/B06/2",
-       "t": "A quarter turn"
+       "t": "Spatial release from masking"
       },
       {
        "id": "herps/B06/3",
-       "t": "One band or two?"
+       "t": "Carrier frequency and spatial release"
       },
       {
        "id": "herps/B06/4",
-       "t": "Can pitch split the crowd?"
+       "t": "Frequency separation and stream segregation"
       },
       {
        "id": "herps/B06/5",
-       "t": "How long before she moves?"
+       "t": "Response latency as a measure of recognition"
       },
       {
        "id": "herps/B06/6",
-       "t": "One mark or two?"
+       "t": "Independent cues for separating sound sources"
       }
      ]
     },
@@ -5164,32 +5164,32 @@
      "kind": "bonus",
      "n": 7,
      "label": "Bonus 7",
-     "t": "Parents on the Move",
+     "t": "Parental transport and spatial memory in poison frogs",
      "level": 2,
      "lessons": [
       {
        "id": "herps/B07/1",
-       "t": "Who carried the passengers?"
+       "t": "Tadpole transport in poison frogs"
       },
       {
        "id": "herps/B07/2",
-       "t": "Which parent knows the way?"
+       "t": "Sex roles in parental care"
       },
       {
        "id": "herps/B07/3",
-       "t": "Which pool first?"
+       "t": "Spatial memory and route directness"
       },
       {
        "id": "herps/B07/4",
-       "t": "Why hurry one way?"
+       "t": "Travel speed on outward and return trips"
       },
       {
        "id": "herps/B07/5",
-       "t": "When did the map form?"
+       "t": "Exploration and prior knowledge of pools"
       },
       {
        "id": "herps/B07/6",
-       "t": "A scattered family"
+       "t": "Inferring the dispersal of young from adult movements"
       }
      ]
     },
@@ -5199,32 +5199,32 @@
      "kind": "bonus",
      "n": 8,
      "label": "Bonus 8",
-     "t": "A Crossing Through Time",
+     "t": "Monitoring amphibian road crossings",
      "level": 2,
      "lessons": [
       {
        "id": "herps/B08/1",
-       "t": "Where does a crossing begin?"
+       "t": "Stages of passage through crossing structures"
       },
       {
        "id": "herps/B08/2",
-       "t": "A good year for whom?"
+       "t": "Year-to-year variation in crossing rates"
       },
       {
        "id": "herps/B08/3",
-       "t": "Which journey did you count?"
+       "t": "Dispersal and breeding migration in passage totals"
       },
       {
        "id": "herps/B08/4",
-       "t": "Who reached the opening?"
+       "t": "Demographic bias in use of crossing structures"
       },
       {
        "id": "herps/B08/5",
-       "t": "A problem at the edge?"
+       "t": "Road mitigation and fence-end effects"
       },
       {
        "id": "herps/B08/6",
-       "t": "Your return visit"
+       "t": "Auditing a change in passage counts"
       }
      ]
     }
@@ -5236,13 +5236,13 @@
     "lessons": 126
    },
    "walk": {
-    "title": "When would you cross?",
-    "seated": "Sun or shelter?"
+    "title": "Field investigation: which strip between sun and shade to keep",
+    "seated": "Seated investigation: two routes between sun and shade"
    },
    "bundle": {
     "src": "courses/herps.js",
-    "bytes": 162886,
-    "sha256": "40c51b2408847d6f"
+    "bytes": 573254,
+    "sha256": "a81421e93f63a1fe"
    }
   },
   {

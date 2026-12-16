@@ -24,7 +24,7 @@
    "tags": {"regions": ["anywhere"], "habitat": ["garden", "park", "meadow", "woodland"], "setting": ["outdoor", "window", "seated"], "season": ["any"], "level": "introductory"}},
   {"id": "mammals", "style": "strict", "plate": 62,
    "tags": {"regions": ["anywhere"], "habitat": ["woodland", "park", "street"], "setting": ["outdoor", "window", "seated"], "season": ["any"], "level": "introductory"}},
-  {"id": "herps", "plate": 64,
+  {"id": "herps", "style": "strict", "plate": 64,
    "tags": {"regions": ["anywhere"], "habitat": ["woodland", "wetland", "freshwater", "garden"], "setting": ["outdoor", "seated"], "season": ["any"], "level": "introductory"}},
   {"id": "marine", "plate": 67,
    "tags": {"regions": ["anywhere"], "habitat": ["coast", "ocean"], "setting": ["seated"], "season": ["any"], "level": "introductory"}},
