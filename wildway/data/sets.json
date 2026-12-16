@@ -355,7 +355,7 @@
   {
    "id": "set:unit:fish/C01",
    "kind": "unit",
-   "title": "Fish, Unit 1: What Makes a Fish",
+   "title": "Fish, Unit 1: Fish body plans and classification",
    "cards": [
     "lesson:fish/C01/1",
     "lesson:fish/C01/2",
@@ -368,7 +368,7 @@
   {
    "id": "set:unit:fish/C02",
    "kind": "unit",
-   "title": "Fish, Unit 2: Shape Tells You Where It Lives",
+   "title": "Fish, Unit 2: Swimming form and function",
    "cards": [
     "lesson:fish/C02/1",
     "lesson:fish/C02/2",
@@ -381,7 +381,7 @@
   {
    "id": "set:unit:fish/C03",
    "kind": "unit",
-   "title": "Fish, Unit 3: Mouths and Meals",
+   "title": "Fish, Unit 3: Feeding mechanics in fishes",
    "cards": [
     "lesson:fish/C03/1",
     "lesson:fish/C03/2",
@@ -394,7 +394,7 @@
   {
    "id": "set:unit:fish/C04",
    "kind": "unit",
-   "title": "Fish, Unit 4: Fresh, Salt and In Between",
+   "title": "Fish, Unit 4: Osmoregulation across salinity gradients",
    "cards": [
     "lesson:fish/C04/1",
     "lesson:fish/C04/2",
@@ -407,7 +407,7 @@
   {
    "id": "set:unit:fish/C05",
    "kind": "unit",
-   "title": "Fish, Unit 5: Journeys",
+   "title": "Fish, Unit 5: Fish migration and life history routes",
    "cards": [
     "lesson:fish/C05/1",
     "lesson:fish/C05/2",
@@ -420,7 +420,7 @@
   {
    "id": "set:unit:fish/C06",
    "kind": "unit",
-   "title": "Fish, Unit 6: Out of Sight",
+   "title": "Fish, Unit 6: Detection probability and observation bias",
    "cards": [
     "lesson:fish/C06/1",
     "lesson:fish/C06/2",
@@ -433,7 +433,7 @@
   {
    "id": "set:unit:fish/C07",
    "kind": "unit",
-   "title": "Fish, Unit 7: A Breath Underwater",
+   "title": "Fish, Unit 7: Gill structure and ventilation",
    "cards": [
     "lesson:fish/C07/1",
     "lesson:fish/C07/2",
@@ -446,7 +446,7 @@
   {
    "id": "set:unit:fish/C08",
    "kind": "unit",
-   "title": "Fish, Unit 8: Reading a Moving World",
+   "title": "Fish, Unit 8: Sensory guidance of fish movement",
    "cards": [
     "lesson:fish/C08/1",
     "lesson:fish/C08/2",
@@ -459,7 +459,7 @@
   {
    "id": "set:unit:fish/C09",
    "kind": "unit",
-   "title": "Fish, Unit 9: The Next Generation",
+   "title": "Fish, Unit 9: Fish reproduction and early survival",
    "cards": [
     "lesson:fish/C09/1",
     "lesson:fish/C09/2",
@@ -472,7 +472,7 @@
   {
    "id": "set:unit:fish/C10",
    "kind": "unit",
-   "title": "Fish, Unit 10: When a School Turns",
+   "title": "Fish, Unit 10: Collective motion in fish schools",
    "cards": [
     "lesson:fish/C10/1",
     "lesson:fish/C10/2",
@@ -485,7 +485,7 @@
   {
    "id": "set:unit:fish/C11",
    "kind": "unit",
-   "title": "Fish, Unit 11: People Who Figured It Out",
+   "title": "Fish, Unit 11: Evidence and credit in the history of fish biology",
    "cards": [
     "lesson:fish/C11/1",
     "lesson:fish/C11/2",
@@ -498,7 +498,7 @@
   {
    "id": "set:unit:fish/C12",
    "kind": "unit",
-   "title": "Fish, Unit 12: Modern Tools",
+   "title": "Fish, Unit 12: Instruments for tracking and monitoring fish",
    "cards": [
     "lesson:fish/C12/1",
     "lesson:fish/C12/2",
@@ -511,7 +511,7 @@
   {
    "id": "set:unit:fish/C13",
    "kind": "unit",
-   "title": "Fish, Unit 13: Threats and Conservation",
+   "title": "Fish, Unit 13: Habitat threats and conservation of migratory fish",
    "cards": [
     "lesson:fish/C13/1",
     "lesson:fish/C13/2",
@@ -524,7 +524,7 @@
   {
    "id": "set:unit:fish/B01",
    "kind": "unit",
-   "title": "Fish, Bonus 1: A Skeleton of Cartilage",
+   "title": "Fish, Bonus 1: Shark and ray body plans and fin function",
    "cards": [
     "lesson:fish/B01/1",
     "lesson:fish/B01/2",
@@ -537,7 +537,7 @@
   {
    "id": "set:unit:fish/B02",
    "kind": "unit",
-   "title": "Fish, Bonus 2: Built for the Bottom",
+   "title": "Fish, Bonus 2: Flattened body plans in flatfishes and skates",
    "cards": [
     "lesson:fish/B02/1",
     "lesson:fish/B02/2",
@@ -550,7 +550,7 @@
   {
    "id": "set:unit:fish/B03",
    "kind": "unit",
-   "title": "Fish, Bonus 3: Life in a Current",
+   "title": "Fish, Bonus 3: Flow refuging and swimming in vortex wakes",
    "cards": [
     "lesson:fish/B03/1",
     "lesson:fish/B03/2",
@@ -563,7 +563,7 @@
   {
    "id": "set:unit:fish/B04",
    "kind": "unit",
-   "title": "Fish, Bonus 4: The Cost of Buoyancy",
+   "title": "Fish, Bonus 4: Swim bladder gas and buoyancy at depth",
    "cards": [
     "lesson:fish/B04/1",
     "lesson:fish/B04/2",
@@ -576,7 +576,7 @@
   {
    "id": "set:unit:fish/B05",
    "kind": "unit",
-   "title": "Fish, Bonus 5: Light in the Dark",
+   "title": "Fish, Bonus 5: Bioluminescence and light organ behavior",
    "cards": [
     "lesson:fish/B05/1",
     "lesson:fish/B05/2",
@@ -589,7 +589,7 @@
   {
    "id": "set:unit:fish/B06",
    "kind": "unit",
-   "title": "Fish, Bonus 6: A Nursery in Motion",
+   "title": "Fish, Bonus 6: Larval dispersal and orientation",
    "cards": [
     "lesson:fish/B06/1",
     "lesson:fish/B06/2",
@@ -602,7 +602,7 @@
   {
    "id": "set:unit:fish/B07",
    "kind": "unit",
-   "title": "Fish, Bonus 7: Signals in the Water",
+   "title": "Fish, Bonus 7: Electrolocation and electric communication",
    "cards": [
     "lesson:fish/B07/1",
     "lesson:fish/B07/2",
@@ -615,7 +615,7 @@
   {
    "id": "set:unit:fish/B08",
    "kind": "unit",
-   "title": "Fish, Bonus 8: Families Across Oceans",
+   "title": "Fish, Bonus 8: Species identification and range records in sharks",
    "cards": [
     "lesson:fish/B08/1",
     "lesson:fish/B08/2",

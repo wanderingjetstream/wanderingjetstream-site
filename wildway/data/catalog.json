@@ -1284,8 +1284,8 @@
   {
    "id": "fish",
    "title": "Fish",
-   "subtitle": "Reading the water",
-   "intro": "A shadow stops beside a branch. Its head stays still while its tail moves. Is it resting, waiting for a meal or swimming hard to stay in place? Start with two drawings. In one, keep the branch fixed. In the other, keep the fish fixed and show the water moving past it. This course shows how to test each story, even when you go back and the fish is gone.",
+   "subtitle": "Fish form, function and behavior in the field",
+   "intro": "This course covers the biology of fishes at the level of AP Biology and AP Environmental Science: body plans and classification, swimming form and function, feeding mechanics, osmoregulation across salinity gradients, migration and life history, detection and observation bias, gill structure and ventilation, sensory guidance, reproduction and early survival, schooling, the history of fish biology, tracking instruments, and habitat threats and conservation. Bonus units extend the course to cartilaginous fishes, flatfishes, swimming in turbulent flow, buoyancy, bioluminescence, larval dispersal, electric sensing and species range records. Each lesson states its learning objectives and their AP and NGSS codes, presents evidence from published studies and reference texts, and works through an example before a check and a field task. Field tasks are carried out from banks, bridges, paths and windows, with no wading, fishing or handling of fish.",
    "author": {
     "kind": "wildway",
     "drafted": "ai",
@@ -1326,32 +1326,32 @@
      "kind": "core",
      "n": 1,
      "label": "Unit 1",
-     "t": "What Makes a Fish",
+     "t": "Fish body plans and classification",
      "level": 1,
      "lessons": [
       {
        "id": "fish/C01/1",
-       "t": "Would you call every swimmer a fish?"
+       "t": "Air breathing and gill breathing in aquatic vertebrates"
       },
       {
        "id": "fish/C01/2",
-       "t": "Which fins come in pairs?"
+       "t": "Paired and median fins"
       },
       {
        "id": "fish/C01/3",
-       "t": "Does a fish need jaws?"
+       "t": "Jawless fishes and the definition of a fish"
       },
       {
        "id": "fish/C01/4",
-       "t": "What runs behind the head?"
+       "t": "Gill openings and skeletal composition"
       },
       {
        "id": "fish/C01/5",
-       "t": "What is inside a fin?"
+       "t": "Ray-finned and lobe-finned fishes"
       },
       {
        "id": "fish/C01/6",
-       "t": "Where do the land animals fit?"
+       "t": "Lungfishes, coelacanths and tetrapod relationships"
       }
      ]
     },
@@ -1361,32 +1361,32 @@
      "kind": "core",
      "n": 2,
      "label": "Unit 2",
-     "t": "Shape Tells You Where It Lives",
+     "t": "Swimming form and function",
      "level": 1,
      "lessons": [
       {
        "id": "fish/C02/1",
-       "t": "What does a crescent suggest?"
+       "t": "Fusiform bodies and lunate tails"
       },
       {
        "id": "fish/C02/2",
-       "t": "Where does the wave begin?"
+       "t": "Body waves and caudal propulsion"
       },
       {
        "id": "fish/C02/3",
-       "t": "How do you stop without a wall?"
+       "t": "Braking and steering with paired fins"
       },
       {
        "id": "fish/C02/4",
-       "t": "Who gets around the bend?"
+       "t": "Body depth, maneuverability and routine behavior"
       },
       {
        "id": "fish/C02/5",
-       "t": "Can you move without going anywhere?"
+       "t": "Station holding in turbulent flow"
       },
       {
        "id": "fish/C02/6",
-       "t": "Does worldwide mean everywhere?"
+       "t": "Family traits and species distribution"
       }
      ]
     },
@@ -1396,32 +1396,32 @@
      "kind": "core",
      "n": 3,
      "label": "Unit 3",
-     "t": "Mouths and Meals",
+     "t": "Feeding mechanics in fishes",
      "level": 2,
      "lessons": [
       {
        "id": "fish/C03/1",
-       "t": "Which way does the mouth open?"
+       "t": "Mouth position and feeding direction"
       },
       {
        "id": "fish/C03/2",
-       "t": "Did the fish move or did the water move?"
+       "t": "Suction feeding and ram approach"
       },
       {
        "id": "fish/C03/3",
-       "t": "Which strike is stronger?"
+       "t": "Flow speed, intake volume and approach speed"
       },
       {
        "id": "fish/C03/4",
-       "t": "How close is close enough?"
+       "t": "Strike accuracy and gape"
       },
       {
        "id": "fish/C03/5",
-       "t": "What happens after the bite?"
+       "t": "Pharyngeal jaws and prey transport"
       },
       {
        "id": "fish/C03/6",
-       "t": "What fits through a giant mouth?"
+       "t": "Filter feeding in the whale shark"
       }
      ]
     },
@@ -1431,32 +1431,32 @@
      "kind": "core",
      "n": 4,
      "label": "Unit 4",
-     "t": "Fresh, Salt and In Between",
+     "t": "Osmoregulation across salinity gradients",
      "level": 2,
      "lessons": [
       {
        "id": "fish/C04/1",
-       "t": "Where does the sea begin?"
+       "t": "Estuaries, brackish water and salinity variation"
       },
       {
        "id": "fish/C04/2",
-       "t": "What slips in?"
+       "t": "Osmotic water gain and ion loss in fresh water"
       },
       {
        "id": "fish/C04/3",
-       "t": "Why make so much urine?"
+       "t": "Kidney function in freshwater teleosts"
       },
       {
        "id": "fish/C04/4",
-       "t": "Why drink the sea?"
+       "t": "Water balance in marine teleosts"
       },
       {
        "id": "fish/C04/5",
-       "t": "Can a gill change jobs?"
+       "t": "Gill ionocytes and ion transport"
       },
       {
        "id": "fish/C04/6",
-       "t": "When does preparation start?"
+       "t": "Smolt development and seawater preparation"
       }
      ]
     },
@@ -1466,32 +1466,32 @@
      "kind": "core",
      "n": 5,
      "label": "Unit 5",
-     "t": "Journeys",
+     "t": "Fish migration and life history routes",
      "level": 2,
      "lessons": [
       {
        "id": "fish/C05/1",
-       "t": "Is the ocean compulsory?"
+       "t": "Species identity and migratory life history"
       },
       {
        "id": "fish/C05/2",
-       "t": "What makes a traveler ready?"
+       "t": "Smolting and preparation for seawater entry"
       },
       {
        "id": "fish/C05/3",
-       "t": "Which way is home?"
+       "t": "Anadromy and catadromy"
       },
       {
        "id": "fish/C05/4",
-       "t": "Who carried the young traveler?"
+       "t": "Larval drift and transport by ocean currents"
       },
       {
        "id": "fish/C05/5",
-       "t": "How far can a freshwater journey go?"
+       "t": "Potamodromy and migration within fresh water"
       },
       {
        "id": "fish/C05/6",
-       "t": "What happened between the pings?"
+       "t": "Acoustic telemetry and gaps in detection records"
       }
      ]
     },
@@ -1501,32 +1501,32 @@
      "kind": "core",
      "n": 6,
      "label": "Unit 6",
-     "t": "Out of Sight",
+     "t": "Detection probability and observation bias",
      "level": 2,
      "lessons": [
       {
        "id": "fish/C06/1",
-       "t": "What does a zero mean?"
+       "t": "Imperfect detection and the meaning of a zero"
       },
       {
        "id": "fish/C06/2",
-       "t": "Who is easy to see?"
+       "t": "Species differences in detection probability"
       },
       {
        "id": "fish/C06/3",
-       "t": "Will clear water solve it?"
+       "t": "Environmental covariates and species specific detection"
       },
       {
        "id": "fish/C06/4",
-       "t": "Did the fish leave or did the light change?"
+       "t": "Diel activity and the timing of surveys"
       },
       {
        "id": "fish/C06/5",
-       "t": "Did the seabed rise?"
+       "t": "Deep scattering layers and the interpretation of sonar"
       },
       {
        "id": "fish/C06/6",
-       "t": "How many fish made that echo?"
+       "t": "Sampling windows and the limits of abundance estimates"
       }
      ]
     },
@@ -1536,32 +1536,32 @@
      "kind": "core",
      "n": 7,
      "label": "Unit 7",
-     "t": "A Breath Underwater",
+     "t": "Gill structure and ventilation",
      "level": 2,
      "lessons": [
       {
        "id": "fish/C07/1",
-       "t": "How much surface fits under a cover?"
+       "t": "Gill filaments, lamellae and exchange surface area"
       },
       {
        "id": "fish/C07/2",
-       "t": "Why send the blood the other way?"
+       "t": "Countercurrent exchange in the gill"
       },
       {
        "id": "fish/C07/3",
-       "t": "How can a resting fish breathe?"
+       "t": "Buccal and opercular pumping"
       },
       {
        "id": "fish/C07/4",
-       "t": "Must a shark keep swimming?"
+       "t": "Ram ventilation and the claim that sharks must swim"
       },
       {
        "id": "fish/C07/5",
-       "t": "Can an exit become an entrance?"
+       "t": "Alternative ventilation routes in the sturgeon"
       },
       {
        "id": "fish/C07/6",
-       "t": "What changes before daylight?"
+       "t": "Daily cycles of dissolved oxygen"
       }
      ]
     },
@@ -1571,32 +1571,32 @@
      "kind": "core",
      "n": 8,
      "label": "Unit 8",
-     "t": "Reading a Moving World",
+     "t": "Sensory guidance of fish movement",
      "level": 2,
      "lessons": [
       {
        "id": "fish/C08/1",
-       "t": "Which way is upstream?"
+       "t": "Rheotaxis and position holding"
       },
       {
        "id": "fish/C08/2",
-       "t": "Can a cell tell direction?"
+       "t": "Hair cell polarity and labeled lines"
       },
       {
        "id": "fish/C08/3",
-       "t": "Can the wiring find its way back?"
+       "t": "Regeneration and the specificity of neural connections"
       },
       {
        "id": "fish/C08/4",
-       "t": "Are the eyes enough?"
+       "t": "Visual control of position holding"
       },
       {
        "id": "fish/C08/5",
-       "t": "What survives darkness?"
+       "t": "Lateral line sensing in darkness"
       },
       {
        "id": "fish/C08/6",
-       "t": "Did the fish feel the ripple?"
+       "t": "Multisensory control of rheotaxis"
       }
      ]
     },
@@ -1606,32 +1606,32 @@
      "kind": "core",
      "n": 9,
      "label": "Unit 9",
-     "t": "The Next Generation",
+     "t": "Fish reproduction and early survival",
      "level": 2,
      "lessons": [
       {
        "id": "fish/C09/1",
-       "t": "How many chances?"
+       "t": "Fecundity and batch spawning"
       },
       {
        "id": "fish/C09/2",
-       "t": "Are ten eggs enough?"
+       "t": "Egg size, clutch size and random subsamples"
       },
       {
        "id": "fish/C09/3",
-       "t": "Why clean an empty nest?"
+       "t": "Timing of nest preparation before spawning"
       },
       {
        "id": "fish/C09/4",
-       "t": "Does silence mean nothing happened?"
+       "t": "Acoustic and visual cues in clownfish spawning"
       },
       {
        "id": "fish/C09/5",
-       "t": "What counts as care?"
+       "t": "Parental care and egg tending"
       },
       {
        "id": "fish/C09/6",
-       "t": "What is the denominator?"
+       "t": "Hatching success and the choice of denominator"
       }
      ]
     },
@@ -1641,32 +1641,32 @@
      "kind": "core",
      "n": 10,
      "label": "Unit 10",
-     "t": "When a School Turns",
+     "t": "Collective motion in fish schools",
      "level": 2,
      "lessons": [
       {
        "id": "fish/C10/1",
-       "t": "When does a school turn?"
+       "t": "Defining a collective U-turn"
       },
       {
        "id": "fish/C10/2",
-       "t": "Did they slow first?"
+       "t": "Speed and heading fluctuations before a turn"
       },
       {
        "id": "fish/C10/3",
-       "t": "Who gets the first move?"
+       "t": "Front position and the initiation of turns"
       },
       {
        "id": "fish/C10/4",
-       "t": "Does the turn grow louder?"
+       "t": "Propagation of a turn through a school"
       },
       {
        "id": "fish/C10/5",
-       "t": "Does a crowd turn more often?"
+       "t": "Group size and the rate of collective turns"
       },
       {
        "id": "fish/C10/6",
-       "t": "Can simple rules fool you?"
+       "t": "Agent-based models of social conformity"
       }
      ]
     },
@@ -1676,32 +1676,32 @@
      "kind": "core",
      "n": 11,
      "label": "Unit 11",
-     "t": "People Who Figured It Out",
+     "t": "Evidence and credit in the history of fish biology",
      "level": 2,
      "lessons": [
       {
        "id": "fish/C11/1",
-       "t": "Who learns to tell the story?"
+       "t": "Descriptive observation and functional hypotheses"
       },
       {
        "id": "fish/C11/2",
-       "t": "Who reaches the reader?"
+       "t": "Attribution of authorship in agency publications"
       },
       {
        "id": "fish/C11/3",
-       "t": "What did the pressure trace add?"
+       "t": "Pressure measurement and gill ventilation in sturgeon"
       },
       {
        "id": "fish/C11/4",
-       "t": "Who saw the second bite?"
+       "t": "Pharyngeal jaws and prey transport in moray eels"
       },
       {
        "id": "fish/C11/5",
-       "t": "Why did the predictions differ?"
+       "t": "Performance capacity and routine behavior"
       },
       {
        "id": "fish/C11/6",
-       "t": "Who noticed the missing fish?"
+       "t": "Detection probability in video surveys"
       }
      ]
     },
@@ -1711,32 +1711,32 @@
      "kind": "core",
      "n": 12,
      "label": "Unit 12",
-     "t": "Modern Tools",
+     "t": "Instruments for tracking and monitoring fish",
      "level": 2,
      "lessons": [
       {
        "id": "fish/C12/1",
-       "t": "Where did the ping begin?"
+       "t": "Acoustic telemetry and time difference of arrival"
       },
       {
        "id": "fish/C12/2",
-       "t": "What bounced back?"
+       "t": "Echosounders and the deep scattering layer"
       },
       {
        "id": "fish/C12/3",
-       "t": "Can you detect a fish without seeing it?"
+       "t": "Environmental DNA as an indirect survey"
       },
       {
        "id": "fish/C12/4",
-       "t": "Who checks the age reader?"
+       "t": "Otolith age estimation and validation"
       },
       {
        "id": "fish/C12/5",
-       "t": "How deep does a camera see?"
+       "t": "Thermal infrared imaging of river temperature"
       },
       {
        "id": "fish/C12/6",
-       "t": "Which instrument is wrong?"
+       "t": "Integrating telemetry, echo and genetic records"
       }
      ]
     },
@@ -1746,32 +1746,32 @@
      "kind": "core",
      "n": 13,
      "label": "Unit 13",
-     "t": "Threats and Conservation",
+     "t": "Habitat threats and conservation of migratory fish",
      "level": 2,
      "lessons": [
       {
        "id": "fish/C13/1",
-       "t": "What breaks a warm journey?"
+       "t": "Cold-water refuges along migration routes"
       },
       {
        "id": "fish/C13/2",
-       "t": "Can an open route be difficult?"
+       "t": "Velocity and depth criteria for fish passage"
       },
       {
        "id": "fish/C13/3",
-       "t": "Can one shelter fit everyone?"
+       "t": "Flow refuging and body length in trout"
       },
       {
        "id": "fish/C13/4",
-       "t": "Will a cooler pixel do?"
+       "t": "Verifying thermal refuges at depth and over time"
       },
       {
        "id": "fish/C13/5",
-       "t": "Did the work help?"
+       "t": "Separating detection changes from habitat effects"
       },
       {
        "id": "fish/C13/6",
-       "t": "Where will you look twice?"
+       "t": "Setting conservation priorities for a stream reach"
       }
      ]
     },
@@ -1781,32 +1781,32 @@
      "kind": "bonus",
      "n": 1,
      "label": "Bonus 1",
-     "t": "A Skeleton of Cartilage",
+     "t": "Shark and ray body plans and fin function",
      "level": 2,
      "lessons": [
       {
        "id": "fish/B01/1",
-       "t": "Where are the slits?"
+       "t": "Gill slit position in sharks and skates"
       },
       {
        "id": "fish/B01/2",
-       "t": "Is a fin an airplane wing?"
+       "t": "Testing the lift model of shark pectoral fins"
       },
       {
        "id": "fish/B01/3",
-       "t": "What changes with speed?"
+       "t": "Body tilt and swimming speed in leopard sharks"
       },
       {
        "id": "fish/B01/4",
-       "t": "How does a dive begin?"
+       "t": "Pectoral fin vortices and the onset of vertical maneuvers"
       },
       {
        "id": "fish/B01/5",
-       "t": "How many fins make this wave?"
+       "t": "Undulatory waves on stingray pectoral fins"
       },
       {
        "id": "fish/B01/6",
-       "t": "Did both swimmers do the same thing?"
+       "t": "Comparing vertical control in sharks and rays"
       }
      ]
     },
@@ -1816,32 +1816,32 @@
      "kind": "bonus",
      "n": 2,
      "label": "Bonus 2",
-     "t": "Built for the Bottom",
+     "t": "Flattened body plans in flatfishes and skates",
      "level": 2,
      "lessons": [
       {
        "id": "fish/B02/1",
-       "t": "Which side is up?"
+       "t": "Eye migration in winter flounder"
       },
       {
        "id": "fish/B02/2",
-       "t": "Does settling finish the story?"
+       "t": "Settlement and the completion of metamorphosis"
       },
       {
        "id": "fish/B02/3",
-       "t": "Where does the head end?"
+       "t": "Disc outline and dorsal features of the big skate"
       },
       {
        "id": "fish/B02/4",
-       "t": "What would the lower camera see?"
+       "t": "Ventral landmarks and paired views"
       },
       {
        "id": "fish/B02/5",
-       "t": "Is the upper face a back?"
+       "t": "Dorsal surface of a skate and eyed side of a flounder"
       },
       {
        "id": "fish/B02/6",
-       "t": "How much of a picture is enough?"
+       "t": "Diagnostic features for flatfish identification"
       }
      ]
     },
@@ -1851,32 +1851,32 @@
      "kind": "bonus",
      "n": 3,
      "label": "Bonus 3",
-     "t": "Life in a Current",
+     "t": "Flow refuging and swimming in vortex wakes",
      "level": 2,
      "lessons": [
       {
        "id": "fish/B03/1",
-       "t": "What counts as moving?"
+       "t": "Swimming relative to the water and to the bank"
       },
       {
        "id": "fish/B03/2",
-       "t": "Who sets the tempo?"
+       "t": "Tail-beat frequency and vortex shedding"
       },
       {
        "id": "fish/B03/3",
-       "t": "How wide is the refuge?"
+       "t": "Refuge width relative to body length"
       },
       {
        "id": "fish/B03/4",
-       "t": "How do you map an invisible curl?"
+       "t": "Particle image velocimetry and flow mapping"
       },
       {
        "id": "fish/B03/5",
-       "t": "Is a slower tail cheaper?"
+       "t": "Tail-beat frequency and the energetic cost of swimming"
       },
       {
        "id": "fish/B03/6",
-       "t": "Why dash out?"
+       "t": "Refuge use and departures from a wake"
       }
      ]
     },
@@ -1886,32 +1886,32 @@
      "kind": "bonus",
      "n": 4,
      "label": "Bonus 4",
-     "t": "The Cost of Buoyancy",
+     "t": "Swim bladder gas and buoyancy at depth",
      "level": 2,
      "lessons": [
       {
        "id": "fish/B04/1",
-       "t": "How deep is a migration?"
+       "t": "Daily vertical migration of European eels"
       },
       {
        "id": "fish/B04/2",
-       "t": "What happens to the gas?"
+       "t": "Gas compression and hydrostatic pressure"
       },
       {
        "id": "fish/B04/3",
-       "t": "What does neutral mean?"
+       "t": "Neutral buoyancy and the cost of holding depth"
       },
       {
        "id": "fish/B04/4",
-       "t": "Can a passive step cost energy?"
+       "t": "Gas secretion and the energy budget of the swim bladder"
       },
       {
        "id": "fish/B04/5",
-       "t": "Where can the gas go?"
+       "t": "Gas resorption during ascent"
       },
       {
        "id": "fish/B04/6",
-       "t": "Did one fish work harder?"
+       "t": "Buoyancy adjustment and active control of depth"
       }
      ]
     },
@@ -1921,32 +1921,32 @@
      "kind": "bonus",
      "n": 5,
      "label": "Bonus 5",
-     "t": "Light in the Dark",
+     "t": "Bioluminescence and light organ behavior",
      "level": 2,
      "lessons": [
       {
        "id": "fish/B05/1",
-       "t": "Who makes the light?"
+       "t": "Symbiotic light organs in the splitfin flashlight fish"
       },
       {
        "id": "fish/B05/2",
-       "t": "How long is a blink?"
+       "t": "Blink frequency and exposure time"
       },
       {
        "id": "fish/B05/3",
-       "t": "Why leave a light on?"
+       "t": "Light organ exposure in the presence of prey"
       },
       {
        "id": "fish/B05/4",
-       "t": "What if the light fails?"
+       "t": "Nonluminous controls in behavioral experiments"
       },
       {
        "id": "fish/B05/5",
-       "t": "Must everyone flash?"
+       "t": "Bioluminescence and nighttime schooling"
       },
       {
        "id": "fish/B05/6",
-       "t": "Did it switch off?"
+       "t": "Separating feeding and social functions of a flash"
       }
      ]
     },
@@ -1956,32 +1956,32 @@
      "kind": "bonus",
      "n": 6,
      "label": "Bonus 6",
-     "t": "A Nursery in Motion",
+     "t": "Larval dispersal and orientation",
      "level": 2,
      "lessons": [
       {
        "id": "fish/B06/1",
-       "t": "When is a nursery reached?"
+       "t": "Pelagic larvae and settlement in winter flounder"
       },
       {
        "id": "fish/B06/2",
-       "t": "Can a tiny fish hold a bearing?"
+       "t": "Heading and track in drifting larvae"
       },
       {
        "id": "fish/B06/3",
-       "t": "Can you follow the sun?"
+       "t": "Sun compass orientation in settlement-stage larvae"
       },
       {
        "id": "fish/B06/4",
-       "t": "Who keeps the course?"
+       "t": "Group orientation and path straightness"
       },
       {
        "id": "fish/B06/5",
-       "t": "Is a little faster enough?"
+       "t": "Swimming speed relative to an opposing current"
       },
       {
        "id": "fish/B06/6",
-       "t": "Was there a guide?"
+       "t": "Leaders and collective orientation in larval groups"
       }
      ]
     },
@@ -1991,32 +1991,32 @@
      "kind": "bonus",
      "n": 7,
      "label": "Bonus 7",
-     "t": "Signals in the Water",
+     "t": "Electrolocation and electric communication",
      "level": 2,
      "lessons": [
       {
        "id": "fish/B07/1",
-       "t": "Where does the signal begin?"
+       "t": "Active electrolocation in weakly electric fish"
       },
       {
        "id": "fish/B07/2",
-       "t": "Can two targets look like one?"
+       "t": "Spatial acuity of the electric sense"
       },
       {
        "id": "fish/B07/3",
-       "t": "Why slide past twice?"
+       "t": "Motion cues and signal extraction"
       },
       {
        "id": "fish/B07/4",
-       "t": "What is a chirp?"
+       "t": "Chirps as modulations of a regular discharge"
       },
       {
        "id": "fish/B07/5",
-       "t": "Does the neighbor matter?"
+       "t": "Distance and frequency difference in chirping"
       },
       {
        "id": "fish/B07/6",
-       "t": "Who changed the field?"
+       "t": "Communication compared with object sensing"
       }
      ]
     },
@@ -2026,32 +2026,32 @@
      "kind": "bonus",
      "n": 8,
      "label": "Bonus 8",
-     "t": "Families Across Oceans",
+     "t": "Species identification and range records in sharks",
      "level": 2,
      "lessons": [
       {
        "id": "fish/B08/1",
-       "t": "How many species fit a label?"
+       "t": "Family-level and species-level identification"
       },
       {
        "id": "fish/B08/2",
-       "t": "What should you measure?"
+       "t": "Diagnostic proportions in the longfin mako"
       },
       {
        "id": "fish/B08/3",
-       "t": "How far does the evidence reach?"
+       "t": "Geographic range and individual occurrence records"
       },
       {
        "id": "fish/B08/4",
-       "t": "Where did the stripes go?"
+       "t": "Changes in markings with age in the tiger shark"
       },
       {
        "id": "fish/B08/5",
-       "t": "Does overlap imply kinship?"
+       "t": "Range overlap and family classification"
       },
       {
        "id": "fish/B08/6",
-       "t": "What can you publish?"
+       "t": "Defensible claims from incomplete records"
       }
      ]
     }
@@ -2063,13 +2063,13 @@
     "lessons": 126
    },
    "walk": {
-    "title": "Where would you look twice?",
-    "seated": "One bend through two lenses"
+    "title": "Field investigation: choosing which of two stream sections to resurvey",
+    "seated": "Seated investigation: one bend recorded by two methods"
    },
    "bundle": {
     "src": "courses/fish.js",
-    "bytes": 167404,
-    "sha256": "666b9d6af36e42a0"
+    "bytes": 582425,
+    "sha256": "3d0dcb370f01d57f"
    }
   },
   {

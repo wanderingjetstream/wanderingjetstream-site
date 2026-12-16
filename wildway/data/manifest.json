@@ -5,8 +5,8 @@
  "files": [
   {
    "path": "catalog.json",
-   "bytes": 168755,
-   "sha256": "7a48fa0b358f67e2bca3eb5d443f1c687feec3b590e903d83d29ae7b61546f2f"
+   "bytes": 171863,
+   "sha256": "162cc97fd35b8516f6a9cad96ea7e383c5cdda253ca1263667ef4d5faa7218ca"
   },
   {
    "path": "concepts.json",
@@ -25,8 +25,8 @@
   },
   {
    "path": "courses/fish.json",
-   "bytes": 215268,
-   "sha256": "0f5731800e946e8a790eebaa47dcc9977f226f71db614770d6588019e22a225e"
+   "bytes": 676231,
+   "sha256": "1e424230f7d29cf7a93061d0df68b9c8b7733c7e031bfbeae0a2ba1480ffaa7a"
   },
   {
    "path": "courses/fungi.json",
@@ -85,8 +85,8 @@
   },
   {
    "path": "sets.json",
-   "bytes": 72188,
-   "sha256": "0a1b4fd8abceee83deb959926b477181db335e8665a742d8f051119a0895a412"
+   "bytes": 72594,
+   "sha256": "2c3d11dfe8f786a1bb0d5064524351afcdce63833386a5fb24616ceaaf231af0"
   }
  ]
 }
