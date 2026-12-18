@@ -67,10 +67,6 @@ section.band h2{font-size:30px}
 .flow figcaption::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--forest);color:var(--on-forest);font-weight:700;font-size:14px;margin-right:8px}
 @media (max-width:800px){.flow{grid-template-columns:1fr}}
 .split{margin-top:18px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-m);padding:16px}
-.bar{display:flex;height:34px;border-radius:8px;overflow:hidden;margin:10px 0 8px;font-size:13px;font-weight:600}
-.bar span{display:grid;place-items:center;color:#fff}
-.bar .c{background:#5C625A;flex:3}.bar .l,.bar .n,.bar .i{flex:1}
-.bar .l{background:#245B40}.bar .n{background:#347653}.bar .i{background:#4F8A69}
 .legend{font-size:15px;color:var(--text-2)}
 footer{border-top:1px solid var(--border);padding:24px 0 40px;color:var(--muted);font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -124,7 +120,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .illus{position:absolute;bottom:8px;right:8px;font-size:11px;background:rgba(255,253,247,.9);color:#20241F;border-radius:6px;padding:1px 6px;font-style:italic}
 .gold{background:var(--gold-soft);border:2px solid var(--gold);border-radius:var(--r-l);padding:18px;text-align:center}
 .gold .medal{width:64px;height:64px;border-radius:50%;background:var(--gold);margin:0 auto 10px;display:grid;place-items:center;color:#fff;font:700 28px var(--serif)}
-.src{font-size:13px;color:var(--muted);margin-top:8px}
+.src{font-size:13px;color:var(--muted);margin-top:8px;overflow-wrap:anywhere}
 .crop{display:block;width:100%;aspect-ratio:1;overflow:hidden;border-radius:12px;border:1px solid var(--border)}
 .crop{background:#fff}.crop img{width:100%;height:100%;object-fit:contain}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -269,3 +265,4 @@ button.chip[aria-pressed="true"]{background:var(--forest);color:var(--on-forest)
 .choice .why{display:block;overflow-wrap:anywhere;margin-top:8px;font-size:15px;line-height:1.4;color:var(--text-2)}
 .recap .codes{display:block;font-size:13px;color:var(--text-2);margin-top:2px}
 .terms{margin:12px 0;overflow-wrap:anywhere}.terms dt{font-weight:600;margin-top:10px}.terms dd{margin:2px 0 0;color:var(--text-2);font-size:15px;line-height:1.4}
+.chips .chip{min-width:0;max-width:100%;overflow-wrap:anywhere}

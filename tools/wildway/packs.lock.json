@@ -1,0 +1,76 @@
+{
+  "source": "wanderingjetstream/bird-data",
+  "commit": "bb069f32803760cd00567f3ed852e69435751085",
+  "packs": [
+    {
+      "id": "birds",
+      "path": "coursepacks/birds/pack.json",
+      "version": "1.0.0",
+      "sha256": "dc8b06ef5be4395bc8ed200410250ddffcbe9c4fc434a430114d830c0fcfd19c",
+      "json_sha256": "a272fef67fcc18fe5f64a41422276e960c9bf0816bc9f479997a3130013cb10b"
+    },
+    {
+      "id": "plants",
+      "path": "coursepacks/plants/pack.json",
+      "version": "1.0.0",
+      "sha256": "2d2034f4149fb00835e742dbf12e23615de9d0fad1fa1c2d62ad595cf8c15fe8",
+      "json_sha256": "2b6d3cdc37e7e9a5fb71bb154e8a93a01075bf1398c9a107bae597c04265b683"
+    },
+    {
+      "id": "fish",
+      "path": "coursepacks/fish/pack.json",
+      "version": "1.0.0",
+      "sha256": "f8fc3d17f52d9988030580686fb6ee23cac910629e9c4f3402d9a6c7c931b019",
+      "json_sha256": "470f9206c644fd5e0d607597b03bca467667d717a01622950eafb59a0d2c4071"
+    },
+    {
+      "id": "fungi",
+      "path": "coursepacks/fungi/pack.json",
+      "version": "1.0.0",
+      "sha256": "b4983433c65414a7fbb4e8ff34351f56ca6a9a24fca37c149ec5ec1656e59e77",
+      "json_sha256": "50fc1a9d00e879f18dd4084a1b5d9b8ca2919f5525476213ec143e0f8c578f12"
+    },
+    {
+      "id": "invertebrates",
+      "path": "coursepacks/invertebrates/pack.json",
+      "version": "1.0.0",
+      "sha256": "ddecda73a59bf10792cd2a3f53a4848dded03a51c9feda3359b965490017210e",
+      "json_sha256": "d9a9827098c9dc19972c6375a3bdfaf08bdadd4b3d3f8012cb0743ca25e8d532"
+    },
+    {
+      "id": "mammals",
+      "path": "coursepacks/mammals/pack.json",
+      "version": "1.0.0",
+      "sha256": "cb0ff232194d91992e2c35a70a42c7bf67ae1ba35780b9a80aa788e3cbfcda49",
+      "json_sha256": "7a2e1ad72f633daa22f2b56c5a0002ba388dde96c390db04eb67e26ec943cf8e"
+    },
+    {
+      "id": "herps",
+      "path": "coursepacks/herps/pack.json",
+      "version": "1.0.0",
+      "sha256": "4257ef020b1d601c1348a1f74aa14fc5978656c14d983200840f218d592ed32c",
+      "json_sha256": "67db00898e0cb3ba06ff9a6612e8cc4136f867b310efb1215df5fe01c1e7430e"
+    },
+    {
+      "id": "marine",
+      "path": "coursepacks/marine/pack.json",
+      "version": "1.0.0",
+      "sha256": "5f07887c057809009b38e9e7afc930163622dfe9f23b0677cae548278c37616f",
+      "json_sha256": "4ed2df7a2bd90c11aaf280abf36d139f9e48ee68f2eacb1c9191b77060753b0c"
+    },
+    {
+      "id": "geology",
+      "path": "coursepacks/geology/pack.json",
+      "version": "1.0.0",
+      "sha256": "5482a466cf3fbbefba12430b45fe6d304bba74a200f6512ac1201f010959f2cf",
+      "json_sha256": "b279893108af6971fc04373d55f325da92a4211a34be2feeed472ce97462bfab"
+    },
+    {
+      "id": "ecology",
+      "path": "coursepacks/ecology/pack.json",
+      "version": "1.0.0",
+      "sha256": "c3978968a92cf1b4222fdd20780c84ff18f8f215951c450f33914cb5b81c18a3",
+      "json_sha256": "41e1e8b19f9b1602e0b36c7d8a39ea52e34859384b552216d8ed7842730b241b"
+    }
+  ]
+}

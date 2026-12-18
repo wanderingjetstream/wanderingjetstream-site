@@ -4,21 +4,79 @@
   {
    "id": "set:unit:birds/U01",
    "kind": "unit",
-   "title": "Birds, Unit 1: Backyard and Feeder",
+   "title": "Birds, Unit 1: Backyard and feeder birds",
    "cards": [
-    "quiz:L-1B-2/0",
-    "quiz:L-1B-2/1",
-    "quiz:L-1C-1/0",
-    "quiz:L-1C-1/1"
+    "lesson:birds/U01/1",
+    "lesson:birds/U01/2",
+    "lesson:birds/U01/3",
+    "lesson:birds/U01/4",
+    "lesson:birds/U01/5",
+    "lesson:birds/U01/6"
+   ]
+  },
+  {
+   "id": "set:unit:birds/U02",
+   "kind": "unit",
+   "title": "Birds, Unit 2: Woodland and forest birds",
+   "cards": [
+    "lesson:birds/U02/1",
+    "lesson:birds/U02/2",
+    "lesson:birds/U02/3",
+    "lesson:birds/U02/4",
+    "lesson:birds/U02/5",
+    "lesson:birds/U02/6"
+   ]
+  },
+  {
+   "id": "set:unit:birds/U03",
+   "kind": "unit",
+   "title": "Birds, Unit 3: Marsh and lake birds",
+   "cards": [
+    "lesson:birds/U03/1",
+    "lesson:birds/U03/2",
+    "lesson:birds/U03/3",
+    "lesson:birds/U03/4",
+    "lesson:birds/U03/5",
+    "lesson:birds/U03/6"
+   ]
+  },
+  {
+   "id": "set:unit:birds/U04",
+   "kind": "unit",
+   "title": "Birds, Unit 4: Raptors, vultures and owls",
+   "cards": [
+    "lesson:birds/U04/1",
+    "lesson:birds/U04/2",
+    "lesson:birds/U04/3",
+    "lesson:birds/U04/4",
+    "lesson:birds/U04/5",
+    "lesson:birds/U04/6"
    ]
   },
   {
    "id": "set:unit:birds/U05",
    "kind": "unit",
-   "title": "Birds, Unit 5: Song School",
+   "title": "Birds, Unit 5: Song learning and sparrows",
    "cards": [
-    "quiz:L-5B-1/0",
-    "quiz:L-5B-1/1"
+    "lesson:birds/U05/1",
+    "lesson:birds/U05/2",
+    "lesson:birds/U05/3",
+    "lesson:birds/U05/4",
+    "lesson:birds/U05/5",
+    "lesson:birds/U05/6"
+   ]
+  },
+  {
+   "id": "set:unit:birds/U06",
+   "kind": "unit",
+   "title": "Birds, Unit 6: Courtship, nests and parental care",
+   "cards": [
+    "lesson:birds/U06/1",
+    "lesson:birds/U06/2",
+    "lesson:birds/U06/3",
+    "lesson:birds/U06/4",
+    "lesson:birds/U06/5",
+    "lesson:birds/U06/6"
    ]
   },
   {
@@ -26,18 +84,51 @@
    "kind": "unit",
    "title": "Birds, Unit 7: Migration",
    "cards": [
-    "quiz:L-7B-2/0",
-    "quiz:L-7B-2/1",
-    "quiz:L-7B-2/2"
+    "lesson:birds/U07/1",
+    "lesson:birds/U07/2",
+    "lesson:birds/U07/3",
+    "lesson:birds/U07/4",
+    "lesson:birds/U07/5",
+    "lesson:birds/U07/6"
+   ]
+  },
+  {
+   "id": "set:unit:birds/U08",
+   "kind": "unit",
+   "title": "Birds, Unit 8: Shorebirds and seabirds",
+   "cards": [
+    "lesson:birds/U08/1",
+    "lesson:birds/U08/2",
+    "lesson:birds/U08/3",
+    "lesson:birds/U08/4",
+    "lesson:birds/U08/5",
+    "lesson:birds/U08/6"
+   ]
+  },
+  {
+   "id": "set:unit:birds/U09",
+   "kind": "unit",
+   "title": "Birds, Unit 9: Social behavior and cognition",
+   "cards": [
+    "lesson:birds/U09/1",
+    "lesson:birds/U09/2",
+    "lesson:birds/U09/3",
+    "lesson:birds/U09/4",
+    "lesson:birds/U09/5",
+    "lesson:birds/U09/6"
    ]
   },
   {
    "id": "set:unit:birds/U10",
    "kind": "unit",
-   "title": "Birds, Unit 10: Lost and Saved",
+   "title": "Birds, Unit 10: Extinction, recovery and citizen science",
    "cards": [
-    "quiz:L-10B-2/0",
-    "quiz:L-10B-2/1"
+    "lesson:birds/U10/1",
+    "lesson:birds/U10/2",
+    "lesson:birds/U10/3",
+    "lesson:birds/U10/4",
+    "lesson:birds/U10/5",
+    "lesson:birds/U10/6"
    ]
   },
   {
@@ -46,8 +137,14 @@
    "title": "The whole birds course",
    "parts": [
     "set:unit:birds/U01",
+    "set:unit:birds/U02",
+    "set:unit:birds/U03",
+    "set:unit:birds/U04",
     "set:unit:birds/U05",
+    "set:unit:birds/U06",
     "set:unit:birds/U07",
+    "set:unit:birds/U08",
+    "set:unit:birds/U09",
     "set:unit:birds/U10"
    ]
   },

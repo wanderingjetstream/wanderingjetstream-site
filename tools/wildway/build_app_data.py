@@ -3,7 +3,7 @@
 
 Run from the repo root, after build_catalog.py:  python3 -I tools/wildway/build_app_data.py
 
-Reads   wildway/catalog.js, wildway/courses/<id>.js, wildway/course.js   built course data
+Reads   wildway/catalog.js, wildway/packs/<id>.js        built course data and Course Packs
         tools/wildway/design/concepts.json         concept and themes for every unit
         tools/wildway/place/places.json            place keys and display regions
         tools/wildway/local/<region>.example.json  local lessons, walks, groups and listings (examples)
@@ -12,8 +12,8 @@ Reads   wildway/catalog.js, wildway/courses/<id>.js, wildway/course.js   built c
         tools/wildway/garden/guidance/<region>.json  cited practices, keystone groups, wildlife needs
 Writes  wildway/app-data.js       window.WILDWAY_APP, loaded with the page
         wildway/garden/<region>.js  one garden bundle per region, loaded when the Garden tab needs it
-        wildway/data/             the same data as plain JSON for the iOS app, plus every course,
-                                  with manifest.json listing each file's size and hash
+        wildway/data/             the same data as plain JSON for the iOS app, plus every Course Pack
+                                  as packs/<id>.json, with manifest.json listing each file's size and hash
 
 Both outputs are generated. Do not edit them by hand. Run validate.py afterwards.
 The output is deterministic: the same inputs give the same bytes.
@@ -24,6 +24,9 @@ import json
 import os
 import re
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import packs  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 HERE = os.path.join(ROOT, "tools", "wildway")
@@ -59,12 +62,7 @@ def dump(o, pretty=False):
 
 def build():
     cat = read_js(os.path.join(SITE, "catalog.js"))
-    legacy = read_js(os.path.join(SITE, "course.js"))
-    bundles = {}
-    for c in cat["courses"]:
-        if c["format"] == "lessons":
-            s = open(os.path.join(SITE, "courses", c["id"] + ".js"), encoding="utf-8").read()
-            bundles[c["id"]] = json.loads(s[s.index("= {") + 2:s.rindex("}") + 1])
+    course_packs = {c["id"]: packs.read_pack_js(os.path.join(SITE, c["bundle"]["src"])) for c in cat["courses"]}
     concepts = load("design", "concepts.json")
     places = load("place", "places.json")
     flow = load("garden", "flow.json")
@@ -82,21 +80,11 @@ def build():
     sets = []
     for c in cat["courses"]:
         parts = []
-        if c["format"] == "lessons":
-            for u in c["units"]:
-                sid = "set:unit:" + u["id"]
-                sets.append({"id": sid, "kind": "unit", "title": "%s, %s: %s" % (c["title"], u["label"], u["t"]),
-                             "cards": ["lesson:" + l["id"] for l in u["lessons"]]})
-                parts.append(sid)
-        else:
-            byunit = {}
-            for lid, L in sorted(legacy["play"].items()):
-                byunit.setdefault(L["unit"], []).extend("quiz:%s/%d" % (lid, i) for i in range(len(L.get("qs", []))))
-            for u in legacy["birds"]:
-                if byunit.get(u["n"]):
-                    sid = "set:unit:birds/U%02d" % u["n"]
-                    sets.append({"id": sid, "kind": "unit", "title": "Birds, Unit %d: %s" % (u["n"], u["t"]), "cards": byunit[u["n"]]})
-                    parts.append(sid)
+        for u in c["units"]:
+            sid = "set:unit:" + u["id"]
+            sets.append({"id": sid, "kind": "unit", "title": "%s, %s: %s" % (c["title"], u["label"], u["t"]),
+                         "cards": ["lesson:" + l["id"] for l in u["lessons"]]})
+            parts.append(sid)
         sets.append({"id": "set:course:" + c["id"], "kind": "course", "title": "The whole %s course" % c["title"].lower(), "parts": parts})
 
     # Local content: examples only for now.
@@ -231,11 +219,11 @@ def build():
     for old in glob.glob(os.path.join(out, "**", "*.json"), recursive=True):
         os.remove(old)
     files = {"catalog.json": cat, "concepts.json": concepts, "places.json": places, "local.json": {"schema": 1, "items": local},
-             "sets.json": {"schema": 1, "sets": sets}, "garden/flow.json": flow, "courses/birds.json": legacy}
+             "sets.json": {"schema": 1, "sets": sets}, "garden/flow.json": flow}
     for rid, g in garden.items():
         files["garden/%s.json" % rid] = g
-    for cid, b in bundles.items():
-        files["courses/%s.json" % cid] = b
+    for cid, pk in course_packs.items():
+        files["packs/%s.json" % cid] = pk
     manifest = {"schema": 1, "edition": cat["edition"], "about": "Plain JSON for the Wildway iOS app. Built from the same sources as the website. Paths are relative to this folder.", "files": []}
     for name in sorted(files):
         path = os.path.join(out, name)

@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Check Wildway's generated catalog and lesson bundles. Exits 1 on any problem.
+"""Check Wildway's generated catalog and the Course Packs it loads. Exits 1 on any problem.
 
 Run from the repo root:  python3 -I tools/wildway/validate.py
 
-Checks the schema, ids, tags against the vocabulary, that the catalog and each bundle
-agree, that every claim's source code is in the course's source list, the access rules
-(a paid course never ships its lessons in the static site), and the house copy rules.
+Checks the schema, ids, tags against the vocabulary, that each pack under wildway/packs/
+matches tools/wildway/packs.lock.json, that the catalog and each pack agree, that every claim's
+source code is in the pack's source list, the access rules (a paid course never ships its
+lessons in the static site), and the house copy rules on the text the page shows.
 
 It also runs the style checker in style/check.py (the rules in STYLE.md) on every lesson
 course. A course with "style": "strict" in catalog.config.json fails on any style problem.
@@ -19,7 +20,9 @@ import re
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "style"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import check as style  # noqa: E402
+import packs  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SITE = os.path.join(ROOT, "wildway")
@@ -94,6 +97,12 @@ def main():
         bad("catalog", "unknown schema %r" % cat.get("schema"))
     if cat["regions"] != [r["id"] for r in regions["regions"]]:
         bad("catalog", "region list differs from regions.js")
+    lock = json.load(open(os.path.join(ROOT, "tools", "wildway", "packs.lock.json"), encoding="utf-8"))
+    locked = {x["id"]: x for x in lock["packs"]}
+    if not re.match(r"^[0-9a-f]{40}$", lock.get("commit", "")):
+        bad("packs.lock.json", "no bird-data commit")
+    if set(locked) != {c["id"] for c in cat["courses"]}:
+        bad("packs.lock.json", "the locked packs and the catalog's courses differ")
     seen = set()
     for c in cat["courses"]:
         w = "catalog/" + c["id"]
@@ -142,17 +151,29 @@ def main():
         data = open(path, "rb").read()
         if len(data) != c["bundle"]["bytes"] or hashlib.sha256(data).hexdigest()[:16] != c["bundle"]["sha256"]:
             bad(w, "bundle size or hash is stale; run build_catalog.py")
-        b = read_js(path)
-        wb = "bundle/" + c["id"]
+        wb = "pack/" + c["id"]
+        if c["bundle"]["src"] != "packs/%s.js" % c["id"]:
+            bad(w, "bundle is not packs/%s.js" % c["id"])
+        if "Do not edit" not in data.decode("utf-8").splitlines()[0]:
+            bad(wb, "missing generated header")
+        pk = packs.read_pack_js(path)
+        if pk.get("format") != packs.FORMAT or pk.get("format_version") != packs.FORMAT_VERSION:
+            bad(wb, "not a %s v%d pack" % (packs.FORMAT, packs.FORMAT_VERSION))
+        lk = locked.get(c["id"], {})
+        if hashlib.sha256(packs.dump(pk).encode("utf-8")).hexdigest() != lk.get("json_sha256"):
+            bad(wb, "pack differs from packs.lock.json; run import_packs.py")
+        if pk["pack"]["id"] != c["id"] or pk["pack"].get("version") != lk.get("version"):
+            bad(wb, "pack id or version differs from the lock")
+        b = packs.to_bundle(pk)
         if b["id"] != c["id"] or b["edition"] != c["edition"]:
             bad(wb, "id or edition differs from catalog")
         if [u["id"] for u in b["units"]] != [u["id"] for u in c["units"]]:
             bad(wb, "units differ from catalog")
         src = b["sources"]
-        for code, s in src.items():
-            if not re.match(r"^[SGE]\d{2,3}$", code) or not s.get("text"):
+        for code, sv in src.items():
+            if not re.match(r"^[A-Z][A-Z0-9]*(-[A-Z0-9]+)*$", code) or not sv.get("text"):
                 bad(wb, "bad source " + code)
-            if s.get("url") and not s["url"].startswith("https://"):
+            if sv.get("url") and not sv["url"].startswith("https://"):
                 bad(wb, "source %s is not https" % code)
 
         def claim(where, cl):
@@ -165,12 +186,17 @@ def main():
                     bad(where, "claim %s cites %s, which is not in the source list" % (cl.get("id"), s))
         for u, cu in zip(b["units"], c["units"]):
             wu = "%s/%s" % (wb, u["code"])
-            for k in ("title", "prompt", "case", "case_answer", "boss", "boss_answer", "lessons"):
+            for k in ("title", "prompt", "lessons"):
                 if not u.get(k):
                     bad(wu, "missing " + k)
+            for k, ka in (("case", "case_answer"), ("boss", "boss_answer")):
+                if bool(u.get(k)) != bool(u.get(ka)):
+                    bad(wu, "%s without its answer" % k)
+            if bool(u.get("boss")) != bool(cu.get("boss")):
+                bad(wu, "boss question differs from catalog")
             if u["title"] != cu["t"]:
                 bad(wu, "title differs from catalog")
-            for cl in u.get("clue", []) + u["case"].get("claims", []):
+            for cl in u.get("clue", []) + (u.get("case") or {}).get("claims", []):
                 claim(wu, cl)
             if [l["id"] for l in u["lessons"]] != [l["id"] for l in cu["lessons"]]:
                 bad(wu, "lesson ids differ from catalog")
@@ -181,14 +207,28 @@ def main():
                         bad(wl, "missing " + k)
                 if bool(l.get("flashback")) != bool(l.get("flashback_answer")):
                     bad(wl, "flashback without its answer")
-                for k in ("big", "hook", "points"):
+                for k in ("big", "points"):
                     for cl in l.get(k, []):
                         claim(wl, cl)
+                for x in l.get("contrast", []):
+                    for sc in x["src"]:
+                        if sc not in src:
+                            bad(wl, "contrast cites %s, which is not in the source list" % sc)
             walk_text(wu, u)
-        for k in ("field",):
-            if not b["walk"].get(k, {}).get("parts"):
-                bad(wb, "walk has no %s parts" % k)
-        walk_text(wb + ".walk", b["walk"])
+        if b["walk"]:
+            if not b["walk"].get("field", {}).get("parts"):
+                bad(wb, "walk has no field parts")
+            walk_text(wb + ".walk", b["walk"])
+        for sp in b["species"]:
+            ws = "%s/%s" % (wb, sp["id"])
+            for x in sp.get("field_marks", []) + sp.get("lookalikes", []) + sp.get("range", []):
+                if not x.get("src"):
+                    bad(ws, "unsourced field mark, look-alike or range row")
+                for sc in x.get("src", []):
+                    if sc not in src:
+                        bad(ws, "cites %s, which is not in the source list" % sc)
+            walk_text(ws, {"common": sp["common"], "marks": [m["text"] for m in sp.get("field_marks", [])],
+                           "lookalikes": [x["text"] for x in sp.get("lookalikes", [])]})
         sb = dict(b, title=c["title"], subtitle=c.get("subtitle", ""), intro=c.get("intro", ""))
         rep, grades = style.check_course(sb)
         if c["id"] in strict:

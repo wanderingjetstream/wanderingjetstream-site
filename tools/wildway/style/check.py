@@ -216,7 +216,8 @@ def check_unit(r, where, u):
     for c in u.get("clue", []):
         prose(r, where + ".clue", c.get("text", ""), impersonal=True, no_question=True)
     case = u.get("case") or {}
-    title(r, where + ".case.title", case.get("title"))
+    if case:
+        title(r, where + ".case.title", case.get("title"))
     prose(r, where + ".case", case.get("text", ""))
     for c in case.get("claims", []):
         prose(r, where + ".case.claims", c.get("text", ""), impersonal=True, no_question=True)

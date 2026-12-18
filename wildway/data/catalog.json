@@ -56,14 +56,15 @@
   {
    "id": "birds",
    "title": "Birds",
-   "subtitle": "",
-   "intro": "",
+   "subtitle": "North American birds by ear and by eye",
+   "intro": "This course teaches the birds of North America through the biology that explains them: songs and calls, bills and diets, field marks, flight, predation, the senses, the way young birds learn to sing, courtship and parental care, migration, shorebirds and seabirds, social behavior and cognition, and extinction, recovery and citizen science. Each lesson states its learning objectives and their AP and NGSS codes, presents sourced evidence, and closes with a check and a field task that has a window or seated version.",
    "author": {
     "kind": "wildway",
     "drafted": "ai",
     "review": "automated"
    },
    "edition": "2026.12",
+   "version": "1.0.0",
    "access": {
     "tier": "free",
     "open_units": [
@@ -87,9 +88,13 @@
     "habitat": [
      "garden",
      "park",
+     "street",
      "woodland",
+     "meadow",
      "wetland",
-     "coast"
+     "freshwater",
+     "coast",
+     "rock"
     ],
     "setting": [
      "outdoor",
@@ -103,11 +108,7 @@
    },
    "plate": 74,
    "banner": 59,
-   "format": "stops",
-   "bundle": {
-    "src": "course.js",
-    "global": "WILDWAY_COURSE"
-   },
+   "format": "lessons",
    "units": [
     {
      "id": "birds/U01",
@@ -115,31 +116,31 @@
      "kind": "core",
      "n": 1,
      "label": "Unit 1",
-     "t": "Backyard and Feeder",
+     "t": "Backyard and feeder birds",
      "level": 1,
      "lessons": [
       {
-       "id": "L-1A-1",
-       "t": "First listen"
+       "id": "birds/U01/1",
+       "t": "Songs and calls"
       },
       {
-       "id": "L-1A-2",
-       "t": "Who's at the feeder"
+       "id": "birds/U01/2",
+       "t": "Bill shape and diet"
       },
       {
-       "id": "L-1B-1",
-       "t": "Alarm!"
+       "id": "birds/U01/3",
+       "t": "Alarm calls that grade danger"
       },
       {
-       "id": "L-1B-2",
-       "t": "Red and blue"
+       "id": "birds/U01/4",
+       "t": "Pigment and structural color"
       },
       {
-       "id": "L-1C-1",
-       "t": "Living dinosaurs"
+       "id": "birds/U01/5",
+       "t": "Birds as living dinosaurs"
       },
       {
-       "id": "L-1C-2",
+       "id": "birds/U01/6",
        "t": "Field marks"
       }
      ]
@@ -150,32 +151,32 @@
      "kind": "core",
      "n": 2,
      "label": "Unit 2",
-     "t": "Woodland and Forest",
+     "t": "Woodland and forest birds",
      "level": 1,
      "lessons": [
       {
-       "id": "L-2A-1",
-       "t": "Mimics"
+       "id": "birds/U02/1",
+       "t": "Vocal mimicry in the mimic thrushes"
       },
       {
-       "id": "L-2A-2",
-       "t": "Darwin's mockingbirds"
+       "id": "birds/U02/2",
+       "t": "Island variation and natural selection"
       },
       {
-       "id": "L-2B-1",
-       "t": "Words for songs"
+       "id": "birds/U02/3",
+       "t": "Mnemonic phrases for birdsong"
       },
       {
-       "id": "L-2B-2",
-       "t": "Drummers and climbers"
+       "id": "birds/U02/4",
+       "t": "Drumming and climbing adaptations"
       },
       {
-       "id": "L-2C-1",
-       "t": "Forest layers"
+       "id": "birds/U02/5",
+       "t": "Vertical layers of the forest"
       },
       {
-       "id": "L-2C-2",
-       "t": "Phoebe or pewee?"
+       "id": "birds/U02/6",
+       "t": "Separating the phoebe and the pewee"
       }
      ]
     },
@@ -185,32 +186,32 @@
      "kind": "core",
      "n": 3,
      "label": "Unit 3",
-     "t": "Pond and Marsh",
+     "t": "Marsh and lake birds",
      "level": 2,
      "lessons": [
       {
-       "id": "L-3A-1",
-       "t": "Ducks and geese"
+       "id": "birds/U03/1",
+       "t": "Waterfowl and the end-Cretaceous extinction"
       },
       {
-       "id": "L-3A-2",
-       "t": "Spears and gapes"
+       "id": "birds/U03/2",
+       "t": "Bills that spear and gape"
       },
       {
-       "id": "L-3B-1",
-       "t": "Konk-la-ree: territory"
+       "id": "birds/U03/3",
+       "t": "Territory and the dear-enemy effect"
       },
       {
-       "id": "L-3B-2",
-       "t": "Hidden voices"
+       "id": "birds/U03/4",
+       "t": "Concealed marsh birds"
       },
       {
-       "id": "L-3C-1",
-       "t": "Heavy bones"
+       "id": "birds/U03/5",
+       "t": "Bone density and diving"
       },
       {
-       "id": "L-3C-2",
-       "t": "Plumes and the first bird laws"
+       "id": "birds/U03/6",
+       "t": "The plume trade and the first bird laws"
       }
      ]
     },
@@ -220,32 +221,32 @@
      "kind": "core",
      "n": 4,
      "label": "Unit 4",
-     "t": "Sky, Ridge and Night",
+     "t": "Raptors, vultures and owls",
      "level": 2,
      "lessons": [
       {
-       "id": "L-4A-1",
-       "t": "Wing shapes"
+       "id": "birds/U04/1",
+       "t": "Wing shape and soaring flight"
       },
       {
-       "id": "L-4A-2",
-       "t": "Bigger females"
+       "id": "birds/U04/2",
+       "t": "Reversed size dimorphism in raptors"
       },
       {
-       "id": "L-4B-1",
-       "t": "The fastest dive"
+       "id": "birds/U04/3",
+       "t": "The falcon's dive and the pesticide crisis"
       },
       {
-       "id": "L-4B-2",
-       "t": "Noses: who smells carrion"
+       "id": "birds/U04/4",
+       "t": "Olfaction in vultures"
       },
       {
-       "id": "L-4C-1",
-       "t": "Hunting in the dark"
+       "id": "birds/U04/5",
+       "t": "Locating prey by sound"
       },
       {
-       "id": "L-4C-2",
-       "t": "Who cooks for you?"
+       "id": "birds/U04/6",
+       "t": "Owl vocalizations in late winter"
       }
      ]
     },
@@ -255,32 +256,32 @@
      "kind": "core",
      "n": 5,
      "label": "Unit 5",
-     "t": "Song School",
+     "t": "Song learning and sparrows",
      "level": 2,
      "lessons": [
       {
-       "id": "L-5A-1",
-       "t": "Margaret Nice's sparrows"
+       "id": "birds/U05/1",
+       "t": "Individual birds as units of study"
       },
       {
-       "id": "L-5A-2",
-       "t": "Sparrow pairs"
+       "id": "birds/U05/2",
+       "t": "Sparrow songs and grassland decline"
       },
       {
-       "id": "L-5B-1",
-       "t": "Learning to sing"
+       "id": "birds/U05/3",
+       "t": "The sensitive period for song learning"
       },
       {
-       "id": "L-5B-2",
-       "t": "City noise"
+       "id": "birds/U05/4",
+       "t": "Urban noise and vocal adjustment"
       },
       {
-       "id": "L-5C-1",
-       "t": "Dialects"
+       "id": "birds/U05/5",
+       "t": "Song dialects"
       },
       {
-       "id": "L-5C-2",
-       "t": "Same look, different song"
+       "id": "birds/U05/6",
+       "t": "Separating the two meadowlarks"
       }
      ]
     },
@@ -290,32 +291,32 @@
      "kind": "core",
      "n": 6,
      "label": "Unit 6",
-     "t": "Courtship and Nests",
+     "t": "Courtship, nests and parental care",
      "level": 2,
      "lessons": [
       {
-       "id": "L-6A-1",
-       "t": "The lek"
+       "id": "birds/U06/1",
+       "t": "The lek as a mating system"
       },
       {
-       "id": "L-6A-2",
-       "t": "Why so showy?"
+       "id": "birds/U06/2",
+       "t": "Darwin and sexual selection"
       },
       {
-       "id": "L-6B-1",
-       "t": "Mud, cups and pouches"
+       "id": "birds/U06/3",
+       "t": "The architecture of nests"
       },
       {
-       "id": "L-6B-2",
-       "t": "Not my egg"
+       "id": "birds/U06/4",
+       "t": "Brood parasitism and host defenses"
       },
       {
-       "id": "L-6C-1",
-       "t": "Dances"
+       "id": "birds/U06/5",
+       "t": "Courtship displays as signals"
       },
       {
-       "id": "L-6C-2",
-       "t": "Who raises the chicks?"
+       "id": "birds/U06/6",
+       "t": "The division of parental care"
       }
      ]
     },
@@ -329,28 +330,28 @@
      "level": 2,
      "lessons": [
       {
-       "id": "L-7A-1",
-       "t": "Why go?"
+       "id": "birds/U07/1",
+       "t": "The costs and benefits of migration"
       },
       {
-       "id": "L-7A-2",
-       "t": "Refuel"
+       "id": "birds/U07/2",
+       "t": "Fuel for a nonstop flight"
       },
       {
-       "id": "L-7B-1",
-       "t": "Fallout"
+       "id": "birds/U07/3",
+       "t": "Weather and fallout"
       },
       {
-       "id": "L-7B-2",
-       "t": "Compasses"
+       "id": "birds/U07/4",
+       "t": "Celestial and magnetic orientation"
       },
       {
-       "id": "L-7C-1",
-       "t": "Night flight calls"
+       "id": "birds/U07/5",
+       "t": "Monitoring migration at night"
       },
       {
-       "id": "L-7C-2",
-       "t": "Lost and found"
+       "id": "birds/U07/6",
+       "t": "Hazards of the illuminated city"
       }
      ]
     },
@@ -360,32 +361,32 @@
      "kind": "core",
      "n": 8,
      "label": "Unit 8",
-     "t": "Shore and Sea",
+     "t": "Shorebirds and seabirds",
      "level": 2,
      "lessons": [
       {
-       "id": "L-8A-1",
-       "t": "The crab-egg feast"
+       "id": "birds/U08/1",
+       "t": "Refueling on a long-distance flyway"
       },
       {
-       "id": "L-8A-2",
-       "t": "Peeps and plovers"
+       "id": "birds/U08/2",
+       "t": "Foraging by sight and by touch"
       },
       {
-       "id": "L-8B-1",
-       "t": "Plunge and pursue"
+       "id": "birds/U08/3",
+       "t": "Plunge divers and pursuit divers"
       },
       {
-       "id": "L-8B-2",
-       "t": "Gulls and terns"
+       "id": "birds/U08/4",
+       "t": "Sign stimuli and the study of instinct"
       },
       {
-       "id": "L-8C-1",
-       "t": "Nonstop"
+       "id": "birds/U08/5",
+       "t": "The physiology of record flights"
       },
       {
-       "id": "L-8C-2",
-       "t": "The smell of the sea"
+       "id": "birds/U08/6",
+       "t": "Olfaction and the open ocean"
       }
      ]
     },
@@ -395,32 +396,32 @@
      "kind": "core",
      "n": 9,
      "label": "Unit 9",
-     "t": "Minds and Flocks",
+     "t": "Social behavior and cognition",
      "level": 2,
      "lessons": [
       {
-       "id": "L-9A-1",
-       "t": "Ten thousand crows"
+       "id": "birds/U09/1",
+       "t": "Communal roosts and cooperative families"
       },
       {
-       "id": "L-9A-2",
-       "t": "Murmuration"
+       "id": "birds/U09/2",
+       "t": "The dynamics of flocking"
       },
       {
-       "id": "L-9B-1",
-       "t": "A thousand hiding places"
+       "id": "birds/U09/3",
+       "t": "Caching and spatial memory"
       },
       {
-       "id": "L-9B-2",
-       "t": "Play"
+       "id": "birds/U09/4",
+       "t": "Play and the corvid brain"
       },
       {
-       "id": "L-9C-1",
-       "t": "Planning ahead"
+       "id": "birds/U09/5",
+       "t": "Episodic-like memory and planning"
       },
       {
-       "id": "L-9C-2",
-       "t": "Faces and city parrots"
+       "id": "birds/U09/6",
+       "t": "Recognizing individuals and oneself"
       }
      ]
     },
@@ -430,32 +431,32 @@
      "kind": "core",
      "n": 10,
      "label": "Unit 10",
-     "t": "Lost and Saved",
+     "t": "Extinction, recovery and citizen science",
      "level": 2,
      "lessons": [
       {
-       "id": "L-10A-1",
-       "t": "One tree, one bird"
+       "id": "birds/U10/1",
+       "t": "Habitat and diet specialists"
       },
       {
-       "id": "L-10A-2",
-       "t": "Gone"
+       "id": "birds/U10/2",
+       "t": "The causes of extinction"
       },
       {
-       "id": "L-10B-1",
-       "t": "Lead"
+       "id": "birds/U10/3",
+       "t": "Ammunition lead and scavengers"
       },
       {
-       "id": "L-10B-2",
-       "t": "Comebacks"
+       "id": "birds/U10/4",
+       "t": "Recovery after the prohibition of DDT"
       },
       {
-       "id": "L-10C-1",
-       "t": "Islands"
+       "id": "birds/U10/5",
+       "t": "Adaptive radiation and introduced disease"
       },
       {
-       "id": "L-10C-2",
-       "t": "Your checklist"
+       "id": "birds/U10/6",
+       "t": "Standardized counts and citizen science"
       }
      ]
     }
@@ -464,7 +465,13 @@
     "units": 10,
     "core": 10,
     "bonus": 0,
-    "lessons": 60
+    "lessons": 60,
+    "species": 125
+   },
+   "bundle": {
+    "src": "packs/birds.js",
+    "bytes": 1276311,
+    "sha256": "c84c3825b06d4de5"
    }
   },
   {
@@ -478,6 +485,7 @@
     "review": "automated"
    },
    "edition": "2026.12",
+   "version": "1.0.0",
    "access": {
     "tier": "free",
     "open_units": [
@@ -545,6 +553,7 @@
        "t": "Adventitious buds and the evidence for a stem"
       }
      ],
+     "boss": 1,
      "art": 96
     },
     {
@@ -581,6 +590,7 @@
        "t": "Developmental timing of leaflet formation"
       }
      ],
+     "boss": 1,
      "art": 88
     },
     {
@@ -617,6 +627,7 @@
        "t": "Dispersal and local history as competing explanations"
       }
      ],
+     "boss": 1,
      "art": 94
     },
     {
@@ -653,6 +664,7 @@
        "t": "Observed results and proposed explanations"
       }
      ],
+     "boss": 1,
      "art": 92
     },
     {
@@ -689,6 +701,7 @@
        "t": "Pollination, pollen tubes and fertilization"
       }
      ],
+     "boss": 1,
      "art": 90
     },
     {
@@ -725,6 +738,7 @@
        "t": "Recruitment limited by seeds or by microsites"
       }
      ],
+     "boss": 1,
      "art": 95
     },
     {
@@ -761,6 +775,7 @@
        "t": "Aerenchyma and internal ventilation"
       }
      ],
+     "boss": 1,
      "art": 97
     },
     {
@@ -797,6 +812,7 @@
        "t": "Supported height and self-supported height"
       }
      ],
+     "boss": 1,
      "art": 87
     },
     {
@@ -833,6 +849,7 @@
        "t": "Net carbon gain over a day"
       }
      ],
+     "boss": 1,
      "art": 93
     },
     {
@@ -869,6 +886,7 @@
        "t": "Phenophases of breaking leaf buds and unfolded leaves"
       }
      ],
+     "boss": 1,
      "art": 100
     },
     {
@@ -905,6 +923,7 @@
        "t": "Reclassification of herbarium collections"
       }
      ],
+     "boss": 1,
      "art": 101
     },
     {
@@ -941,6 +960,7 @@
        "t": "Identification at the rank the evidence supports"
       }
      ],
+     "boss": 1,
      "art": 98
     },
     {
@@ -977,6 +997,7 @@
        "t": "Management tradeoffs and monitoring design"
       }
      ],
+     "boss": 1,
      "art": 91
     },
     {
@@ -1013,6 +1034,7 @@
        "t": "Comparing moss and fern life cycles"
       }
      ],
+     "boss": 1,
      "art": 99
     },
     {
@@ -1048,7 +1070,8 @@
        "id": "plants/B02/6",
        "t": "Fragmented clones and the aims of a survey"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "plants/B03",
@@ -1084,6 +1107,7 @@
        "t": "Soil saturation and root aeration"
       }
      ],
+     "boss": 1,
      "art": 96
     },
     {
@@ -1120,6 +1144,7 @@
        "t": "Shared and local signals among samples"
       }
      ],
+     "boss": 1,
      "art": 87
     },
     {
@@ -1155,7 +1180,8 @@
        "id": "plants/B05/6",
        "t": "Convergence and common ancestry as rival explanations"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "plants/B06",
@@ -1191,6 +1217,7 @@
        "t": "Interactions between chilling and forcing"
       }
      ],
+     "boss": 1,
      "art": 89
     },
     {
@@ -1226,7 +1253,8 @@
        "id": "plants/B07/6",
        "t": "Reproducible identification records"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "plants/B08",
@@ -1262,6 +1290,7 @@
        "t": "Status, intensity and records that others can continue"
       }
      ],
+     "boss": 1,
      "art": 89
     }
    ],
@@ -1276,9 +1305,9 @@
     "seated": "Seated investigation: two patches from an invented record"
    },
    "bundle": {
-    "src": "courses/plants.js",
-    "bytes": 588874,
-    "sha256": "e2492ddd272349e6"
+    "src": "packs/plants.js",
+    "bytes": 658482,
+    "sha256": "071ed65d5bc78ba9"
    }
   },
   {
@@ -1292,6 +1321,7 @@
     "review": "automated"
    },
    "edition": "2026.12",
+   "version": "1.0.0",
    "access": {
     "tier": "free",
     "open_units": [
@@ -1353,7 +1383,8 @@
        "id": "fish/C01/6",
        "t": "Lungfishes, coelacanths and tetrapod relationships"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/C02",
@@ -1388,7 +1419,8 @@
        "id": "fish/C02/6",
        "t": "Family traits and species distribution"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/C03",
@@ -1423,7 +1455,8 @@
        "id": "fish/C03/6",
        "t": "Filter feeding in the whale shark"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/C04",
@@ -1458,7 +1491,8 @@
        "id": "fish/C04/6",
        "t": "Smolt development and seawater preparation"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/C05",
@@ -1493,7 +1527,8 @@
        "id": "fish/C05/6",
        "t": "Acoustic telemetry and gaps in detection records"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/C06",
@@ -1528,7 +1563,8 @@
        "id": "fish/C06/6",
        "t": "Sampling windows and the limits of abundance estimates"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/C07",
@@ -1563,7 +1599,8 @@
        "id": "fish/C07/6",
        "t": "Daily cycles of dissolved oxygen"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/C08",
@@ -1598,7 +1635,8 @@
        "id": "fish/C08/6",
        "t": "Multisensory control of rheotaxis"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/C09",
@@ -1633,7 +1671,8 @@
        "id": "fish/C09/6",
        "t": "Hatching success and the choice of denominator"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/C10",
@@ -1668,7 +1707,8 @@
        "id": "fish/C10/6",
        "t": "Agent-based models of social conformity"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/C11",
@@ -1703,7 +1743,8 @@
        "id": "fish/C11/6",
        "t": "Detection probability in video surveys"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/C12",
@@ -1738,7 +1779,8 @@
        "id": "fish/C12/6",
        "t": "Integrating telemetry, echo and genetic records"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/C13",
@@ -1773,7 +1815,8 @@
        "id": "fish/C13/6",
        "t": "Setting conservation priorities for a stream reach"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/B01",
@@ -1808,7 +1851,8 @@
        "id": "fish/B01/6",
        "t": "Comparing vertical control in sharks and rays"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/B02",
@@ -1843,7 +1887,8 @@
        "id": "fish/B02/6",
        "t": "Diagnostic features for flatfish identification"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/B03",
@@ -1878,7 +1923,8 @@
        "id": "fish/B03/6",
        "t": "Refuge use and departures from a wake"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/B04",
@@ -1913,7 +1959,8 @@
        "id": "fish/B04/6",
        "t": "Buoyancy adjustment and active control of depth"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/B05",
@@ -1948,7 +1995,8 @@
        "id": "fish/B05/6",
        "t": "Separating feeding and social functions of a flash"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/B06",
@@ -1983,7 +2031,8 @@
        "id": "fish/B06/6",
        "t": "Leaders and collective orientation in larval groups"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/B07",
@@ -2018,7 +2067,8 @@
        "id": "fish/B07/6",
        "t": "Communication compared with object sensing"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fish/B08",
@@ -2053,7 +2103,8 @@
        "id": "fish/B08/6",
        "t": "Defensible claims from incomplete records"
       }
-     ]
+     ],
+     "boss": 1
     }
    ],
    "counts": {
@@ -2063,13 +2114,13 @@
     "lessons": 126
    },
    "walk": {
-    "title": "Field investigation: choosing which of two stream sections to resurvey",
-    "seated": "Seated investigation: one bend recorded by two methods"
+    "title": "Seated investigation: one bend recorded by two methods",
+    "seated": ""
    },
    "bundle": {
-    "src": "courses/fish.js",
-    "bytes": 582425,
-    "sha256": "3d0dcb370f01d57f"
+    "src": "packs/fish.js",
+    "bytes": 642633,
+    "sha256": "157812ec1371d064"
    }
   },
   {
@@ -2083,6 +2134,7 @@
     "review": "automated"
    },
    "edition": "2026.12",
+   "version": "1.0.0",
    "access": {
     "tier": "free",
     "open_units": [
@@ -2110,8 +2162,15 @@
    },
    "plate": 75,
    "banner": 75,
-   "safety": "fungi",
    "format": "lessons",
+   "safety": {
+    "title": "Fungi are for observation only",
+    "text": [
+     "This course teaches what fungi are and what they do.",
+     "It is never a guide to deciding what to eat.",
+     "No app and no photograph can make that call."
+    ]
+   },
    "units": [
     {
      "id": "fungi/C01",
@@ -2146,7 +2205,8 @@
        "id": "fungi/C01/6",
        "t": "Fruiting bodies, clones and genetic individuals"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/C02",
@@ -2181,7 +2241,8 @@
        "id": "fungi/C02/6",
        "t": "Linear patterns of fruiting and hidden resources"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/C03",
@@ -2216,7 +2277,8 @@
        "id": "fungi/C03/6",
        "t": "Limiting factors across stages of decomposition"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/C04",
@@ -2251,7 +2313,8 @@
        "id": "fungi/C04/6",
        "t": "Common mycorrhizal networks and evidence of benefit"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/C05",
@@ -2286,7 +2349,8 @@
        "id": "fungi/C05/6",
        "t": "Raindrop impact and puffball spore release"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/C06",
@@ -2321,7 +2385,8 @@
        "id": "fungi/C06/6",
        "t": "Stopping at the level the evidence supports"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/C07",
@@ -2356,7 +2421,8 @@
        "id": "fungi/C07/6",
        "t": "Shifts in the fruiting season"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/C08",
@@ -2391,7 +2457,8 @@
        "id": "fungi/C08/6",
        "t": "Estimating the age of a fungal individual from growth rates"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/C09",
@@ -2426,7 +2493,8 @@
        "id": "fungi/C09/6",
        "t": "Evidence for continuity across life stages"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/C10",
@@ -2461,7 +2529,8 @@
        "id": "fungi/C10/6",
        "t": "Contributing causes and later colonization"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/C11",
@@ -2496,7 +2565,8 @@
        "id": "fungi/C11/6",
        "t": "Lost originals and later reconstructions"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/C12",
@@ -2531,7 +2601,8 @@
        "id": "fungi/C12/6",
        "t": "Auditing the chain from image to sequence"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/C13",
@@ -2566,7 +2637,8 @@
        "id": "fungi/C13/6",
        "t": "Designing a repeat survey of a fixed plot"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/B01",
@@ -2601,7 +2673,8 @@
        "id": "fungi/B01/6",
        "t": "Carbon balance of a lichen after rehydration"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/B02",
@@ -2636,7 +2709,8 @@
        "id": "fungi/B02/6",
        "t": "Tracer arrival and recipient performance"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/B03",
@@ -2671,7 +2745,8 @@
        "id": "fungi/B03/6",
        "t": "Revising a description of a yeast strain"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/B04",
@@ -2706,7 +2781,8 @@
        "id": "fungi/B04/6",
        "t": "Carbon loss pathways from deadwood"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/B05",
@@ -2741,7 +2817,8 @@
        "id": "fungi/B05/6",
        "t": "From departure to wind dispersal"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/B06",
@@ -2776,7 +2853,8 @@
        "id": "fungi/B06/6",
        "t": "Fungal biomass compared with leaf fragmentation"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/B07",
@@ -2811,7 +2889,8 @@
        "id": "fungi/B07/6",
        "t": "Preserving historical determinations and later interpretations"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "fungi/B08",
@@ -2846,7 +2925,8 @@
        "id": "fungi/B08/6",
        "t": "Mycelial persistence and a testable return plan"
       }
-     ]
+     ],
+     "boss": 1
     }
    ],
    "counts": {
@@ -2860,9 +2940,9 @@
     "seated": "Seated investigation: a fallen trunk and a litter patch"
    },
    "bundle": {
-    "src": "courses/fungi.js",
-    "bytes": 595252,
-    "sha256": "eda0f8cc3a08a80d"
+    "src": "packs/fungi.js",
+    "bytes": 662219,
+    "sha256": "04331a8d147da465"
    }
   },
   {
@@ -2876,6 +2956,7 @@
     "review": "automated"
    },
    "edition": "2026.12",
+   "version": "1.0.0",
    "access": {
     "tier": "free",
     "open_units": [
@@ -2940,7 +3021,8 @@
        "id": "invertebrates/C01/6",
        "t": "Dichotomous keys and independent characters"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/C02",
@@ -2975,7 +3057,8 @@
        "id": "invertebrates/C02/6",
        "t": "Peristaltic locomotion and retrograde waves"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/C03",
@@ -3010,7 +3093,8 @@
        "id": "invertebrates/C03/6",
        "t": "Variation in the number of instars"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/C04",
@@ -3045,7 +3129,8 @@
        "id": "invertebrates/C04/6",
        "t": "Comparing complete and incomplete metamorphosis"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/C05",
@@ -3080,7 +3165,8 @@
        "id": "invertebrates/C05/6",
        "t": "Directed aerial descent in wingless ants"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/C06",
@@ -3115,7 +3201,8 @@
        "id": "invertebrates/C06/6",
        "t": "Mouthparts across the insect life cycle"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/C07",
@@ -3150,7 +3237,8 @@
        "id": "invertebrates/C07/6",
        "t": "Testing links in a communication network"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/C08",
@@ -3185,7 +3273,8 @@
        "id": "invertebrates/C08/6",
        "t": "A transplant test of inherited social behavior"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/C09",
@@ -3220,7 +3309,8 @@
        "id": "invertebrates/C09/6",
        "t": "Viewing angle and the detection of leaf mines"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/C10",
@@ -3255,7 +3345,8 @@
        "id": "invertebrates/C10/6",
        "t": "Evolutionary rates and genome-scale trees"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/C11",
@@ -3290,7 +3381,8 @@
        "id": "invertebrates/C11/6",
        "t": "Proposal and test in the molting-animal hypothesis"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/C12",
@@ -3325,7 +3417,8 @@
        "id": "invertebrates/C12/6",
        "t": "Linking images, sounds and sequences to one animal"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/C13",
@@ -3360,7 +3453,8 @@
        "id": "invertebrates/C13/6",
        "t": "Monitoring plans for a single habitat feature"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/B01",
@@ -3395,7 +3489,8 @@
        "id": "invertebrates/B01/6",
        "t": "Web architecture and controlled comparisons"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/B02",
@@ -3430,7 +3525,8 @@
        "id": "invertebrates/B02/6",
        "t": "Sample size and the limits of a comparison"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/B03",
@@ -3465,7 +3561,8 @@
        "id": "invertebrates/B03/6",
        "t": "Direct and retrograde waves in worms and snails"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/B04",
@@ -3500,7 +3597,8 @@
        "id": "invertebrates/B04/6",
        "t": "Aerial capture and perching in adult dragonflies"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/B05",
@@ -3535,7 +3633,8 @@
        "id": "invertebrates/B05/6",
        "t": "Errors of omission and errors of judgment"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/B06",
@@ -3570,7 +3669,8 @@
        "id": "invertebrates/B06/6",
        "t": "Pupation sites and the endpoint of a mine"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/B07",
@@ -3605,7 +3705,8 @@
        "id": "invertebrates/B07/6",
        "t": "Visitation rate and the total contribution of a pollinator"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "invertebrates/B08",
@@ -3640,7 +3741,8 @@
        "id": "invertebrates/B08/6",
        "t": "Matched-pairs design and equal recording effort"
       }
-     ]
+     ],
+     "boss": 1
     }
    ],
    "counts": {
@@ -3654,9 +3756,9 @@
     "seated": "Seated investigation: two leaf traces from an invented record"
    },
    "bundle": {
-    "src": "courses/invertebrates.js",
-    "bytes": 599963,
-    "sha256": "0a921a1646e97a05"
+    "src": "packs/invertebrates.js",
+    "bytes": 670202,
+    "sha256": "2276bc259a6df780"
    }
   },
   {
@@ -3670,6 +3772,7 @@
     "review": "automated"
    },
    "edition": "2026.12",
+   "version": "1.0.0",
    "access": {
     "tier": "free",
     "open_units": [
@@ -3733,7 +3836,8 @@
        "id": "mammals/C01/6",
        "t": "Monotremes and the classification of the platypus"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/C02",
@@ -3768,7 +3872,8 @@
        "id": "mammals/C02/6",
        "t": "Gaps in a trail and recording conditions"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/C03",
@@ -3803,7 +3908,8 @@
        "id": "mammals/C03/6",
        "t": "Homologous forelimbs with different functions"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/C04",
@@ -3838,7 +3944,8 @@
        "id": "mammals/C04/6",
        "t": "Wear rates, food properties and jaw movement"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/C05",
@@ -3873,7 +3980,8 @@
        "id": "mammals/C05/6",
        "t": "Constant body temperature with different heat budgets"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/C06",
@@ -3908,7 +4016,8 @@
        "id": "mammals/C06/6",
        "t": "Long-range calls and close-range senses"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/C07",
@@ -3943,7 +4052,8 @@
        "id": "mammals/C07/6",
        "t": "Weaning, stored reserves and nutritional independence"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/C08",
@@ -3978,7 +4088,8 @@
        "id": "mammals/C08/6",
        "t": "Shared decision making versus dominance"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/C09",
@@ -4013,7 +4124,8 @@
        "id": "mammals/C09/6",
        "t": "Matched time scales and active periods"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/C10",
@@ -4048,7 +4160,8 @@
        "id": "mammals/C10/6",
        "t": "Homoplasy and repeated separation of the ear"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/C11",
@@ -4083,7 +4196,8 @@
        "id": "mammals/C11/6",
        "t": "Long-term observation and genetic relatedness"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/C12",
@@ -4118,7 +4232,8 @@
        "id": "mammals/C12/6",
        "t": "Validation of distance estimates against known routes"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/C13",
@@ -4153,7 +4268,8 @@
        "id": "mammals/C13/6",
        "t": "Corridor decisions under uncertain detection"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/B01",
@@ -4188,7 +4304,8 @@
        "id": "mammals/B01/6",
        "t": "Wing form, habitat clutter and flight predictions"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/B02",
@@ -4223,7 +4340,8 @@
        "id": "mammals/B02/6",
        "t": "Skull evidence for whale evolution"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/B03",
@@ -4258,7 +4376,8 @@
        "id": "mammals/B03/6",
        "t": "Departure, torpor or recording failure"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/B04",
@@ -4293,7 +4412,8 @@
        "id": "mammals/B04/6",
        "t": "Separating a pond effect from seasonal change"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/B05",
@@ -4328,7 +4448,8 @@
        "id": "mammals/B05/6",
        "t": "Imitation, practice and persistent skill"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/B06",
@@ -4363,7 +4484,8 @@
        "id": "mammals/B06/6",
        "t": "Escape impediments and tight formations"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/B07",
@@ -4398,7 +4520,8 @@
        "id": "mammals/B07/6",
        "t": "Measured intervals and reconstructed paths"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "mammals/B08",
@@ -4433,7 +4556,8 @@
        "id": "mammals/B08/6",
        "t": "Adaptive management and reversal conditions"
       }
-     ]
+     ],
+     "boss": 1
     }
    ],
    "counts": {
@@ -4447,9 +4571,9 @@
     "seated": "Seated investigation: two routes from an invented record"
    },
    "bundle": {
-    "src": "courses/mammals.js",
-    "bytes": 584952,
-    "sha256": "f323ae7b7d49cfcf"
+    "src": "packs/mammals.js",
+    "bytes": 646076,
+    "sha256": "e7ba2e277da6712c"
    }
   },
   {
@@ -4463,6 +4587,7 @@
     "review": "automated"
    },
    "edition": "2026.12",
+   "version": "1.0.0",
    "access": {
     "tier": "free",
     "open_units": [
@@ -4526,7 +4651,8 @@
        "id": "herps/C01/6",
        "t": "Posture changes on tilted surfaces"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/C02",
@@ -4561,7 +4687,8 @@
        "id": "herps/C02/6",
        "t": "Moisture dependence in terrestrial amphibians"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/C03",
@@ -4596,7 +4723,8 @@
        "id": "herps/C03/6",
        "t": "Predicting movement between sun and shade"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/C04",
@@ -4631,7 +4759,8 @@
        "id": "herps/C04/6",
        "t": "Rectilinear locomotion"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/C05",
@@ -4666,7 +4795,8 @@
        "id": "herps/C05/6",
        "t": "Egg laying and live birth in snakes"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/C06",
@@ -4701,7 +4831,8 @@
        "id": "herps/C06/6",
        "t": "Release calls and distress calls"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/C07",
@@ -4736,7 +4867,8 @@
        "id": "herps/C07/6",
        "t": "Imperfect detection and the inference of absence"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/C08",
@@ -4771,7 +4903,8 @@
        "id": "herps/C08/6",
        "t": "Sampling schedules and the detection of brief events"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/C09",
@@ -4806,7 +4939,8 @@
        "id": "herps/C09/6",
        "t": "Survey windows and agreement between methods"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/C10",
@@ -4841,7 +4975,8 @@
        "id": "herps/C10/6",
        "t": "Stem groups, ancestry and missing data"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/C11",
@@ -4876,7 +5011,8 @@
        "id": "herps/C11/6",
        "t": "Authorship, methods and credit for measurements"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/C12",
@@ -4911,7 +5047,8 @@
        "id": "herps/C12/6",
        "t": "Integrating records from several survey methods"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/C13",
@@ -4946,7 +5083,8 @@
        "id": "herps/C13/6",
        "t": "Designing a testable conservation recommendation"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/B01",
@@ -4981,7 +5119,8 @@
        "id": "herps/B01/6",
        "t": "Sample size and the scope of a physiological claim"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/B02",
@@ -5016,7 +5155,8 @@
        "id": "herps/B02/6",
        "t": "Concertina and undulatory phases of swallowing"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/B03",
@@ -5051,7 +5191,8 @@
        "id": "herps/B03/6",
        "t": "Immediate effects and long-term regrowth"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/B04",
@@ -5086,7 +5227,8 @@
        "id": "herps/B04/6",
        "t": "Gill and lung ventilation in axolotls"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/B05",
@@ -5121,7 +5263,8 @@
        "id": "herps/B05/6",
        "t": "Combined mechanisms in burrowing"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/B06",
@@ -5156,7 +5299,8 @@
        "id": "herps/B06/6",
        "t": "Independent cues for separating sound sources"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/B07",
@@ -5191,7 +5335,8 @@
        "id": "herps/B07/6",
        "t": "Inferring the dispersal of young from adult movements"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "herps/B08",
@@ -5226,7 +5371,8 @@
        "id": "herps/B08/6",
        "t": "Auditing a change in passage counts"
       }
-     ]
+     ],
+     "boss": 1
     }
    ],
    "counts": {
@@ -5240,9 +5386,9 @@
     "seated": "Seated investigation: two routes between sun and shade"
    },
    "bundle": {
-    "src": "courses/herps.js",
-    "bytes": 573254,
-    "sha256": "a81421e93f63a1fe"
+    "src": "packs/herps.js",
+    "bytes": 637775,
+    "sha256": "aec36b64fb97a4bb"
    }
   },
   {
@@ -5256,6 +5402,7 @@
     "review": "automated"
    },
    "edition": "2026.12",
+   "version": "1.0.0",
    "access": {
     "tier": "free",
     "open_units": [
@@ -5316,7 +5463,8 @@
        "id": "marine/C01/6",
        "t": "Attachment, drift and the interval of observation"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/C02",
@@ -5351,7 +5499,8 @@
        "id": "marine/C02/6",
        "t": "Sonar as an independent test of visual counts"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/C03",
@@ -5386,7 +5535,8 @@
        "id": "marine/C03/6",
        "t": "Upwelling and nutrient supply"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/C04",
@@ -5421,7 +5571,8 @@
        "id": "marine/C04/6",
        "t": "Vertical zonation beyond tide height"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/C05",
@@ -5456,7 +5607,8 @@
        "id": "marine/C05/6",
        "t": "Separating cues and benefits of migration"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/C06",
@@ -5491,7 +5643,8 @@
        "id": "marine/C06/6",
        "t": "Exported and local energy in deep food webs"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/C07",
@@ -5526,7 +5679,8 @@
        "id": "marine/C07/6",
        "t": "Deep-sea corals as habitat"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/C08",
@@ -5561,7 +5715,8 @@
        "id": "marine/C08/6",
        "t": "Settlement, metamorphosis and recruitment"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/C09",
@@ -5596,7 +5751,8 @@
        "id": "marine/C09/6",
        "t": "Oxygen minimum zones and habitat suitability"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/C10",
@@ -5631,7 +5787,8 @@
        "id": "marine/C10/6",
        "t": "Timing, causation and gaps in the record"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/C11",
@@ -5666,7 +5823,8 @@
        "id": "marine/C11/6",
        "t": "Crediting observation, recording and interpretation"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/C12",
@@ -5701,7 +5859,8 @@
        "id": "marine/C12/6",
        "t": "Photo-quadrat surveys and percent cover"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/C13",
@@ -5736,7 +5895,8 @@
        "id": "marine/C13/6",
        "t": "Repeat surveys, effort and coral condition"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/B01",
@@ -5771,7 +5931,8 @@
        "id": "marine/B01/6",
        "t": "Counting units in coral reef image surveys"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/B02",
@@ -5806,7 +5967,8 @@
        "id": "marine/B02/6",
        "t": "Detection windows behind a moving kelp canopy"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/B03",
@@ -5841,7 +6003,8 @@
        "id": "marine/B03/6",
        "t": "Testing a simulated navigation strategy with observations"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/B04",
@@ -5876,7 +6039,8 @@
        "id": "marine/B04/6",
        "t": "Detection thresholds and range comparisons for light and sound"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/B05",
@@ -5911,7 +6075,8 @@
        "id": "marine/B05/6",
        "t": "Light response and advection as competing hypotheses"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/B06",
@@ -5946,7 +6111,8 @@
        "id": "marine/B06/6",
        "t": "Chemosynthesis and indirect energy pathways"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/B07",
@@ -5981,7 +6147,8 @@
        "id": "marine/B07/6",
        "t": "Controlled comparisons for revising a forecast"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "marine/B08",
@@ -6016,7 +6183,8 @@
        "id": "marine/B08/6",
        "t": "Matched repeat surveys and recorded gaps"
       }
-     ]
+     ],
+     "boss": 1
     }
    ],
    "counts": {
@@ -6030,9 +6198,9 @@
     "seated": "Seated investigation: three camera views of one reef ledge"
    },
    "bundle": {
-    "src": "courses/marine.js",
-    "bytes": 574666,
-    "sha256": "3550198f3db33e32"
+    "src": "packs/marine.js",
+    "bytes": 634661,
+    "sha256": "8c062409e85607b3"
    }
   },
   {
@@ -6046,6 +6214,7 @@
     "review": "automated"
    },
    "edition": "2026.12",
+   "version": "1.0.0",
    "access": {
     "tier": "free",
     "open_units": [
@@ -6108,7 +6277,8 @@
        "id": "geology/C01/6",
        "t": "Image scale and field of view in rock description"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/C02",
@@ -6143,7 +6313,8 @@
        "id": "geology/C02/6",
        "t": "Trade names and rock classification"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/C03",
@@ -6178,7 +6349,8 @@
        "id": "geology/C03/6",
        "t": "Lithification by compaction and cementation"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/C04",
@@ -6213,7 +6385,8 @@
        "id": "geology/C04/6",
        "t": "Composition and texture in igneous classification"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/C05",
@@ -6248,7 +6421,8 @@
        "id": "geology/C05/6",
        "t": "Overprinting and metamorphic history"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/C06",
@@ -6283,7 +6457,8 @@
        "id": "geology/C06/6",
        "t": "Grain roundness as a record of cumulative wear"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/C07",
@@ -6318,7 +6493,8 @@
        "id": "geology/C07/6",
        "t": "Maximum depositional age from detrital grains"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/C08",
@@ -6353,7 +6529,8 @@
        "id": "geology/C08/6",
        "t": "Subduction zones and volcanic arcs"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/C09",
@@ -6388,7 +6565,8 @@
        "id": "geology/C09/6",
        "t": "Topographic profiles and buried surfaces"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/C10",
@@ -6423,7 +6601,8 @@
        "id": "geology/C10/6",
        "t": "Estimating the duration of an unconformity"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/C11",
@@ -6458,7 +6637,8 @@
        "id": "geology/C11/6",
        "t": "The mid-ocean rift valley and plate tectonics"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/C12",
@@ -6493,7 +6673,8 @@
        "id": "geology/C12/6",
        "t": "Observed and inferred contacts in cross sections"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/C13",
@@ -6528,7 +6709,8 @@
        "id": "geology/C13/6",
        "t": "Repeat records and photo points for monitoring"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/B01",
@@ -6563,7 +6745,8 @@
        "id": "geology/B01/6",
        "t": "Biostratigraphic correlation between sections"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/B02",
@@ -6598,7 +6781,8 @@
        "id": "geology/B02/6",
        "t": "Cleavage traces and grain boundaries"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/B03",
@@ -6633,7 +6817,8 @@
        "id": "geology/B03/6",
        "t": "Cross-cutting channels and relative age"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/B04",
@@ -6668,7 +6853,8 @@
        "id": "geology/B04/6",
        "t": "Outwash plains and sorting by meltwater"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/B05",
@@ -6703,7 +6889,8 @@
        "id": "geology/B05/6",
        "t": "Groundwater withdrawal and declining spring flow"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/B06",
@@ -6738,7 +6925,8 @@
        "id": "geology/B06/6",
        "t": "Criteria for transferring a tephra age"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/B07",
@@ -6773,7 +6961,8 @@
        "id": "geology/B07/6",
        "t": "Chemical and mechanical weathering of building stone"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "geology/B08",
@@ -6808,7 +6997,8 @@
        "id": "geology/B08/6",
        "t": "Selecting subsurface records to test competing sections"
       }
-     ]
+     ],
+     "boss": 1
     }
    ],
    "counts": {
@@ -6822,9 +7012,9 @@
     "seated": "Seated investigation: a hidden junction in an invented section"
    },
    "bundle": {
-    "src": "courses/geology.js",
-    "bytes": 565939,
-    "sha256": "b5be69e6eac2945f"
+    "src": "packs/geology.js",
+    "bytes": 634880,
+    "sha256": "f377a141d649a2dc"
    }
   },
   {
@@ -6838,6 +7028,7 @@
     "review": "automated"
    },
    "edition": "2026.12",
+   "version": "1.0.0",
    "access": {
     "tier": "free",
     "open_units": [
@@ -6902,6 +7093,7 @@
        "t": "Stratified sampling and weighted means"
       }
      ],
+     "boss": 1,
      "art": 92
     },
     {
@@ -6937,7 +7129,8 @@
        "id": "ecology/C02/6",
        "t": "The closure assumption in occupancy models"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "ecology/C03",
@@ -6972,7 +7165,8 @@
        "id": "ecology/C03/6",
        "t": "Changing carrying capacity"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "ecology/C04",
@@ -7008,6 +7202,7 @@
        "t": "Temporal aggregation in co-occurrence surveys"
       }
      ],
+     "boss": 1,
      "art": 91
     },
     {
@@ -7044,6 +7239,7 @@
        "t": "Bottom-up and top-down control"
       }
      ],
+     "boss": 1,
      "art": 90
     },
     {
@@ -7080,6 +7276,7 @@
        "t": "System boundaries and nutrient runoff"
       }
      ],
+     "boss": 1,
      "art": 100
     },
     {
@@ -7116,6 +7313,7 @@
        "t": "Species composition and shared species"
       }
      ],
+     "boss": 1,
      "art": 92
     },
     {
@@ -7152,6 +7350,7 @@
        "t": "Historical reference conditions in restoration"
       }
      ],
+     "boss": 1,
      "art": 99
     },
     {
@@ -7187,7 +7386,8 @@
        "id": "ecology/C09/6",
        "t": "Gene flow and movement records"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "ecology/C10",
@@ -7222,7 +7422,8 @@
        "id": "ecology/C10/6",
        "t": "Stabilizing and directional selection"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "ecology/C11",
@@ -7257,7 +7458,8 @@
        "id": "ecology/C11/6",
        "t": "Observer identifiers in group projects"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "ecology/C12",
@@ -7292,7 +7494,8 @@
        "id": "ecology/C12/6",
        "t": "Testing competing models with targeted monitoring"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "ecology/C13",
@@ -7328,6 +7531,7 @@
        "t": "Permanent plots and repeat observation"
       }
      ],
+     "boss": 1,
      "art": 87
     },
     {
@@ -7363,7 +7567,8 @@
        "id": "ecology/B01/6",
        "t": "Directing further monitoring at key uncertainty"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "ecology/B02",
@@ -7398,7 +7603,8 @@
        "id": "ecology/B02/6",
        "t": "Sensitivity of adult numbers to vital rates"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "ecology/B03",
@@ -7434,6 +7640,7 @@
        "t": "Context dependence in mutualism"
       }
      ],
+     "boss": 1,
      "art": 99
     },
     {
@@ -7470,6 +7677,7 @@
        "t": "Visitation and pollen deposition"
       }
      ],
+     "boss": 1,
      "art": 91
     },
     {
@@ -7505,7 +7713,8 @@
        "id": "ecology/B05/6",
        "t": "Closing a nitrogen budget with stock measurements"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "ecology/B06",
@@ -7541,6 +7750,7 @@
        "t": "Ecological consequences of a mismatch"
       }
      ],
+     "boss": 1,
      "art": 90
     },
     {
@@ -7576,7 +7786,8 @@
        "id": "ecology/B07/6",
        "t": "Adaptive management and goal revision"
       }
-     ]
+     ],
+     "boss": 1
     },
     {
      "id": "ecology/B08",
@@ -7611,7 +7822,8 @@
        "id": "ecology/B08/6",
        "t": "Reporting rates with units and documentation"
       }
-     ]
+     ],
+     "boss": 1
     }
    ],
    "counts": {
@@ -7625,9 +7837,9 @@
     "seated": "Seated investigation: visitation rates from an invented record"
    },
    "bundle": {
-    "src": "courses/ecology.js",
-    "bytes": 530905,
-    "sha256": "0c517196372e328d"
+    "src": "packs/ecology.js",
+    "bytes": 592570,
+    "sha256": "74424d33ad1c0eeb"
    }
   }
  ]

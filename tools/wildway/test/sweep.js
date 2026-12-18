@@ -3,10 +3,10 @@ const H = require('./harness.js');
 const CAT = window.WILDWAY_CATALOG, APP = window.WILDWAY_APP;
 let fails = 0; const fail = m => { fails++; console.log('FAIL', m); };
 const base = { onboard: 6, unlocked: 1, interests: ['plants'], region: 'mid-atlantic' };
-CAT.courses.filter(c => c.id !== 'birds').forEach(c => { base['safe_' + c.id] = 1; });
+CAT.courses.forEach(c => { base['safe_' + c.id] = 1; });
 let lessons = 0, units = 0;
 CAT.courses.forEach(c => {
-  if (!c.units || c.id === 'birds') return;
+  if (!c.units) return;
   c.units.forEach(u => {
     units++;
     H.boot(Object.assign({}, base, { tab: 'learn', route: [{ k: 'cunit', c: c.id, u: u.code }] }));
@@ -25,14 +25,6 @@ CAT.courses.forEach(c => {
   H.boot(Object.assign({}, base, { tab: 'learn', route: [{ k: 'csources', c: c.id }] }));
   H.boot(Object.assign({}, base, { tab: 'learn', route: [{ k: 'cwalk', c: c.id }] }));
 });
-Object.keys(window.WILDWAY_COURSE.play).forEach(id => {
-  const L = window.WILDWAY_COURSE.play[id];
-  H.boot(Object.assign({}, base, { tab: 'learn', interests: ['birds'], route: [{ k: 'unit', s: 'birds', n: L.unit }] }));
-  if (!H.click('lesson', { id }, { soft: true })) { fail('no bird lesson button ' + id); return; }
-  let k = 0; while (H.find('l-next') && k++ < 40) H.click('l-next');
-  k = 0; while (H.find('l-ans', { i: 0 }) && k++ < 40) { H.click('l-ans', { i: 0 }); H.click('l-qnext'); }
-  if (!/Lesson complete/.test(H.html)) fail('bird lesson did not finish ' + id); lessons++;
-});
 console.log('units', units, 'lessons', lessons);
 // every local item, in every region, every tab
 APP.local.forEach(it => { H.boot(Object.assign({}, base, { tab: 'near', route: [{ k: 'local', id: it.id }] })); if (!H.html.includes('Example')) fail('no example mark ' + it.id); });
@@ -42,7 +34,20 @@ H.boot(Object.assign({}, base, { region: '', tab: 'near' })); H.boot(Object.assi
 H.boot(Object.assign({}, base, { tab: 'garden' }));
 const G = window.WILDWAY_GARDEN['mid-atlantic'];
 G.plants.forEach(p => { H.boot(Object.assign({}, base, { tab: 'review', rv: 'guide', route: [{ k: 'taxon', id: p.id }] })); if (!/Source:/.test(H.html)) fail('no sources ' + p.id); });
-['taxon:cyanocitta-cristata', 'taxon:cardinalis-cardinalis', 'taxon:poecile-atricapillus', 'taxon:limnodromus-scolopaceus'].forEach(id => H.boot(Object.assign({}, base, { tab: 'review', route: [{ k: 'taxon', id }] })));
+H.boot(Object.assign({}, base, { tab: 'review', rv: 'guide' }));
+const BIRDS = window.WILDWAY_PACKS.birds.species;
+if (!BIRDS.length) fail('no bird species');
+BIRDS.forEach(sp => {
+  H.boot(Object.assign({}, base, { tab: 'review', rv: 'guide', route: [{ k: 'taxon', id: sp.id }] }));
+  if (!H.html.includes(sp.common.replace(/&/g, '&amp;').replace(/'/g, '&#39;'))) fail('no bird page ' + sp.id);
+  if (sp.field_marks.length && !/Field marks/.test(H.html)) fail('no field marks ' + sp.id);
+  if (sp.range.length && !/Where and when/.test(H.html)) fail('no range ' + sp.id);
+  if (!/Source:/.test(H.html)) fail('no sources ' + sp.id);
+});
+// Review these: the Field Guide list becomes a deck, and its cards come up in Due.
+H.boot(Object.assign({}, base, { tab: 'review', rv: 'guide', gf: 'birds' }));
+H.click('guide-review', { v: 'birds' });
+{ const st = H.state(), d = st.decks.find(x => x.id === 'guide-birds'); if (!d || d.cards.length !== BIRDS.length) fail('Review these deck'); if (st.rv !== 'due' || st.rdeck !== 'guide-birds') fail('Review these did not open Due'); if (!/Which bird has these marks/.test(H.html)) fail('no bird card in Due'); }
 // garden flow, many answer sets
 const Q = APP.garden.flow.questions; let plans = 0;
 const pickOne = (q, j) => q.options[j % q.options.length].id;
@@ -65,7 +70,7 @@ console.log('plans', plans);
 // old save migration
 H.boot({ onboard: 6, tab: 'guide', seen: { blja: 1 }, studied: { x: 1 } }); if (!/Field Guide/.test(H.html)) fail('old guide tab');
 H.boot({ onboard: 6, tab: 'explore' }); H.boot({ onboard: 6, tab: 'nonsense' });
-console.log('fails', fails, 'problems', H.bad.length, 'requests', H.requests.filter(r => !/^(courses|garden)\//.test(r)).length);
+console.log('fails', fails, 'problems', H.bad.length, 'requests', H.requests.filter(r => !/^(packs|garden)\//.test(r)).length);
 H.bad.slice(0, 15).forEach(b => console.log(b));
 console.log('text hits', Object.keys(H.TXT).length); Object.keys(H.TXT).slice(0, 40).forEach(x => console.log('  ' + x));
 process.exitCode = (fails || H.bad.length) ? 1 : 0;

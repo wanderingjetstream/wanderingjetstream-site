@@ -15,8 +15,8 @@ global.document = {
   head: { appendChild(sc) { requests.push(sc.src); queue.push(sc); } },
 };
 function load(f) { vm.runInThisContext(fs.readFileSync(path.join(SITE, f), 'utf8'), { filename: f }); }
-['regions.js', 'course.js', 'catalog.js', 'app-data.js', 'app.js'].forEach(load);
-function flush() { while (queue.length) { const sc = queue.shift(); const f = sc.src.split('?')[0]; if (!/^(courses|garden)\/[a-z-]+\.js$/.test(f)) throw new Error('unexpected request ' + sc.src); load(f); sc.onload(); } }
+['regions.js', 'catalog.js', 'app-data.js', 'app.js'].forEach(load);
+function flush() { while (queue.length) { const sc = queue.shift(); const f = sc.src.split('?')[0]; if (!/^(packs|garden)\/[a-z-]+\.js$/.test(f)) throw new Error('unexpected request ' + sc.src); load(f); sc.onload(); } }
 function attrs(tag) { const d = {}; tag.replace(/([\w-]+)="([^"]*)"/g, (m, k, v) => { d[k] = v.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); }); return d; }
 function els() { return (html.match(/<[a-z]+\b[^>]*data-act="[^"]*"[^>]*>/g) || []).map(t => ({ tag: t, a: attrs(t) })); }
 function find(act, want = {}) { return els().find(e => e.a['data-act'] === act && Object.keys(want).every(k => e.a['data-' + k] === String(want[k])) && !/\sdisabled[\s>]/.test(e.tag)); }

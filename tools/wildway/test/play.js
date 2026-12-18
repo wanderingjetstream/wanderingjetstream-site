@@ -80,11 +80,20 @@ ok(/Nothing local is listed/.test(H.html), 'Near me falls back where nothing is 
 H.tab('garden'); ok(/no plant list for your area yet/i.test(H.html), 'Garden falls back where there is no plant list');
 // You tab and old saves
 H.tab('you'); ok(/Reset this demo/.test(H.html), 'You tab renders');
-// bird lesson and quiz cards
-H.tab('learn'); H.click('lesson', { id: 'L-1B-2' }, { soft: true }) || (H.click('subject', { id: 'birds' }), H.click('unit', { s: 'birds', n: 1 }), H.click('lesson', { id: 'L-1B-2' }));
-while (H.find('l-next')) H.click('l-next');
-while (H.find('l-ans', { i: 0 })) { H.click('l-ans', { i: 0 }); H.click('l-qnext'); }
+// a bird lesson from the birds Course Pack: stops, a contrast step, a sourced card
+H.tab('learn'); H.boot(Object.assign({}, H.state(), { region: 'mid-atlantic', psub: '', peco: '', tab: 'learn', route: [{ k: 'cunit', c: 'birds', u: 'U01' }] }));
+ok(/class="kind">[^<]+<\/p>/.test(H.html) && H.find('clesson', { c: 'birds', u: 'U01', i: 0 }), 'birds unit opens with its stops');
+H.click('clesson', { c: 'birds', u: 'U01', i: 0 });
+let sawContrast = false; guard = 0;
+while ((H.find('c-next') || H.find('c-ans', { i: 0 })) && guard++ < 14) { if (/Contrast · Lesson/.test(H.html)) sawContrast = true; if (H.find('c-ans', { i: 0 })) H.click('c-ans', { i: 0 }); else H.click('c-next'); }
+ok(sawContrast, 'bird lesson shows its contrast step');
 ok(/Lesson complete/.test(H.html) && /Near you/.test(H.html), 'bird lesson completes with Near you');
-S = H.state(); ok(S.decks[0].cards.some(c => c.startsWith('quiz:L-1B-2/')) && S.decks[0].cards.includes('taxon:cyanocitta-cristata'), 'bird quiz and taxon cards added');
+S = H.state(); ok(S.decks[0].cards.includes('lesson:birds/U01/1'), 'bird lesson card added');
+// the Field Guide reads birds from the pack
+H.tab('review'); H.click('rv', { v: 'guide' }); H.click('gf', { v: 'birds' });
+ok(/Blue Jay/.test(H.html) && /Review these/.test(H.html), 'birds show in the Field Guide with Review these');
+H.click('taxon', { id: 'taxon:blue-jay' });
+ok(/Field marks/.test(H.html) && /Where and when/.test(H.html) && /Source:/.test(H.html), 'bird page shows marks, range and sources');
+H.click('seen', { id: 'taxon:blue-jay' }); S = H.state(); ok(S.seen['taxon:blue-jay'], 'a bird can be marked as seen');
 console.log('requests', H.requests.length, 'problems', H.bad.length); H.bad.slice(0, 10).forEach(b => console.log(b));
 if (H.bad.length) process.exitCode = 1;
