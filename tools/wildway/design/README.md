@@ -94,7 +94,7 @@ Things to know about this data:
 | File | What it holds |
 | --- | --- |
 | `catalog.json` | Every course outline |
-| `courses/<id>.json` | One course in full, birds included |
+| `packs/<id>.json` | One course's Course Pack, unchanged, birds included |
 | `concepts.json` | Unit concepts and themes |
 | `places.json` | Place keys, regions, states and ecoregions |
 | `local.json` | Local examples |

@@ -1,20 +1,24 @@
 #!/usr/bin/env python3
-"""Build Wildway's course catalog and lesson bundles for the website.
+"""Build Wildway's course catalog for the website from the Course Packs.
 
 Run from the repo root:  python3 -I tools/wildway/build_catalog.py
 
-Reads   tools/wildway/catalog.config.json   course metadata: access, tags, art (edit by hand)
-        tools/wildway/source/<id>.json      course text (edit by hand)
-        wildway/course.js, wildway/regions.js   bird course and regions (generated in bird-data, read only)
-Writes  wildway/catalog.js                  window.WILDWAY_CATALOG, small, loaded with the page
-        wildway/courses/<id>.js             one lesson bundle per course, loaded when a course opens
+Reads   tools/wildway/catalog.config.json   course art and the open units (edit by hand)
+        wildway/packs/<id>.js               the Course Packs (copied from bird-data by import_packs.py)
+        wildway/regions.js                  regions (generated in bird-data, read only)
+Writes  wildway/catalog.js                  window.WILDWAY_CATALOG: the course list and unit outlines,
+                                            small, loaded with the page; a pack loads when its course opens
 
-Both outputs are generated. Do not edit them by hand. Run validate.py afterwards.
+The output is generated. Do not edit it by hand. Run validate.py afterwards.
 The output is deterministic: the same inputs give the same bytes.
 """
 import hashlib
 import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from packs import read_pack_js, to_bundle, unit_n  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 HERE = os.path.join(ROOT, "tools", "wildway")
@@ -31,80 +35,51 @@ def dump(o):
     return json.dumps(o, ensure_ascii=False, separators=(",", ":"))
 
 
-def unit_meta(code):
-    core = code.startswith("C")
-    n = int(code[1:])
-    return core, n
-
-
 def build():
     cfg = json.load(open(os.path.join(HERE, "catalog.config.json"), encoding="utf-8"))
     regions = read_js(os.path.join(SITE, "regions.js"))
-    birds = read_js(os.path.join(SITE, "course.js"))
-    os.makedirs(os.path.join(SITE, "courses"), exist_ok=True)
     out = {"schema": cfg["schema"], "edition": cfg["edition"], "vocab": dict(cfg["vocab"]),
            "regions": [r["id"] for r in regions["regions"]], "courses": []}
     for c in cfg["courses"]:
-        tags = dict(c["tags"])
-        if tags["regions"] == "from-regions-js":
-            tags["regions"] = [r["id"] for r in regions["regions"] if r["n"].get(c["id"])]
-        rec = {"id": c["id"], "title": c.get("title", ""), "subtitle": "", "intro": "",
-               "author": {"kind": "wildway", "drafted": "ai", "review": "automated"},
-               "edition": cfg["edition"], "access": {"tier": "free", "open_units": []},
-               "tags": tags, "plate": c["plate"], "banner": c.get("banner", c["plate"])}
-        if c.get("safety"): rec["safety"] = c["safety"]
-        if c.get("legacy"):
-            # The bird course still comes from bird-data's course.js. The catalog only indexes it.
-            us = birds[c["id"]]
-            rec["format"] = "stops"
-            rec["bundle"] = {"src": c["legacy"], "global": "WILDWAY_COURSE"}
-            rec["units"] = [{"id": "%s/U%02d" % (c["id"], u["n"]), "code": "U%02d" % u["n"], "kind": "core", "n": u["n"],
-                             "label": "Unit %d" % u["n"], "t": u["t"], "level": 1 if u["n"] <= cfg["open_units"] else 2,
-                             "lessons": [{"id": l["id"], "t": l["t"]} for st in u["stops"] for l in st["lessons"]]} for u in us]
-            rec["access"]["open_units"] = [u["code"] for u in rec["units"] if u["level"] == 1]
-            rec["counts"] = {"units": len(us), "core": len(us), "bonus": 0, "lessons": sum(len(u["lessons"]) for u in rec["units"])}
-            out["courses"].append(rec)
-            continue
-        src = json.load(open(os.path.join(HERE, "source", c["id"] + ".json"), encoding="utf-8"))
-        rec.update(title=src["title"], subtitle=src["subtitle"], intro=src["intro"], format="lessons")
-        units, bunits = [], []
-        for u in src["units"]:
-            core, n = unit_meta(u["code"])
-            uid = "%s/%s" % (c["id"], u["code"])
-            level = 1 if core and n <= cfg["open_units"] else 2
-            lessons = []
-            bl = []
-            for i, l in enumerate(u["lessons"], 1):
-                lid = "%s/%d" % (uid, i)
-                lessons.append({"id": lid, "t": l["title"]})
-                b = {"id": lid}
-                b.update(l)
-                bl.append(b)
-            um = {"id": uid, "code": u["code"], "kind": "core" if core else "bonus", "n": n,
-                  "label": ("Unit %d" if core else "Bonus %d") % n, "t": u["title"], "level": level, "lessons": lessons}
+        src = "packs/%s.js" % c["id"]
+        path = os.path.join(SITE, src)
+        pack = read_pack_js(path)
+        meta, b = pack["pack"], to_bundle(pack)
+        tags = {"regions": pack["availability"]["regions"], "habitat": pack["tags"]["habitat"],
+                "setting": pack["tags"]["setting"], "season": pack["tags"]["season"],
+                "level": pack["tags"]["level"][0]}
+        rec = {"id": c["id"], "title": meta["title"], "subtitle": c.get("subtitle", meta.get("subtitle", "")), "intro": meta.get("intro", ""),
+               "author": {"kind": meta["author"]["kind"], "drafted": "ai", "review": "automated"},
+               "edition": meta["edition"], "version": meta["version"], "access": {"tier": meta["tier"], "open_units": []},
+               "tags": tags, "plate": c["plate"], "banner": c.get("banner", c["plate"]), "format": "lessons"}
+        if pack.get("safety"):
+            rec["safety"] = pack["safety"]
+        units = []
+        for u in b["units"]:
+            core, n = u["kind"] == "core", unit_n(u["code"])
+            um = {"id": u["id"], "code": u["code"], "kind": u["kind"], "n": n,
+                  "label": ("Unit %d" if core else "Bonus %d") % n, "t": u["title"],
+                  "level": 1 if core and n <= cfg["open_units"] else 2,
+                  "lessons": [{"id": l["id"], "t": l["title"]} for l in u["lessons"]]}
+            if u.get("boss"):
+                um["boss"] = 1
             if c.get("unit_art", {}).get(u["code"]):
                 um["art"] = c["unit_art"][u["code"]]
             units.append(um)
-            bu = {k: v for k, v in u.items() if k not in ("pdf_page", "lessons")}
-            bu["id"] = uid
-            bu["lessons"] = bl
-            bunits.append(bu)
         rec["units"] = units
         rec["access"]["open_units"] = [u["code"] for u in units if u["level"] == 1]
         rec["counts"] = {"units": len(units), "core": sum(u["kind"] == "core" for u in units),
                          "bonus": sum(u["kind"] == "bonus" for u in units), "lessons": sum(len(u["lessons"]) for u in units)}
-        rec["walk"] = {"title": src["walk"]["field"]["title"], "seated": src["walk"].get("seated", {}).get("title", "")}
-        bundle = {"schema": cfg["schema"], "id": c["id"], "edition": cfg["edition"], "units": bunits,
-                  "walk": src["walk"], "sources": src["sources"]}
-        body = HEAD + '(window.WILDWAY_BUNDLES = window.WILDWAY_BUNDLES || {})["%s"] = %s;\n' % (c["id"], dump(bundle))
-        path = os.path.join(SITE, "courses", c["id"] + ".js")
-        open(path, "w", encoding="utf-8").write(body)
-        data = body.encode("utf-8")
-        rec["bundle"] = {"src": "courses/%s.js" % c["id"], "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()[:16]}
+        if b["walk"]:
+            rec["walk"] = {"title": b["walk"]["field"]["title"], "seated": b["walk"].get("seated", {}).get("title", "")}
+        if b["species"]:
+            rec["counts"]["species"] = len(b["species"])
+        data = open(path, "rb").read()
+        rec["bundle"] = {"src": src, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()[:16]}
         out["courses"].append(rec)
     open(os.path.join(SITE, "catalog.js"), "w", encoding="utf-8").write(HEAD + "window.WILDWAY_CATALOG = " + dump(out) + ";\n")
     for r in out["courses"]:
-        print("%-14s %-6s %2d units %4d lessons %s" % (r["id"], r["access"]["tier"], r["counts"]["units"], r["counts"]["lessons"], r["bundle"].get("bytes", "legacy")))
+        print("%-14s %-6s %2d units %4d lessons %s" % (r["id"], r["access"]["tier"], r["counts"]["units"], r["counts"]["lessons"], r["bundle"]["bytes"]))
     print("catalog.js", os.path.getsize(os.path.join(SITE, "catalog.js")), "bytes")
 
 

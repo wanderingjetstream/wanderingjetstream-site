@@ -5,63 +5,13 @@
  "files": [
   {
    "path": "catalog.json",
-   "bytes": 181990,
-   "sha256": "cb6dfe378bc6c5aa7067a34f239574ee561509c95ac53362fdcf0273f1279909"
+   "bytes": 187402,
+   "sha256": "1b866f572ae3e40d14ff4a554252e7ee9ed4c3a8e239bcc272320b99f975478a"
   },
   {
    "path": "concepts.json",
    "bytes": 37364,
    "sha256": "00966095987d66b6e1f0fa2477115e94b42b17b7ebf819899f4e15fe85394081"
-  },
-  {
-   "path": "courses/birds.json",
-   "bytes": 38608,
-   "sha256": "5da4a0f1fc9c0010495586bb2d16d2ad48b5f313162f55d117fc4953854aac90"
-  },
-  {
-   "path": "courses/ecology.json",
-   "bytes": 616192,
-   "sha256": "f15bb6850d93222f3964d29e7d8d4b7e0409eb43fa8742cc115b331a30af9043"
-  },
-  {
-   "path": "courses/fish.json",
-   "bytes": 676231,
-   "sha256": "1e424230f7d29cf7a93061d0df68b9c8b7733c7e031bfbeae0a2ba1480ffaa7a"
-  },
-  {
-   "path": "courses/fungi.json",
-   "bytes": 690655,
-   "sha256": "39bb57ed710680ccc04d3dd0ae199d26c69e87e41ed82c5cf011a43f07ba1932"
-  },
-  {
-   "path": "courses/geology.json",
-   "bytes": 654558,
-   "sha256": "f580f13a5fc7406b44ef0ae3a2f3f26ebecd0a21f96ca26c55706c9e9f042da2"
-  },
-  {
-   "path": "courses/herps.json",
-   "bytes": 667314,
-   "sha256": "c2518d4c820dacc9158f54b46f65ccce313c6e950a677cd335b28ff5546da458"
-  },
-  {
-   "path": "courses/invertebrates.json",
-   "bytes": 702284,
-   "sha256": "7a3784bf95f3cb78bfb86b98445b599fc8928ee1c51b2161f41f65f1268352bf"
-  },
-  {
-   "path": "courses/mammals.json",
-   "bytes": 685484,
-   "sha256": "af2343a74134eb6675bd0928eef5fe91b9dd280e4c3f5fb10cffad36804fad88"
-  },
-  {
-   "path": "courses/marine.json",
-   "bytes": 669407,
-   "sha256": "3ecf32cecb55c54e039f072191a481f9f5a8d32f1d6d2640e991d89a87cfca7b"
-  },
-  {
-   "path": "courses/plants.json",
-   "bytes": 682874,
-   "sha256": "8b5e0045834e78f43cbc3d6cb302894bc373a61bfa69f97178d8233096f3e164"
   },
   {
    "path": "garden/flow.json",
@@ -79,14 +29,64 @@
    "sha256": "21fbaf0781c6da28dca5760af20f598a5678a39bfb2f496de10adf172de438e5"
   },
   {
+   "path": "packs/birds.json",
+   "bytes": 1820728,
+   "sha256": "e9210b5e7eadbf94990450267369f7a1e30644e4b314c80b9078720bcefe4187"
+  },
+  {
+   "path": "packs/ecology.json",
+   "bytes": 744100,
+   "sha256": "fde2688072df37ed6b9cdb68909ef6b21524764969ad5d4bdb8a12e58f505a10"
+  },
+  {
+   "path": "packs/fish.json",
+   "bytes": 801283,
+   "sha256": "6b22afec84116c2278509473976fb109069e2b8e3042bf5f474d2d1b74744948"
+  },
+  {
+   "path": "packs/fungi.json",
+   "bytes": 822717,
+   "sha256": "3c7d1af4c649a60b7e1b3b9785ec0f406e2cef14d45335d0433cde117bf25e02"
+  },
+  {
+   "path": "packs/geology.json",
+   "bytes": 790129,
+   "sha256": "0603012798a361f6bc6196e4631e45e4ce6a6ee79a2a031f4e9287bd8a355b24"
+  },
+  {
+   "path": "packs/herps.json",
+   "bytes": 796522,
+   "sha256": "dac994b0a5e67a88d7ba963d50750b59489d9c5e7f320a208e2394886bf11ca8"
+  },
+  {
+   "path": "packs/invertebrates.json",
+   "bytes": 837749,
+   "sha256": "9b5617e0b3fa5652419d7db250e0b8f0c10397353e4db605e7f279f7f6450c48"
+  },
+  {
+   "path": "packs/mammals.json",
+   "bytes": 809702,
+   "sha256": "726c055ad56718b2c9bf68cf7fe1102f90336edc2084b09cc5a78baf10071fec"
+  },
+  {
+   "path": "packs/marine.json",
+   "bytes": 793895,
+   "sha256": "a79ab7f68abdfdccf521718be8a32726ce8e0a05ec75831f1579366ced277f4b"
+  },
+  {
+   "path": "packs/plants.json",
+   "bytes": 817599,
+   "sha256": "49665ec5598042900a37fca8b2e57e94b30ce76b715b3439c54fdb46a0f66265"
+  },
+  {
    "path": "places.json",
    "bytes": 6845,
    "sha256": "a9501c9d338152d290d4ed1778b27ac4f1c1af44b93a62b9214f3ea7f5d6b1ae"
   },
   {
    "path": "sets.json",
-   "bytes": 73915,
-   "sha256": "8180eb45ef4be9be0559e2b0f64e5f278f04ddc36082a8364438dfc0c2e4f578"
+   "bytes": 76250,
+   "sha256": "7e8abaedb8bd4901e1484b062938ed12800df9c48097ebfa921c9b684838a187"
   }
  ]
 }

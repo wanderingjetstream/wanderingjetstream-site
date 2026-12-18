@@ -1,5 +1,5 @@
 """Word and phrase frequency across all learner-facing lesson text.
-Usage: python3 -I freq.py src.json course.js"""
+Usage: python3 -I freq.py src.json ref.js (ref.js: a legacy course.js kept from before the Course Packs)"""
 import json, re, sys, collections
 d = json.load(open(sys.argv[1]))
 s = open(sys.argv[2]).read(); live = json.loads(s[s.index('=')+1:].rstrip().rstrip(';'))

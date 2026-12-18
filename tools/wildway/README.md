@@ -1,14 +1,17 @@
 # Wildway course data
 
-This folder is where the Wildway courses live as data, and where the files the website loads are built from. It covers the nine courses imported from Wildway-Complete.pdf (plants, fish, fungi, invertebrates, mammals, reptiles and amphibians, marine life, geology and ecology). The bird course still comes from the private bird-data repo, as before.
+This folder builds the files the website loads from Wildway Course Packs. Since December 2026 every course on the site, birds included, is read from a Course Pack (format `wildway.course-pack` version 1) that the bird-data repo generates and validates. The nine courses imported from Wildway-Complete.pdf (plants, fish, fungi, invertebrates, mammals, reptiles and amphibians, marine life, geology and ecology) are still written here in `source/`, and bird-data turns them into packs. The Birds course is written in bird-data.
 
 ## What is here
 
 | Path | What it is |
 | --- | --- |
-| `source/<id>.json` | The source of truth for one course: every unit, lesson, claim, walk and source. Edit these, never the built files. |
+| `source/<id>.json` | The text of one of the nine imported courses. bird-data's `birddata course-pack from-site` reads these files to build their packs, so an edit here reaches the site only through a new pack. |
+| `import_packs.py` | Copies the Course Packs from a bird-data commit into `wildway/packs/<id>.js` and records the commit and each pack's hash in `packs.lock.json`. |
+| `packs.lock.json` | The bird-data commit the site's packs came from, with each pack's version and SHA-256. |
+| `packs.py` | Reads a pack and turns it into the bundle shape the demo plays. |
 | `catalog.config.json` | What the text doesn't say: tier, tags, artwork and the tag vocabulary. |
-| `build_catalog.py` | Writes `wildway/catalog.js` and `wildway/courses/<id>.js`. Same input, same bytes out. |
+| `build_catalog.py` | Writes `wildway/catalog.js` from the packs. Same input, same bytes out. |
 | `validate.py` | Checks the built files. Run it before every commit. |
 | `build_app_data.py` | Writes `wildway/app-data.js`, the lazy garden bundles in `wildway/garden/` and the plain JSON in `wildway/data/`. Run it after `build_catalog.py`. |
 | `design/`, `garden/`, `place/`, `local/` | The data behind Review, Near me and Garden. `design/README.md` explains it. |
@@ -16,17 +19,24 @@ This folder is where the Wildway courses live as data, and where the files the w
 | `import/` | The scripts that pulled the PDF apart and applied the copy edit, kept so the import can be audited or rerun. `import/EDIT_BRIEF.md` is the brief the copy edit followed. |
 
 ```
+python3 -I tools/wildway/import_packs.py --bird-data ../bird-data --ref origin/main
 python3 -I tools/wildway/build_catalog.py
 python3 -I tools/wildway/build_app_data.py
 python3 -I tools/wildway/validate.py
 node tools/wildway/test/play.js
+node tools/wildway/test/sweep.js
+node tools/wildway/test/srs.js
 ```
 
-The validator checks the schema, that every id is unique and well formed, that every tag is in the vocabulary, that the catalog and each bundle agree (including byte size and hash), that every claim points to a listed source with an https link, the access rule below, and the house copy rules (no dashes as punctuation, no banned marketing words, no label lead-ins, US spelling). It also checks the app layer: local examples carry no contact details and are marked as examples, garden and local text follows the same copy rules, and every file in `wildway/data/` matches its hash in the manifest. It exits non-zero on any problem.
+To change a course, change its text (here in `source/`, or in bird-data for Birds), open a bird-data PR that regenerates the pack, and once it merges run the commands above against that commit.
+
+The validator checks the schema, that every id is unique and well formed, that every tag is in the vocabulary, that each pack file matches `packs.lock.json` and its format version, that the catalog and each pack agree (including byte size and hash), that every claim points to a listed source with an https link, the access rule below, and the house copy rules (no dashes as punctuation, no banned marketing words, no label lead-ins, US spelling). It also checks the app layer: local examples carry no contact details and are marked as examples, garden and local text follows the same copy rules, and every file in `wildway/data/` matches its hash in the manifest. It exits non-zero on any problem.
 
 ## How the website uses it
 
-`wildway/index.html` loads `regions.js`, `course.js`, `catalog.js` and then `app.js`. The catalog is about 100 KB and holds every course's outline: units, lesson titles, tags and access. A course's full text sits in `wildway/courses/<id>.js` (130 to 180 KB each) and loads only when someone opens that course, from the same site, with the content hash in the address so a changed file is never served stale. Nothing loads from anywhere else.
+`wildway/index.html` loads `regions.js`, `catalog.js` and then `app.js`. The catalog is about 130 KB and holds every course's outline: units, lesson titles, tags and access. A course's Course Pack sits in `wildway/packs/<id>.js` (about 0.6 MB for each imported course, 1.3 MB for Birds, which carries its species) and loads only when someone opens that course or the Field Guide, from the same site, with the content hash in the address so a changed file is never served stale. Nothing loads from anywhere else.
+
+The Field Guide under Review lists the Birds pack's species, with their field marks, look-alikes and range by region and season, each with its source, and the Mid-Atlantic garden plants. "Review these" puts the listed species in a Field Guide deck and opens it in Due.
 
 ## The shape of the data
 
@@ -50,9 +60,9 @@ Every course, unit and lesson has a stable id: `plants`, `plants/C03`, `plants/C
 
 ### Inside a bundle
 
-A unit has an opening prompt, an optional notebook exercise (with a table and a note when its records are invented), an optional clue, six lessons, a case study, a boss question and their model answers.
+A unit has an opening prompt, an optional notebook exercise (with a table and a note when its records are invented), an optional clue, six lessons, a case study, a boss question and their model answers. A Birds unit has six lessons and no case study or boss question.
 
-A lesson written to `STYLE.md` (today, every lesson in the nine imported courses) has `objectives` (one or two, each with College Board and NGSS codes from `style/standards.json`), `terms` with definitions, a `concept`, evidence claims in `points`, a worked `example`, a `check` with three or four `options` (each with `correct` and `why`) and its `answer`, a field `task`, an optional look back at an earlier unit, and one key-idea claim in `big`. The app shows those steps in that order and names the next step on each button. A lesson not yet rewritten keeps the older shape: a hook, key points, a task, a quick check with its answer, an optional look back and its big idea. The app tells the two apart by the presence of `objectives`. A review card is the lesson's `check` on the front and its `answer` on the back in both shapes.
+A lesson written to `STYLE.md` (today, every lesson in the nine imported courses) has `objectives` (one or two, each with College Board and NGSS codes from `style/standards.json`), `terms` with definitions, a `concept`, evidence claims in `points`, a worked `example`, a `check` with three or four `options` (each with `correct` and `why`) and its `answer`, a field `task`, an optional look back at an earlier unit, and one key-idea claim in `big`. Birds lessons can also carry a `contrast` step that compares two similar species. The app shows those steps in that order and names the next step on each button. A review card is the lesson's `check` on the front and its `answer` on the back.
 
 Every factual statement is a claim: `{id, mark, text, src}`. `mark` is `supported`, `disputed` or `popular`, and the app labels the last two so a learner can see where the record is less settled. `src` lists source codes from the course's `sources`, each with a title and a link. The December 2026 style pass restated every claim in the nine imported courses impersonally and precisely, keeping its id, mark and sources, and removed none. It added 171 claims in ecology and 246 across the other eight courses, each checked on its listed source page. The supporting sentences, and the claims a reviewer should look at again, are in `review/<course>-2026-12/`.
 
@@ -87,7 +97,7 @@ Every course's `review.fact_flags` is now empty. `review.fact_flag_log` lists ea
 
 ## Unit art
 
-`catalog.config.json` can give a unit an image under `unit_art`, as `{course: {unit code: image number}}`. The build copies it onto the unit as `art`, and the app shows it on the unit page with the label "AI illustration". Images 87 to 101 in `wildway/img/` are AI illustrations cut from five sheets, each as WebP at 400 and 800 pixels on the long edge. They are used in plants and ecology for now.
+`catalog.config.json` can give a unit an image under `unit_art`, as `{course: {unit code: image number}}`. The build copies it onto the unit as `art`, and the app shows it on the unit page with the label "AI illustration". Images 87 to 101 in `wildway/img/` are AI illustrations cut from five sheets, each as WebP at 400 and 800 pixels on the long edge. They are used in plants and ecology for now. A course entry there can also set `subtitle`, which replaces the pack's own on the site. Birds uses it because the pack's subtitle promises sound, and this page plays none.
 
 ## Tags and place
 
@@ -95,7 +105,7 @@ Every course's `review.fact_flags` is now empty. `review.fact_flag_log` lists ea
 
 `habitat` shows on each course card in Learn and is kept for a filter later. (The old Explore tab filtered on it; Near me replaced that tab.) The habitat tags on the nine courses are editorial picks made while importing them, not something the PDF states. `setting` (outdoor, window, seated) and `season` are in the data for filters later. Every course is `season: any` for now.
 
-`regions.js` still counts places for the old plants and fish courses. Those counts no longer match anything, so the region card no longer shows those two rows. The next time bird-data's `build_site_map.py` runs, it should drop plants and fish, or count from the catalog instead.
+`regions.js` is generated in bird-data by `birddata course-pack site-map` and copied here. Each region card counts the Birds course species with a regular season in that region, from the Birds pack's range rows. Plants and fish are no longer counted.
 
 ## Moving to the iPhone app
 
@@ -111,13 +121,14 @@ The same data works in the app with no change of shape:
 
 ## Where this pipeline should end up
 
-`course.js` and `regions.js` are generated in the private bird-data repo by `export_site_course.py` and `build_site_map.py`, and this change doesn't touch them. This folder should move to bird-data beside those scripts once that repo can be opened in a task. At that point `export_site_course.py` can stop writing the old plants and fish courses, which the site no longer shows.
+The courses now come from bird-data as Course Packs, and `regions.js` is generated there by `birddata course-pack site-map`. The site no longer uses `course.js` or `wildway/courses/`. The `source/` files and the build scripts could move into bird-data next, so a course is written in one place.
 
 ## Known gaps
 
 - 30 exercises mention a practice drawing that isn't on the site yet.
 - The PDF's Notes on Accuracy and Who's Who sections aren't imported.
 - The walks were imported as written and not line-edited, apart from the ecology walk's titles and introductions.
-- All nine imported courses are written to `STYLE.md` and marked strict. The bird course still uses the older style, because it is generated in bird-data.
+- All nine imported courses are written to `STYLE.md` and marked strict. The Birds course is written to the same style but is not strict yet: three of its lessons fall outside the reading grade range.
 - Near me and Garden run on made-up examples. Real local lessons, walks and listings, and garden plant lists outside the Mid-Atlantic, are not built.
-- The bird course in `course.js` still uses British spelling (colour, centre). It is generated in the private bird-data repo, so it wasn't changed here.
+- The site carries three bird illustrations (Blue Jay, Northern Cardinal, Black-capped Chickadee) and five painted lesson scenes. The pack's 125 species illustrations and 49 recordings are not on the site: they are on the Mac that makes the app's media. A lesson with recordings lists each one's credit, licence and original, and says the page has no audio. Birds questions that need a recording are left out. The Birds pack has no closing walk.
+- `source/` keeps the wording the nine courses had before bird-data reworded four fungi and marine claims, because bird-data's import checks its fixes against that wording. The site shows the reworded claims from the packs.
