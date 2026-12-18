@@ -48,6 +48,13 @@ def to_bundle(pack):
     """A pack read as the page's lesson views read it (fromPack in app.js)."""
     claims = {c["id"]: c for c in pack.get("claims", [])}
     cid = pack["pack"]["id"]
+    media = {m["id"]: m for m in pack.get("media", [])}
+
+    def sounds(card):
+        """The credits of the recordings a card names (D320); the page itself plays none."""
+        found = [media.get(i) for i in (card or {}).get("media", [])]
+        return [{"credit": m["credit"], "licence": m["licence"], "url": m.get("source_url", "")}
+                for m in found if m and m.get("kind") == "audio"]
 
     def cl(ids):
         return [claims[i] for i in ids or [] if i in claims]
@@ -88,6 +95,8 @@ def to_bundle(pack):
                           "task": task.get("text", ""), "task_setting": task.get("setting", ""),
                           "alt": (task.get("alternative") or {}).get("text", ""),
                           "alt_setting": (task.get("alternative") or {}).get("setting", "")}
+                lesson["species"] = cards.get("notice", {}).get("species", [])
+                lesson["sounds"] = sounds(cards.get("notice"))
                 if len(u["stops"]) > 1:
                     lesson["stop"] = st["title"]
                 if les.get("review"):

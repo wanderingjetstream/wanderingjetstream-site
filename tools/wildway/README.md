@@ -97,7 +97,7 @@ Every course's `review.fact_flags` is now empty. `review.fact_flag_log` lists ea
 
 ## Unit art
 
-`catalog.config.json` can give a unit an image under `unit_art`, as `{course: {unit code: image number}}`. The build copies it onto the unit as `art`, and the app shows it on the unit page with the label "AI illustration". Images 87 to 101 in `wildway/img/` are AI illustrations cut from five sheets, each as WebP at 400 and 800 pixels on the long edge. They are used in plants and ecology for now.
+`catalog.config.json` can give a unit an image under `unit_art`, as `{course: {unit code: image number}}`. The build copies it onto the unit as `art`, and the app shows it on the unit page with the label "AI illustration". Images 87 to 101 in `wildway/img/` are AI illustrations cut from five sheets, each as WebP at 400 and 800 pixels on the long edge. They are used in plants and ecology for now. A course entry there can also set `subtitle`, which replaces the pack's own on the site. Birds uses it because the pack's subtitle promises sound, and this page plays none.
 
 ## Tags and place
 
@@ -105,7 +105,7 @@ Every course's `review.fact_flags` is now empty. `review.fact_flag_log` lists ea
 
 `habitat` shows on each course card in Learn and is kept for a filter later. (The old Explore tab filtered on it; Near me replaced that tab.) The habitat tags on the nine courses are editorial picks made while importing them, not something the PDF states. `setting` (outdoor, window, seated) and `season` are in the data for filters later. Every course is `season: any` for now.
 
-`regions.js` still counts places for the old plants and fish courses. Those counts no longer match anything, so the region card no longer shows those two rows. The next time bird-data's `build_site_map.py` runs, it should drop plants and fish, or count from the catalog instead.
+`regions.js` is generated in bird-data by `birddata course-pack site-map` and copied here. Each region card counts the Birds course species with a regular season in that region, from the Birds pack's range rows. Plants and fish are no longer counted.
 
 ## Moving to the iPhone app
 
@@ -121,7 +121,7 @@ The same data works in the app with no change of shape:
 
 ## Where this pipeline should end up
 
-The courses now come from bird-data as Course Packs, and `regions.js` is still generated there by `build_site_map.py`. The site no longer uses `course.js` or `wildway/courses/`. The `source/` files and the build scripts could move into bird-data next, so a course is written in one place.
+The courses now come from bird-data as Course Packs, and `regions.js` is generated there by `birddata course-pack site-map`. The site no longer uses `course.js` or `wildway/courses/`. The `source/` files and the build scripts could move into bird-data next, so a course is written in one place.
 
 ## Known gaps
 
@@ -130,6 +130,5 @@ The courses now come from bird-data as Course Packs, and `regions.js` is still g
 - The walks were imported as written and not line-edited, apart from the ecology walk's titles and introductions.
 - All nine imported courses are written to `STYLE.md` and marked strict. The Birds course is written to the same style but is not strict yet: three of its lessons fall outside the reading grade range.
 - Near me and Garden run on made-up examples. Real local lessons, walks and listings, and garden plant lists outside the Mid-Atlantic, are not built.
-- The site shows no bird art and plays no bird sounds, so Birds questions that need a recording are left out on the site. The Birds pack has no closing walk.
-- `regions.js` still describes places from the old bird course. It is generated in bird-data, so it wasn't changed here.
+- The site carries three bird illustrations (Blue Jay, Northern Cardinal, Black-capped Chickadee) and five painted lesson scenes. The pack's 125 species illustrations and 49 recordings are not on the site: they are on the Mac that makes the app's media. A lesson with recordings lists each one's credit, licence and original, and says the page has no audio. Birds questions that need a recording are left out. The Birds pack has no closing walk.
 - `source/` keeps the wording the nine courses had before bird-data reworded four fungi and marine claims, because bird-data's import checks its fixes against that wording. The site shows the reworded claims from the packs.

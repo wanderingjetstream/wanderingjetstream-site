@@ -71,6 +71,9 @@ def text_ok(where, t, claim=""):
         bad(where, "web address in lesson text")
 
 
+SOUND_LICENCES = ("CC0-1.0", "CC-BY-4.0")
+
+
 def walk_text(where, o, claim=""):
     if isinstance(o, str):
         text_ok(where, o, claim)
@@ -81,7 +84,7 @@ def walk_text(where, o, claim=""):
         if "mark" in o and "id" in o:
             claim = "%s:%s" % (where.split("/")[1].split(".")[0], o["id"])
         for k, v in o.items():
-            if k in ("id", "src", "mark", "flags", "url"):
+            if k in ("id", "src", "mark", "flags", "url", "species", "licence"):
                 continue
             walk_text(where + "." + k, v, claim)
 
@@ -214,6 +217,14 @@ def main():
                     for sc in x["src"]:
                         if sc not in src:
                             bad(wl, "contrast cites %s, which is not in the source list" % sc)
+                for x in l.get("sounds", []):
+                    if not x.get("credit") or x.get("licence") not in SOUND_LICENCES:
+                        bad(wl, "recording without a credit or a CC0 / CC BY licence (D320)")
+                    if not x.get("url", "").startswith("https://"):
+                        bad(wl, "recording without an https link to its original")
+                for t in l.get("species", []):
+                    if t not in {sp["id"] for sp in b["species"]}:
+                        bad(wl, "names %s, which is not in the pack's species" % t)
             walk_text(wu, u)
         if b["walk"]:
             if not b["walk"].get("field", {}).get("parts"):

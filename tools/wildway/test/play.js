@@ -80,20 +80,26 @@ ok(/Nothing local is listed/.test(H.html), 'Near me falls back where nothing is 
 H.tab('garden'); ok(/no plant list for your area yet/i.test(H.html), 'Garden falls back where there is no plant list');
 // You tab and old saves
 H.tab('you'); ok(/Reset this demo/.test(H.html), 'You tab renders');
+H.tab('learn'); H.click('view', { v: 'map' }); ok(/90 of 125 species in the bird course are regular here/.test(H.html), 'region card counts the bird course species regular there');
 // a bird lesson from the birds Course Pack: stops, a contrast step, a sourced card
 H.tab('learn'); H.boot(Object.assign({}, H.state(), { region: 'mid-atlantic', psub: '', peco: '', tab: 'learn', route: [{ k: 'cunit', c: 'birds', u: 'U01' }] }));
 ok(/class="kind">[^<]+<\/p>/.test(H.html) && H.find('clesson', { c: 'birds', u: 'U01', i: 0 }), 'birds unit opens with its stops');
 H.click('clesson', { c: 'birds', u: 'U01', i: 0 });
-let sawContrast = false; guard = 0;
-while ((H.find('c-next') || H.find('c-ans', { i: 0 })) && guard++ < 14) { if (/Contrast · Lesson/.test(H.html)) sawContrast = true; if (H.find('c-ans', { i: 0 })) H.click('c-ans', { i: 0 }); else H.click('c-next'); }
+let sawContrast = false, sawSound = false; guard = 0;
+while ((H.find('c-next') || H.find('c-ans', { i: 0 })) && guard++ < 14) { if (/Contrast · Lesson/.test(H.html)) sawContrast = true; if (/This page has no audio/.test(H.html) && /Recording by/.test(H.html) && /creativecommons\.org\/publicdomain\/zero\/1\.0\/" rel="noopener noreferrer">Licence/.test(H.html) && /Original recording/.test(H.html)) sawSound = true; if (H.find('c-ans', { i: 0 })) H.click('c-ans', { i: 0 }); else H.click('c-next'); }
 ok(sawContrast, 'bird lesson shows its contrast step');
+ok(sawSound, 'bird lesson credits each recording with its licence and original, and says the page has no audio');
 ok(/Lesson complete/.test(H.html) && /Near you/.test(H.html), 'bird lesson completes with Near you');
 S = H.state(); ok(S.decks[0].cards.includes('lesson:birds/U01/1'), 'bird lesson card added');
+H.boot(Object.assign({}, H.state(), { cs: 0, route: [{ k: 'clesson', c: 'birds', u: 'U01', i: 4 }] }));
+ok(/class="scene" src="img\/p59-800\.webp"/.test(H.html) && /Illustrative scene · AI illustration/.test(H.html), 'a bird lesson shows its painted scene');
 // the Field Guide reads birds from the pack
 H.tab('review'); H.click('rv', { v: 'guide' }); H.click('gf', { v: 'birds' });
 ok(/Blue Jay/.test(H.html) && /Review these/.test(H.html), 'birds show in the Field Guide with Review these');
+ok(/img\/p85-card\.webp/.test(H.html) && /img\/p85-chick\.webp/.test(H.html), 'Field Guide rows show the site\'s bird illustrations');
 H.click('taxon', { id: 'taxon:blue-jay' });
 ok(/Field marks/.test(H.html) && /Where and when/.test(H.html) && /Source:/.test(H.html), 'bird page shows marks, range and sources');
+ok(/src="img\/p83-800\.webp" alt="Painted Blue Jay"/.test(H.html) && /AI illustration/.test(H.html), 'bird page shows the site\'s illustration');
 H.click('seen', { id: 'taxon:blue-jay' }); S = H.state(); ok(S.seen['taxon:blue-jay'], 'a bird can be marked as seen');
 console.log('requests', H.requests.length, 'problems', H.bad.length); H.bad.slice(0, 10).forEach(b => console.log(b));
 if (H.bad.length) process.exitCode = 1;

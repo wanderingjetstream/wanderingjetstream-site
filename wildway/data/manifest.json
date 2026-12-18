@@ -5,8 +5,8 @@
  "files": [
   {
    "path": "catalog.json",
-   "bytes": 187392,
-   "sha256": "bc8a2a8ba1d796a0363c9aeefc72eb381289c4520709c58c58a9838f9489ecaa"
+   "bytes": 187402,
+   "sha256": "1b866f572ae3e40d14ff4a554252e7ee9ed4c3a8e239bcc272320b99f975478a"
   },
   {
    "path": "concepts.json",

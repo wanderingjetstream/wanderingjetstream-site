@@ -6,6 +6,28 @@
   var KEY = 'wildway-demo-v4';
   var img = function (n) { return 'img/p' + (n < 10 ? '0' : '') + n + '-800.webp'; };
   var thumb = function (n) { return 'img/p' + (n < 10 ? '0' : '') + n + '-400.webp'; };
+  /* The bird art this page carries, all AI illustrations. The pack's own species art ships in the app only. */
+  var SITE_PIC = { 'taxon:blue-jay': { n: 83 }, 'taxon:northern-cardinal': { crop: 'card' }, 'taxon:black-capped-chickadee': { crop: 'chick' } };
+  /* Painted scenes shown on the first card of a lesson, keyed by course and lesson code. */
+  var SCENE = { 'birds/L-1C-1': 59, 'birds/L-2B-1': 59, 'birds/L-3B-1': 58, 'birds/L-5B-1': 74, 'birds/L-10B-1': 57 };
+  var LICENCE = { 'CC0-1.0': 'https://creativecommons.org/publicdomain/zero/1.0/', 'CC-BY-4.0': 'https://creativecommons.org/licenses/by/4.0/' };
+  function pic(p, alt) {
+    if (p.crop) return '<span class="crop"><img src="img/p85-' + p.crop + '.webp" alt="' + esc(alt) + '"></span>';
+    return '<img src="' + img(p.n) + '" alt="' + esc(alt) + '" style="border-radius:12px;width:100%">';
+  }
+  function speciesPics(ids) {
+    var ps = (ids || []).filter(function (t) { return SITE_PIC[t]; });
+    if (!ps.length) return '';
+    return '<div class="two">' + ps.map(function (t) { var s = bird(t); return pic(SITE_PIC[t], 'Painted ' + (s ? s.common : 'bird')); }).join('') + '</div><p class="p-sm" style="margin:4px 0 0">AI illustration</p>';
+  }
+  /* The credits of a lesson's recordings (D320). This page plays no audio. */
+  function soundCredits(list) {
+    if (!list || !list.length) return '';
+    return '<p class="kind">Sound</p><p class="p-sm" style="margin-top:0">The app plays ' + (list.length > 1 ? 'these recordings' : 'this recording') + '. This page has no audio.</p>' + list.map(function (x) {
+      var links = (LICENCE[x.licence] ? '<a href="' + LICENCE[x.licence] + '" rel="noopener noreferrer">Licence</a>' : '') + (x.url ? (LICENCE[x.licence] ? ' · ' : '') + '<a href="' + esc(x.url) + '" rel="noopener noreferrer">Original recording</a>' : '');
+      return '<p class="src">' + esc(x.credit) + (links ? ' ' + links : '') + '</p>';
+    }).join('');
+  }
 
   /* ---------- content ---------- */
   var SUBJECTS = [
@@ -98,7 +120,7 @@
     var h = '<div class="card region"><img src="' + r.cover + '-800.webp" alt="Painted landscape of the ' + esc(r.name) + '"><div class="pad2"><div class="p-h" style="margin:0">' + esc(r.name) + '</div><p class="p-sm">' + esc(r.about) + '</p>';
     [['birds', 'bird']].forEach(function (j) {
       var n = r.n[j[0]], t = RG.totals[j[0]];
-      if (n) h += '<button class="card row" data-act="subject" data-id="' + j[0] + '"><img src="' + thumb(subj(j[0]).plate) + '" alt=""><div><b>' + subj(j[0]).name + '</b><span>' + (n === t ? 'All ' + t : n + ' of ' + t) + ' places in the ' + j[1] + ' course have their species here</span></div></button>';
+      if (n) h += '<button class="card row" data-act="subject" data-id="' + j[0] + '"><img src="' + thumb(subj(j[0]).plate) + '" alt=""><div><b>' + subj(j[0]).name + '</b><span>' + (n === t ? 'All ' + t : n + ' of ' + t) + ' species in the ' + j[1] + ' course are regular here</span></div></button>';
     });
     var any = CAT.courses.filter(function (c) { return c.format === 'lessons' && (c.tags.regions.indexOf(r.id) > -1 || c.tags.regions.indexOf('anywhere') > -1); });
     if (any.length) h += '<p class="p-sm" style="margin:10px 0 4px">These ' + any.length + ' courses apply in this region and in every other:</p><div class="chips">' + any.map(function (c) { return '<button class="chip" data-act="subject" data-id="' + c.id + '">' + esc(subj(c.id) ? subj(c.id).name : c.title) + '</button>'; }).join('') + '</div>';
@@ -261,6 +283,12 @@
   function checkQuestion(les) { return (les.questions || []).filter(function (q) { return q.type !== 'listen_pick' && q.options && q.options.length; })[0] || null; }
   function fromPack(pack) {
     var CL = packClaims(pack), cid = pack.pack.id;
+    var MED = {}; (pack.media || []).forEach(function (m) { MED[m.id] = m; });
+    /* The credits of the recordings a card names (D320); the page itself plays none. */
+    function sounds(card) {
+      return ((card || {}).media || []).map(function (i) { return MED[i]; }).filter(function (m) { return m && m.kind === 'audio'; })
+        .map(function (m) { return { credit: m.credit, licence: m.licence, url: m.source_url || '' }; });
+    }
     function cl(ids) { return (ids || []).filter(function (i) { return CL[i]; }).map(function (i) { return CL[i]; }); }
     /* A card's text as sentences, each with the sources of the claims it cites. */
     function sentences(card) {
@@ -282,6 +310,7 @@
             points: cl((cards.name || {}).claims), big: cl((cards.gold || {}).claims),
             check: q.prompt || '', options: q.options || [], answer: q.answer || '',
             task: task.text || '', task_setting: task.setting || '', alt: alt.text || '', alt_setting: alt.setting || '' };
+          l.species = (cards.notice || {}).species || []; l.sounds = sounds(cards.notice);
           if (u.stops.length > 1) l.stop = st.title;
           if (les.review) { l.flashback = les.review.text; l.flashback_answer = les.review.answer; }
           lessons.push(l);
@@ -440,11 +469,12 @@
     var NAMES = STEP_NEW, label = NAMES[k];
     h += '<p class="kind">' + label + ' · Lesson ' + (r.i + 1) + ' of ' + u.lessons.length + '</p>';
     if (k === 'concept') {
+      if (SCENE[r.c + '/' + l.code]) h += '<img class="scene" src="' + img(SCENE[r.c + '/' + l.code]) + '" alt=""><p class="p-sm" style="margin:4px 0 0">Illustrative scene · AI illustration</p>';
       h += '<div class="p-h">' + esc(l.title) + '</div>' + (l.stop ? '<p class="p-sm" style="margin-top:0">' + esc(l.stop) + '</p>' : '') + '<div class="card"><p class="kind" style="margin-top:0">Learning objectives</p><ul class="recap">' + l.objectives.map(function (o) { return '<li>' + esc(o.text) + '<span class="codes">' + esc(o.codes.join(' · ')) + '</span></li>'; }).join('') + '</ul></div>';
       h += '<p class="ctext">' + esc(l.concept) + '</p>';
       if (l.terms && l.terms.length) h += '<dl class="terms">' + l.terms.map(function (t) { return '<dt>' + esc(t.term) + '</dt><dd>' + esc(t.def) + '</dd>'; }).join('') + '</dl>';
     } else if (k === 'points') h += claims(r.c, l.points);
-    else if (k === 'example') h += '<p class="ctext">' + esc(l.example) + '</p>';
+    else if (k === 'example') h += '<p class="ctext">' + esc(l.example) + '</p>' + speciesPics(l.species) + soundCredits(l.sounds);
     else if (k === 'contrast') h += l.contrast.map(function (x) { return '<div class="claim"><p class="ctext">' + esc(x.text) + '</p>' + (x.src.length ? '<p class="src">Source: ' + x.src.map(function (k2) { return esc(srcName(r.c, k2)); }).join('; ') + '</p>' : '') + '</div>'; }).join('');
     else if (k === 'check') h += cmcq(l);
     else if (k === 'task') {
@@ -805,7 +835,7 @@
   function guideHtml() {
     var f = S.gf || 'all', h = '<div class="seg" style="grid-template-columns:1fr 1fr 1fr" role="group" aria-label="Field Guide filter">' + [['all', 'All'], ['birds', 'Birds'], ['plants', 'Plants']].map(function (x) { return '<button data-act="gf" data-v="' + x[0] + '" aria-pressed="' + (f === x[0]) + '">' + x[1] + '</button>'; }).join('') + '</div>';
     var bs = f !== 'plants' && birds(), ps = f !== 'birds' && guidePlants(), rows = '';
-    if (bs) bs.slice().sort(function (a, b) { return a.common < b.common ? -1 : 1; }).forEach(function (s) { rows += taxonRow(s.id, s.common, s.sci, '<span class="mark dim">' + esc(s.common.charAt(0)) + '</span>'); });
+    if (bs) bs.slice().sort(function (a, b) { return a.common < b.common ? -1 : 1; }).forEach(function (s) { rows += taxonRow(s.id, s.common, s.sci, SITE_PIC[s.id] ? pic(SITE_PIC[s.id], '') : '<span class="mark dim">' + esc(s.common.charAt(0)) + '</span>'); });
     else if (f !== 'plants') rows += '<p class="p-sm">' + (FAILED.birds ? 'The bird list did not load. Check your connection, then open this view again.' : 'Loading the bird list.') + '</p>';
     if (ps) ps.forEach(function (p) { rows += taxonRow(p.id, p.common, p.sci, '<span class="mark dim">' + LAYER1[p.layer].charAt(0) + '</span>'); });
     else if (f !== 'birds' && Object.keys(APP.garden.regions).length) rows += '<p class="p-sm">Loading the plant list.</p>';
@@ -861,6 +891,7 @@
   function birdPage(s, st, seen) {
     var marks = s.field_marks || [], looks = s.lookalikes || [], range = s.range || [];
     var h = '<p class="kind">Bird</p><div class="p-h">' + esc(s.common) + '</div><p style="margin-top:0"><i>' + esc(s.sci) + '</i> · ' + st + (seen ? ' · Seen' : '') + '</p>';
+    if (SITE_PIC[s.id]) h += pic(SITE_PIC[s.id], 'Painted ' + s.common) + '<p class="p-sm" style="margin:4px 0 0">AI illustration</p>';
     if (marks.length) {
       var order = [], by = {};
       marks.forEach(function (m) { var g = m.applies_to || 'adult'; if (!by[g]) { by[g] = []; order.push(g); } by[g].push(m); });

@@ -48,7 +48,7 @@ def build():
         tags = {"regions": pack["availability"]["regions"], "habitat": pack["tags"]["habitat"],
                 "setting": pack["tags"]["setting"], "season": pack["tags"]["season"],
                 "level": pack["tags"]["level"][0]}
-        rec = {"id": c["id"], "title": meta["title"], "subtitle": meta.get("subtitle", ""), "intro": meta.get("intro", ""),
+        rec = {"id": c["id"], "title": meta["title"], "subtitle": c.get("subtitle", meta.get("subtitle", "")), "intro": meta.get("intro", ""),
                "author": {"kind": meta["author"]["kind"], "drafted": "ai", "review": "automated"},
                "edition": meta["edition"], "version": meta["version"], "access": {"tier": meta["tier"], "open_units": []},
                "tags": tags, "plate": c["plate"], "banner": c.get("banner", c["plate"]), "format": "lessons"}
